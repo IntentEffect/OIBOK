@@ -34,12 +34,12 @@ export function renderHome({ basePath = '' } = {}) {
       <p>OIBOK began with a practical question: <strong>how can organisations improve their ability to use AI effectively?</strong> This led to exploring the organisational capabilities that could help them gain lasting value from AI.</p>
       <p>Use it to investigate a problem in your team's work, decide what to change and check whether the change helps. The resulting body of knowledge also applies to work that does not involve AI.</p>
     </div>
+    <div class="hero-actions">
+      <a class="button" href="${url('/guide/read/')}">Read the Guide (draft ${guideVersion})</a>
+      <a class="text-link" href="${url('/model/')}">Explore the OIBOK model <small class="draft-label">Draft</small></a>
+    </div>
+    <p class="hero-access">Free to read and use. Publication content is shared under <a href="${url('/licensing/')}">CC BY-SA 4.0</a>. <a href="${url('/contribute/')}">Contributions welcome.</a></p>
   </div>
-  <div class="hero-actions">
-    <a class="button" href="${url('/guide/read/')}">Read the Guide (draft ${guideVersion})</a>
-    <a class="text-link" href="${url('/model/')}">Explore the OIBOK model <small class="draft-label">Draft</small></a>
-  </div>
-  <p class="hero-access">Free to read and use. Publication content is shared under <a href="${url('/licensing/')}">CC BY-SA 4.0</a>. <a href="${url('/contribute/')}">Contributions welcome.</a></p>
 </section>
 
 <section id="problem-title" class="entry-section" aria-labelledby="practice-title">
