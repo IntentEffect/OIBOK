@@ -31,7 +31,8 @@ export function renderHome({ basePath = '' } = {}) {
     <div class="hero-intro">
       <p class="hero-summary">What is OIBOK?</p>
       <p>OIBOK is a free, openly licensed body of research, a practical Guide and a set of tools for improving how organisations use knowledge, make decisions, coordinate work and learn.</p>
-      <p>Use it to investigate a problem in your team's work, decide what to change and check whether the change helps. It can help you examine an AI proposal or improve work without AI.</p>
+      <p>OIBOK began with a practical question: <strong>how can organisations improve their ability to use AI effectively?</strong> This led to exploring the organisational capabilities that could help them gain lasting value from AI.</p>
+      <p>Use it to investigate a problem in your team's work, decide what to change and check whether the change helps. The resulting body of knowledge also applies to work that does not involve AI.</p>
     </div>
   </div>
   <div class="hero-actions">

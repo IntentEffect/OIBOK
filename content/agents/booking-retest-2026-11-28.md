@@ -42,4 +42,4 @@ All three replies explicitly limited what they had inspected. None claimed to ha
 
 Before using a suggested date in actual work, agree the organisation's working calendar and holidays. Run C did not state that assumption explicitly. Broader checks across different cases, ambiguous working calendars and missing-data patterns remain possible future work. This small editorial retest does not establish the reliability of an assistant, the effectiveness of OIBOK or independent field validation.
 
-The same distinction has been clarified in [Guide 0.7's booking example](/guide/evaluate/#worked-decision-a-booking-handoff): the comparison follows the tenth eligible booking's completed outcome window. It is still a fictional example.
+The same distinction has been clarified in [Guide 0.7's booking example (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.pdf): the comparison follows the tenth eligible booking's completed outcome window. It is still a fictional example.

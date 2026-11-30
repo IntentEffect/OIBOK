@@ -1,12 +1,18 @@
 # Research and evidence
 
+OIBOK began by asking **how organisations can improve their ability to use AI effectively**. The inquiry broadened to examine how organisations use knowledge, exercise judgement, coordinate work and learn, and how strengthening these capabilities could help them gain lasting value from AI.
+
+The resulting body of knowledge also applies to work that does not involve AI. [Read about the project's origins and purpose](/about/#why-this-work-exists).
+
 OIBOK is a working synthesis that can be inspected, challenged and revised. The current research baseline is **Release 1.0, dated 15 August 2026**. Its chapters and supporting records distinguish conceptual claims, evidence, proposed explanations and unresolved questions.
 
 ## What the research currently supports
 
 The release provides a bounded definition, a proposed operational model and a connected account of organisational response and learning. It brings established research into a common structure and identifies questions for empirical investigation.
 
-It does not establish that the whole model predicts organisational performance, that its capabilities are necessary or sufficient, or that its diagnostic concepts form a validated assessment instrument. Internal consistency checks are distinct from field validation.
+The proposed connection between these organisational capabilities and lasting value from AI requires testing in specific organisational settings. The original motivation for the research does not establish that connection as a finding.
+
+The release does not establish that the whole model predicts organisational performance, that its capabilities are necessary or sufficient, or that its diagnostic concepts form a validated assessment instrument. Internal consistency checks are distinct from field validation.
 
 ## Inspect the supporting records
 

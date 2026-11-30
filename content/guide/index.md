@@ -1,13 +1,17 @@
-# OIBOK Guide (draft 0.7)
+# OIBOK Guide (draft 0.7.1)
 
 **DRAFT · For practitioner review**  
-**Guide 0.7 · 28 November 2026**
+**Guide 0.7.1 · 30 November 2026**
+
+OIBOK began with a practical question: **how can organisations improve their ability to use AI effectively?** This led to a broader investigation of organisational intelligence: how organisations use knowledge, exercise judgement, coordinate work and learn. The research explores how strengthening these capabilities could help organisations gain lasting value from AI and improve how work gets done. The resulting body of knowledge also applies to work that does not involve AI.
 
 The OIBOK Guide helps leaders, practitioners and teams apply Organisational Intelligence to real work. Use it to investigate a recurring problem, examine AI proposals, clarify responsibilities, evaluate a change and retain useful learning.
 
 This is the complete illustrated draft Guide, accompanied by a Working Companion with preparation prompts, connected records and a practitioner feedback record. Nine draft diagrams connect the concepts to practical work. The Guide, Companion and diagrams are published for review and improvement by the OIBOK community.
 
-**New in 0.7.** Chapters 3–8 use clearer instructions built around cases, decisions and working records. Responsibilities are described consistently, and the complete booking decision now appears in every edition. The separate Chapter 6 review copy has been accepted with editorial changes. External review and field findings remain pending.
+**New in 0.7.1.** The Guide and Working Companion make OIBOK's original AI-use research question explicit and explain its connection to the broader investigation of organisational intelligence. This is an editorial clarification of the project's origins and purpose.
+
+**Retained from 0.7.** Chapters 3–8 use clearer instructions built around cases, decisions and working records. Responsibilities are described consistently, and the complete booking decision now appears in every edition. The separate Chapter 6 review copy has been accepted with editorial changes. External review and field findings remain pending.
 
 **Retained from 0.6.3.** Check which coordination arrangements actually support the work, distinguish a knowledge representation from usable knowledge, compare its usefulness and upkeep, and make different team interpretations visible. The learning guidance separates restoring service from retained learning and later adaptation. The Working Companion carries these questions into existing records. [Read the 27 November evidence watch and its editorial decisions](/research/evidence-watch-2026-11-27/).
 
@@ -19,7 +23,7 @@ The earlier workflow, authority, participation and maintenance guidance remains.
 
 ## Chapter 6 review decision
 
-Guide 0.7 is the current complete edition. On 28 November 2026, the Chapter 6 review copy was accepted with editorial changes and reconciled with the later evidence updates. Its booking example is included in the web and downloadable Guide. This is an editorial decision; it does not record a completed field pilot or independent reviewer verdict.
+Guide 0.7.1 is the current complete edition. On 28 November 2026, the Chapter 6 review copy was accepted with editorial changes and reconciled with the later evidence updates in Guide 0.7. Its booking example is included in the current web and downloadable Guide. This is an editorial decision; it does not record a completed field pilot or independent reviewer verdict.
 
 [Read the archived Chapter 6 review copy](/guide/chapter-six-review/) · [PDF](/downloads/review/Chapter-6-review.pdf) · [Word](/downloads/review/Chapter-6-review.docx) · [Markdown](/downloads/source/content/guide/chapter-six-review.md)
 
@@ -29,23 +33,23 @@ Trying the Guide on a small, reversible change? [Use the one-page pilot workshee
 
 **How this edition was prepared.** AI tools assisted with writing and editing the Guide. Independent editorial review is pending. [Research methods and AI use](/methodology/#how-ai-was-used-to-develop-oibok).
 
-- [Read the OIBOK Guide (draft 0.7) online](/guide/read/).
-- [Download the OIBOK Guide (draft 0.7) as a PDF](/downloads/guide/OIBOK-Guide-Draft-0.7.pdf).
-- [Download the OIBOK Guide (draft 0.7) in Word](/downloads/guide/OIBOK-Guide-Draft-0.7.docx).
-- [Download the OIBOK Guide (draft 0.7) in Markdown](/downloads/guide/OIBOK-Guide-Draft-0.7.md).
-- [Read the OIBOK Working Companion (draft 0.7) online](/guide/companion/).
-- [Download the OIBOK Working Companion (draft 0.7) as a PDF](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.pdf).
-- [Download the OIBOK Working Companion (draft 0.7) in Word](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.docx).
-- [Download the OIBOK Working Companion (draft 0.7) in Markdown](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.md).
+- [Read the OIBOK Guide (draft 0.7.1) online](/guide/read/).
+- [Download the OIBOK Guide (draft 0.7.1) as a PDF](/downloads/guide/OIBOK-Guide-Draft-0.7.1.pdf).
+- [Download the OIBOK Guide (draft 0.7.1) in Word](/downloads/guide/OIBOK-Guide-Draft-0.7.1.docx).
+- [Download the OIBOK Guide (draft 0.7.1) in Markdown](/downloads/guide/OIBOK-Guide-Draft-0.7.1.md).
+- [Read the OIBOK Working Companion (draft 0.7.1) online](/guide/companion/).
+- [Download the OIBOK Working Companion (draft 0.7.1) as a PDF](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.pdf).
+- [Download the OIBOK Working Companion (draft 0.7.1) in Word](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.docx).
+- [Download the OIBOK Working Companion (draft 0.7.1) in Markdown](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.md).
 
 The [interactive OIBOK model](/model/) provides another way to explore the six capabilities, their connections and the relevant research and tools. It is also a draft.
 
 ## Completed Silvergum case pack
 
-- [Read the Silvergum worked case pack (draft 0.7)](/guide/silvergum/).
-- [Download the Silvergum case pack (draft 0.7) as a PDF](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.pdf).
-- [Download the Silvergum case pack (draft 0.7) in Word](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.docx).
-- [Download the Silvergum case pack (draft 0.7) in Markdown](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.md).
+- [Read the Silvergum worked case pack (draft 0.7.1)](/guide/silvergum/).
+- [Download the Silvergum case pack (draft 0.7.1) as a PDF](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.pdf).
+- [Download the Silvergum case pack (draft 0.7.1) in Word](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.docx).
+- [Download the Silvergum case pack (draft 0.7.1) in Markdown](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.md).
 
 All case records are fictional teaching examples. The blank Toolkit canvases remain version 0.1.
 
@@ -59,7 +63,7 @@ Explore the [draft diagrams collection](/diagrams/) for the OIBOK overview, appl
 
 ## What the Guide covers
 
-The Guide begins with a practical question: which recurring decision or workflow would benefit from a more coherent organisational response? It then connects the OIBOK research to the work of investigation, design, evaluation and learning.
+The Guide takes the research into one recurring decision or workflow, helping you investigate what happens, compare changes and evaluate the results. This provides a practical way to examine the organisational conditions around an AI proposal while also considering improvements that do not involve AI.
 
 | Guide chapter | Practical focus |
 | --- | --- |
@@ -83,7 +87,7 @@ Use the [AI Opportunity and Work Design Canvas](/tools/ai-opportunity-and-work-d
 
 ## Draft status and evidence boundaries
 
-Guide 0.7 and Working Companion 0.7 are **drafts for practitioner review**. External practitioner review, walkthroughs, field application and independent validation remain pending. Their publication invites feedback; it does not indicate that these activities have been completed.
+Guide 0.7.1 and Working Companion 0.7.1 are **drafts for practitioner review**. External practitioner review, walkthroughs, field application and independent validation remain pending. Their publication invites feedback; it does not indicate that these activities have been completed.
 
 The Guide is based on **OIBOK release 1.0** and **Practical Toolkit 0.1**. It is a practice companion to that literature-grounded working synthesis. Publishing this draft does not create a new research release or change the status of the existing chapters or canvases.
 

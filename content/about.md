@@ -6,9 +6,11 @@ The Organisation Intelligence Body of Knowledge is an open research publication 
 
 ## Why this work exists
 
+OIBOK began with a practical question: **how can organisations improve their ability to use AI effectively?** This led to a broader investigation of organisational intelligence: how organisations use knowledge, exercise judgement, coordinate work and learn.
+
 Adding a capable AI system leaves organisations with questions about the work around it. What problem is worth solving? Which knowledge can be trusted? Who has authority to decide? How do people and systems coordinate? What evidence shows whether the change helped, and how does that learning become part of future practice?
 
-OIBOK brings these questions into one connected account. It gives organisations a shared language for examining the relationships between knowledge, decisions, collective action and learning, alongside practical tools for investigating and improving a real workflow.
+OIBOK explores how strengthening these organisational capabilities could help organisations gain lasting value from AI and improve how work gets done. It gives organisations a shared language for examining the relationships between knowledge, decisions, collective action and learning, alongside practical tools for investigating and improving a real workflow.
 
 Its research draws on organisational studies, management and decision science, systems thinking, knowledge management, organisational learning, information systems and relevant work on artificial intelligence. AI is one potential participant in this organisational system. The scope also includes work that uses no AI.
 
@@ -46,7 +48,9 @@ OIBOK does not currently provide a validated intelligence scale, maturity score,
 
 OIBOK is the publication’s name. We use *organisational intelligence* for the field of study and the capacity the research investigates.
 
-Intent & Effect provides AI consulting and develops software for businesses. Readers can use the publication and its tools independently of those services. Intent & Effect initiated the research programme and developed the first edition. It serves as the founding steward and initial publisher, responsible for the official release, editorial infrastructure and publication integrity.
+Intent & Effect initiated this research into effective organisational use of AI and developed OIBOK's first edition. That inquiry grew into the broader body of knowledge described above. Intent & Effect serves as the founding steward and initial publisher, responsible for the official release, editorial infrastructure and publication integrity.
+
+Intent & Effect also provides AI consulting and develops software for businesses. Readers can use the publication and its tools independently of those services.
 
 OIBOK maintains its own publication identity and welcomes external contributors. Its [governance](/governance/) explains how proposals are reviewed, decisions are recorded and the work can evolve.
 

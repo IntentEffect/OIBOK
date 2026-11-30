@@ -162,7 +162,7 @@ for (const page of pages) {
   }
   let content = renderMarkdown(readingSource);
   if (page.path === '/guide/chapter-six-review/') {
-    content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/guide/evaluate/">Guide 0.7 Chapter 6</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;
+    content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/downloads/guide/OIBOK-Guide-Draft-0.7.pdf">Guide 0.7 Chapter 6 (archived)</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;
   }
   if (page.path === '/research/propositions/') {
     content = `<p><strong>Editorial evidence supplements, updated 28 November 2026.</strong> Read the <a href="${basePath}/research/working-with-ai/">Working with AI source appraisal</a>, <a href="${basePath}${evidenceWatch}">27 November evidence watch</a> and <a href="${basePath}/research/integrated-evidence-notes/">integrated proposition notes</a> for later evidence and its limits. The released register below preserves its original claims and evidence status.</p>` + content;

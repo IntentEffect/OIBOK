@@ -1,8 +1,16 @@
 # Versions and corrections
 
+## AI origins editorial update 0.7.1 | 30 November 2026
+
+Published [Guide draft 0.7.1](/guide/) and Working Companion 0.7.1 with a clearer account of OIBOK's origins: research into how organisations can improve their ability to use AI effectively led to a broader investigation of organisational intelligence. The Guide's purpose and Chapter 1, and the Companion's opening, explain that connection while retaining the wider application to work without AI.
+
+The homepage, About page, knowledge introduction, research overview and repository summary now carry the same account. The Silvergum case pack carries current edition references. All three current publications have matching web, Markdown, Word and PDF editions; previous editions remain available at their existing addresses.
+
+This is an editorial clarification of origins and purpose. It adds no empirical findings or claims that OIBOK has established which capabilities cause successful AI use. Research release 1.0, its source bytes, the working definition, Orient/Coordinate/Improve, the six capabilities, Toolkit 0.1 and the visual editions retain their existing status. Independent field validation remains pending.
+
 ## Plain-language practice edition 0.7 | 28 November 2026
 
-Published [Guide draft 0.7](/guide/) with a substantive readability pass through Chapters 3–8 and consistent responsibility descriptions. The Chapter 6 review copy is accepted with editorial changes; its complete fictional booking decision now appears in web, Word, PDF and Markdown editions. The outcome comparison follows the final eligible booking’s completed observation window. Companion 0.7 aligns its preparation and handoff instructions. The Silvergum pack carries current edition references and retains its completed fictional records.
+Published [Guide draft 0.7](/downloads/guide/OIBOK-Guide-Draft-0.7.pdf) with a substantive readability pass through Chapters 3–8 and consistent responsibility descriptions. The Chapter 6 review copy is accepted with editorial changes; its complete fictional booking decision now appears in web, Word, PDF and Markdown editions. The outcome comparison follows the final eligible booking’s completed observation window. Companion 0.7 aligns its preparation and handoff instructions. The Silvergum pack carries current edition references and retains its completed fictional records.
 
 The [proposition evidence notes 0.5](/research/integrated-evidence-notes/) now cover all eleven propositions. Seven added appraisals inspect twelve primary publications or authoritative frameworks, distinguish empirical, conceptual and normative claims, and record selected full-text or abstract-only access. This is targeted source work, not completion of the whole bibliography audit. Research release 1.0, its original claims and protected source bytes are retained; the proposed research 1.1 release remains undecided.
 
