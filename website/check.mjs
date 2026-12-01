@@ -37,14 +37,19 @@ for(const file of htmlFiles){
  if(!html.includes('lang="en-AU"'))errors.push(`${file}: missing page language`);
  const communityCredit=html.match(/<div class="community-credit">([\s\S]*?)<\/div>/)?.[1] || '';
  const archivedHome=file===path.join(dist,'homepage-previous','index.html');
- const expectedCredit=archivedHome?'Developed by the OIBOK community.':'Founded and maintained by Intent &amp; Effect.';
+ // Preserve the homepage/footer attribution decision made on 23 November 2026.
+ const expectedCredit='Developed by the OIBOK community.';
  if(!communityCredit.includes(expectedCredit))errors.push(`${file}: missing publication attribution`);
+ const footer=html.match(/<footer class="site-footer">([\s\S]*?)<\/footer>/)?.[1] || '';
+ const founderBranding=/\bfounded\b|Intent\s*(?:&amp;|&)\s*Effect|intent-effect-mark\.svg|ie-brand/i;
+ if(founderBranding.test(footer))errors.push(`${file}: founder branding is excluded from the shared footer`);
  if(/sandbox:|oai-library:|chatgpt\.com\/api\/library|turn\d+(?:search|view)\d/.test(html))errors.push(`${file}: internal-only source reference`);
  if(rewritePublicationLinks(html,info.siteUrl,config.legacySiteUrls)!==html)errors.push(`${file}: historical publication URL remains in rendered content`);
  const relative=relativeHtmlPath(file);
  const route=htmlRoute(relative);
  // The alternate presentation refers to the same publication, not a new edition.
  const canonicalRoute=relative.startsWith('brutalist/')?standardRoute(route):route;
+ if(canonicalRoute==='/' && founderBranding.test(html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || ''))errors.push(`${relative}: founder branding is excluded from the homepage`);
  if(html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]!==info.siteUrl+canonicalRoute)errors.push(`${relative}: incorrect canonical URL`);
  if(!archivedHome){
   if(!html.includes(`content="${info.siteUrl}/assets/social-preview.png"`) || !html.includes('name="twitter:card" content="summary_large_image"'))errors.push(`${relative}: missing sharing image metadata`);
