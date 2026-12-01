@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## Website attribution correction | 1 December 2026
+
+Restored **Developed by the OIBOK community.** in the shared footer and the community wording in the homepage's open-project section. The 25 November editorial update had reversed the 23 November presentation decision. The correction applies to both the standard and brutalist presentations.
+
+Updated the publication checks and editing guidance to preserve this decision in later builds. This is a website presentation correction.
+
 ## AI origins editorial update 0.7.1 | 30 November 2026
 
 Published [Guide draft 0.7.1](/guide/) and Working Companion 0.7.1 with a clearer account of OIBOK's origins: research into how organisations can improve their ability to use AI effectively led to a broader investigation of organisational intelligence. The Guide's purpose and Chapter 1, and the Companion's opening, explain that connection while retaining the wider application to work without AI.
