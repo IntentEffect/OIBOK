@@ -48,7 +48,7 @@ Return: scope; sources and versions; chapter mapping; findings and alternatives;
 | **Agent guide 0.1** | Guidance for using the publication and toolkit with an agent. It does not amend the research baseline. |
 | **Proposed OIBOK 1.1 amendments** | Proposals under consideration, not a released research edition. |
 
-The [release completion record](https://intenteffect.github.io/OIBOK/research/release-record/) establishes the status of the research components. Some original files retain historical Project OI names and candidate wording in their metadata because their released source bytes are preserved. Consult [versions and corrections](https://intenteffect.github.io/OIBOK/releases/) when establishing what has changed.
+The [release completion record](https://intenteffect.github.io/OIBOK/research/release-record/) establishes the status of the research components. Current reading copies use OIBOK consistently. The source catalogue distinguishes those copies from the archived originals and records their separate hashes. Archived files retain their filenames and component metadata for traceability. Consult [versions and corrections](https://intenteffect.github.io/OIBOK/releases/) when establishing what has changed.
 
 The whole model has not been independently field validated. OIBOK does not currently provide a validated organisational intelligence scale, maturity score or certification. Consistency checks reconcile the publication's records; they do not prove organisational effectiveness.
 

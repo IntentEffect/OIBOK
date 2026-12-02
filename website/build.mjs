@@ -10,6 +10,7 @@ import { renderModel } from './model.mjs';
 import { formatPropositionRegister } from './proposition-register.mjs';
 import { buildBrutalistPreview } from './brutalist.mjs';
 import { guideIndex, splitGuide } from './guide-chapters.mjs';
+import { normalisePublicationName, normalisePublicationHtml } from './publication-name.mjs';
 import { renderHome as renderPreviousHome, renderLayout as renderPreviousLayout, archiveMetadata } from './archives/homepage-previous.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -91,7 +92,7 @@ function renderMarkdown(source) {
   }
   const result = spawnSync('pandoc', ['--from=gfm+footnotes-raw_html', '--to=html5', '--wrap=none', '--email-obfuscation=none'], {input:body,encoding:'utf8',maxBuffer:20*1024*1024});
   if (result.error || result.status !== 0) throw new Error(result.stderr || String(result.error));
-  return result.stdout
+  return normalisePublicationHtml(result.stdout)
     .replace(/<p>(<img src="([^"]*\/assets\/diagrams\/[^\"]+\.svg)"[^>]*>)<\/p>/g, (_, img, src) => `<figure class="guide-figure"><a href="${src}" aria-label="Open full-size diagram">${img}</a><figcaption>Select the diagram to open the full-size SVG. A text explanation and PDF download follow.</figcaption></figure>`)
     .replace(/<table\b([^>]*)>/g, '<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table"><table$1>')
     .replace(/<\/table>/g, '</table></div>')
@@ -117,6 +118,10 @@ function indexPage(page, html) {
 
 for (const page of pages) {
   const source = fs.readFileSync(path.join(root, page.source), 'utf8');
+  const readingCopy = normalisePublicationName(source);
+  const hasReadingCopy = readingCopy !== source;
+  const sourceDownload = `/downloads/source/${page.source}`;
+  const readingDownload = hasReadingCopy ? `/downloads/reading/${page.source}` : sourceDownload;
   const chapterIndex = chapterPages.findIndex(chapter => chapter.source === page.source);
   let readingSource = source;
   if (page.path === '/knowledge/signals-and-attention/') {
@@ -158,7 +163,7 @@ for (const page of pages) {
   }
   if (laterEvidence[page.path]) {
     if (!readingSource.includes('## 1. Purpose')) throw new Error(`Missing editorial-note location: ${page.path}`);
-    readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Editorial evidence and practice update, 28 November 2026.** ${laterEvidence[page.path]} The released chapter below preserves its original wording.`);
+    readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Editorial evidence and practice update, 28 November 2026.** ${laterEvidence[page.path]} The reading copy below retains the released claims and evidence status, with the publication name updated to OIBOK.`);
   }
   let content = renderMarkdown(readingSource);
   if (page.path === '/guide/chapter-six-review/') {
@@ -171,7 +176,7 @@ for (const page of pages) {
     content = `<p><strong>Later evidence and practice, 28 November 2026.</strong> The <a href="${basePath}${evidenceWatch}#change-map-and-disposition">evidence-watch change map</a> records the affected concepts, chapter mappings, qualifications and open questions. The historical research record below remains part of release 1.0.</p>` + content;
   }
   if (chapterIndex !== -1) {
-    content = content.replace(/^(<p><strong>Artefact ID:[\s\S]*?<\/p>)\s*<hr\s*\/?>/, '<details class="chapter-metadata"><summary>Original component metadata</summary>$1</details>');
+    content = content.replace(/^(<p><strong>Artefact ID:[\s\S]*?<\/p>)\s*<hr\s*\/?>/, '<details class="chapter-metadata"><summary>Release component metadata</summary>$1</details>');
   }
   if (page.kind === 'practitioner-guide') {
     for (const chapter of splitGuide(content, basePath)) {
@@ -194,18 +199,24 @@ for (const page of pages) {
   if (page.path === '/research/propositions/') content = formatPropositionRegister(content);
   const toc = [...content.matchAll(/<h([23])\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g)].map(m=>({level:Number(m[1]),id:m[2],text:plain(m[3])}));
   if (page.kind === 'interactive-model') content += renderModel({basePath});
-  const sourceDownload = `/downloads/source/${page.source}`;
   const sourceTarget = path.join(dist, sourceDownload);
   fs.mkdirSync(path.dirname(sourceTarget), {recursive:true});
   fs.copyFileSync(path.join(root,page.source),sourceTarget);
+  if (hasReadingCopy) {
+    const readingTarget = path.join(dist, readingDownload);
+    fs.mkdirSync(path.dirname(readingTarget), {recursive:true});
+    fs.writeFileSync(readingTarget, readingCopy);
+  }
   if (chapterIndex !== -1) {
     const readerLink = chapterIndex === 0 ? ` <a href="${basePath}/knowledge/signals-and-attention/reader/">Read the Chapter 1 reader draft</a>.` : '';
     content = `<aside class="publication-note" aria-label="Edition note"><strong>OIBOK 1.0 · Released working synthesis · 15 August 2026</strong><p>The <a href="${basePath}/research/release-record/">completion record</a> adopted this chapter as component 0.3.${readerLink}</p></aside>` + content;
     const previous=chapterPages[chapterIndex-1], next=chapterPages[chapterIndex+1];
     content += `<nav class="chapter-pagination" aria-label="Chapter navigation">${previous ? `<a href="${basePath}${previous.path}"><small>Previous chapter</small>${escape(previous.title)}</a>` : `<a href="${basePath}/knowledge/"><small>Explore</small>All chapters</a>`}${next ? `<a href="${basePath}${next.path}"><small>Next chapter</small>${escape(next.title)}</a>` : `<a href="${basePath}/tools/"><small>Put it into practice</small>Explore the toolkit</a>`}</nav>`;
   }
-  content += `<p class="source-download"><a href="${basePath}${sourceDownload}" download>Download this page’s Markdown source</a></p>`;
-  const markdown = `${siteUrl}${page.path === '/for-agents/' ? '/agents/instructions.md' : sourceDownload}`;
+  content += hasReadingCopy
+    ? `<p class="source-download"><a href="${basePath}${readingDownload}" download>Download the current OIBOK Markdown</a> · <a href="${basePath}${sourceDownload}" download>Archived original Markdown</a></p>`
+    : `<p class="source-download"><a href="${basePath}${sourceDownload}" download>Download this page’s Markdown source</a></p>`;
+  const markdown = `${siteUrl}${page.path === '/for-agents/' ? '/agents/instructions.md' : readingDownload}`;
   writePage(page.path, renderLayout({...page,content,toc,sourcePath:page.source,basePath,siteUrl,markdown,assetPaths}));
 }
 writePage('/',renderLayout({title:config.title,description:config.description,content:renderHome({basePath}),basePath,siteUrl,assetPaths,isHome:true}));

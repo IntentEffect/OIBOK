@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
+import { normalisePublicationName } from './publication-name.mjs';
 
 const researchRelease = { version: '1.0', date: '2026-08-15' };
 const toolkitRelease = { version: '0.1', date: '2026-11-22' };
@@ -69,7 +70,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     }).join(', ');
   const absolute = route => `${siteUrl}${route}`;
   const guideSource = fs.readFileSync(path.join(root, guide.source));
-  const guideCopy = Buffer.from(rewritePublicationLinks(guideSource.toString('utf8'), siteUrl, config.legacySiteUrls));
+  const guideCopy = Buffer.from(normalisePublicationName(rewritePublicationLinks(guideSource.toString('utf8'), siteUrl, config.legacySiteUrls)));
   const licence = {
     identifier: 'CC-BY-SA-4.0',
     url: 'https://creativecommons.org/licenses/by-sa/4.0/',
@@ -78,22 +79,27 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
   const documents = pages.map(page => {
     const isGuide = page.path === guide.path;
     const source = isGuide ? guideSource : fs.readFileSync(path.join(root, page.source));
-    const data = isGuide ? guideCopy : source;
+    const reading = Buffer.from(normalisePublicationName(source.toString('utf8')));
+    const renamed = !reading.equals(source);
+    const data = isGuide ? guideCopy : reading;
+    const transforms = [];
+    if (isGuide && rewritePublicationLinks(source.toString('utf8'), siteUrl, config.legacySiteUrls) !== source.toString('utf8')) transforms.push('canonical-publication-links');
+    if (renamed) transforms.push('publication-name');
     return {
       ...describeDocument(page),
       title: page.title,
       description: page.description,
       html_url: absolute(page.path),
-      markdown_url: absolute(page.path === guide.path ? '/agents/instructions.md' : `/downloads/source/${page.source}`),
+      markdown_url: absolute(isGuide ? '/agents/instructions.md' : `/downloads/${renamed ? 'reading' : 'source'}/${page.source}`),
       repository_path: page.source,
       repository_url: `${config.repository}/blob/${commit || 'main'}/${page.source}`,
       bytes: data.length,
       sha256: crypto.createHash('sha256').update(data).digest('hex'),
-      ...(isGuide ? {
+      ...(isGuide || renamed ? {
         source_markdown_url: absolute(`/downloads/source/${page.source}`),
         source_bytes: source.length,
         source_sha256: crypto.createHash('sha256').update(source).digest('hex'),
-        content_transform: data.equals(source) ? null : 'canonical-publication-links',
+        content_transform: transforms.join('+') || null,
       } : {}),
       preserved_import: Boolean(page.preserve),
       licence: licence.identifier,
@@ -122,8 +128,8 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
       'The proposed 1.1 editorial amendment has not been applied to the research release.',
       'Blog articles are editorial commentary and practical interpretation, not components or amendments of the research release.',
       `${draftEditions} are drafts for practitioner review. Their publication does not amend the research release or establish field validation.`,
-      'Retrieve the original document before relying on a search excerpt. Cite sources actually consulted.',
-      'Original Markdown downloads preserve authored source bytes, including historical website links. The agent instructions copy updates publication links to the current site; its sha256 identifies the served copy and source_sha256 identifies the original source.',
+      'Retrieve the linked document before relying on a search excerpt. Cite sources actually consulted.',
+      'Current reading copies use OIBOK consistently as the publication name. Original Markdown downloads preserve authored source bytes, including historical names and website links. For transformed copies, markdown_url, bytes and sha256 identify the served text; source_markdown_url, source_bytes and source_sha256 identify the original source. content_transform records the naming change and, for agent instructions, canonical publication links. preserved_import describes the original source.',
       'Publication content is subject to the licensing policy, including third-party material and brand exceptions.',
     ],
     documents,

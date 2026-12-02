@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## OIBOK naming consistency | 2 December 2026
+
+The research chapters, glossary, registers, headings, contents lists and search results now use **OIBOK** consistently in both website presentations. Current Markdown reading copies and the agent source catalogue use the same publication name. Associated wording has been adjusted where needed, including articles and the full publication title.
+
+The current reading downloads are identified separately from the archived original research files. Original release files, their checksums, research identifiers and existing page and section links remain available. This is an editorial naming update; the research claims, evidence status and publication editions are unchanged.
+
 ## Website attribution correction | 1 December 2026
 
 Restored **Developed by the OIBOK community.** in the shared footer and the community wording in the homepage's open-project section. The 25 November editorial update had reversed the 23 November presentation decision. The correction applies to both the standard and brutalist presentations.

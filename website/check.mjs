@@ -6,6 +6,7 @@ import { guideVersion } from './guide-edition.mjs';
 import { guideChapters } from './guide-chapters.mjs';
 import { prepareBlogPosts } from './blog.mjs';
 import { rewritePublicationLinks } from './agents.mjs';
+import { normalisePublicationName, normalisePublicationHtml } from './publication-name.mjs';
 import { renderModelReference, modelMetadata } from './model.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
@@ -45,6 +46,7 @@ for(const file of htmlFiles){
  if(founderBranding.test(footer))errors.push(`${file}: founder branding is excluded from the shared footer`);
  if(/sandbox:|oai-library:|chatgpt\.com\/api\/library|turn\d+(?:search|view)\d/.test(html))errors.push(`${file}: internal-only source reference`);
  if(rewritePublicationLinks(html,info.siteUrl,config.legacySiteUrls)!==html)errors.push(`${file}: historical publication URL remains in rendered content`);
+ if(normalisePublicationHtml(html)!==html)errors.push(`${file}: publication name is inconsistent in visible text`);
  const relative=relativeHtmlPath(file);
  const route=htmlRoute(relative);
  // The alternate presentation refers to the same publication, not a new edition.
@@ -141,7 +143,13 @@ for (const [hub, downloads] of hubDownloads) {
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'sources/import-checksums.json'),'utf8'));
 for(const source of manifest.files){const data=fs.readFileSync(path.join(root,source.path));if(data.length!==source.bytes || crypto.createHash('sha256').update(data).digest('hex')!==source.sha256)errors.push(`Imported source changed: ${source.path}`);}
 const search=JSON.parse(fs.readFileSync(path.join(dist,'search-index.json'),'utf8'));
-for(const result of search){if(!result.title || typeof result.text!=='string' || !result.url)errors.push('Invalid search entry');else checkLink(path.join(dist,'index.html'),result.url);}
+for(const result of search){
+ if(!result.title || typeof result.text!=='string' || !result.url)errors.push('Invalid search entry');
+ else{
+  checkLink(path.join(dist,'index.html'),result.url);
+  if(normalisePublicationName(result.title)!==result.title || normalisePublicationName(result.text)!==result.text)errors.push(`Search: inconsistent publication name in ${result.url}`);
+ }
+}
 
 // The alternate presentation must cover the actual publication and preserve its prose.
 const expectedPreviewPaths=new Set(mirroredFiles.map(file=>'brutalist/'+relativeHtmlPath(file)));
@@ -288,13 +296,22 @@ for(const doc of catalogue.documents){
   const bytes=fs.readFileSync(markdown);
   const source=fs.readFileSync(original);
   const isGuide=doc.repository_path==='content/agents/instructions.md';
-  const expected=isGuide?Buffer.from(rewritePublicationLinks(source.toString('utf8'),info.siteUrl,config.legacySiteUrls)):source;
+  const reading=Buffer.from(normalisePublicationName(source.toString('utf8')));
+  const renamed=!reading.equals(source);
+  const linked=isGuide?rewritePublicationLinks(source.toString('utf8'),info.siteUrl,config.legacySiteUrls):source.toString('utf8');
+  const expected=isGuide?Buffer.from(normalisePublicationName(linked)):reading;
+  const expectedUrl=`${info.siteUrl}${isGuide?'/agents/instructions.md':`/downloads/${renamed?'reading':'source'}/${doc.repository_path}`}`;
+  if(doc.markdown_url!==expectedUrl)errors.push(`Agent catalogue: incorrect reading URL for ${doc.id}`);
   if(!bytes.equals(expected) || bytes.length!==doc.bytes || crypto.createHash('sha256').update(bytes).digest('hex')!==doc.sha256)errors.push(`Agent catalogue: served bytes or hash mismatch for ${doc.id}`);
-  if(isGuide){
-   const originalUrl=`${info.siteUrl}/downloads/source/${doc.repository_path}`;
-   const originalCopy=localSource(originalUrl);
-   if(doc.source_markdown_url!==originalUrl || doc.source_bytes!==source.length || doc.source_sha256!==crypto.createHash('sha256').update(source).digest('hex') || doc.content_transform!==(expected.equals(source)?null:'canonical-publication-links'))errors.push('Agent catalogue: original instructions provenance is incorrect');
-   if(!originalCopy || !fs.readFileSync(originalCopy).equals(source))errors.push('Agent instructions: original Markdown download changed');
+  if(normalisePublicationName(bytes.toString('utf8'))!==bytes.toString('utf8'))errors.push(`Agent catalogue: inconsistent publication name in ${doc.id}`);
+  const originalUrl=`${info.siteUrl}/downloads/source/${doc.repository_path}`;
+  const originalCopy=localSource(originalUrl);
+  if(!originalCopy || !fs.readFileSync(originalCopy).equals(source))errors.push(`Original Markdown download changed: ${doc.id}`);
+  if(isGuide || renamed){
+   const transforms=[];
+   if(isGuide && linked!==source.toString('utf8'))transforms.push('canonical-publication-links');
+   if(renamed)transforms.push('publication-name');
+   if(doc.source_markdown_url!==originalUrl || doc.source_bytes!==source.length || doc.source_sha256!==crypto.createHash('sha256').update(source).digest('hex') || doc.content_transform!==(transforms.join('+')||null))errors.push(`Agent catalogue: original source provenance is incorrect for ${doc.id}`);
   }
  }
  if(doc.kind==='chapter' && (doc.publication_edition!=='1.0' || doc.component_version!=='0.3' || doc.toolkit_version!==null))errors.push(`Agent catalogue: incorrect chapter versions for ${doc.id}`);
@@ -305,8 +322,8 @@ for(const doc of catalogue.documents){
 if(documentSources.size!==expectedSources.size || catalogue.documents.length!==info.agentDocuments)errors.push('Agent catalogue: document coverage does not match registered pages');
 const guideSource=fs.readFileSync(path.join(root,'content/agents/instructions.md'));
 const guideAlias=fs.readFileSync(path.join(dist,'agents/instructions.md'));
-const expectedGuide=Buffer.from(rewritePublicationLinks(guideSource.toString('utf8'),info.siteUrl,config.legacySiteUrls));
-if(!expectedGuide.equals(guideAlias))errors.push('Agent instructions differ from the source with canonical publication links');
+const expectedGuide=Buffer.from(normalisePublicationName(rewritePublicationLinks(guideSource.toString('utf8'),info.siteUrl,config.legacySiteUrls)));
+if(!expectedGuide.equals(guideAlias))errors.push('Agent instructions differ from the source with the current publication name and canonical links');
 const discovery=fs.readFileSync(path.join(dist,'llms.txt'),'utf8');
 const discoveryLinks=[...discovery.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(match=>match[1]);
 for(const url of discoveryLinks)localSource(url);
@@ -352,7 +369,7 @@ for(let number=1;number<=11;number++){
  const id=String(number).padStart(3,'0');
  const released=releasedClaims.match(new RegExp(`^### OI-IP-${id} [^\\n]+\\n\\n> ([^\\n]+)`,'m'))?.[1]?.replace(/^\*\*|\*\*$/g,'');
  const quoted=notesSource.match(new RegExp(`\\*\\*Released claim · OI-IP-${id}\\*\\*\\n\\n> ([^\\n]+)`))?.[1];
- if(!released || released!==quoted)errors.push(`Evidence note ${id}: released proposition quotation missing or changed`);
+ if(!released || normalisePublicationName(released)!==quoted)errors.push(`Evidence note ${id}: released proposition quotation missing or changed beyond the publication name`);
 }
 if((guideHtml.match(/id="worked-decision-a-booking-handoff"/g)||[]).length!==1)errors.push('Guide booking decision: expected one complete worked example');
 for (const [i, chapter] of guideChapters.entries()) {

@@ -107,7 +107,7 @@ Read the [release record](/research/release-record/) for the claims and limitati
 - [Core reader pack, ZIP](/downloads/research/Project-OI-BOK-RELEASE-001-Core-Reader-Pack-v1.0.zip)
 - [Complete research release, ZIP](/downloads/research/Project-OI-BOK-RELEASE-001-Complete-Research-Release-v1.0.zip)
 
-The original files retain the historical name **Project OI** and their component version numbers. Chapter version 0.3 is the source set released as OIBOK 1.0. Earlier candidate wording remains in the original metadata to preserve the released files; the completion record establishes their release status.
+The current reading pages and their Markdown downloads use **OIBOK** consistently. The original research files remain available as archived downloads, retaining their filenames and component metadata for traceability. Chapter version 0.3 is the source set released as OIBOK 1.0; the completion record establishes its release status.
 
 ## Read, apply and contribute
 

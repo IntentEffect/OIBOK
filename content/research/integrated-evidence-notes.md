@@ -2,7 +2,7 @@
 
 Editorial evidence notes, version 0.5, 28 November 2026. Each quoted claim comes from research release 1.0. All eleven propositions now have a targeted appraisal. This edition adds notes 01, 03, 04, 05, 06, 08 and 10, distinguishing empirical findings from conceptual definitions, proposed mechanisms and governance commitments.
 
-Each note states what the inspected sources support, where OIBOK extends them and what could challenge a practical judgement. Source access varies and is recorded beside each claim. These appraisals do not complete the whole bibliography audit or independently validate the propositions. Released wording and historical source bytes are preserved; independent subject review remains pending.
+Each note states what the inspected sources support, where OIBOK extends them and what could challenge a practical judgement. Source access varies and is recorded beside each claim. These appraisals do not complete the whole bibliography audit or independently validate the propositions. Quoted claims use the current publication name, OIBOK, following the 2 December 2026 naming update. The research claims and archived source bytes are preserved; independent subject review remains pending.
 
 The [25 November AI appraisal](/research/working-with-ai/) and [27 November evidence watch](/research/evidence-watch-2026-11-27/) remain part of notes 02, 07, 09 and 11. The [Guide evaluation chapter](/guide/evaluate/#worked-decision-a-booking-handoff) shows how the questions can inform a fictional decision.
 
@@ -144,7 +144,7 @@ Repenning and Sterman report an inductive study of two processes within one firm
 
 **Released claim · OI-IP-009**
 
-> Project OI hypothesises that the complete organisation-level capacity depends materially on the integrity of the conversions among its capabilities; strong local capability may not compensate reliably for broken, delayed, unauthorised or unreconstructable transitions.
+> OIBOK hypothesises that the complete organisation-level capacity depends materially on the integrity of the conversions among its capabilities; strong local capability may not compensate reliably for broken, delayed, unauthorised or unreconstructable transitions.
 
 **What the evidence supports.** Gittell studied coordination among patient-care providers. The abstract reports that the relationship between performance and three arrangements (boundary-spanning roles, team meetings and routines) operated through the way participants communicated and worked together. The reported effects varied with uncertainty. That gives a reason to inspect what happens between roles when a process repeatedly stalls. [Gittell (2002), abstract, p. 1408](https://doi.org/10.1287/mnsc.48.11.1408.268).
 
