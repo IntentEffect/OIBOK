@@ -101,6 +101,8 @@ The workflow uses the site's URL and base path returned by GitHub Pages. The rep
 
 The homepage and shared footer use **Developed by the OIBOK community.** This presentation decision was made on 23 November 2026 and restored on 1 December 2026. Preserve it when applying editorial recommendations or updating either visual presentation. Do not reintroduce a founder or company credit there without a specific change to this decision. The website checks enforce it across the standard and brutalist presentations.
 
+Use **OIBOK** as the publication name throughout current reader content. The 2 December 2026 naming update retires **Project OI** from current reading pages, search results and Markdown reading copies. The build adapts the name in imported research text after rendering so existing section links keep working. Where a source needs this adaptation, `/downloads/reading/` provides the current copy and `/downloads/source/` retains the archived original; the agent catalogue records separate hashes. Keep released source files, historical filenames and research identifiers intact.
+
 Add or edit a Markdown file and its route entry in `website/imported-pages.json`, `website/policy-pages.json` or `website/extra-pages.json` as appropriate. Use root-relative website links, such as `/knowledge/` or `/tools/`; the build prefixes the configured base path.
 
 Historical research sources are checked against `sources/import-checksums.json`. Preserve released source bytes. Prepare substantive revisions as a new edition with updated provenance and a recorded editorial decision. Do not change a checksum merely to make an unexplained source change pass.

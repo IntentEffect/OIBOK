@@ -4,7 +4,7 @@
 
 The source appraisal and initial decision below were recorded on 25 November 2026. This revision adds a workforce-development application and a prepared pilot. It introduces no new empirical finding or field result.
 
-This update examines evidence relevant to the gap between improving a task and improving the work around it. It adds source appraisals and practical tests to the [integrated evidence notes](/research/integrated-evidence-notes/). The research baseline remains OIBOK 1.0; its released propositions and source registers retain their original wording and bytes. Independent review of this supplement is pending.
+This update examines evidence relevant to the gap between improving a task and improving the work around it. It adds source appraisals and practical tests to the [integrated evidence notes](/research/integrated-evidence-notes/). The research baseline remains OIBOK 1.0; its archived proposition and source-register files retain their original wording and bytes. Current reading copies use OIBOK as the publication name. Independent review of this supplement is pending.
 
 ## Editorial decision
 
