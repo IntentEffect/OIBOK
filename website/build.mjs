@@ -57,6 +57,7 @@ for (const file of ['styles.css', 'client.js', 'model.css', 'model.js']) {
 const search = [];
 const pageRecords = [];
 const chapterPages = pages.filter(page => /^content\/knowledge\/Project-OI-BOK-\d{3}-/.test(page.source));
+const readerForChapter = chapter => chapter && pages.find(page => page.kind === 'reader-chapter' && page.path === `${chapter.path}reader/`);
 const evidenceWatch = '/research/evidence-watch-2026-11-27/';
 const laterEvidence = {
   '/knowledge/organisational-context/': `Examine the common meaning needed for action while retaining useful specialist differences. [Read the compatible-understanding appraisal](${evidenceWatch}#ew-03-compatible-understanding) and [Guide practice checks](/guide/work-and-knowledge/#check-that-different-views-can-work-together).`,
@@ -208,10 +209,19 @@ for (const page of pages) {
     fs.writeFileSync(readingTarget, readingCopy);
   }
   if (chapterIndex !== -1) {
-    const readerLink = chapterIndex === 0 ? ` <a href="${basePath}/knowledge/signals-and-attention/reader/">Read the Chapter 1 reader draft</a>.` : '';
+    const reader = readerForChapter(page);
+    const readerLink = reader ? ` <a href="${basePath}${reader.path}">Read the Chapter ${chapterIndex + 1} reader draft</a>.` : '';
     content = `<aside class="publication-note" aria-label="Edition note"><strong>OIBOK 1.0 · Released working synthesis · 15 August 2026</strong><p>The <a href="${basePath}/research/release-record/">completion record</a> adopted this chapter as component 0.3.${readerLink}</p></aside>` + content;
     const previous=chapterPages[chapterIndex-1], next=chapterPages[chapterIndex+1];
     content += `<nav class="chapter-pagination" aria-label="Chapter navigation">${previous ? `<a href="${basePath}${previous.path}"><small>Previous chapter</small>${escape(previous.title)}</a>` : `<a href="${basePath}/knowledge/"><small>Explore</small>All chapters</a>`}${next ? `<a href="${basePath}${next.path}"><small>Next chapter</small>${escape(next.title)}</a>` : `<a href="${basePath}/tools/"><small>Put it into practice</small>Explore the toolkit</a>`}</nav>`;
+  }
+  if (page.kind === 'reader-chapter') {
+    const sourceIndex = chapterPages.findIndex(chapter => page.path === `${chapter.path}reader/`);
+    if (sourceIndex === -1) throw new Error(`Reader has no corresponding research chapter: ${page.path}`);
+    const previousChapter = chapterPages[sourceIndex - 1], nextChapter = chapterPages[sourceIndex + 1];
+    const previous = readerForChapter(previousChapter) || previousChapter;
+    const next = readerForChapter(nextChapter) || nextChapter;
+    content += `<nav class="chapter-pagination" aria-label="Reader chapter navigation">${previous ? `<a href="${basePath}${previous.path}"><small>Previous chapter</small>${escape(previous.title)}</a>` : `<a href="${basePath}/knowledge/#reader-editions"><small>Explore</small>Reader editions</a>`}${next ? `<a href="${basePath}${next.path}"><small>${next.kind === 'reader-chapter' ? 'Next reader chapter' : 'Next research chapter'}</small>${escape(next.title)}</a>` : `<a href="${basePath}/tools/"><small>Put it into practice</small>Explore the toolkit</a>`}</nav>`;
   }
   content += hasReadingCopy
     ? `<p class="source-download"><a href="${basePath}${readingDownload}" download>Download the current OIBOK Markdown</a> · <a href="${basePath}${sourceDownload}" download>Archived original Markdown</a></p>`

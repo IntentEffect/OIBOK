@@ -16,6 +16,8 @@ The release does not establish that the whole model predicts organisational perf
 
 ## Inspect the supporting records
 
+The [2 December context and expertise source check](/research/context-expertise-source-checks/) supports the new [Chapter 2](/knowledge/organisational-context/reader/) and [Chapter 3](/knowledge/knowledge-and-expertise/reader/) reader editions. It records which source passages were inspected, how they support the chapters and where OIBOK adds interpretation or proposed practice.
+
 [Read the evidence notes for all eleven propositions](/research/integrated-evidence-notes/). Each note distinguishes source findings from OIBOK’s interpretation and identifies ways to challenge a practical judgement. Access limits and the difference between empirical, conceptual and normative claims remain explicit.
 
 [Read the Chapter 1 field pilot and independent review brief](/research/chapter-one-pilot/). It sets out how to test one chapter against a real decision.

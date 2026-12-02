@@ -1,0 +1,163 @@
+{
+  "version": "0.1",
+  "assessment_date": "2026-12-02",
+  "scope": "Targeted primary-source checks for Chapter 2 and 3 reader draft 0.1. No systematic review or completed bibliography audit is claimed.",
+  "preparation": "AI-assisted source inspection, writing and editorial consistency review. Independent subject review and field validation remain pending.",
+  "record_url": "https://oibok.org/research/context-expertise-source-checks/",
+  "sources": [
+    {
+      "id": "C2-S1",
+      "authors": [
+        "Gary Johns"
+      ],
+      "year": 2006,
+      "title": "The Essential Impact of Context on Organizational Behavior",
+      "journal": "Academy of Management Review",
+      "volume": "31",
+      "issue": "2",
+      "pages": "386–408",
+      "doi": "10.5465/amr.2006.20208687",
+      "chapters": [
+        "OI-BOK-002"
+      ],
+      "inspected_copies": [
+        {
+          "url": "https://journals.aom.org/doi/10.5465/amr.2006.20208687",
+          "access": "publisher abstract from indexed publisher record",
+          "locations": "abstract",
+          "limits": "Full text was not accessible. No full-text inspection is claimed."
+        }
+      ],
+      "publication_url": "https://doi.org/10.5465/amr.2006.20208687",
+      "assessment_date": "2026-12-02",
+      "propositions": [
+        "OI-IP-003"
+      ]
+    },
+    {
+      "id": "C2-S2",
+      "authors": [
+        "Paul R. Carlile"
+      ],
+      "year": 2004,
+      "title": "Transferring, Translating, and Transforming: An Integrative Framework for Managing Knowledge Across Boundaries",
+      "journal": "Organization Science",
+      "volume": "15",
+      "issue": "5",
+      "pages": "555–568",
+      "doi": "10.1287/orsc.1040.0094",
+      "chapters": [
+        "OI-BOK-002"
+      ],
+      "inspected_copies": [
+        {
+          "url": "https://people.bu.edu/carlile/docs/3-T%20Framework%20%28Carlile%29.pdf",
+          "access": "selected full-text passages",
+          "locations": "pp. 555–563, especially framework sections 3.1–3.4 on pp. 558–560 and case approach on p. 561",
+          "limits": "Targeted passage inspection. The article presents an illustrative case, not a test of its framework."
+        }
+      ],
+      "publication_url": "https://doi.org/10.1287/orsc.1040.0094",
+      "assessment_date": "2026-12-02",
+      "propositions": [
+        "OI-IP-003"
+      ]
+    },
+    {
+      "id": "C3-S1",
+      "authors": [
+        "Samer Faraj",
+        "Lee Sproull"
+      ],
+      "year": 2000,
+      "title": "Coordinating Expertise in Software Development Teams",
+      "journal": "Management Science",
+      "volume": "46",
+      "issue": "12",
+      "pages": "1554–1568",
+      "doi": "10.1287/mnsc.46.12.1554.12072",
+      "chapters": [
+        "OI-BOK-003"
+      ],
+      "inspected_copies": [
+        {
+          "url": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.46.12.1554.12072?journalCode=mnsc",
+          "access": "publisher abstract",
+          "locations": "abstract",
+          "limits": "Publisher PDF routes returned an abstract. Detailed methods, measures and statistical results were not inspected."
+        }
+      ],
+      "publication_url": "https://doi.org/10.1287/mnsc.46.12.1554.12072",
+      "assessment_date": "2026-12-02",
+      "propositions": [
+        "OI-IP-003"
+      ]
+    },
+    {
+      "id": "C3-S2",
+      "authors": [
+        "Linda Argote",
+        "Paul Ingram"
+      ],
+      "year": 2000,
+      "title": "Knowledge Transfer: A Basis for Competitive Advantage in Firms",
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "volume": "82",
+      "issue": "1",
+      "pages": "150–169",
+      "doi": "10.1006/obhd.2000.2893",
+      "chapters": [
+        "OI-BOK-003"
+      ],
+      "inspected_copies": [
+        {
+          "url": "https://www.columbia.edu/~pi17/2893a.pdf",
+          "access": "selected full-text passages",
+          "locations": "pp. 151–158: transfer, measurement, knowledge reservoirs and compatibility across settings",
+          "limits": "Targeted passage inspection of a conceptual synthesis, not an exhaustive appraisal of the article or its cited studies."
+        }
+      ],
+      "publication_url": "https://doi.org/10.1006/obhd.2000.2893",
+      "assessment_date": "2026-12-02",
+      "propositions": [
+        "OI-IP-003"
+      ]
+    },
+    {
+      "id": "C3-S3",
+      "authors": [
+        "John Seely Brown",
+        "Paul Duguid"
+      ],
+      "year": 1991,
+      "title": "Organizational Learning and Communities-of-Practice: Toward a Unified View of Working, Learning, and Innovation",
+      "journal": "Organization Science",
+      "volume": "2",
+      "issue": "1",
+      "pages": "40–57",
+      "doi": "10.1287/orsc.2.1.40",
+      "chapters": [
+        "OI-BOK-003"
+      ],
+      "inspected_copies": [
+        {
+          "url": "https://people.ischool.berkeley.edu/~duguid/articles/Organizational_Learning.htm",
+          "access": "selected full-text passages",
+          "locations": "sections 1a–1c, corresponding to published pp. 41–45",
+          "limits": "Authors' theoretical account drawing on Orr's ethnography. The underlying Orr material was not independently inspected."
+        },
+        {
+          "url": "https://joelchan.me/INST801-FA22%20Readings/Brown_Duguid_1991_Organizational%20Learning%20and%20Communities-of-Practice.pdf",
+          "access": "pagination cross-check",
+          "locations": "pp. 41–45",
+          "limits": "Used to confirm published page locations for the inspected author-hosted text."
+        }
+      ],
+      "publication_url": "https://doi.org/10.1287/orsc.2.1.40",
+      "assessment_date": "2026-12-02",
+      "propositions": [
+        "OI-IP-003"
+      ]
+    }
+  ]
+}

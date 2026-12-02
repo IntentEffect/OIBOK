@@ -80,6 +80,18 @@ The propositions play different roles. The first defines the capacity OIBOK is t
 
 Read [Chapter 10](/knowledge/integrated-and-responsible-organisational-intelligence/) for the research argument, counterexamples and open questions. The [glossary](/knowledge/glossary/) defines the terminology.
 
+## Reader editions
+
+Follow one fictional booking through three connected explanations. Each reader chapter develops the central argument, considers competing explanations and links to its research basis and practical questions.
+
+| Reader chapter | What it helps you examine |
+| --- | --- |
+| [1. Signals and attention](/knowledge/signals-and-attention/reader/) | Whether a useful clue reaches someone who can act on it. |
+| [2. Organisational context](/knowledge/organisational-context/reader/) | How current conditions, purpose and authority affect what the same information means. |
+| [3. Knowledge and expertise](/knowledge/knowledge-and-expertise/reader/) | How relevant expertise becomes available, influences the work and remains usable by colleagues. |
+
+These are **draft reader editions for practitioner review**, based on research release 1.0. The [2 December source check](/research/context-expertise-source-checks/) records the inspected sources and remaining access limits for Chapters 2 and 3. The full research chapters below provide the extended arguments, references and research records.
+
 ## The ten chapters
 
 | Chapter | What it examines |

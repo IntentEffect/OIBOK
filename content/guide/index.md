@@ -44,6 +44,10 @@ Trying the Guide on a small, reversible change? [Use the one-page pilot workshee
 
 The [interactive OIBOK model](/model/) provides another way to explore the six capabilities, their connections and the relevant research and tools. It is also a draft.
 
+## Read the research behind the work
+
+The [Organisational context reader](/knowledge/organisational-context/reader/) and [Knowledge and expertise reader](/knowledge/knowledge-and-expertise/reader/) develop the ideas behind the Guide's [work and knowledge chapter](/guide/work-and-knowledge/). They follow a fictional booking from interpreting the request to bringing the right expertise into the decision. Each links to the full research chapter, practical questions and the [source checks and their limits](/research/context-expertise-source-checks/).
+
 ## Completed Silvergum case pack
 
 - [Read the Silvergum worked case pack (draft 0.7.1)](/guide/silvergum/).

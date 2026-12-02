@@ -334,7 +334,7 @@ if(!discovery.startsWith('# Organisation Intelligence Body of Knowledge (OIBOK)\
 // Draft practice resources must retain their status in every published representation.
 const draftPages=expectedPages.filter(page=>page.status==='draft-for-practitioner-review');
 const diagramFigures=JSON.parse(fs.readFileSync(path.join(root,'website/diagrams.json'),'utf8')).figures;
-const expectedDraftRoutes=['/knowledge/signals-and-attention/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
+const expectedDraftRoutes=['/knowledge/signals-and-attention/reader/','/knowledge/organisational-context/reader/','/knowledge/knowledge-and-expertise/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
 if(draftPages.length!==expectedDraftRoutes.length || expectedDraftRoutes.some(route=>!draftPages.some(page=>page.path===route)))errors.push('Draft publication: missing or unexpected draft route');
 for(const page of draftPages){
  const file=path.join(dist,page.path,'index.html');
@@ -345,7 +345,7 @@ for(const page of draftPages){
  if(!doc || doc.status!=='draft-for-practitioner-review' || doc.kind!==page.kind || doc.component_version!==page.component_version || doc.publication_edition!==null || doc.toolkit_version!==null || doc.based_on_research_edition!=='1.0')errors.push(`Draft publication: incorrect agent metadata for ${page.path}`);
  if(!search.some(entry=>entry.url===base+page.path || entry.url.startsWith(base+page.path+'#')))errors.push(`Draft publication: missing search entry for ${page.path}`);
 }
-if(!discovery.includes('## Draft guide and visual model\n') || !discovery.includes('DRAFT resources for practitioner review'))errors.push('Draft publication: missing agent discovery status');
+if(!discovery.includes('## Draft readers, Guide and visual resources\n') || !discovery.includes('DRAFT resources for practitioner review'))errors.push('Draft publication: missing agent discovery status');
 if(fs.readFileSync(path.join(root,'content/model/reference.md'),'utf8')!==renderModelReference())errors.push('Model reference: readable content differs from interactive source');
 if(modelMetadata.version!=='0.2' || modelMetadata.researchEdition!=='1.0' || modelMetadata.areas.length!==13)errors.push('Model reference: unexpected version, research edition or area count');
 const modelPage=fs.readFileSync(path.join(dist,'model/index.html'),'utf8');
