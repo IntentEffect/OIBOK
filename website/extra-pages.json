@@ -211,6 +211,37 @@
     "status": "draft-for-practitioner-review"
   },
   {
+    "source": "content/knowledge/organisational-context-reader.md",
+    "path": "/knowledge/organisational-context/reader/",
+    "title": "Organisational context",
+    "description": "How current conditions, purpose and authority help people and AI interpret a request and use it appropriately.",
+    "section": "Knowledge",
+    "kind": "reader-chapter",
+    "version": "Reader draft 0.1 · 2 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review"
+  },
+  {
+    "source": "content/knowledge/knowledge-and-expertise-reader.md",
+    "path": "/knowledge/knowledge-and-expertise/reader/",
+    "title": "Knowledge and expertise",
+    "description": "How a team locates relevant expertise, brings it into a decision and makes learning available to colleagues.",
+    "section": "Knowledge",
+    "kind": "reader-chapter",
+    "version": "Reader draft 0.1 · 2 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review"
+  },
+  {
+    "source": "content/research/context-expertise-source-checks.md",
+    "path": "/research/context-expertise-source-checks/",
+    "title": "Source checks for context and expertise",
+    "description": "The primary sources, inspected passages, claim mappings and access limits behind the Chapter 2 and 3 reader editions.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "Editorial source check 0.1 · 2 December 2026"
+  },
+  {
     "source": "content/tools/two-case-review.md",
     "path": "/tools/two-case-review/",
     "title": "Review one recurring problem",

@@ -1,5 +1,13 @@
 # Versions and corrections
 
+## Context and expertise reader editions | 2 December 2026
+
+Published [Organisational context, reader draft 0.1](/knowledge/organisational-context/reader/), and [Knowledge and expertise, reader draft 0.1](/knowledge/knowledge-and-expertise/reader/). The pair continues Chapter 1's fictional booking through changed conditions, differing interpretations, access to expertise, AI briefing and retained understanding. Capacity and outstanding approval remain alternative explanations. The example reports no observed result.
+
+The [source-check record](/research/context-expertise-source-checks/) maps the central claims to five primary references. Selected full-text passages were inspected for Carlile, Argote and Ingram, and Brown and Duguid. Johns and Faraj–Sproull remain explicitly abstract-only. The record identifies OIBOK's interpretations and proposed practice separately from source support.
+
+The knowledge collection, Guide hub, original research chapters and agent catalogue link to the reader editions. Chapters 1–3 now have connected reader navigation. Web and Markdown copies are available in both website presentations. The research release, original source bytes, Guide 0.7.1 and its downloads retain their status. This is an editorial reader release, with independent review and field validation pending.
+
 ## OIBOK naming consistency | 2 December 2026
 
 The research chapters, glossary, registers, headings, contents lists and search results now use **OIBOK** consistently in both website presentations. Current Markdown reading copies and the agent source catalogue use the same publication name. Associated wording has been adjusted where needed, including articles and the full publication title.

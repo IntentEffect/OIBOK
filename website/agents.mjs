@@ -147,7 +147,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     ['Start here', startRoutes.map(byRoute)],
     ['Knowledge', documents.filter(doc => doc.kind === 'chapter' || doc.html_url === absolute('/knowledge/') || doc.html_url === absolute('/knowledge/glossary/'))],
     ['Practical tools', documents.filter(doc => doc.kind === 'tool' || doc.html_url === absolute('/tools/'))],
-    ['Draft guide and visual model', documents.filter(doc => doc.status === 'draft-for-practitioner-review')],
+    ['Draft readers, Guide and visual resources', documents.filter(doc => doc.status === 'draft-for-practitioner-review')],
     ['Research and evidence', documents.filter(doc => (doc.kind === 'research-register' || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
     ['Blog', documents.filter(doc => doc.kind === 'blog-post' || doc.kind === 'blog-index')],
     ['Project and reuse', documents.filter(doc => (doc.kind === 'policy' || doc.kind === 'release-notes') && !startIds.has(doc.id))],

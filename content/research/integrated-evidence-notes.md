@@ -52,6 +52,8 @@ Faraj and Sproull report a cross-sectional study of 69 software development team
 
 **Source check, 28 November 2026.** Both publisher abstracts were inspected; the full methods and results of the team study were not available in this check. The scope of this note is correspondingly limited.
 
+**Reader follow-up, 2 December 2026.** The [paired context and expertise readers](/knowledge/#reader-editions) develop this distinction through a fictional booking. Their [source-check record](/research/context-expertise-source-checks/) adds targeted inspection of related literature. Johns and Faraj–Sproull remain abstract-only checks.
+
 ## 04 · Authorised commitment
 
 **Released claim · OI-IP-004**
