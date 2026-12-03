@@ -335,5 +335,14 @@
     "section": "For agents",
     "kind": "editorial-agent-check",
     "version": "Editorial prompt check 0.1 · 28 November 2026"
+  },
+  {
+    "source": "content/research/evidence-watch-2026-12-04.md",
+    "path": "/research/evidence-watch-2026-12-04/",
+    "title": "4 December evidence watch: boundaries, authority and adaptation",
+    "description": "Bounded evidence appraisal of organisational boundaries, agent coordination, knowledge representation and adaptation.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "Editorial evidence supplement 0.1 · 4 December 2026"
   }
 ]
