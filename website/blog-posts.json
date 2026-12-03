@@ -40,5 +40,19 @@
     "kind": "blog-post",
     "version": "Article 1.1",
     "component_version": "1.1"
+  },
+  {
+    "source": "content/blog/ai-agents-and-organisational-competence.md",
+    "path": "/blog/ai-agents-and-organisational-competence/",
+    "title": "An AI agent can finish a task and still fail the organisation",
+    "description": "New research highlights why successful AI adoption depends on authority, coordination and responding to change.",
+    "section": "Blog",
+    "author": "OIBOK",
+    "published": "2026-12-04",
+    "published_at": "2026-12-03T21:00:00Z",
+    "category": "AI and organisations",
+    "kind": "blog-post",
+    "version": "Article 1.0",
+    "component_version": "1.0"
   }
 ]
