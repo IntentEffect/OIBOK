@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## 4 December 2026 · Editorial evidence supplement (proposed)
+
+- Add the 4 December weekly evidence watch and a related blog article.
+- Add bounded qualifications to integrated evidence notes 04, 05, 07, 08, 09 and 11; link the supplement from research and knowledge indexes.
+- Preserve research release 1.0, canonical propositions and archived source bytes. Independent review and field validation remain pending.
+
 ## Context and expertise reader editions | 2 December 2026
 
 Published [Organisational context, reader draft 0.1](/knowledge/organisational-context/reader/), and [Knowledge and expertise, reader draft 0.1](/knowledge/knowledge-and-expertise/reader/). The pair continues Chapter 1's fictional booking through changed conditions, differing interpretations, access to expertise, AI briefing and retained understanding. Capacity and outstanding approval remain alternative explanations. The example reports no observed result.
