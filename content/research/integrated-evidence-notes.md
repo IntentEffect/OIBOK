@@ -6,6 +6,8 @@ Each note states what the inspected sources support, where OIBOK extends them an
 
 The [25 November AI appraisal](/research/working-with-ai/) and [27 November evidence watch](/research/evidence-watch-2026-11-27/) remain part of notes 02, 07, 09 and 11. The [Guide evaluation chapter](/guide/evaluate/#worked-decision-a-booking-handoff) shows how the questions can inform a fictional decision.
 
+The [4 December evidence watch](/research/evidence-watch-2026-12-04/) adds bounded editorial qualifications to notes 04, 05, 07, 08, 09 and 11. The released claims remain unchanged.
+
 ## 01 · Persistent organisational capacity
 
 **Released claim · OI-IP-001**
@@ -56,6 +58,8 @@ Faraj and Sproull report a cross-sectional study of 69 software development team
 
 ## 04 · Authorised commitment
 
+**4 December editorial supplement.** Cooperation Bench supplies a simulated example of technical action that also depends on interaction and authority. It does not validate authorised commitment in real organisations. In the booking example, check whether the system update was permitted and whether the person entitled to commit accepted it. [Source appraisal EW-1204-02](/research/evidence-watch-2026-12-04/).
+
 **Released claim · OI-IP-004**
 
 > Orientation influences organisational response only where it is converted into an attributable commitment under explicit decision rights, relevant evidence and appropriate contestability.
@@ -73,6 +77,8 @@ Bovens defines accountability through an actor's obligation to explain conduct t
 **Source check, 28 November 2026.** The cited full-text passages were inspected. Neither paper is an empirical test of the complete OIBOK proposition or a prescription for a universal decision hierarchy.
 
 ## 05 · Mobilisation and execution
+
+**4 December editorial supplement.** Agent benchmarks suggest testing necessary consultation and accepted commitments separately from technical completion. This is an application to test, not a verified field intervention. [4 December source appraisals](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-005**
 
@@ -110,6 +116,8 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 
 ## 07 · Persistent learning
 
+**4 December editorial supplement.** A preliminary orchestration benchmark reports degraded performance following policy changes even with privileged retrieval. Check that a later user can establish the applicability of retained guidance, not merely retrieve it. This is a computational result; transfer to human organisational learning requires testing. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
+
 **Released claim · OI-IP-007**
 
 > Feedback becomes organisational learning only where reflection changes organisationally available understanding or future response and that change remains retrievable and influential beyond the immediate individual or episode.
@@ -125,6 +133,8 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 **Recovery and adaptation application, 28 November 2026.** The supplementary [EW-05 appraisal](/research/evidence-watch-2026-11-27/#ew-05-recovery-and-learning) informs a further distinction in [Guide Chapter 7](/guide/retain-learning/): restored service, a lesson that remains usable, and evidence of adaptation in a later episode are separate observations. Record the later case and who used the learning, including failed reuse. Keep resources, supplier support and changed demand visible as possible explanations. The study does not establish an AI effect or validate OIBOK's persistence proposition.
 
 ## 08 · Capability and coherent adaptation
+
+**4 December editorial supplement.** When conditions change, test whether the work arrangement recognises the change, supersedes obsolete guidance and adapts appropriately. Preliminary computational evidence provides an example, not a general causal finding. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-008**
 
@@ -143,6 +153,8 @@ Repenning and Sterman report an inductive study of two processes within one firm
 **Access check, 28 November 2026.** Winter: full text, pp. 991–994, in a university-hosted publisher PDF. Repenning and Sterman: the author's published abstract; detailed case methods and model assumptions were not inspected. No general causal effect or validation of OI-IP-008 is claimed.
 
 ## 09 · Quality of the connections
+
+**4 December editorial supplement.** Hedges, Turner and Davis distinguish reinforcing, bridging and reshaping group boundaries in a systematic literature review. This refines the prior shared-understanding discussion: a useful boundary can protect expertise or authority, while another may impede necessary coordination. The framework does not validate Connection Quality or establish optimal connectivity. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-009**
 
@@ -179,6 +191,8 @@ The NIST AI RMF 1.0 provides a related governance reference for AI: clear respon
 **Access check, 28 November 2026.** Bovens: the stated sections of the full publisher paper, reproduced in a public audit-library collection. NIST: the stated sections of the official 2023 framework. Independent subject review of this OIBOK application remains pending.
 
 ## 11 · AI within organisational work
+
+**4 December editorial supplement.** New simulated benchmarks distinguish technical execution from organisational conduct; an expert white paper proposes hybrid memory and ontology support. Evaluate the actual workflow, authority and outcomes; neither source establishes a required ontology architecture or validates OIBOK. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-011**
 
