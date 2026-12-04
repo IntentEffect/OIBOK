@@ -2,7 +2,7 @@
 
 ## 4 December 2026 · Editorial evidence supplement (proposed)
 
-- Add the 4 December weekly evidence watch and a related blog article.
+- Add the 4 December weekly evidence watch and expanded cross-disciplinary blog synthesis; include qualified University of Sydney announcement evidence and disclose source access limits.
 - Add bounded qualifications to integrated evidence notes 04, 05, 07, 08, 09 and 11; link the supplement from research and knowledge indexes.
 - Preserve research release 1.0, canonical propositions and archived source bytes. Independent review and field validation remain pending.
 
