@@ -8,6 +8,8 @@
 - Record which practice refinements remain proposed and which conceptual candidates are deferred. Guide, Companion and workforce-pilot amendments remain separate work; publishing the assessment does not mark them implemented.
 - Preserve research release 1.0, canonical propositions and archived source bytes. Independent review and field validation remain pending.
 
+**Publication verification, 4 December 2026.** [PR #23](https://github.com/IntentEffect/OIBOK/pull/23) deployed successfully at 12:59:52 AEDT. The live watch, revision assessment, blog, evidence notes 0.6, indexes, feed and agent catalogue were verified against commit [a199202](https://github.com/IntentEffect/OIBOK/commit/a199202a276bf21129db1a40568156ce98cd8b6e). Append the verified implementation record and set the blog feed timestamp to that initial release instant. Remaining Guide, Companion and pilot refinements are still proposed.
+
 ## Context and expertise reader editions | 2 December 2026
 
 Published [Organisational context, reader draft 0.1](/knowledge/organisational-context/reader/), and [Knowledge and expertise, reader draft 0.1](/knowledge/knowledge-and-expertise/reader/). The pair continues Chapter 1's fictional booking through changed conditions, differing interpretations, access to expertise, AI briefing and retained understanding. Capacity and outstanding approval remain alternative explanations. The example reports no observed result.
