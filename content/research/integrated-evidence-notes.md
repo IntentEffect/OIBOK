@@ -1,12 +1,12 @@
 # Evidence behind OIBOK’s eleven propositions
 
-Editorial evidence notes, version 0.5, 28 November 2026. Each quoted claim comes from research release 1.0. All eleven propositions now have a targeted appraisal. This edition adds notes 01, 03, 04, 05, 06, 08 and 10, distinguishing empirical findings from conceptual definitions, proposed mechanisms and governance commitments.
+Editorial evidence notes, version 0.6, 4 December 2026. Each quoted claim comes from research release 1.0. All eleven propositions have a targeted appraisal. Version 0.5 added notes 01, 03, 04, 05, 06, 08 and 10 on 28 November. This edition adds bounded source context to notes 04, 05, 07, 08, 09 and 11, preserving the distinction between empirical findings, conceptual definitions, proposed mechanisms and governance commitments.
 
 Each note states what the inspected sources support, where OIBOK extends them and what could challenge a practical judgement. Source access varies and is recorded beside each claim. These appraisals do not complete the whole bibliography audit or independently validate the propositions. Quoted claims use the current publication name, OIBOK, following the 2 December 2026 naming update. The research claims and archived source bytes are preserved; independent subject review remains pending.
 
 The [25 November AI appraisal](/research/working-with-ai/) and [27 November evidence watch](/research/evidence-watch-2026-11-27/) remain part of notes 02, 07, 09 and 11. The [Guide evaluation chapter](/guide/evaluate/#worked-decision-a-booking-handoff) shows how the questions can inform a fictional decision.
 
-The [4 December evidence watch](/research/evidence-watch-2026-12-04/) adds bounded editorial qualifications to notes 04, 05, 07, 08, 09 and 11. The released claims remain unchanged.
+The [4 December evidence watch](/research/evidence-watch-2026-12-04/) records the new sources and their access limits. Its [revision assessment](/research/evidence-watch-2026-12-04/#oibok-implications-and-revision-status) separates these evidence-note additions from proposed Guide, Companion and pilot refinements. The released claims remain unchanged.
 
 ## 01 · Persistent organisational capacity
 
@@ -116,7 +116,7 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 
 ## 07 · Persistent learning
 
-**4 December editorial supplement.** A preliminary orchestration benchmark reports degraded performance following policy changes even with privileged retrieval. Check that a later user can establish the applicability of retained guidance, not merely retrieve it. This is a computational result; transfer to human organisational learning requires testing. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
+**4 December editorial supplement.** A preliminary orchestration benchmark examines reuse and adaptation after policy changes. Its privileged control excludes old-policy transcripts and initially has no eligible new-policy successes. That control's decline cannot establish interference from old-policy examples; the authors describe a cold start. The wider design does not isolate memory interference from policy difficulty or episode order. OIBOK's application is to check whether a later user can establish the applicability of retained guidance and use a correction. Transfer from computational memory to human organisational learning requires testing. [Source and limitations](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-007**
 
@@ -134,7 +134,7 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 
 ## 08 · Capability and coherent adaptation
 
-**Additional 4 December source context.** The University of Sydney's official interim research announcement identifies potential expertise-development and retention challenges alongside reported learning benefits. It motivates testing future judgement alongside immediate performance, but interview accounts cannot establish causal deskilling; the complete report was not inspected. [Source appraisal](/research/evidence-watch-2026-12-04/).
+**Additional 4 December source context.** Relevant sections of the University of Sydney's interim [Work in Progress snapshot](https://plus.sydney.edu.au/sites/default/files/2026-12/leading-ai-transition-2026-snapshot.pdf) identify expertise-development and retention concerns alongside reported learning benefits. This interview-based evidence motivates testing future judgement alongside immediate performance; it does not establish causal deskilling or long-term effects. The [source appraisal](/research/evidence-watch-2026-12-04/) records the methods and limits. The existing workforce pilot provides questions to test, not a demonstrated remedy.
 
 **4 December editorial supplement.** When conditions change, test whether the work arrangement recognises the change, supersedes obsolete guidance and adapts appropriately. Preliminary computational evidence provides an example, not a general causal finding. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
@@ -156,7 +156,7 @@ Repenning and Sterman report an inductive study of two processes within one firm
 
 ## 09 · Quality of the connections
 
-**4 December editorial supplement.** Hedges, Turner and Davis distinguish reinforcing, bridging and reshaping group boundaries in a systematic literature review. This refines the prior shared-understanding discussion: a useful boundary can protect expertise or authority, while another may impede necessary coordination. The framework does not validate Connection Quality or establish optimal connectivity. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
+**4 December editorial supplement.** Hedges, Turner and Davis distinguish enhancing, connecting and disrupting group boundaries in a systematic literature review. This refines the prior shared-understanding discussion: a useful boundary can protect expertise or authority, while another may impede necessary coordination. The framework does not validate Connection Quality or establish an optimal boundary arrangement. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-009**
 
@@ -224,7 +224,7 @@ The [27 November watch supplement](/research/evidence-watch-2026-11-27/#source-a
 
 ## Source access for the seven additional notes
 
-The following sources support the new notes. The [source-access register](/downloads/research/proposition-source-appraisals-2026-11-28.json) records the inspected copies, passages, proposition mapping and limits. Reading selected full-text passages does not imply that the analysis or underlying data were independently reproduced.
+The following sources support the notes added in version 0.5. The [source-access register](/downloads/research/proposition-source-appraisals-2026-11-28.json) records the inspected copies, passages, proposition mapping and limits. Reading selected full-text passages does not imply that the analysis or underlying data were independently reproduced.
 
 | Source | Notes | Inspected access |
 | --- | --- | --- |
@@ -242,3 +242,7 @@ The following sources support the new notes. The [source-access register](/downl
 | [Tabassi (2023), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*](https://doi.org/10.6028/NIST.AI.100-1) | 10 | Official full text; selected sections inspected |
 
 **Editorial disposition, 28 November 2026.** Accept the seven notes as bounded appraisals and practical questions. Intent & Effect remains the editorial steward. This decision preserves the eleven research-release propositions and records their limits; it does not constitute independent subject review or a research 1.1 release. Abstract-only coverage remains a priority for deeper source inspection during the wider bibliography audit.
+
+**Editorial disposition, 4 December 2026.** Include the six dated source-context additions in editorial version 0.6. The [weekly watch](/research/evidence-watch-2026-12-04/) records the inspected primary sources, limits and comparison with earlier updates. Its [revision assessment](/research/evidence-watch-2026-12-04/#oibok-implications-and-revision-status) retains the distinction between this evidence-note update and further proposed practice amendments. The released quotations remain unchanged; no independent validation of the complete OIBOK model is claimed.
+
+**AI assistance.** The 4 December additions used AI assistance for research retrieval, synthesis, drafting and source checking against the linked primary passages. The source-access record states the inspection scope. No independent subject review or reproduction of the underlying studies is claimed.
