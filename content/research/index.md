@@ -38,6 +38,8 @@ The extended registers are research resources. They are not intended to be appli
 
 ## Source records
 
+[4 December 2026 evidence watch](/research/evidence-watch-2026-12-04/) appraises eight sources on organisational boundaries, expertise, agent cooperation, knowledge and adaptation. Its [OIBOK implications and revision status](/research/evidence-watch-2026-12-04/#oibok-implications-and-revision-status) records existing coverage, proposed changes and implementation progress. Read the related editorial synthesis, [Beyond AI adoption: What makes an organisation intelligent?](/blog/ai-agents-and-organisational-competence/). Research release 1.0 remains unchanged.
+
 [27 November 2026 evidence watch, assessed and applied 28 November](/research/evidence-watch-2026-11-27/), records four bounded updates on coordination, useful knowledge, compatible understanding and learning. A fifth source remains a candidate pending full-text appraisal. The supplement maps the changes to research chapters and Guide 0.6.3, while preserving the research baseline.
 
 [Working with AI evidence update, with practice extension dated 26 November 2026](/research/working-with-ai/), appraises three recent studies and records their design, limitations and proposition mapping. It is a dated editorial supplement to the preserved research release.

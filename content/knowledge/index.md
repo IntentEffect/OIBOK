@@ -36,6 +36,8 @@ Think of the last time it happened. Start with the question that fits that case.
 
 ## What does OIBOK propose?
 
+The [4 December evidence supplement](/research/evidence-watch-2026-12-04/) adds research and practice questions for authority, coordination, knowledge validity and adaptation. It does not amend the released chapter claims.
+
 A customer accepts a quote on Monday. By Thursday she still has no booking. In this fictional example, sales can see her acceptance in an inbox and scheduling can see an empty slot. What happens between those two desks illustrates three ideas at the centre of OIBOK.
 
 **Orient.** Sales and scheduling trace the last two bookings. One acceptance reached the booking queue through a phone call. The other stayed in the inbox because the person covering sales thought a colleague had passed it on. The two records give the team a plausible explanation to check. If scheduling had already seen both acceptances and was waiting on a technician, the same delay would call for a different response.

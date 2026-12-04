@@ -1,5 +1,13 @@
 # Versions and corrections
 
+## 4 December 2026 · Evidence watch and editorial assessment
+
+- Publish the 4 December weekly evidence watch, its dated OIBOK implications and revision-status assessment, and the expanded blog synthesis, *Beyond AI adoption: What makes an organisation intelligent?*
+- Reconcile initial source-access limits with selected primary full-text checks and the University of Sydney interim snapshot. Correct the prediction study's overlapping performance window and distinguish the orchestration control's cold start from unproven stale-memory interference.
+- Update integrated evidence notes to editorial version 0.6, adding bounded context to notes 04, 05, 07, 08, 09 and 11. Link the watch, revision assessment and blog from the research collection.
+- Record which practice refinements remain proposed and which conceptual candidates are deferred. Guide, Companion and workforce-pilot amendments remain separate work; publishing the assessment does not mark them implemented.
+- Preserve research release 1.0, canonical propositions and archived source bytes. Independent review and field validation remain pending.
+
 ## Context and expertise reader editions | 2 December 2026
 
 Published [Organisational context, reader draft 0.1](/knowledge/organisational-context/reader/), and [Knowledge and expertise, reader draft 0.1](/knowledge/knowledge-and-expertise/reader/). The pair continues Chapter 1's fictional booking through changed conditions, differing interpretations, access to expertise, AI briefing and retained understanding. Capacity and outstanding approval remain alternative explanations. The example reports no observed result.
