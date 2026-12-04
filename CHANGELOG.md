@@ -4,6 +4,7 @@
 
 - Add the 4 December weekly evidence watch and expanded cross-disciplinary blog synthesis; include qualified University of Sydney announcement evidence and disclose source access limits.
 - Add bounded qualifications to integrated evidence notes 04, 05, 07, 08, 09 and 11; link the supplement from research and knowledge indexes.
+- Add a dated OIBOK implications and revision-status record, separating existing coverage, proposed practice refinements, drafted evidence notes, deferred candidates and verified publication. Record improved primary-source access and the remaining appraisal reconciliation.
 - Preserve research release 1.0, canonical propositions and archived source bytes. Independent review and field validation remain pending.
 
 ## Context and expertise reader editions | 2 December 2026
