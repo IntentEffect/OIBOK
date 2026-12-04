@@ -134,6 +134,8 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 
 ## 08 · Capability and coherent adaptation
 
+**Additional 4 December source context.** The University of Sydney's official interim research announcement identifies potential expertise-development and retention challenges alongside reported learning benefits. It motivates testing future judgement alongside immediate performance, but interview accounts cannot establish causal deskilling; the complete report was not inspected. [Source appraisal](/research/evidence-watch-2026-12-04/).
+
 **4 December editorial supplement.** When conditions change, test whether the work arrangement recognises the change, supersedes obsolete guidance and adapts appropriately. Preliminary computational evidence provides an example, not a general causal finding. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
 **Released claim · OI-IP-008**
