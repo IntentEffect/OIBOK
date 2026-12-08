@@ -2,8 +2,6 @@
 
 The Organisation Intelligence Body of Knowledge is an open research publication and practical toolkit for understanding how organisations notice important signals, make sense of their circumstances, decide, coordinate work and learn from what happens.
 
-**Founded and maintained by Intent & Effect.**
-
 ## Why this work exists
 
 OIBOK began with a practical question: **how can organisations improve their ability to use AI effectively?** This led to a broader investigation of organisational intelligence: how organisations use knowledge, exercise judgement, coordinate work and learn.
@@ -44,15 +42,11 @@ OIBOK 1.0 was released on 15 August 2026 as a literature-grounded working synthe
 
 OIBOK does not currently provide a validated intelligence scale, maturity score, certification or guarantee of organisational improvement. The practical toolkit, version 0.1, provides methods for piloting and learning in practice. The proposed 1.1 research amendments remain under consideration and are separate from the released 1.0 baseline.
 
-## Origins and stewardship
+## Publication and stewardship
 
 OIBOK is the publication’s name. We use *organisational intelligence* for the field of study and the capacity the research investigates.
 
-Intent & Effect initiated this research into effective organisational use of AI and developed OIBOK's first edition. That inquiry grew into the broader body of knowledge described above. Intent & Effect serves as the founding steward and initial publisher, responsible for the official release, editorial infrastructure and publication integrity.
-
-Intent & Effect also provides AI consulting and develops software for businesses. Readers can use the publication and its tools independently of those services.
-
-OIBOK maintains its own publication identity and welcomes external contributors. Its [governance](/governance/) explains how proposals are reviewed, decisions are recorded and the work can evolve.
+OIBOK welcomes external contributors. Its [governance](/governance/) explains how proposals are reviewed, decisions are recorded and the work can evolve.
 
 ## Open to use and challenge
 

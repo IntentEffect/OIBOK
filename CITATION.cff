@@ -7,18 +7,18 @@ message: >-
   software and official marks have separate treatment at oibok.org/licensing/.
 title: OIBOK publication website
 authors:
-  - name: Intent & Effect
+  - name: OIBOK
 repository-code: https://github.com/IntentEffect/OIBOK
 url: https://oibok.org/
 preferred-citation:
   type: book
   title: Organisation Intelligence Body of Knowledge (OIBOK)
   authors:
-    - name: Intent & Effect
+    - name: OIBOK
   version: '1.0'
   year: 2026
   date-published: '2026-08-15'
   publisher:
-    name: Intent & Effect
+    name: OIBOK
   url: https://oibok.org/research/
   license: CC-BY-SA-4.0

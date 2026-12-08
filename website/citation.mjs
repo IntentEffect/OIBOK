@@ -3,7 +3,7 @@ const escape = (value = '') => String(value).replace(/[&<>"']/g, character => ({
 export function renderCitation({title, version = '', author = '', published = '', pagePath = '', siteUrl = '', sourcePath = ''}) {
   if (!sourcePath || !pagePath || !siteUrl) return '';
   const year = published.match(/^\d{4}/)?.[0] || version.match(/\b20\d{2}\b/)?.[0] || (/^OIBOK 1\.0\b/.test(version) ? '2026' : 'n.d.');
-  const citation = `${author || 'Intent & Effect'}. (${year}). ${title}.${version ? ` ${version}.` : ''} OIBOK. ${siteUrl}${pagePath}`;
+  const citation = `${author || 'OIBOK'}. (${year}). ${title}.${version ? ` ${version}.` : ''} OIBOK. ${siteUrl}${pagePath}`;
   return `<details class="page-citation">
     <summary>Cite this page</summary>
     <label for="page-citation-text">Suggested citation</label>

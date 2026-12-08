@@ -51,7 +51,7 @@ A submission or a merged website correction does not, by itself, establish a new
 
 ## Copyright and the contributor licence
 
-**You retain copyright in your original contribution.** When you intentionally submit original publication material for inclusion in OIBOK, you license that material to the project and its readers under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). The licence is non-exclusive, so you can continue using and licensing your work elsewhere. No copyright assignment to Intent & Effect is required.
+**You retain copyright in your original contribution.** When you intentionally submit original publication material for inclusion in OIBOK, you license that material to the project and its readers under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). The licence is non-exclusive, so you can continue using and licensing your work elsewhere. Contributions do not require a copyright assignment.
 
 Only submit material you have the right to share on those terms. Identify third-party material and its licence or permission separately. Referencing a paper does not permit copying its full text or figures. Obtain any necessary employer, client or co-author permission before submitting their material.
 
@@ -82,6 +82,4 @@ Discuss evidence in good faith, credit other people's work and treat participant
 ## Recognition
 
 Accepted contributions are recognised through Git history, acknowledgements, contributor information or release notes, according to their nature. Substantial scholarly authorship is assessed by the actual contribution. Submitting a pull request does not automatically confer authorship of the whole publication.
-
-**Founded and maintained by Intent & Effect.**
 

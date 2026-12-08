@@ -1,5 +1,9 @@
 # Versions and corrections
 
+## 8 December 2026 · Publication attribution
+
+OIBOK is the publication credit for resources without a named author. The governance policy identifies the publication steward as the role responsible for maintainer appointments and official releases. Contributor copyright, individual bylines and third-party credits follow the existing licensing policy.
+
 ## 4 December 2026 · Evidence watch and editorial assessment
 
 - Publish the 4 December weekly evidence watch, its dated OIBOK implications and revision-status assessment, and the expanded blog synthesis, *Beyond AI adoption: What makes an organisation intelligent?*
@@ -94,7 +98,7 @@ The [Knowledge page](/knowledge/) now offers five starting problems, a booking e
 
 ## Chapter 1 reader and field pilot | 25 November 2026
 
-Published the [Chapter 1 reader draft](/knowledge/signals-and-attention/reader/), a [one-page A4 worksheet](/tools/two-case-review/) and a [pilot and independent review brief](/research/chapter-one-pilot/). These pilot materials use research release 1.0 and Guide 0.6. Field results and independent review are pending. Current publication pages identify Intent & Effect as founding steward and maintainer.
+Published the [Chapter 1 reader draft](/knowledge/signals-and-attention/reader/), a [one-page A4 worksheet](/tools/two-case-review/) and a [pilot and independent review brief](/research/chapter-one-pilot/). These pilot materials use research release 1.0 and Guide 0.6. Field results and independent review are pending.
 
 ## Guide 0.6 branding update | 24 November 2026
 
@@ -205,5 +209,3 @@ An editorial amendment proposal dated 21 November 2026 remains under considerati
 **25 November 2026 · Chapter 1, section 11A.** The citation after the eight proposed qualities can give the impression that Joseph et al. supplied that list. The qualities are OIBOK’s synthesis. The reader draft and the research chapter’s reading page distinguish this from the paper’s discussion of the attention-based view. [Chapter 1 source check](/knowledge/signals-and-attention/reader/#where-the-evidence-ends).
 
 [Report a correction](https://github.com/IntentEffect/OIBOK/issues/new?template=correction.yml) with the page, edition, relevant passage, supporting source and proposed correction. You can also email [info@oibok.org](mailto:info@oibok.org) with the same details. Material corrections should explain the change and preserve a record of the superseded version.
-
-Founded and maintained by Intent & Effect.

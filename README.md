@@ -2,8 +2,6 @@
 
 **Organisation Intelligence Body of Knowledge**
 
-Founded and maintained by Intent & Effect.
-
 OIBOK is an open body of knowledge and practical toolkit for understanding how organisations orient, coordinate and improve.
 
 It began with a practical question: **how can organisations improve their ability to use AI effectively?** This led to a broader investigation of how organisations use knowledge, exercise judgement, coordinate work and learn. OIBOK explores how strengthening these capabilities could help organisations gain lasting value from AI and improve how work gets done. The resulting body of knowledge also applies to work that does not involve AI.

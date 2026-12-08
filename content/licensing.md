@@ -22,13 +22,9 @@ The licence does not imply endorsement. It also does not override rights in mate
 
 Retain relevant supplied copyright and licence notices, credit named authors or contributors where provided, link to the source and licence, and describe changes. The following is a suggested format:
 
-> Organisation Intelligence Body of Knowledge (OIBOK), [resource or chapter title], [version], [source URL]. Founded and maintained by Intent & Effect. Licensed under CC BY-SA 4.0. [Description of changes, if any.]
+> Organisation Intelligence Body of Knowledge (OIBOK), [resource or chapter title], [version], [source URL]. Licensed under CC BY-SA 4.0. [Description of changes, if any.]
 
 You may use another reasonable attribution format that meets the licence. The suggested wording does not add a separate licensing condition.
-
-The project's attribution model is:
-
-**Founded and maintained by Intent & Effect.**
 
 ## Cite a resource
 
@@ -38,7 +34,7 @@ The [CITATION.cff metadata](/CITATION.cff) provides the preferred citation for r
 
 ## Contributor copyright
 
-Contributors retain copyright in their original work. They grant a non-exclusive CC BY-SA 4.0 licence for original publication contributions intentionally submitted for inclusion. They can continue using their work elsewhere; no copyright assignment to Intent & Effect is required.
+Contributors retain copyright in their original work. They grant a non-exclusive CC BY-SA 4.0 licence for original publication contributions intentionally submitted for inclusion. Contributors can continue to use their work elsewhere and retain ownership.
 
 The [contribution policy](/contribute/) explains the declaration, permissions, disclosures and review process. Applying a licence to a contribution does not give the project rights in unrelated material owned by that contributor.
 
@@ -46,7 +42,7 @@ The [contribution policy](/contribute/) explains the declaration, permissions, d
 
 Cited articles, figures, datasets, photographs, logos, embedded media and excerpts retain their own rights. A citation or link does not bring the source under OIBOK's publication licence. Check the source's terms and any exception notice before reusing such material.
 
-OIBOK and Intent & Effect names, logos and other official brand assets are excluded from the publication licence. CC BY-SA 4.0 does not grant trademark rights. You can identify the source of material in appropriate attribution, but an independent adaptation must not imply official status or endorsement.
+The OIBOK name, logos and other official brand assets are excluded from the publication licence. CC BY-SA 4.0 does not grant trademark rights. You can identify the source of material in appropriate attribution, but an independent adaptation must not imply official status or endorsement.
 
 The Creative Commons badge is used to identify the publication licence and remains subject to [Creative Commons' policies](https://creativecommons.org/policies/).
 

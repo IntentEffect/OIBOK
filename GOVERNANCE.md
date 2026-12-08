@@ -1,12 +1,10 @@
 # Editorial governance
 
-OIBOK is an open research publication with its own identity. Intent & Effect is the founding steward and initial publisher, responsible for the official publication, infrastructure, release history and initial editorial process.
-
-**Founded and maintained by Intent & Effect.**
+OIBOK is an open research publication. The publication steward is accountable for its infrastructure, official releases and release history. Editorial maintainers review proposals and record decisions.
 
 ## Stewardship and participation
 
-The project welcomes external research, criticism and practical contributions. Intent & Effect authorises official releases. External contributors can propose evidence, corrections and changes through the contribution process. The founding relationship is disclosed wherever the publication is presented.
+The project welcomes external research, criticism and practical contributions. Contributors can propose evidence, corrections and changes through the contribution process.
 
 OIBOK has not established a separate legal entity, accredited standards body or formal academic journal. A broader editorial board or community representation may be developed as participation grows; appointments and responsibilities will be published when they exist.
 
@@ -14,7 +12,7 @@ OIBOK has not established a separate legal entity, accredited standards body or 
 
 | Role | Responsibility |
 | --- | --- |
-| Founding steward | Maintain the official identity and infrastructure, appoint maintainers and authorise releases |
+| Publication steward | Maintain the official identity and infrastructure, appoint maintainers and authorise releases |
 | Editorial maintainers | Assess proposals, preserve conceptual consistency, maintain research registers and record decisions |
 | Subject-matter reviewers | Provide specialist assessment for a stated scope, with their role, relevant interests and independence accurately described |
 | Contributors | Submit evidence, critique, field observations and publication improvements under the contribution policy |
@@ -37,7 +35,7 @@ Possible outcomes are accept, accept with changes, defer, reject with reasons, o
 
 ## Conflicts and independence
 
-Authors and reviewers disclose material financial, employment, funding, institutional or other interests that could influence the work. Intent & Effect's founding and commercial role is disclosed openly. Where practicable, a reviewer with a material conflict should step aside from the affected decision.
+Authors and reviewers disclose material financial, employment, funding, institutional or other interests that could influence the work. Where practicable, a reviewer with a material conflict should step aside from the affected decision.
 
 Editorial review and internal consistency checking have a different scope from independent academic peer review or empirical validation. Review descriptions must state what was done, by whom and with what independence. If independent review is unavailable, that limitation remains visible.
 
@@ -70,11 +68,11 @@ Maintain archived releases, dates, source manifests and release notes. Correct m
 
 ## Copyright and official identity
 
-Contributors retain copyright and license original publication contributions under CC BY-SA 4.0. Intent & Effect does not acquire contributor copyright through stewardship. Reuse and adaptation follow the [licensing policy](/licensing/).
+Contributors retain copyright and license original publication contributions under CC BY-SA 4.0. Reuse and adaptation follow the [licensing policy](/licensing/).
 
-People may create and share independent adaptations under the applicable licence. Attribution must not imply official OIBOK status or endorsement. The publication licence does not grant trademark rights in OIBOK or Intent & Effect names and marks.
+People may create and share independent adaptations under the applicable licence. Attribution must not imply official OIBOK status or endorsement. The publication licence does not grant trademark rights in the OIBOK name or marks.
 
 ## Evolving this policy
 
-Governance changes should be proposed publicly, explain their purpose and effect, and be recorded in version history. The founding steward authorises changes during the initial stewardship period. Any future transfer of responsibilities should identify who is accountable for editorial decisions, infrastructure and the official release.
+Governance changes should be proposed publicly, explain their purpose and effect, and be recorded in version history. The publication steward authorises changes to this policy. Any future transfer of responsibilities should identify who is accountable for editorial decisions, infrastructure and the official release.
 
