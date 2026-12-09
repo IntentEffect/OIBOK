@@ -150,6 +150,13 @@ for (const page of pages) {
     readingSource = readingSource.replace(/(^### OI-IP-(00[1-9]|01[01]) [^\n]+\n\n> [^\n]+)/gm,
       (claim, passage, id) => passage + '\n\n[Read the evidence note](/research/integrated-evidence-notes/#' + noteSections[id] + ')');
   }
+  if (page.kind === 'worked-case-pack') {
+    // A case pack can still cite the specific Companion edition it accompanied.
+    const companionVersion = pages.find(item => item.kind === 'working-companion').component_version;
+    readingSource = readingSource.replace(/\[Working Companion \(draft ([\d.]+)\)\]\(https:\/\/oibok\.org\/guide\/companion\/\)/g,
+      (link, version) => version === companionVersion ? link :
+        `[Working Companion (draft ${version}, archived PDF)](/downloads/guide/OIBOK-Working-Companion-Draft-${version}.pdf)`);
+  }
   if (page.kind === 'practitioner-guide' && !readingSource.includes('### Worked decision: a booking handoff')) {
     const supplement = fs.readFileSync(path.join(root, 'content/guide/booking-decision-supplement.md'), 'utf8')
       .replace(/^# Worked decision: a booking handoff/, '### Worked decision: a booking handoff');

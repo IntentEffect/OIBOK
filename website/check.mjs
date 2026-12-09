@@ -88,12 +88,16 @@ function checkLink(file,ref){
  checked++;
 }
 for(const file of htmlFiles){const html=fs.readFileSync(file,'utf8');for(const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g))checkLink(file,match[1]);}
-const currentGuideRoutes = new Map([
-  ['/guide/', 'Guide'],
+const expectedPages=['website/imported-pages.json','website/policy-pages.json','website/extra-pages.json','website/blog-posts.json'].flatMap(file=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8')));
+const bookRoutes = new Map([
   ['/guide/read/', 'Guide'],
   ['/guide/companion/', 'Working Companion'],
   ['/guide/silvergum/', 'Silvergum Case Pack'],
 ]);
+const currentGuideRoutes = new Map([['/guide/', 'Guide'], ...bookRoutes]);
+const bookVersions = new Map([...bookRoutes].map(([route, book]) => [
+  book, expectedPages.find(page => page.path === route)?.component_version,
+]));
 const hubDownloads = new Map([
   ['guide/index.html', new Set()],
   ['brutalist/guide/index.html', new Set()],
@@ -116,18 +120,19 @@ for (const file of htmlFiles) {
         errors.push(`${page}: "${label}" links outside the practitioner editions: ${href}`);
       continue;
     }
-    const targetVersion = download ? download[2] : guideVersion;
+    const currentVersion = bookVersions.get(book);
+    const targetVersion = download ? download[2] : currentVersion;
     if (namedVersion && namedVersion !== targetVersion)
       errors.push(`${page}: Guide edition in "${label}" does not match ${href}`);
     if ((/\bWorking Companion\b/i.test(label) && book === 'Guide') || (/\bOIBOK Guide\b/i.test(label) && book === 'Working Companion'))
       errors.push(`${page}: publication name in "${label}" does not match ${href}`);
     if (!download) continue;
-    if (download[2] !== guideVersion && (namedVersion !== download[2] || !(publicationPage === 'releases/index.html' || /\barchived\b/i.test(label))))
+    if (download[2] !== currentVersion && (namedVersion !== download[2] || !(publicationPage === 'releases/index.html' || /\barchived\b/i.test(label))))
       errors.push(`${page}: previous edition needs an explicit archive reference for ${href}`);
     if (publicationPage === 'guide/index.html') {
       const format = {pdf: 'PDF', docx: 'Word', md: 'Markdown'}[download[3]];
-      if (namedVersion !== guideVersion || !label.toLowerCase().includes(book.toLowerCase()) || !label.includes(format))
-        errors.push(`${page}: download label must identify ${book}, draft ${guideVersion} and ${format}`);
+      if (namedVersion !== currentVersion || !label.toLowerCase().includes(book.toLowerCase()) || !label.includes(format))
+        errors.push(`${page}: download label must identify ${book}, draft ${currentVersion} and ${format}`);
       hubDownloads.get(page)?.add(download[1] + '.' + download[3]);
     }
   }
@@ -246,7 +251,6 @@ else{
 // Check the independently consumable agent sources, not just their HTML links.
 const cataloguePath=path.join(dist,'agents/manifest.json');
 const catalogue=JSON.parse(fs.readFileSync(cataloguePath,'utf8'));
-const expectedPages=['website/imported-pages.json','website/policy-pages.json','website/extra-pages.json','website/blog-posts.json'].flatMap(file=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8')));
 const expectedSources=new Set(expectedPages.map(page=>page.source));
 
 // Every source chapter and stable ID must remain available in the formatted register.
@@ -262,10 +266,11 @@ if (!sourceIds.length || sourceIds.join('|') !== renderedIds.join('|') ||
 
 for (const [route, book] of currentGuideRoutes) {
   const record = expectedPages.find(page => page.path === route);
+  const version = bookVersions.get(book);
   const stem = book.toLowerCase().replaceAll(' ', '-');
-  const source = route === '/guide/' ? 'content/guide/index.md' : `content/guide/${stem}-draft-${guideVersion}.md`;
-  if (record?.source !== source || record?.component_version !== guideVersion || !record.title.includes(`(draft ${guideVersion})`))
-    errors.push(`Guide catalogue: expected draft ${guideVersion} from ${source} at ${route}`);
+  const source = route === '/guide/' ? 'content/guide/index.md' : `content/guide/${stem}-draft-${version}.md`;
+  if (record?.source !== source || !version || record?.component_version !== version || !record.title.includes(`(draft ${version})`))
+    errors.push(`Guide catalogue: expected draft ${version} from ${source} at ${route}`);
 }
 const documentIds=new Set();
 const documentSources=new Set();
@@ -351,7 +356,9 @@ if(modelMetadata.version!=='0.2' || modelMetadata.researchEdition!=='1.0' || mod
 const modelPage=fs.readFileSync(path.join(dist,'model/index.html'),'utf8');
 if(!/src="[^\"]*model\.[a-f0-9]+\.js"/.test(modelPage) || !/href="[^\"]*model\.[a-f0-9]+\.css"/.test(modelPage))errors.push('Interactive model: missing versioned assets');
 if(modelPage.includes('class="page-aside"') || (modelPage.match(/data-key="/g)||[]).length!==13)errors.push('Interactive model: unusable navigation or missing selectable area');
-for(const name of ['OIBOK-Guide-Draft-0.2','OIBOK-Working-Companion-Draft-0.2','OIBOK-Guide-Draft-0.3','OIBOK-Working-Companion-Draft-0.3','OIBOK-Guide-Draft-0.4','OIBOK-Working-Companion-Draft-0.4','OIBOK-Guide-Draft-0.5','OIBOK-Working-Companion-Draft-0.5','OIBOK-Silvergum-Case-Pack-Draft-0.5',...['Guide','Working-Companion','Silvergum-Case-Pack'].map(book=>`OIBOK-${book}-Draft-${guideVersion}`)]){
+const currentDownloads = [...bookVersions].map(([book, version]) =>
+  `OIBOK-${book.replaceAll(' ', '-')}-Draft-${version}`);
+for(const name of ['OIBOK-Guide-Draft-0.2','OIBOK-Working-Companion-Draft-0.2','OIBOK-Guide-Draft-0.3','OIBOK-Working-Companion-Draft-0.3','OIBOK-Guide-Draft-0.4','OIBOK-Working-Companion-Draft-0.4','OIBOK-Guide-Draft-0.5','OIBOK-Working-Companion-Draft-0.5','OIBOK-Silvergum-Case-Pack-Draft-0.5',...currentDownloads]){
  for(const extension of ['pdf','docx','md']){
   const file=path.join(dist,'downloads/guide',`${name}.${extension}`);
   if(!fs.existsSync(file))errors.push(`Draft download: missing ${name}.${extension}`);
@@ -385,9 +392,10 @@ for (const [i, chapter] of guideChapters.entries()) {
  const sectionIds=[...section.matchAll(/<h[234]\b[^>]*id="([^"]+)"/g)].map(m=>m[1]);
  if(start<0 || end<=start || sectionIds.some(id=>!ids.get(file).has(id)))errors.push(`Guide chapter: source headings missing at ${chapter.path}`);
 }
-for (const [stem,book] of [['guide','Guide'],['working-companion','Working-Companion'],['silvergum-case-pack','Silvergum-Case-Pack']]) {
- const source=fs.readFileSync(path.join(root,`content/guide/${stem}-draft-${guideVersion}.md`));
- const download=fs.readFileSync(path.join(dist,`downloads/guide/OIBOK-${book}-Draft-${guideVersion}.md`));
+for (const [book, version] of bookVersions) {
+ const filename = book.replaceAll(' ', '-');
+ const source=fs.readFileSync(path.join(root,`content/guide/${filename.toLowerCase()}-draft-${version}.md`));
+ const download=fs.readFileSync(path.join(dist,`downloads/guide/OIBOK-${filename}-Draft-${version}.md`));
  if(!source.equals(download))errors.push(`Guide download differs from canonical source: ${book}`);
 }
 

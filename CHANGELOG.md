@@ -1,5 +1,9 @@
 # Versions and corrections
 
+## 9 December 2026 · Tracing a booking claim
+
+[Working Companion 0.7.2](/guide/companion/#trace-one-claim-before-acting) adds a short exercise on how a scheduler could distinguish the accepted quote, permission to enter and the scheduling decision. [Evidence note 03, edition 0.7](/research/integrated-evidence-notes/#03--evidence-bearing-orientation) identifies the contribution of CRMinf and Radziuk and explains how the practice could be tested. The [R05 record](/research/evidence-watch-2026-12-04/#publication-and-implementation-record) tracks the amendment. The example is fictional.
+
 ## 8 December 2026 · Publication attribution
 
 OIBOK is the publication credit for resources without a named author. The governance policy identifies the publication steward as the role responsible for maintainer appointments and official releases. Contributor copyright, individual bylines and third-party credits follow the existing licensing policy.
