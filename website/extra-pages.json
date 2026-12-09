@@ -22,14 +22,14 @@
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.1.md",
+    "source": "content/guide/working-companion-draft-0.7.2.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.1)",
-    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.1).",
+    "title": "OIBOK Working Companion (draft 0.7.2)",
+    "description": "Practice records for use with Guide 0.7.1, including a worked booking example tracing a claim to its sources, interpretation and permissions.",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.1 · AI origins and purpose clarification · For practitioner review · 30 November 2026",
-    "component_version": "0.7.1",
+    "version": "Draft 0.7.2 · Booking claim and evidence · For practitioner review · 9 December 2026",
+    "component_version": "0.7.2",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,7 +269,7 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.6 · 4 December 2026"
+    "version": "Editorial source check 0.7 · 9 December 2026"
   },
   {
     "source": "content/research/working-with-ai-evidence-update.md",

@@ -9,7 +9,9 @@ The OIBOK Guide helps leaders, practitioners and teams apply Organisational Inte
 
 This is the complete illustrated draft Guide, accompanied by a Working Companion with preparation prompts, connected records and a practitioner feedback record. Nine draft diagrams connect the concepts to practical work. The Guide, Companion and diagrams are published for review and improvement by the OIBOK community.
 
-**New in 0.7.1.** The Guide and Working Companion make OIBOK's original AI-use research question explicit and explain its connection to the broader investigation of organisational intelligence. This is an editorial clarification of the project's origins and purpose.
+**Working Companion 0.7.2 · 9 December 2026.** The shared knowledge map now follows one booking claim back to its sources. It shows how to record what the team inferred, whose approval was still needed and what later approval would change. [Open the worked example](/guide/companion/#trace-one-claim-before-acting).
+
+**Guide 0.7.1.** The Guide and Working Companion make OIBOK's original AI-use research question explicit and explain its connection to the broader investigation of organisational intelligence. This is an editorial clarification of the project's origins and purpose.
 
 **Retained from 0.7.** Chapters 3–8 use clearer instructions built around cases, decisions and working records. Responsibilities are described consistently, and the complete booking decision now appears in every edition. The separate Chapter 6 review copy has been accepted with editorial changes. External review and field findings remain pending.
 
@@ -37,10 +39,10 @@ Trying the Guide on a small, reversible change? [Use the one-page pilot workshee
 - [Download the OIBOK Guide (draft 0.7.1) as a PDF](/downloads/guide/OIBOK-Guide-Draft-0.7.1.pdf).
 - [Download the OIBOK Guide (draft 0.7.1) in Word](/downloads/guide/OIBOK-Guide-Draft-0.7.1.docx).
 - [Download the OIBOK Guide (draft 0.7.1) in Markdown](/downloads/guide/OIBOK-Guide-Draft-0.7.1.md).
-- [Read the OIBOK Working Companion (draft 0.7.1) online](/guide/companion/).
-- [Download the OIBOK Working Companion (draft 0.7.1) as a PDF](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.pdf).
-- [Download the OIBOK Working Companion (draft 0.7.1) in Word](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.docx).
-- [Download the OIBOK Working Companion (draft 0.7.1) in Markdown](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.md).
+- [Read the OIBOK Working Companion (draft 0.7.2) online](/guide/companion/).
+- [Download the OIBOK Working Companion (draft 0.7.2) as a PDF](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.pdf).
+- [Download the OIBOK Working Companion (draft 0.7.2) in Word](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.docx).
+- [Download the OIBOK Working Companion (draft 0.7.2) in Markdown](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.md).
 
 The [interactive OIBOK model](/model/) provides another way to explore the six capabilities, their connections and the relevant research and tools. It is also a draft.
 
@@ -91,7 +93,7 @@ Use the [AI Opportunity and Work Design Canvas](/tools/ai-opportunity-and-work-d
 
 ## Draft status and evidence boundaries
 
-Guide 0.7.1 and Working Companion 0.7.1 are **drafts for practitioner review**. External practitioner review, walkthroughs, field application and independent validation remain pending. Their publication invites feedback; it does not indicate that these activities have been completed.
+Guide 0.7.1 and Working Companion 0.7.2 are **drafts for practitioner review**. External practitioner review, walkthroughs, field application and independent validation remain pending. Their publication invites feedback; it does not indicate that these activities have been completed.
 
 The Guide is based on **OIBOK release 1.0** and **Practical Toolkit 0.1**. It is a practice companion to that literature-grounded working synthesis. Publishing this draft does not create a new research release or change the status of the existing chapters or canvases.
 

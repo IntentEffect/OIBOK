@@ -26,7 +26,7 @@ A fictional Harbour Services case showing what carries forward between working r
 - [Ai opportunity and work design](/tools/ai-opportunity-and-work-design/)
 - [Outcome and learning](/tools/outcome-and-learning/)
 
-See the [OIBOK Working Companion (draft 0.7.1)](/guide/companion/#3-carry-the-records-forward) for handoff checks and a case index.
+See the [OIBOK Working Companion (draft 0.7.2)](/guide/companion/#3-carry-the-records-forward) for handoff checks and a case index.
 
 ## Sources and status
 
