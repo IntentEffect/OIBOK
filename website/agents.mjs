@@ -3,6 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { normalisePublicationName } from './publication-name.mjs';
+import { publicationCreator, publicationCreatorCredit } from './publication-credit.mjs';
 
 const researchRelease = { version: '1.0', date: '2026-08-15' };
 const toolkitRelease = { version: '0.1', date: '2026-11-22' };
@@ -121,7 +122,8 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     toolkit_release: { ...toolkitRelease, guide_url: absolute('/tools/guide/') },
     agent_guide: agentGuide,
     licence,
-    attribution: 'Developed by the OIBOK community.',
+    attribution: publicationCreatorCredit,
+    creator: publicationCreator,
     interpretation_notes: [
       'OIBOK 1.0 promotes unchanged v0.3 chapter components. Publication edition and component version are different.',
       'OIBOK is a literature-grounded working synthesis. The whole model has not been independently field validated.',
@@ -169,7 +171,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     '',
     `${draftEditions} are DRAFT resources for practitioner review, based on OIBOK 1.0. External practitioner review and field validation remain pending. Preserve this draft status when quoting, adapting or recommending them.`,
     '',
-    'Original publication content: CC BY-SA 4.0, subject to the licensing policy and third-party exceptions. Developed by the OIBOK community.',
+    `Original publication content: CC BY-SA 4.0, subject to the licensing policy and third-party exceptions. ${publicationCreatorCredit} Creator profile: ${publicationCreator.url}`,
     '',
     '## Source catalogue',
     '',

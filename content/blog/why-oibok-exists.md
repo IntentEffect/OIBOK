@@ -58,7 +58,7 @@ This makes the body of knowledge usable while generating questions that practice
 
 ## Open to use and correction
 
-**Founded by Intent & Effect, developed by the OIBOK community.** OIBOK has its own publication identity and welcomes contributions beyond its founding work. Its original publication content is shared under [CC BY-SA 4.0](https://intenteffect.github.io/OIBOK/licensing/), and contributors retain copyright in their original contributions.
+**Created by <a href="https://www.linkedin.com/in/claytonread?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Clayton Read on LinkedIn (opens in a new tab)">Clayton Read</a>.** OIBOK has its own publication identity and welcomes contributions. Its original publication content is shared under [CC BY-SA 4.0](https://intenteffect.github.io/OIBOK/licensing/), and contributors retain copyright in their original contributions.
 
 The [research release](https://intenteffect.github.io/OIBOK/research/release-record/) is a literature-grounded working synthesis. Independent field validation of the complete model remains future work. The toolkit provides methods for piloting, with evidence and limitations to record as organisations use it.
 
@@ -75,3 +75,4 @@ Adapted from an earlier OIBOK project draft, with AI-assisted editorial drafting
 
 Expanded 23 November 2026 to clarify the connection between disciplines, distinguish individual usefulness from persistent organisational capacity, and add a hypothetical example and practical implications for leaders and teams.
 
+**Creator credit updated, 10 December 2026.** The project credit now identifies Clayton Read and links to his LinkedIn profile.

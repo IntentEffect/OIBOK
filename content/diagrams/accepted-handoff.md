@@ -34,6 +34,6 @@ This figure was published with the [archived OIBOK Guide (draft 0.3)](/downloads
 - [OIBOK research Chapter 5: Coordination and Collective Action](/knowledge/coordination-and-collective-action/)
 - [OIBOK research Chapter 6: Execution and Operational Reliability](/knowledge/execution-and-operational-reliability/)
 
-Original diagram content is licensed under [CC BY-SA 4.0](/licensing/). Developed by the OIBOK community. Contributors retain copyright and license their original publication contributions to the project.
+Original diagram content is licensed under [CC BY-SA 4.0](/licensing/). OIBOK was created by <a href="https://www.linkedin.com/in/claytonread?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Clayton Read on LinkedIn (opens in a new tab)">Clayton Read</a>. Contributors retain copyright and license their original publication contributions to the project.
 
 [Download the complete nine-figure PDF](/downloads/diagrams/OIBOK-Diagrams-Draft-0.1-A3.pdf). Send feedback to [info@oibok.org](mailto:info@oibok.org), identifying “Visual set 0.1”, the diagram and the issue.

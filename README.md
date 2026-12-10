@@ -4,6 +4,8 @@
 
 OIBOK is an open body of knowledge and practical toolkit for understanding how organisations orient, coordinate and improve.
 
+Created by <a href="https://www.linkedin.com/in/claytonread?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Clayton Read on LinkedIn (opens in a new tab)">Clayton Read</a>.
+
 It began with a practical question: **how can organisations improve their ability to use AI effectively?** This led to a broader investigation of how organisations use knowledge, exercise judgement, coordinate work and learn. OIBOK explores how strengthening these capabilities could help organisations gain lasting value from AI and improve how work gets done. The resulting body of knowledge also applies to work that does not involve AI.
 
 ## Read and use
@@ -102,7 +104,7 @@ The workflow uses the site's URL and base path returned by GitHub Pages. The rep
 
 ## Editing and releases
 
-The homepage and shared footer use **Developed by the OIBOK community.** This presentation decision was made on 23 November 2026 and restored on 1 December 2026. Preserve it when applying editorial recommendations or updating either visual presentation. Do not reintroduce a founder or company credit there without a specific change to this decision. The website checks enforce it across the standard and brutalist presentations.
+The current creator credit is **Created by Clayton Read.** His name links to the LinkedIn profile recorded in `website/publication-credit.mjs`, opens in a new tab, and uses `rel="noopener noreferrer"`. This presentation decision was updated on 10 December 2026 and supersedes the earlier community-credit wording. Keep the homepage, shared footer, About page, current creator credits and agent metadata consistent across the standard and brutalist presentations. The archived homepage retains its historical wording. Publication authorship, contributor copyright and third-party credits remain distinct from this project creator credit.
 
 Use **OIBOK** as the publication name throughout current reader content. The 2 December 2026 naming update retires **Project OI** from current reading pages, search results and Markdown reading copies. The build adapts the name in imported research text after rendering so existing section links keep working. Where a source needs this adaptation, `/downloads/reading/` provides the current copy and `/downloads/source/` retains the archived original; the agent catalogue records separate hashes. Keep released source files, historical filenames and research identifiers intact.
 

@@ -44,6 +44,8 @@ OIBOK does not currently provide a validated intelligence scale, maturity score,
 
 ## Publication and stewardship
 
+Created by <a href="https://www.linkedin.com/in/claytonread?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Clayton Read on LinkedIn (opens in a new tab)">Clayton Read</a>.
+
 OIBOK is the publication’s name. We use *organisational intelligence* for the field of study and the capacity the research investigates.
 
 OIBOK welcomes external contributors. Its [governance](/governance/) explains how proposals are reviewed, decisions are recorded and the work can evolve.

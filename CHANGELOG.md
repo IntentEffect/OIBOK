@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## 10 December 2026 · Creator credit
+
+Update the current project credit to **Created by Clayton Read**, with his name linked to his LinkedIn profile and opening in a new tab. Apply the credit to the shared footer, homepage, About page, current diagram pages, the project-introduction article, repository overview and agent metadata. Both website presentations use the shared credit. The article records its dated credit correction; its original publication date is retained. Update the publication checks and editing guidance to preserve this decision.
+
+Contributor copyright, resource authorship, third-party credits, archived editions and the research release remain as recorded. This is a creator-credit presentation update.
+
 ## 10 December 2026 · Delegation, knowledge and coordination
 
 - Add the article [Who can take the work back from an AI agent?](/blog/taking-work-back-from-ai/), Article 1.0, connecting changes to delegated authority with unfinished work, existing commitments and the capacity to continue.

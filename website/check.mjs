@@ -8,6 +8,7 @@ import { prepareBlogPosts } from './blog.mjs';
 import { rewritePublicationLinks } from './agents.mjs';
 import { normalisePublicationName, normalisePublicationHtml } from './publication-name.mjs';
 import { renderModelReference, modelMetadata } from './model.mjs';
+import { publicationCreator, publicationCreatorCredit } from './publication-credit.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
 const info=JSON.parse(fs.readFileSync(path.join(dist,'build-info.json'),'utf8'));
@@ -38,9 +39,18 @@ for(const file of htmlFiles){
  if(!html.includes('lang="en-AU"'))errors.push(`${file}: missing page language`);
  const communityCredit=html.match(/<div class="community-credit">([\s\S]*?)<\/div>/)?.[1] || '';
  const archivedHome=file===path.join(dist,'homepage-previous','index.html');
- // Preserve the homepage/footer attribution decision made on 23 November 2026.
- const expectedCredit='Developed by the OIBOK community.';
- if(!communityCredit.includes(expectedCredit))errors.push(`${file}: missing publication attribution`);
+ // Apply the 10 December creator-credit decision; retain the archived homepage.
+ const expectedCredit=archivedHome?'Developed by the OIBOK community.':publicationCreatorCredit;
+ const creditText=communityCredit.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
+ if(!creditText.includes(expectedCredit))errors.push(`${file}: missing publication attribution`);
+ if(!archivedHome){
+  const creatorLinks=[...html.matchAll(/<a\b([^>]*?)>([\s\S]*?)<\/a>/g)].filter(([,attributes])=>attributes.match(/\bhref="([^"]+)"/)?.[1]?.replaceAll('&amp;','&')===publicationCreator.url);
+  if(!creatorLinks.some(([link])=>communityCredit.includes(link)))errors.push(`${file}: footer creator name must link to the LinkedIn profile`);
+  for(const [,attributes,label] of creatorLinks){
+   const rel=(attributes.match(/\brel="([^"]+)"/)?.[1]||'').split(/\s+/);
+   if(!/\btarget="_blank"/.test(attributes)||!rel.includes('noopener')||!rel.includes('noreferrer')||label.replace(/<[^>]*>/g,'').trim()!==publicationCreator.name)errors.push(`${file}: creator link must name Clayton Read and open safely in a new tab`);
+  }
+ }
  const footer=html.match(/<footer class="site-footer">([\s\S]*?)<\/footer>/)?.[1] || '';
  const founderBranding=/\bfounded\b|Intent\s*(?:&amp;|&)\s*Effect|intent-effect-mark\.svg|ie-brand/i;
  if(founderBranding.test(footer))errors.push(`${file}: founder branding is excluded from the shared footer`);
@@ -280,6 +290,7 @@ function localSource(url){
  return fs.existsSync(name)?name:null;
 }
 if(catalogue.site_url!==info.siteUrl || catalogue.schema_version!=='1.0')errors.push('Agent catalogue: invalid site or schema version');
+if(catalogue.attribution!==publicationCreatorCredit || catalogue.creator?.name!==publicationCreator.name || catalogue.creator?.url!==publicationCreator.url)errors.push('Agent catalogue: creator credit differs from the current publication');
 if(catalogue.source_commit!==info.sourceCommit)errors.push('Agent catalogue: build and source commits differ');
 if(catalogue.source_commit!==null && !/^[a-f0-9]{40}$/i.test(catalogue.source_commit))errors.push('Agent catalogue: invalid source commit');
 if(process.env.GITHUB_ACTIONS==='true' && catalogue.source_commit!==process.env.GITHUB_SHA)errors.push('Agent catalogue: missing or incorrect deployment commit');
