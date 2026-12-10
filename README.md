@@ -112,6 +112,12 @@ Add or edit a Markdown file and its route entry in `website/imported-pages.json`
 
 Historical research sources are checked against `sources/import-checksums.json`. Preserve released source bytes. Prepare substantive revisions as a new edition with updated provenance and a recorded editorial decision. Do not change a checksum merely to make an unexplained source change pass.
 
+### Contributor profiles
+
+The Contributors section in `CONTRIBUTING.md` shows GitHub account avatars and links on `/contribute/#contributors` and the alternate presentation. It is an editorial snapshot of the repository contributor records, with a checked date. The avatar images are served by GitHub; the profile list is maintained in the publication source.
+
+When recognising another GitHub contributor, verify the account and avatar against the repository’s public contributor records, add it alphabetically by username, and update the checked date. Preserve the account-based wording, accessible labels, profile links and new-tab attributes. Commit counts do not rank contributors, and an account does not necessarily identify a distinct person. Contributions made outside GitHub can also be recognised through the existing Recognition process.
+
 ## Publishing a blog article
 
 Write the article in `content/blog/` and register its source, URL, title, description, author, publication date and category in `website/blog-posts.json`, following the existing entries. That metadata drives the article listing and RSS feed. The build also includes the article in website search, the sitemap and the agent source catalogue.

@@ -79,6 +79,18 @@ Keep confidential organisational records, personal data, credentials and sensiti
 
 Discuss evidence in good faith, credit other people's work and treat participants respectfully. Harassment, discrimination, threats, doxxing, spam and deliberate misrepresentation are unacceptable. Maintainers may edit, remove or restrict inappropriate public contributions, with a proportionate explanation where possible. Disagreement with an OIBOK claim is welcome and is not a conduct violation.
 
+## Contributors
+
+These GitHub accounts are credited in OIBOK’s repository contribution records. Select an avatar to open the account’s GitHub profile.
+
+<ul class="contributors-grid" aria-label="GitHub contributor profiles">
+  <li><a class="contributor-card" href="https://github.com/claytonread" target="_blank" rel="noopener noreferrer" aria-label="View claytonread on GitHub (opens in a new tab)"><img src="https://avatars.githubusercontent.com/u/289083139?v=4&amp;s=128" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>@claytonread</span></a></li>
+  <li><a class="contributor-card" href="https://github.com/codex" target="_blank" rel="noopener noreferrer" aria-label="View codex on GitHub (opens in a new tab)"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&amp;s=128" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>@codex</span></a></li>
+  <li><a class="contributor-card" href="https://github.com/IntentEffect" target="_blank" rel="noopener noreferrer" aria-label="View IntentEffect on GitHub (opens in a new tab)"><img src="https://avatars.githubusercontent.com/u/359773925?v=4&amp;s=128" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>@IntentEffect</span></a></li>
+</ul>
+
+[View contribution history on GitHub](https://github.com/IntentEffect/OIBOK/graphs/contributors). Profiles checked on 10 December 2026.
+
 ## Recognition
 
 Accepted contributions are recognised through Git history, acknowledgements, contributor information or release notes, according to their nature. Substantial scholarly authorship is assessed by the actual contribution. Submitting a pull request does not automatically confer authorship of the whole publication.

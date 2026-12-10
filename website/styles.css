@@ -163,3 +163,11 @@
 .chapter-metadata { margin: 0 0 1.6rem; color: var(--muted); }
 .chapter-metadata summary { cursor: pointer; }
 .chapter-metadata p { margin-top: .75rem; }
+/* GitHub contributor profiles on the contribution page. */
+.prose .contributors-grid{display:flex;flex-wrap:wrap;gap:16px;padding:0;margin:24px 0;list-style:none}
+.prose .contributors-grid>li{flex:0 1 144px;min-width:0;padding:0;margin:0}
+.prose .contributor-card{display:flex;flex-direction:column;align-items:center;gap:12px;height:100%;padding:18px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);text-align:center;text-decoration:none;font-size:14px;font-weight:600;line-height:1.4}
+.prose .contributor-card:hover{background:var(--tint);border-color:var(--accent)}
+.prose .contributor-card img{display:block;flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover}
+.prose .contributor-card span{max-width:100%;overflow-wrap:anywhere}
+body.brutalist-preview .contributor-card{border-radius:0;border-width:2px}

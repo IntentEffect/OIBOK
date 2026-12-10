@@ -1,5 +1,9 @@
 # Versions and corrections
 
+## 10 December 2026 · Contributor profiles
+
+Add a [Contributors section](/contribute/#contributors) with verified GitHub account avatars, usernames and profile links. Each card opens the account’s GitHub profile in a new tab and has an accessible label. The compact layout wraps on smaller screens and appears in both website presentations. The list records GitHub accounts without contribution rankings and includes its checked date; the existing Recognition guidance continues to cover the wider contribution process.
+
 ## 10 December 2026 · Creator credit
 
 Update the current project credit to **Created by Clayton Read**, with his name linked to his LinkedIn profile and opening in a new tab. Apply the credit to the shared footer, homepage, About page, current diagram pages, the project-introduction article, repository overview and agent metadata. Both website presentations use the shared credit. The article records its dated credit correction; its original publication date is retained. Update the publication checks and editing guidance to preserve this decision.
