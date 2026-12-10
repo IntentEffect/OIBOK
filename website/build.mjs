@@ -69,6 +69,18 @@ const laterEvidence = {
   '/knowledge/integrated-and-responsible-organisational-intelligence/': `The [27 November evidence watch](${evidenceWatch}) adds bounded practice qualifications. The core definition, transformations, capabilities and provisional status of Connection Quality are retained. [Read the updated connection evidence note](/research/integrated-evidence-notes/#09--quality-of-the-connections).`,
 };
 
+const decemberEvidenceWatch = '/research/evidence-watch-2026-12-10/';
+const decemberEvidence = {
+  '/knowledge/knowledge-and-expertise/': `Test whether a representation supports cases withheld from its construction, including incorrect relations, repairs and maintenance. [Read the dated appraisal](${decemberEvidenceWatch}) and [Guide practice](/guide/work-and-knowledge/).`,
+  '/knowledge/decision-and-authority/': `Examine who can change a delegation and how responsibility for unfinished work and existing promises continues. [Read the revision assessment](${decemberEvidenceWatch}#oibok-implications-and-revision-status) and [Guide handback practice](/guide/decisions-and-handoffs/).`,
+  '/knowledge/coordination-and-collective-action/': `Trace accepted responsibility when work is handed back, and treat information visibility and revision timing as conditions to investigate. [Read the bounded evidence](${decemberEvidenceWatch}) and [Guide practice](/guide/decisions-and-handoffs/).`,
+  '/knowledge/execution-and-operational-reliability/': `Distinguish stopping future actions, resolving work already underway and repairing consequences. [Read the delegation assessment](${decemberEvidenceWatch}) and [the worked handback discussion](/blog/taking-work-back-from-ai/).`,
+  '/knowledge/outcomes-feedback-and-evaluation/': `Compare complete outcomes, human corrective effort and credible alternatives under stated resource assumptions. [Read the evaluation appraisal](${decemberEvidenceWatch}) and [Guide evaluation practice](/guide/evaluate/).`,
+  '/knowledge/organisational-memory-reflection-and-learning/': `Check whether a retained correction helps another person or agent on later work; a saved note or restored service alone does not establish learning. [Read the dated assessment](${decemberEvidenceWatch}) and [Guide follow-up practice](/guide/retain-learning/).`,
+  '/knowledge/capability-development-and-adaptation/': `Examine the expertise, capacity and authority retained for changing a delegation and continuing the work. [Read the handback discussion](/blog/taking-work-back-from-ai/) and [Guide practice](/guide/people-and-ai/).`,
+  '/knowledge/integrated-and-responsible-organisational-intelligence/': `The [10 December revision assessment](${decemberEvidenceWatch}#oibok-implications-and-revision-status) connects evidence notes 0.7 with Guide 0.7.2 applications. The studies and proposed exercises do not validate the whole OIBOK model.`,
+};
+
 function writePage(pagePath, html) {
   const filename = pagePath.endsWith('/') ? path.join(dist, pagePath, 'index.html') : path.join(dist, pagePath);
   fs.mkdirSync(path.dirname(filename), { recursive: true });
@@ -166,6 +178,10 @@ for (const page of pages) {
     if (!readingSource.includes('## 1. Purpose')) throw new Error(`Missing editorial-note location: ${page.path}`);
     readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Editorial evidence and practice update, 28 November 2026.** ${laterEvidence[page.path]} The reading copy below retains the released claims and evidence status, with the publication name updated to OIBOK.`);
   }
+  if (decemberEvidence[page.path]) {
+    if (!readingSource.includes('## 1. Purpose')) throw new Error(`Missing December editorial-note location: ${page.path}`);
+    readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Editorial evidence and practice update, 10 December 2026.** ${decemberEvidence[page.path]} This is a dated supplement; the released chapter claims and evidence status below remain part of OIBOK 1.0.`);
+  }
   let content = renderMarkdown(readingSource);
   if (page.path === '/guide/chapter-six-review/') {
     content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/downloads/guide/OIBOK-Guide-Draft-0.7.pdf">Guide 0.7 Chapter 6 (archived)</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;
@@ -175,6 +191,9 @@ for (const page of pages) {
   }
   if (['/research/diagnostic-index/', '/research/traceability/', '/research/open-questions/', '/knowledge/glossary/'].includes(page.path)) {
     content = `<p><strong>Later evidence and practice, 28 November 2026.</strong> The <a href="${basePath}${evidenceWatch}#change-map-and-disposition">evidence-watch change map</a> records the affected concepts, chapter mappings, qualifications and open questions. The historical research record below remains part of release 1.0.</p>` + content;
+  }
+  if (['/research/propositions/', '/research/diagnostic-index/', '/research/traceability/', '/research/open-questions/', '/knowledge/glossary/'].includes(page.path)) {
+    content = `<p><strong>Editorial evidence and practice, 10 December 2026.</strong> The <a href="${basePath}${decemberEvidenceWatch}#oibok-implications-and-revision-status">dated revision assessment</a> records the chapter and proposition mappings, refinements, limits and implementation status for evidence notes 0.7 and Guide 0.7.2. The historical research record below retains its release 1.0 status.</p>` + content;
   }
   if (chapterIndex !== -1) {
     content = content.replace(/^(<p><strong>Artefact ID:[\s\S]*?<\/p>)\s*<hr\s*\/?>/, '<details class="chapter-metadata"><summary>Release component metadata</summary>$1</details>');

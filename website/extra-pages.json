@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.1)",
-    "description": "Draft 0.7.1 for practitioner review. Understand how OIBOK connects effective AI use to organisational knowledge, judgement, coordination and learning.",
+    "title": "OIBOK Guide (draft 0.7.2)",
+    "description": "Draft 0.7.2 for practitioner review. Rehearse AI handback, test useful knowledge and evaluate the complete work.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.1 · AI origins and purpose clarification · For practitioner review · 30 November 2026",
-    "component_version": "0.7.1",
+    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
+    "component_version": "0.7.2",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.1.md",
+    "source": "content/guide/guide-draft-0.7.2.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.1)",
-    "description": "The complete draft Guide, connecting OIBOK’s original AI-use question to investigating work, evaluating changes and retaining learning.",
+    "title": "Read the OIBOK Guide (draft 0.7.2)",
+    "description": "The complete draft Guide, with practical refinements for AI delegation, knowledge representations, coordination and evaluation.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.1 · AI origins and purpose clarification · For practitioner review · 30 November 2026",
-    "component_version": "0.7.1",
+    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
+    "component_version": "0.7.2",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.1.md",
+    "source": "content/guide/working-companion-draft-0.7.2.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.1)",
-    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.1).",
+    "title": "OIBOK Working Companion (draft 0.7.2)",
+    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.2).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.1 · AI origins and purpose clarification · For practitioner review · 30 November 2026",
-    "component_version": "0.7.1",
+    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
+    "component_version": "0.7.2",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.1.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.2.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.1)",
+    "title": "Silvergum worked case pack (draft 0.7.2)",
     "description": "Completed fictional Practice Review, evaluation, exception, ownership and cross-team records for one connected inquiry.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.1 · For practitioner review · 30 November 2026",
-    "component_version": "0.7.1",
+    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
+    "component_version": "0.7.2",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,7 +269,9 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.6 · 4 December 2026"
+    "version": "Editorial source check 0.7 · 10 December 2026",
+    "component_version": "0.7",
+    "kind": "editorial-source-check"
   },
   {
     "source": "content/research/working-with-ai-evidence-update.md",
@@ -344,5 +346,15 @@
     "section": "Research",
     "kind": "editorial-evidence-update",
     "version": "Editorial evidence supplement 0.1 · 4 December 2026"
+  },
+  {
+    "source": "content/research/evidence-watch-2026-12-10.md",
+    "path": "/research/evidence-watch-2026-12-10/",
+    "title": "10 December evidence watch: delegation, knowledge and coordination",
+    "description": "Five source appraisals and a dated revision assessment covering AI delegation, Australian governance, ontology utility, agent teams and coordination timing.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "Editorial evidence supplement 0.1 · 10 December 2026",
+    "component_version": "0.1"
   }
 ]

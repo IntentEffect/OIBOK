@@ -42,18 +42,19 @@ function describeDocument(page) {
   const index = page.source.endsWith('/index.md');
   const blogPost = page.kind === 'blog-post';
   const blogIndex = page.path === '/blog/';
+  const editorialResearch = ['editorial-evidence-update', 'editorial-source-check'].includes(page.kind);
   const researchIndex = page.path === '/knowledge/' || page.path === '/research/';
   const draft = page.status === 'draft-for-practitioner-review';
   return {
     id: chapter?.[1] || research?.[1] || page.path.replace(/^\/|\/$/g, '').replaceAll('/', '-'),
-    kind: chapter ? 'chapter' : research ? (page.path === '/research/release-record/' ? 'release-record' : 'research-register') : tool ? 'tool' : agent ? 'agent-guide' : blogPost ? 'blog-post' : blogIndex ? 'blog-index' : draft ? page.kind : index ? 'index' : page.path === '/releases/' ? 'release-notes' : 'policy',
+    kind: chapter ? 'chapter' : research ? (page.path === '/research/release-record/' ? 'release-record' : 'research-register') : tool ? 'tool' : agent ? 'agent-guide' : blogPost ? 'blog-post' : blogIndex ? 'blog-index' : draft || editorialResearch ? page.kind : index ? 'index' : page.path === '/releases/' ? 'release-notes' : 'policy',
     ...(chapter ? { chapter: Number(chapter[2]) } : {}),
     ...(blogPost ? { author: page.author, published: page.published, published_at: page.published_at, category: page.category } : {}),
     publication_edition: chapter || research || researchIndex ? researchRelease.version : null,
     toolkit_version: tool || page.path === '/tools/' ? toolkitRelease.version : null,
     component_version: component || page.component_version || (agent ? agentGuide.version : null),
     version_label: page.version,
-    status: draft ? 'draft-for-practitioner-review' : chapter || research ? 'released-working-synthesis' : tool ? 'practice-resource-for-piloting' : blogPost || blogIndex ? 'editorial-commentary' : 'current-editorial-guidance',
+    status: draft ? 'draft-for-practitioner-review' : chapter || research ? 'released-working-synthesis' : tool ? 'practice-resource-for-piloting' : editorialResearch ? 'editorial-evidence-supplement' : blogPost || blogIndex ? 'editorial-commentary' : 'current-editorial-guidance',
     ...(draft ? { based_on_research_edition: researchRelease.version, review_status: 'External practitioner review and field validation pending.' } : {}),
   };
 }
@@ -127,6 +128,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
       'Toolkit 0.1 and agent guidance are practice resources, not validated maturity measures or certification.',
       'The proposed 1.1 editorial amendment has not been applied to the research release.',
       'Blog articles are editorial commentary and practical interpretation, not components or amendments of the research release.',
+      'Dated evidence watches and source checks are editorial supplements. Their component versions do not replace research release 1.0; consult their revision assessments for the scope and implementation status.',
       `${draftEditions} are drafts for practitioner review. Their publication does not amend the research release or establish field validation.`,
       'Retrieve the linked document before relying on a search excerpt. Cite sources actually consulted.',
       'Current reading copies use OIBOK consistently as the publication name. Original Markdown downloads preserve authored source bytes, including historical names and website links. For transformed copies, markdown_url, bytes and sha256 identify the served text; source_markdown_url, source_bytes and source_sha256 identify the original source. content_transform records the naming change and, for agent instructions, canonical publication links. preserved_import describes the original source.',
@@ -148,7 +150,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     ['Knowledge', documents.filter(doc => doc.kind === 'chapter' || doc.html_url === absolute('/knowledge/') || doc.html_url === absolute('/knowledge/glossary/'))],
     ['Practical tools', documents.filter(doc => doc.kind === 'tool' || doc.html_url === absolute('/tools/'))],
     ['Draft readers, Guide and visual resources', documents.filter(doc => doc.status === 'draft-for-practitioner-review')],
-    ['Research and evidence', documents.filter(doc => (doc.kind === 'research-register' || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
+    ['Research and evidence', documents.filter(doc => (['research-register', 'editorial-evidence-update', 'editorial-source-check'].includes(doc.kind) || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
     ['Blog', documents.filter(doc => doc.kind === 'blog-post' || doc.kind === 'blog-index')],
     ['Project and reuse', documents.filter(doc => (doc.kind === 'policy' || doc.kind === 'release-notes') && !startIds.has(doc.id))],
   ];
