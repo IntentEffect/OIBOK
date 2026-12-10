@@ -46,7 +46,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.2)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.3)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 
@@ -111,6 +111,9 @@ These are **draft reader editions for practitioner review**, based on research r
 
 ## Follow the evidence
 
+The [11 December implementation record](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) connects the remaining practice refinements to Guide 0.7.3, evidence notes 0.8 and workforce pilot 0.2. It records the connected booking rehearsal, boundary choices, source-validity clarification and measurement-timing example. These are editorial applications to evaluate; the ten research chapters retain their released claims.
+
+
 The [research collection](/research/) connects the chapters to propositions, source records, diagnostic concepts, cross-chapter relationships and unresolved questions. These records make the synthesis open to inspection and challenge. Their existence does not prove the proposed model.
 
 Read the [release record](/research/release-record/) for the claims and limitations of the current edition, or the [original reader index](/research/reader-index/) for its component map.
@@ -126,5 +129,3 @@ The current reading pages and their Markdown downloads use **OIBOK** consistentl
 ## Read, apply and contribute
 
 Original publication content is available under [CC BY-SA 4.0](/licensing/). Contributors retain copyright. [Suggest a correction, share evidence or challenge a claim](/contribute/).
-
-Founded and maintained by Intent & Effect.

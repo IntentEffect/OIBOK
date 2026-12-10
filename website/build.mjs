@@ -69,6 +69,19 @@ const laterEvidence = {
   '/knowledge/integrated-and-responsible-organisational-intelligence/': `The [27 November evidence watch](${evidenceWatch}) adds bounded practice qualifications. The core definition, transformations, capabilities and provisional status of Connection Quality are retained. [Read the updated connection evidence note](/research/integrated-evidence-notes/#09--quality-of-the-connections).`,
 };
 
+const learningImplementation = '/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026';
+const learningPractice = {
+  '/knowledge/organisational-context/': 'Ask which boundary to preserve, bridge or change, and distinguish a consistent representation from current evidence and legitimate action.',
+  '/knowledge/knowledge-and-expertise/': 'Examine who receives consequential practice and feedback, and test the currency and authority of the knowledge used in a case.',
+  '/knowledge/decision-and-authority/': 'The connected booking rehearsal observes permission and consultation separately from technical completion, acceptance and communication.',
+  '/knowledge/coordination-and-collective-action/': 'Observe the five parts of the booking handoff separately and justify which boundaries the work needs.',
+  '/knowledge/execution-and-operational-reliability/': 'The proposed booking rehearsal checks the actual external state when a rule and delegated permission change.',
+  '/knowledge/outcomes-feedback-and-evaluation/': 'The prediction-study example distinguishes later measurement from a genuinely subsequent outcome; the workforce pilot retains competing explanations and pending observations.',
+  '/knowledge/organisational-memory-reflection-and-learning/': 'A changed-rule rehearsal separates source applicability now from correction reuse in a later unfamiliar case.',
+  '/knowledge/capability-development-and-adaptation/': 'The workforce pilot now records eligibility, actual practice and feedback, progression and later judgement alongside gains, losses and unchanged opportunities.',
+  '/knowledge/integrated-and-responsible-organisational-intelligence/': 'The remaining editorial refinements are linked to current practice editions; the operational-legibility candidate remains deferred.'
+};
+
 const decemberEvidenceWatch = '/research/evidence-watch-2026-12-10/';
 const decemberEvidence = {
   '/knowledge/knowledge-and-expertise/': `Test whether a representation supports cases withheld from its construction, including incorrect relations, repairs and maintenance. [Read the dated appraisal](${decemberEvidenceWatch}) and [Guide practice](/guide/work-and-knowledge/).`,
@@ -182,6 +195,10 @@ for (const page of pages) {
     if (!readingSource.includes('## 1. Purpose')) throw new Error(`Missing December editorial-note location: ${page.path}`);
     readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Editorial evidence and practice update, 10 December 2026.** ${decemberEvidence[page.path]} This is a dated supplement; the released chapter claims and evidence status below remain part of OIBOK 1.0.`);
   }
+  if (learningPractice[page.path]) {
+    readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Practice implementation, 11 December 2026.** ${learningPractice[page.path]} The [dated implementation record](${learningImplementation}) links Guide 0.7.3, evidence notes 0.8 and workforce pilot 0.2 to the earlier recommendations. These are applications to evaluate; the research-release claims below remain unchanged.`);
+  }
+
   let content = renderMarkdown(readingSource);
   if (page.path === '/guide/chapter-six-review/') {
     content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/downloads/guide/OIBOK-Guide-Draft-0.7.pdf">Guide 0.7 Chapter 6 (archived)</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;
@@ -194,6 +211,9 @@ for (const page of pages) {
   }
   if (['/research/propositions/', '/research/diagnostic-index/', '/research/traceability/', '/research/open-questions/', '/knowledge/glossary/'].includes(page.path)) {
     content = `<p><strong>Editorial evidence and practice, 10 December 2026.</strong> The <a href="${basePath}${decemberEvidenceWatch}#oibok-implications-and-revision-status">dated revision assessment</a> records the chapter and proposition mappings, refinements, limits and implementation status for evidence notes 0.7 and Guide 0.7.2. The historical research record below retains its release 1.0 status.</p>` + content;
+  }
+  if (['/research/propositions/', '/research/diagnostic-index/', '/research/traceability/', '/research/open-questions/', '/knowledge/glossary/'].includes(page.path)) {
+    content = `<p><strong>Practice implementation, 11 December 2026.</strong> The <a href="${basePath}${learningImplementation}">dated implementation record</a> maps Guide 0.7.3, evidence notes 0.8 and workforce pilot 0.2 to the earlier recommendations. Research release 1.0 and its claims retain their status; no field result is implied.</p>` + content;
   }
   if (chapterIndex !== -1) {
     content = content.replace(/^(<p><strong>Artefact ID:[\s\S]*?<\/p>)\s*<hr\s*\/?>/, '<details class="chapter-metadata"><summary>Release component metadata</summary>$1</details>');

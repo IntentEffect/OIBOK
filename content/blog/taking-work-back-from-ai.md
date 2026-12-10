@@ -63,4 +63,6 @@ Before expanding an agent’s authority, ask the people responsible to show how 
 
 ## About this article
 
-Prepared with AI-assisted research and editorial drafting. Source dates and the cited arguments were checked against the primary publications. The booking scenario is fictional. The rehearsal and OIBOK connections are editorial proposals, not findings demonstrated by the cited studies or validation of OIBOK. The related [10 December evidence assessment](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) records the editorial decisions and the [Guide draft 0.7.2](/guide/) develops the practical applications.
+Prepared with AI-assisted research and editorial drafting. Source dates and the cited arguments were checked against the primary publications. The booking scenario is fictional. The rehearsal and OIBOK connections are editorial proposals, not findings demonstrated by the cited studies or validation of OIBOK. The related [10 December evidence assessment](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) records the editorial decisions and the [archived Guide draft 0.7.2](/downloads/guide/OIBOK-Guide-Draft-0.7.2.pdf) develops the practical applications.
+
+**Practice follow-up, 11 December 2026.** The [implementation record](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) connects Guide 0.7.3 and its proposed booking rehearsal to the earlier recommendations. This link update leaves the article's research appraisal and original publication date unchanged.

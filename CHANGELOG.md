@@ -1,5 +1,17 @@
 # Versions and corrections
 
+## 11 December 2026 · Learning and changed conditions
+
+Prepare Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).
+
+- Connect the booking handoff, a changed rule, return of delegated work and later correction reuse in one proposed rehearsal. Observe technical completion, permission, consultation, recipient acceptance and communication separately.
+- Add the preserve, bridge or change boundary prompt and distinguish a consistent representation from current evidence and legitimate action.
+- Refine the existing workforce pilot and blank records around access to consequential practice, feedback, support and progression, including learning gains, losses and unchanged or pending findings.
+- Add the concrete prediction-study timing example to note 06 and a qualified operational-legibility pointer to note 10. The separate construct or score remains deferred.
+- Provide matching current web, Markdown, Word and PDF editions while retaining issued downloads. Update current reading links and append dated implementation records without treating earlier research as new.
+
+The canonical research release, eleven proposition quotations, existing fictional case observations and blank response fields retain their status. These are editorial amendments and proposals for evaluation; no field result or independent subject review is claimed. Verified publication is recorded after deployment.
+
 ## 10 December 2026 · Contributor profiles
 
 Add a [Contributors section](/contribute/#contributors) with verified GitHub account avatars, usernames and profile links. Each card opens the account’s GitHub profile in a new tab and has an accessible label. The compact layout wraps on smaller screens and appears in both website presentations. The list records GitHub accounts without contribution rankings and includes its checked date; the existing Recognition guidance continues to cover the wider contribution process.
@@ -15,7 +27,7 @@ Contributor copyright, resource authorship, third-party credits, archived editio
 - Add the article [Who can take the work back from an AI agent?](/blog/taking-work-back-from-ai/), Article 1.0, connecting changes to delegated authority with unfinished work, existing commitments and the capacity to continue.
 - Add the [10 December evidence watch and revision assessment](/research/evidence-watch-2026-12-10/), with five source appraisals, verified chapter and proposition mappings, competing explanations, research limits and separately recorded implementation decisions.
 - Update [integrated evidence notes](/research/integrated-evidence-notes/) to editorial version 0.7 and connect the dated supplement to the relevant research reading pages and registers. The original research release 1.0, its eleven proposition quotations and imported source bytes are preserved.
-- Publish [Guide draft 0.7.2](/guide/), [Working Companion draft 0.7.2](/guide/companion/) and [Silvergum case pack draft 0.7.2](/guide/silvergum/) with focused practice refinements for handing back delegated work, evaluating knowledge representations on reserved cases, comparing complete human and AI work, and examining coordination timing in a bounded computational exercise. All additional exercises are proposals; the existing fictional case observations are retained.
+- Publish [Archived Guide draft 0.7.2](/downloads/guide/OIBOK-Guide-Draft-0.7.2.pdf), [Archived Working Companion draft 0.7.2](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.pdf) and [Archived Silvergum case pack draft 0.7.2](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.2.pdf) with focused practice refinements for handing back delegated work, evaluating knowledge representations on reserved cases, comparing complete human and AI work, and examining coordination timing in a bounded computational exercise. All additional exercises are proposals; the existing fictional case observations are retained.
 - Supply matching current web, Markdown, Word and PDF editions, with previous editions available at their existing addresses. Update current navigation, source metadata, search, RSS and the agent catalogue. Classify dated evidence supplements separately from the canonical research edition in the catalogue.
 - Record material AI assistance. Independent subject review, practitioner evaluation and field validation remain pending. The [dated revision status](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) distinguishes prepared amendments from subsequent verified publication.
 

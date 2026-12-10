@@ -38,6 +38,8 @@ The extended registers are research resources. They are not intended to be appli
 
 ## Source records
 
+[11 December practice implementation update](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) records the remaining 4 December recommendations in Guide, Working Companion and Silvergum draft 0.7.3, evidence notes 0.8, and workforce pilot and records 0.2. It adds concrete applications and clarifications to existing findings; it is not a new research search. The operational-legibility candidate remains deferred.
+
 [10 December 2026 evidence watch](/research/evidence-watch-2026-12-10/) appraises five sources on AI delegation, governance, ontology utility, agent teams and coordination timing. The [OIBOK implications and revision status](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) maps the evidence to notes 0.7 and Guide, Working Companion and Silvergum editions 0.7.2. Read the focused blog, [Who can take the work back from an AI agent?](/blog/taking-work-back-from-ai/). The applications are proposals for practice and evaluation; they do not create a new canonical research edition.
 
 [4 December 2026 evidence watch](/research/evidence-watch-2026-12-04/) appraises eight sources on organisational boundaries, expertise, agent cooperation, knowledge and adaptation. Its [OIBOK implications and revision status](/research/evidence-watch-2026-12-04/#oibok-implications-and-revision-status) records existing coverage, proposed changes and implementation progress. Read the related editorial synthesis, [Beyond AI adoption: What makes an organisation intelligent?](/blog/ai-agents-and-organisational-competence/). Research release 1.0 remains unchanged.
