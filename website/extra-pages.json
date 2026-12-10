@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.2)",
-    "description": "Draft 0.7.2 for practitioner review. Rehearse AI handback, test useful knowledge and evaluate the complete work.",
+    "title": "OIBOK Guide (draft 0.7.3)",
+    "description": "Draft 0.7.3 for practitioner review. Follow a booking through handoffs, changed rules and later reuse; examine practice, knowledge and authority.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
-    "component_version": "0.7.2",
+    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
+    "component_version": "0.7.3",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.2.md",
+    "source": "content/guide/guide-draft-0.7.3.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.2)",
+    "title": "Read the OIBOK Guide (draft 0.7.3)",
     "description": "The complete draft Guide, with practical refinements for AI delegation, knowledge representations, coordination and evaluation.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
-    "component_version": "0.7.2",
+    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
+    "component_version": "0.7.3",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.2.md",
+    "source": "content/guide/working-companion-draft-0.7.3.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.2)",
-    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.2).",
+    "title": "OIBOK Working Companion (draft 0.7.3)",
+    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.3).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
-    "component_version": "0.7.2",
+    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
+    "component_version": "0.7.3",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.2.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.3.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.2)",
+    "title": "Silvergum worked case pack (draft 0.7.3)",
     "description": "Completed fictional Practice Review, evaluation, exception, ownership and cross-team records for one connected inquiry.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.2 · Delegation and evidence in practice · For practitioner review · 10 December 2026",
-    "component_version": "0.7.2",
+    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
+    "component_version": "0.7.3",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,8 +269,8 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.7 · 10 December 2026",
-    "component_version": "0.7",
+    "version": "Editorial source check 0.8 · 11 December 2026",
+    "component_version": "0.8",
     "kind": "editorial-source-check"
   },
   {
@@ -305,8 +305,8 @@
     "description": "A prepared field pilot for workflow outcomes, the judgement people need and the contribution of OIBOK compared with usual review.",
     "section": "Research",
     "kind": "pilot-brief",
-    "version": "Pilot draft 0.1 · 26 November 2026",
-    "component_version": "0.1",
+    "version": "Pilot draft 0.2 · 11 December 2026",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -316,8 +316,8 @@
     "description": "Editable records for the pilot plan, case outcomes, review comparison, supervised practice and later decisions.",
     "section": "Tools",
     "kind": "pilot-worksheet",
-    "version": "Pilot draft 0.1 · 26 November 2026",
-    "component_version": "0.1",
+    "version": "Pilot draft 0.2 · 11 December 2026",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -345,7 +345,7 @@
     "description": "Evidence appraisals and a dated OIBOK revision assessment covering boundaries, expertise, agent coordination, knowledge and adaptation.",
     "section": "Research",
     "kind": "editorial-evidence-update",
-    "version": "Editorial evidence supplement 0.1 · 4 December 2026"
+    "version": "Editorial evidence supplement 0.1 · 4 December 2026 · Implementation update 11 December 2026"
   },
   {
     "source": "content/research/evidence-watch-2026-12-10.md",

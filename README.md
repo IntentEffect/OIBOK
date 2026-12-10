@@ -12,7 +12,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
-- [Read or download the OIBOK Guide (draft 0.7.2)](https://oibok.org/guide/).
+- [Read or download the OIBOK Guide (draft 0.7.3)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
 - [Explore practical tools and A3 canvases](https://oibok.org/tools/).
@@ -35,7 +35,7 @@ Agent guidance 0.1 is a website and practice addition. It does not change the OI
 
 ## Publication status
 
-**Guide 0.7.2, Working Companion 0.7.2, Silvergum case pack 0.7.2, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
+**Guide 0.7.3, Working Companion 0.7.3, Silvergum case pack 0.7.3, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
@@ -46,6 +46,8 @@ The **Chapter 2 and 3 reader editions, draft 0.1**, dated 2 December 2026, join 
 See [versions and corrections](CHANGELOG.md), [research methodology](METHODOLOGY.md) and [governance](GOVERNANCE.md).
 
 The **10 December 2026 evidence update** connects [five source appraisals](https://oibok.org/research/evidence-watch-2026-12-10/), evidence notes 0.7 and Guide 0.7.2 with the article [Who can take the work back from an AI agent?](https://oibok.org/blog/taking-work-back-from-ai/). The dated revision assessment records the exact scope and publication status.
+
+The **11 December 2026 implementation update** completes the remaining editorial refinements from the 4 December assessment in Guide, Companion and Silvergum 0.7.3, evidence notes 0.8 and workforce pilot and records 0.2. The [dated change record](https://oibok.org/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) separates prepared material, publication and field evaluation. The operational-legibility candidate remains deferred.
 
 ## One repository, one source of publication content
 

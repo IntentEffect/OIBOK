@@ -1,12 +1,12 @@
 # Test work design and future expertise
 
-**Pilot protocol 0.1 · DRAFT · Prepared for use · 26 November 2026**
+**Pilot protocol 0.2 · DRAFT · Prepared for use · 11 December 2026**
 
 This pilot helps a team examine one change to a recurring workflow, the judgement that work requires and how people will develop that judgement. It also asks whether OIBOK adds useful questions or changes a decision compared with the team's usual review. No participating organisation, field result or independent review is recorded in this edition.
 
-Download the [protocol in Word](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.docx), [PDF](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.pdf) or [Markdown](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.md).
+Download the [protocol in Word](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.docx), [PDF](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.pdf) or [Markdown](/downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.md).
 
-Use the [working records](/tools/workforce-development-review/) alongside [Guide 0.7.2](/guide/). Keep completed records in the organisation's authorised workspace. The records can be added to an existing improvement review; there is no need to establish a separate reporting process.
+Use the [working records](/tools/workforce-development-review/) alongside [Guide 0.7.3](/guide/). Keep completed records in the organisation's authorised workspace. The records can be added to an existing improvement review; there is no need to establish a separate reporting process.
 
 ## Choose the decision and the people
 
@@ -52,9 +52,13 @@ Inspect a waiting case before deciding what failed. Usable work awaiting an occu
 
 Identify the human judgement the changed workflow still needs. Examples include recognising a material error, finding the governing source, explaining an exception or knowing when to escalate. Decide what assistance is permitted when assessing that judgement. Tools can remain part of a competent working arrangement; this protocol does not require everyone to reproduce every task without them.
 
-Map how less experienced people currently gain practice, feedback and responsibility. Ask which opportunities change when tasks are automated, responsibilities broaden or recruitment changes. Distinguish an observed staffing decision from a forecast. Agree a replacement learning opportunity, supervision time and a person responsible for developing future practitioners. A plan to provide practice is not evidence that learning occurred.
+Map how less experienced people currently gain practice, feedback and responsibility. Ask which opportunities change when tasks are automated, responsibilities broaden or recruitment changes. Distinguish an observed staffing decision from a forecast. Agree any new or replacement learning opportunity, supervision time and a person responsible for developing future practitioners. A plan to provide practice is not evidence that learning occurred.
+
+Use record 5 to identify who is eligible for consequential practice, who actually receives it and how cases and feedback are allocated. Include people whose opportunities increase, decrease or stay the same. AI may enable supported work on more demanding cases, remove useful practice or leave the relevant learning route unchanged. State these as possibilities to examine. Record the judgement being practised, the feedback available and the criteria for moving to greater responsibility. A more complex assignment alone does not demonstrate learning or authorise a wider role.
 
 Use a suitable initial rehearsal and a later unfamiliar case of comparable difficulty. Link checks with a pseudonymous practitioner reference, and distinguish repeat checks of that person from a succession check involving someone else. Set the judgement criteria in advance, retain the reasoning and source references, and record all assistance. Record practice, coaching and relevant experience between checks, together with any changes to criteria or permitted support. An experienced assessor should explain the judgement against those criteria. Separate assisted output quality, the practitioner's judgement and the assessor's confidence. A supervisor's unrecorded help can conceal what the practitioner can do.
+
+Compare planned opportunities with actual exposure between checks: cases attempted, judgement exercised, feedback received and support used. Keep missed opportunities and their reasons visible, including the absence of a suitable case. Use existing case references rather than collecting a second account of the same work. Report the numbers of people and cases observed separately, and explain who was selected or could not be followed up. Prior experience, allocation of harder cases, unequal practice or additional coaching may explain differences. These observations can support a bounded account of learning; they do not by themselves establish that AI caused either a loss or a gain in expertise.
 
 Schedule a later ordinary-work or succession check when the work permits it. Ask whether another suitably prepared person can find the current guidance and carry out the required judgement within their authority. Record the support still needed. Limited observations cannot establish a long-term supply of expertise or predict the employment effects of AI. Research Chapters [3](/knowledge/knowledge-and-expertise/), [8](/knowledge/organisational-memory-reflection-and-learning/) and [9](/knowledge/capability-development-and-adaptation/) provide the relevant distinctions.
 
@@ -78,6 +82,10 @@ Use record 7 for a short de-identified account. A single team or small case seri
 
 The [Working with AI evidence supplement](/research/working-with-ai/) distinguishes the studies' findings from OIBOK's applications and records their limits. The [integrated evidence notes](/research/integrated-evidence-notes/) explain the relevant claims about connection quality, learning and AI within organisational work. This protocol turns those questions into a proposed local inquiry; it has not been validated as an intervention or assessment instrument.
 
-**Edition record.** Protocol 0.1, 26 November 2026, prepared alongside Guide and Working Companion 0.6.2. Research release 1.0 and Practical Toolkit 0.1 retain their status. Field application and independent review are pending. This pilot is separate from the [Chapter 1 reader pilot](/research/chapter-one-pilot/) and does not complete the wider Guide 0.7 review decision.
+The [4 December expertise appraisal](/research/evidence-watch-2026-12-04/#ew-1204-08--expertise-and-ai-adoption) adds interim qualitative context about learning opportunities and AI use. It does not establish the prevalence or causal effects of those experiences. Protocol 0.2 develops R03 into explicit checks of access to practice, feedback and progression, retaining the existing initial, unfamiliar-case and succession checks. These are OIBOK applications to test. The [11 December implementation record](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) records this editorial amendment separately from field evaluation.
 
-Original publication content is licensed under [CC BY-SA 4.0](/licensing/). Founded and maintained by Intent & Effect. [Suggest a correction or share de-identified feedback](/contribute/).
+**Edition record.** Protocol 0.2, 11 December 2026, accompanies Guide and Working Companion 0.7.3 and working records 0.2. Protocol 0.1, 26 November 2026, was prepared alongside Guide and Working Companion 0.6.2; its downloads remain available. Research release 1.0 and Practical Toolkit 0.1 retain their status. Field application and independent review are pending. This pilot is separate from the [Chapter 1 reader pilot](/research/chapter-one-pilot/) and does not complete the wider Guide 0.7 review decision.
+
+**AI assistance.** Material AI assistance supported the 11 December drafting and consistency checks against the existing protocol and evidence appraisal. No participant data were collected or underlying study analyses reproduced for this amendment.
+
+Original publication content is licensed under [CC BY-SA 4.0](/licensing/). [Suggest a correction or share de-identified feedback](/contribute/).

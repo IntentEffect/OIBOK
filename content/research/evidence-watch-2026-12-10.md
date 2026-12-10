@@ -87,6 +87,10 @@ The practical publications are **Guide, Working Companion and Silvergum draft 0.
 
 The [research release 1.0](/research/release-record/), archived research components and canonical propositions are unchanged. The new watch and practical editions do not silently promote the proposed research 1.1 amendments.
 
+## Follow-up implementation, 11 December 2026
+
+The [11 December implementation record](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) completes preparation of the remaining 4 December editorial scope in Guide, Working Companion and Silvergum draft 0.7.3, evidence notes 0.8 and workforce pilot and records 0.2. It extends the connected booking, clarifies boundary and source-validity choices, refines access-to-practice checks and adds the specific prediction-timing appraisal. The four 10 December amendments and their verified 0.7.2 publication above remain the dated record. No earlier paper is presented as newly published; field evaluation and the operational-legibility candidate retain their stated limits.
+
 ## Questions for a local trial
 
 Choose a consequential case and specify the claim to examine before trying an amendment. For a booking, the desired outcome might be a usable appointment accepted by the recipient, with fewer returns and tolerable effort for the people delivering it. A successful tool action is only one observation within that inquiry.

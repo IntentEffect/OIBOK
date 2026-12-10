@@ -1,10 +1,10 @@
 # Record a work design and learning pilot
 
-**Working records 0.1 · DRAFT · Blank working copy · 26 November 2026**
+**Working records 0.2 · DRAFT · Blank working copy · 11 December 2026**
 
-Download the [editable Word records](/downloads/pilots/OIBOK-Workforce-Development-Records-0.1.docx), [printable PDF](/downloads/pilots/OIBOK-Workforce-Development-Records-0.1.pdf) or [Markdown](/downloads/pilots/OIBOK-Workforce-Development-Records-0.1.md).
+Download the [editable Word records](/downloads/pilots/OIBOK-Workforce-Development-Records-0.2.docx), [printable PDF](/downloads/pilots/OIBOK-Workforce-Development-Records-0.2.pdf) or [Markdown](/downloads/pilots/OIBOK-Workforce-Development-Records-0.2.md).
 
-Use these records with the [pilot protocol](/research/workforce-development-pilot/) and [Guide 0.7.2](/guide/). They connect the team's starting decision, the review comparison, workflow outcomes and later judgement. Copy the records into an authorised workspace or use the editable download. Link to existing records instead of entering the same information twice.
+Use these records with the [pilot protocol](/research/workforce-development-pilot/) and [Guide 0.7.3](/guide/). They connect the team's starting decision, the review comparison, workflow outcomes and later judgement. Copy the records into an authorised workspace or use the editable download. Link to existing records instead of entering the same information twice.
 
 All response cells are intentionally blank. No participant, case or result has been entered. Use case and role references where possible; keep identifiable source material in its authorised location. Expand the response space as needed. Use “not observed”, “not applicable” or “pending”, with a reason, when that is the accurate entry.
 
@@ -89,15 +89,16 @@ Record shared maintenance and support effort separately so it is not counted onc
 
 ## 5 Plan how experience will develop
 
-Complete with people who perform, receive and supervise the work. Record staffing facts separately from assumptions.
+Complete with people who perform, receive and supervise the work. Record staffing facts separately from assumptions. Examine possible learning gains, lost opportunities and unchanged practice. Use existing role and case references to show who receives consequential practice and feedback, and how readiness for greater responsibility will be judged.
 
 | Field | Entry |
 | --- | --- |
 | Human judgement required by the changed workflow | |
 | Entry roles and tasks currently providing practice and feedback | |
+| People or roles eligible for consequential practice; allocation method and barriers to access | |
 | Observed or proposed change to those tasks, recruitment or responsibilities | |
-| Learning opportunity affected and evidence for that assessment | |
-| Replacement practice and feedback arrangement | |
+| Who gains, loses or retains a learning opportunity; evidence and uncertainty | |
+| New, retained or replacement practice and feedback arrangement; planned exposure | |
 | Supervisor, protected time, resources and recognition | |
 | Route to greater responsibility and criteria for readiness | |
 | Future practitioner or successor roles; dependencies and unresolved capacity | |
@@ -117,10 +118,13 @@ Copy this for the initial rehearsal, later unfamiliar case, ordinary-work follow
 | Assistance actually received and time spent | |
 | Assisted output quality assessed separately | |
 | Assessor role, evidence, judgement and uncertainty | |
-| Practice, coaching and relevant experience between checks | |
+| Planned and actual practice between checks: cases attempted, judgement exercised, feedback and coaching received | |
+| Missed opportunities and reasons; relevant experience outside the planned practice | |
 | Comparison with the earlier check, including case differences and changed criteria, tools or support | |
 | Guidance another person could retrieve and use; support still required | |
 | Next practice or working change, owner and review date | |
+
+Use the same criteria where comparison is intended, and explain any differences in case difficulty, selection, assistance or exposure. Greater assisted output, more demanding assignments or an assessor's increased confidence alone do not establish retained judgement. If no suitable later case or observation is available, record the result as pending.
 
 ## 7 Record the outcome and next decision
 
@@ -135,7 +139,8 @@ Complete at the planned review and update after the later follow-up, retaining t
 | Missing outcomes, incomplete quality checks and relevant denominators | |
 | Accepted completion, elapsed time, queue age, quality and rework findings | |
 | Effort across roles, shared support and unwanted effects | |
-| Judgement, practice and succession findings; support still needed | |
+| People and learning checks observed; selection, missed follow-up and exposure differences | |
+| Judgement, practice and succession findings: gains, losses, unchanged or pending; support still needed | |
 | OIBOK's contribution, no-added-value findings and burden | |
 | Competing explanations and contradictory cases | |
 | Continue, adapt, stop or gather evidence; reason and authorised owner | |
@@ -144,4 +149,8 @@ Complete at the planned review and update after the later follow-up, retaining t
 
 Use the [Outcome and Learning Record](/tools/outcome-and-learning/) for a fuller evaluation. Use the [Companion ownership record](/guide/companion/#record-an-exception-and-transfer-ownership) when responsibility changes. Send only a de-identified account through the [contribution process](/contribute/) if the organisation has authorised sharing.
 
-**Edition record.** Working records 0.1 accompany the workforce development pilot protocol 0.1 and Guide 0.6.2. They are proposed practice materials with field application and independent review pending. Original publication content is licensed under [CC BY-SA 4.0](/licensing/). Founded and maintained by Intent & Effect.
+**Edition record.** Working records 0.2, 11 December 2026, accompany protocol 0.2 and Guide 0.7.3. They refine existing records 5 to 7 to capture access to practice, actual exposure, feedback and progression, following R03 in the [4 December assessment](/research/evidence-watch-2026-12-04/#oibok-implications-and-revision-status). The [implementation update](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026) records the amendment. Working records 0.1 accompanied protocol 0.1 and Guide 0.6.2; those downloads remain available. These remain blank proposed practice materials, with field application and independent review pending.
+
+**AI assistance.** Material AI assistance supported this amendment's drafting and consistency checks. No completed participant records or field results are represented here.
+
+Original publication content is licensed under [CC BY-SA 4.0](/licensing/).
