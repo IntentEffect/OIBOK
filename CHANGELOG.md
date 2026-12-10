@@ -1,5 +1,14 @@
 # Versions and corrections
 
+## 10 December 2026 · Delegation, knowledge and coordination
+
+- Add the article [Who can take the work back from an AI agent?](/blog/taking-work-back-from-ai/), Article 1.0, connecting changes to delegated authority with unfinished work, existing commitments and the capacity to continue.
+- Add the [10 December evidence watch and revision assessment](/research/evidence-watch-2026-12-10/), with five source appraisals, verified chapter and proposition mappings, competing explanations, research limits and separately recorded implementation decisions.
+- Update [integrated evidence notes](/research/integrated-evidence-notes/) to editorial version 0.7 and connect the dated supplement to the relevant research reading pages and registers. The original research release 1.0, its eleven proposition quotations and imported source bytes are preserved.
+- Prepare [Guide draft 0.7.2](/guide/), [Working Companion draft 0.7.2](/guide/companion/) and [Silvergum case pack draft 0.7.2](/guide/silvergum/) with focused practice refinements for handing back delegated work, evaluating knowledge representations on reserved cases, comparing complete human and AI work, and examining coordination timing in a bounded computational exercise. All additional exercises are proposals; the existing fictional case observations are retained.
+- Supply matching current web, Markdown, Word and PDF editions, with previous editions available at their existing addresses. Update current navigation, source metadata, search, RSS and the agent catalogue. Classify dated evidence supplements separately from the canonical research edition in the catalogue.
+- Record material AI assistance. Independent subject review, practitioner evaluation and field validation remain pending. The [dated revision status](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) distinguishes prepared amendments from subsequent verified publication.
+
 ## 8 December 2026 · Publication attribution
 
 OIBOK is the publication credit for resources without a named author. The governance policy identifies the publication steward as the role responsible for maintainer appointments and official releases. Contributor copyright, individual bylines and third-party credits follow the existing licensing policy.
@@ -36,7 +45,7 @@ Updated the publication checks and editing guidance to preserve this decision in
 
 ## AI origins editorial update 0.7.1 | 30 November 2026
 
-Published [Guide draft 0.7.1](/guide/) and Working Companion 0.7.1 with a clearer account of OIBOK's origins: research into how organisations can improve their ability to use AI effectively led to a broader investigation of organisational intelligence. The Guide's purpose and Chapter 1, and the Companion's opening, explain that connection while retaining the wider application to work without AI.
+Published [archived Guide draft 0.7.1](/downloads/guide/OIBOK-Guide-Draft-0.7.1.pdf) and Working Companion 0.7.1 with a clearer account of OIBOK's origins: research into how organisations can improve their ability to use AI effectively led to a broader investigation of organisational intelligence. The Guide's purpose and Chapter 1, and the Companion's opening, explain that connection while retaining the wider application to work without AI.
 
 The homepage, About page, knowledge introduction, research overview and repository summary now carry the same account. The Silvergum case pack carries current edition references. All three current publications have matching web, Markdown, Word and PDF editions; previous editions remain available at their existing addresses.
 

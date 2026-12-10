@@ -36,7 +36,7 @@ Think of the last time it happened. Start with the question that fits that case.
 
 ## What does OIBOK propose?
 
-The [4 December evidence supplement](/research/evidence-watch-2026-12-04/) adds research and practice questions for authority, coordination, knowledge validity and adaptation. It does not amend the released chapter claims.
+The [10 December evidence supplement](/research/evidence-watch-2026-12-10/) adds focused appraisals and practice refinements for revisable AI delegation, useful knowledge representations, human effort and coordination timing. Its [revision assessment](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status) distinguishes evidence-note additions from Guide 0.7.2 applications. The released chapter claims remain those of research release 1.0. The [4 December assessment](/research/evidence-watch-2026-12-04/) remains available as a dated record.
 
 A customer accepts a quote on Monday. By Thursday she still has no booking. In this fictional example, sales can see her acceptance in an inbox and scheduling can see an empty slot. What happens between those two desks illustrates three ideas at the centre of OIBOK.
 
@@ -46,7 +46,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.1)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.2)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 
