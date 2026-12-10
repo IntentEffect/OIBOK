@@ -2,7 +2,7 @@
 
 ## 11 December 2026 · Learning and changed conditions
 
-Prepare Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).
+Publish Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).
 
 - Connect the booking handoff, a changed rule, return of delegated work and later correction reuse in one proposed rehearsal. Observe technical completion, permission, consultation, recipient acceptance and communication separately.
 - Add the preserve, bridge or change boundary prompt and distinguish a consistent representation from current evidence and legitimate action.
@@ -10,7 +10,7 @@ Prepare Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes *
 - Add the concrete prediction-study timing example to note 06 and a qualified operational-legibility pointer to note 10. The separate construct or score remains deferred.
 - Provide matching current web, Markdown, Word and PDF editions while retaining issued downloads. Update current reading links and append dated implementation records without treating earlier research as new.
 
-The canonical research release, eleven proposition quotations, existing fictional case observations and blank response fields retain their status. These are editorial amendments and proposals for evaluation; no field result or independent subject review is claimed. Verified publication is recorded after deployment.
+The canonical research release, eleven proposition quotations, existing fictional case observations and blank response fields retain their status. These are editorial amendments and proposals for evaluation; no field result or independent subject review is claimed. **Publication verified, 11 December 2026.** [PR #26](https://github.com/IntentEffect/OIBOK/pull/26) deployed successfully at 09:49:43 AEDT through [run 48666103415](https://github.com/IntentEffect/OIBOK/actions/runs/48666103415). Live verification completed at 09:50:32 AEDT against [a7b9fd3](https://github.com/IntentEffect/OIBOK/commit/a7b9fd3b709bf4e44b5a21a3f2c325d6f8c35201): 17 pages, the deployed catalogue and all 15 downloads passed 33 checks. The downloads matched the reviewed files byte for byte. The [public implementation record](/research/evidence-watch-2026-12-04/#publication-verified-11-december-2026) records completion of R01–R06 and the continuing R07 deferral.
 
 ## 10 December 2026 · Contributor profiles
 

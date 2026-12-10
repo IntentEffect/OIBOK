@@ -17,7 +17,7 @@ The priority order below reflects relevance to OIBOK and the usefulness of the p
 | 7 | EW-1204-06 · Prediction and performance | Observational study; qualified empirical context and a useful appraisal example. |
 | 8 | EW-1204-07 · Operational legibility | Accepted conceptual abstract; candidate pending fuller appraisal. |
 
-**Later implementation:** the [11 December amendment record](#implementation-update-11-december-2026) records the remaining practice and evidence-note work and its publication status. The reporting period and source appraisals below retain their original dates.
+**Implementation published, 11 December 2026:** the [amendment and verification record](#implementation-update-11-december-2026) records completion of the defined editorial scope of R01–R06 and the retained R07 deferral. The reporting period and source appraisals below retain their original dates.
 
 ## Ranked source appraisals
 
@@ -138,6 +138,20 @@ Accept the specified amendments as proposed practice and bounded source interpre
 The changes complete the defined editorial scope of R01–R06 once published. They do not complete a local trial, independent subject review, the bibliography audit or validation of OIBOK. R07 remains a monitored candidate. No material development in this implementation check warrants revising the core definition, Orient–Coordinate–Improve, the six capabilities or the eleven propositions. Connection Quality remains a hypothesis, and research release 1.0 retains its status.
 
 **Source recheck and AI assistance.** Selected primary passages of the Olympia statement and Ma et al. were reopened to check the retained clarification and timing claims; the operational-legibility publisher abstract was rechecked for its status. These checks did not reproduce analyses or supply new organisational findings. Material AI assistance supported drafting, source inspection, comparison with the current text and publication checks. The [10 December implementation record](/research/evidence-watch-2026-12-10/#publication-and-implementation-record) remains the separate record of its four amendments.
+
+### Publication verified, 11 December 2026
+
+[PR #26](https://github.com/IntentEffect/OIBOK/pull/26) merged as [a7b9fd3](https://github.com/IntentEffect/OIBOK/commit/a7b9fd3b709bf4e44b5a21a3f2c325d6f8c35201). The [publication workflow](https://github.com/IntentEffect/OIBOK/actions/runs/48666103415) completed deployment at **09:49:43 AEDT on 11 December 2026 (22:49:43 UTC on 10 December)**. Live verification completed at **09:50:32 AEDT**: 17 pages, the deployed source catalogue and all 15 current Markdown, Word and PDF downloads passed 33 checks. Every download matched the reviewed file byte for byte, and the catalogue identified the deployed merge commit.
+
+| Recommendation | Verified editorial implementation | Evaluation still outstanding |
+| --- | --- | --- |
+| **R01 and R02** | The connected booking exercise, separate handoff observations, changed-rule and later-use checks are published in Guide, Companion and Silvergum draft **0.7.3**, with the note 07 clarification in **0.8**. | Conducting the rehearsal, assessing usefulness and observing later field use. |
+| **R03** | Workforce pilot and records **0.2** are published, with the related Guide and Companion references. | Recruitment, participant observations, comparative findings and later judgement or succession evidence. |
+| **R04 and R05** | Boundary-choice and consistency, currency and authority guidance is published in **0.7.3**; the focused note 03 clarification is published in **0.8**. | Evaluating these applications and any claimed organisational contribution. |
+| **R06** | The specific prediction-study timing appraisal is published in note 06, **0.8**. | This appraisal adds no causal estimate or intervention result. |
+| **R07** | The qualified candidate pointer is published in note 10, **0.8**. | Fuller appraisal and incremental value remain unresolved. A separate construct, indicator set or score remains **deferred**. |
+
+This completes the defined editorial amendments for R01–R06. It does not convert the published exercises into observed results or change the research release. The preparation record and original recommendation history above are retained.
 
 ## Editorial applications to test
 
