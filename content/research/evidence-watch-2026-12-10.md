@@ -1,6 +1,6 @@
 # OIBOK evidence watch · 10 December 2026
 
-**Assessment date:** 10 December 2026 (Australia/Sydney). **Editorial evidence supplement:** 0.1. **Publication preparation:** this watch, evidence notes 0.7 and the linked Guide amendments are prepared for publication; live publication is recorded only after verification.
+**Assessment date:** 10 December 2026 (Australia/Sydney). **Editorial evidence supplement:** 0.1. **Publication:** deployed 10 December 2026 at 21:35:38 AEDT; live pages and downloads verified at 21:36:57 AEDT. The [publication record](#publication-and-implementation-record) retains preparation history and records what is now published.
 
 This targeted update appraises five primary sources on delegated authority, knowledge representations, agent teamwork and concurrent changes to shared plans. Four were published or submitted on 6–9 December. The fifth, submitted on 4 December, was not covered in the [previous watch](/research/evidence-watch-2026-12-04/). Publication dates are distinguished from the periods in which data were collected.
 
@@ -73,6 +73,17 @@ Other earlier items are not re-reported as new findings. Their prior disposition
 **Prepared, 10 December 2026.** This editorial edition comprises the five source appraisals, the mapping and status assessment above, targeted additions to evidence notes 0.7, the related blog article 1.0 and linked practical amendments for Guide, Working Companion and Silvergum case pack 0.7.2. The practical publications retain their draft status. Preparation includes source checking and editorial consistency review; it is not independent subject review or field validation.
 
 **Status terms.** *Prepared* means the specified amendment exists in the publication working copy. *Merged* means it is present in the publication source. *Published* requires a checked live page, its version and a dated verification record. No deployment or live-page check is claimed by this preparation entry. Record subsequent verified publication below, preserving this stage of the history.
+
+**Published and verified, 10 December 2026.** [PR #25](https://github.com/IntentEffect/OIBOK/pull/25) merged as [53e3073](https://github.com/IntentEffect/OIBOK/commit/53e307310d9653635001de502e6f60a0b759e43f). The [publication workflow](https://github.com/IntentEffect/OIBOK/actions/runs/48526305614) completed deployment at **21:35:38 AEDT (10:35:38 UTC)**. Live verification completed at **21:36:57 AEDT**, covering 35 page, catalogue and download checks. The agent catalogue identifies that deployed commit. All nine current Markdown, Word and PDF downloads matched the verified publication files byte for byte.
+
+| Recommendation | Verified publication |
+| --- | --- |
+| EW-1210-R01 | Blog article 1.0, evidence-note applications 04, 08 and 10, and the Guide, Companion and proposed Silvergum handback exercise are published. |
+| EW-1210-R02 | Note 03 and the Guide and Companion reserved-case checks are published. |
+| EW-1210-R03 | Note 06 and the Guide and Companion total-work comparisons are published. |
+| EW-1210-R04 | Note 05 and the bounded Guide and Companion coordination rehearsal are published. |
+
+The practical publications are **Guide, Working Companion and Silvergum draft 0.7.2**; the evidence notes are **0.7**. Publishing these amendments completes their editorial implementation. It does not establish that a local trial, independent subject review or field validation has occurred. Earlier recommendations retain the bounded dispositions recorded above.
 
 The [research release 1.0](/research/release-record/), archived research components and canonical propositions are unchanged. The new watch and practical editions do not silently promote the proposed research 1.1 amendments.
 
