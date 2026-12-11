@@ -356,5 +356,50 @@
     "kind": "editorial-evidence-update",
     "version": "Editorial evidence supplement 0.1 · 10 December 2026",
     "component_version": "0.1"
+  },
+  {
+    "source": "content/companion/index.md",
+    "path": "/companion/",
+    "title": "The OIBOK Companion",
+    "description": "Practical activities, editable records and worked examples for examining one piece of work.",
+    "section": "Companion",
+    "kind": "companion-index",
+    "version": "Editorial collection · 11 December 2026"
+  },
+  {
+    "source": "content/knowledge/decision-and-authority-reader.md",
+    "path": "/knowledge/decision-and-authority/reader/",
+    "title": "Decision and Authority",
+    "description": "Follow one booking from a recommendation towards an authorised commitment, with its conditions, responsibilities and unresolved questions visible.",
+    "section": "Knowledge",
+    "kind": "reader-chapter",
+    "version": "Reader draft 0.1 · 11 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "content/tools/clarify-decision-authority.md",
+    "path": "/companion/clarify-decision-authority/",
+    "title": "Clarify authority around a decision",
+    "description": "A proposed 40-minute activity to identify who may make a commitment, what must be resolved and who will carry the next action forward.",
+    "section": "Companion",
+    "kind": "companion-practice",
+    "version": "Activity draft 0.1 · 11 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "downloads/toolkit/decision-authority-worksheet.md",
+    "path": "/companion/clarify-decision-authority/worksheet/",
+    "title": "Decision authority worksheet",
+    "description": "A blank working record for the commitment, authority, evidence, conditions, next action and later review. Print it or download an editable copy.",
+    "section": "Companion",
+    "kind": "companion-worksheet",
+    "version": "Worksheet draft 0.1 · 11 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
   }
 ]

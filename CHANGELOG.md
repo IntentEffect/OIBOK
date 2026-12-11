@@ -1,5 +1,16 @@
 # Versions and corrections
 
+## 11 December 2026 · Editorial presentation and reading path
+
+Prepare a clearer front door to OIBOK: **Start with the work**, a five-part Guide / Companion / Evidence / Contribute / About navigation, and connected routes from a practical question to an explanation, activity and record. Existing chapter, toolkit, evidence and blog addresses remain available.
+
+- Add the [Decision and Authority reader draft 0.1](/knowledge/decision-and-authority/reader/), continuing the unnamed booking while access approval and technical advice remain outstanding. It separates source findings, OIBOK interpretation and fictional application, with a dated source check.
+- Add the [Companion activity collection](/companion/), a proposed [decision authority activity draft 0.1](/companion/clarify-decision-authority/) and its [printable, editable worksheet](/companion/clarify-decision-authority/worksheet/). No completed booking or measured benefit is reported.
+- Improve reading typography, chapter navigation, activity links and print presentation. Register the new resources for search, sitemap, source downloads and agent discovery. Preserve the alternate presentation and current creator credit. Correct rendered canonical links when the publication is served under a base path; authored sources and downloads retain their recorded URLs.
+- Document the presentation pattern and references for later pages. AI assisted design, drafting, source-consistency review and implementation. Independent subject review, practitioner evaluation and field validation remain pending.
+
+This is an editorial presentation and draft-resource change. Research release 1.0, its imported source bytes, Guide and Working Companion 0.7.3, and issued toolkit downloads retain their existing editions. This entry describes prepared changes and does not certify deployment.
+
 ## 11 December 2026 · Learning and changed conditions
 
 Publish Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).

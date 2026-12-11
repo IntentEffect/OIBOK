@@ -38,11 +38,14 @@ function renderPreviewHero(html, photograph) {
   const eyebrow = field(/<p class="eyebrow">([\s\S]*?)<\/p>/, 'publication label');
   const heading = field(/<h1 id="home-title">([\s\S]*?)<\/h1>/, 'headline');
   const intro = field(/<div class="hero-intro">([\s\S]*?)<\/div>/, 'introduction');
+  const summary = intro.match(/<p class="hero-summary">([\s\S]*?)<\/p>/);
+  const headline = summary ? summary[1] : heading;
+  const introduction = summary ? intro.replace(summary[0], '') : intro;
   const actions = field(/<div class="hero-actions">([\s\S]*?)<\/div>/, 'links');
   const access = field(/<p class="hero-access">([\s\S]*?)<\/p>/, 'licensing statement');
   return html.replace(hero[0], `<section class="brutalist-hero" aria-labelledby="home-title">
     <div class="brutalist-hero-title"><p class="eyebrow">${eyebrow}</p><h1 id="home-title">Start<br>with the<br>work<span class="brand-dot">.</span></h1>${photograph}</div>
-    <div class="brutalist-hero-copy"><h2>${heading}</h2><div class="hero-intro">${intro}</div><div class="hero-actions">${actions}</div></div>
+    <div class="brutalist-hero-copy"><h2>${headline}</h2><div class="hero-intro">${introduction}</div><div class="hero-actions">${actions}</div></div>
     <p class="hero-access">${access}</p>
   </section>`);
 }

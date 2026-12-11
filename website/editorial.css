@@ -1,0 +1,131 @@
+/* Editorial front door and the chapter-to-practice reading experience. */
+.home:not(.brutalist-preview) .hero { padding: 70px 0 60px; }
+.home:not(.brutalist-preview) .hero-grid { grid-template-columns: 1.1fr 1fr; column-gap: 90px; }
+.home:not(.brutalist-preview) .hero h1 { font-size: clamp(66px, 7.4vw, 106px); line-height: .99; letter-spacing: -.055em; }
+.home:not(.brutalist-preview) .hero h1 em { font-style: normal; }
+.home:not(.brutalist-preview) .hero-summary { font: 400 29px/1.35 var(--serif); letter-spacing: -.025em; margin-bottom: 22px; }
+.home:not(.brutalist-preview) .hero-intro > p:not(.hero-summary) { font-size: 17px; line-height: 1.75; }
+.home:not(.brutalist-preview) .hero-actions { gap: 24px; margin-top: 34px; }
+.home:not(.brutalist-preview) .hero-access { font-size: 13px; line-height: 1.8; margin-top: 24px; }
+.home-section-heading { max-width: 740px; }
+.home-section-heading .eyebrow, .feature-copy .eyebrow { margin-bottom: 16px; }
+.home-section-heading h2, .feature-copy h2 { font: 400 clamp(31px, 3.5vw, 43px)/1.16 var(--serif); letter-spacing: -.035em; margin-bottom: 20px; }
+.home-section-heading > p:not(.eyebrow) { font-size: 17px; color: var(--muted); max-width: 64ch; }
+.home-questions, .home-model, .home-evidence { padding: 66px 0; border-bottom: 1px solid var(--line); }
+.question-columns, .model-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 42px; margin-top: 38px; }
+.question-columns > div, .model-columns > div { border-top: 1px solid var(--line); padding-top: 20px; }
+.home-index { display: block; font: 600 12px/1.5 var(--sans); letter-spacing: .08em; color: var(--accent); margin-bottom: 20px; }
+.question-columns h3, .model-columns h3 { font: 400 25px/1.28 var(--serif); letter-spacing: -.02em; margin-bottom: 16px; }
+.question-columns p, .model-columns p { font-size: 16px; color: var(--muted); line-height: 1.75; }
+.question-columns a, .home-inline-links a { font-size: 14px; font-weight: 600; text-decoration-thickness: 1px; }
+.question-columns a { display: inline-block; padding: 8px 0; }
+.home-feature { display: grid; grid-template-columns: 1.25fr 1fr; gap: 80px; align-items: start; padding: 60px 0 66px; border-bottom: 1px solid var(--line); }
+.feature-copy > p:not(.eyebrow) { max-width: 54ch; line-height: 1.8; color: var(--muted); }
+.feature-links { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; margin-top: 26px; }
+.booking-note { padding: 30px; background: #eceee7; border-top: 3px solid var(--accent); }
+.booking-note .eyebrow { margin-bottom: 24px; }
+.booking-note dl { margin: 0; }
+.booking-note dl > div { margin-bottom: 22px; }
+.booking-note dt { font-weight: 600; font-size: 13px; margin-bottom: 5px; }
+.booking-note dd { margin: 0; font: 400 19px/1.55 var(--serif); }
+.booking-note .example-caption { font: 13px/1.6 var(--sans); color: var(--muted); margin: 24px 0 0; border-top: 1px solid #cbd0c2; padding-top: 16px; }
+.model-columns .capability-pair { color: var(--ink); font: 600 13px/1.6 var(--sans); letter-spacing: .02em; margin: 24px 0 0; }
+.capability-pair span { padding: 0 10px; color: var(--muted); }
+.home-inline-links { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 30px; }
+.home-evidence { display: grid; grid-template-columns: .85fr 1.2fr; gap: 90px; }
+.home-articles article { border-top: 1px solid var(--line); padding: 22px 0 28px; }
+.home-articles .article-label { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+.home-articles h3 { font: 400 26px/1.3 var(--serif); letter-spacing: -.02em; margin-bottom: 12px; }
+.home-articles h3 a { text-decoration: none; }
+.home-articles h3 a:hover { text-decoration: underline; }
+.home-articles article > p:last-child { margin-bottom: 0; color: var(--muted); font-size: 15px; line-height: 1.75; }
+.home:not(.brutalist-preview) .open-section { padding: 58px 0 70px; }
+.page-kind-label { color: var(--accent); font: 600 12px/1.5 var(--sans); text-transform: uppercase; letter-spacing: .1em; margin: 20px 0 12px; }
+.reader-page .page-header, .companion-practice-page .page-header { max-width: 980px; }
+.reader-page .page-header h1, .companion-practice-page .page-header h1 { max-width: 840px; font-size: clamp(40px, 4.6vw, 62px); }
+.reader-page .page-introduction, .companion-practice-page .page-introduction { max-width: 68ch; font-size: 19px; line-height: 1.65; }
+.reader-page .reading-layout.has-toc, .companion-practice-page .reading-layout.has-toc { grid-template-columns: 210px minmax(0, 740px); gap: 64px; }
+.reader-page .prose { font: 18px/1.85 var(--serif); }
+.reader-page .prose h2 { font-size: 32px; line-height: 1.25; margin-top: 52px; }
+.reader-page .prose h3 { font-size: 22px; line-height: 1.4; }
+.reader-page .prose .draft-note, .reader-page .prose .chapter-pagination, .reader-page .prose .source-download, .reader-page .page-citation, .reader-page .prose .footnotes { font-family: var(--sans); font-size: 14px; line-height: 1.75; }
+.reader-page .prose table { font: 15px/1.7 var(--sans); }
+.reader-page .prose > p > strong:first-child { color: var(--ink); }
+.reader-page .draft-note, .companion-practice-page .draft-note { padding: 16px 20px; margin-bottom: 32px; font-size: 14px; }
+.reader-page .draft-note p, .companion-practice-page .draft-note p { margin-bottom: 0; }
+.resource-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 24px; }
+.resource-actions a:not(.button) { font-size: 14px; font-weight: 600; }
+.resource-actions [hidden] { display: none; }
+.worksheet-page .page-header { padding-bottom: 28px; }
+.worksheet-page .reading-layout { display: block; max-width: 960px; }
+.worksheet-page .prose { max-width: none; }
+.worksheet-page .prose table { table-layout: fixed; width: 100%; }
+.worksheet-page .prose td { height: 58px; vertical-align: top; }
+.worksheet-page .prose th, .worksheet-page .prose td { overflow-wrap: anywhere; min-width: 0; }
+.worksheet-page .prose p { overflow-wrap: anywhere; }
+.worksheet-page .prose h2 { margin-top: 46px; }
+.worksheet-page .draft-note { display: none; }
+@media (max-width: 1100px) {
+  .home:not(.brutalist-preview) .hero-grid { column-gap: 48px; }
+  .home-feature, .home-evidence { gap: 45px; }
+  .question-columns, .model-columns { gap: 28px; }
+  .reader-page .reading-layout.has-toc, .companion-practice-page .reading-layout.has-toc { grid-template-columns: 180px minmax(0, 1fr); gap: 36px; }
+}
+@media (max-width: 960px) {
+  .home:not(.brutalist-preview) .hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'title' 'intro' 'actions' 'access'; row-gap: 26px; }
+  .home:not(.brutalist-preview) .hero-intro { max-width: 660px; display: block; }
+  .home:not(.brutalist-preview) .hero h1 { font-size: 80px; }
+  .home:not(.brutalist-preview) .hero-actions, .home:not(.brutalist-preview) .hero-access { margin-top: 0; }
+  .home-feature { gap: 32px; grid-template-columns: 1.1fr 1fr; }
+  .question-columns h3, .model-columns h3 { font-size: 23px; }
+}
+@media (max-width: 800px) {
+  .home:not(.brutalist-preview) .hero { padding: 44px 0; }
+  .home:not(.brutalist-preview) .hero h1 { font-size: clamp(62px, 12vw, 82px); }
+  .home:not(.brutalist-preview) .hero-summary { font-size: 25px; }
+  .home-questions, .home-model, .home-evidence { padding: 44px 0; }
+  .question-columns, .model-columns { grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+  .question-columns h3 br { display: none; }
+  .question-columns p, .model-columns p { max-width: 62ch; margin-bottom: 12px; }
+  .home-index { margin-bottom: 12px; }
+  .home-feature, .home-evidence { grid-template-columns: 1fr; gap: 28px; }
+  .home-feature { padding: 44px 0; }
+  .booking-note { padding: 25px; }
+  .reader-page .reading-layout.has-toc, .companion-practice-page .reading-layout.has-toc { display: block; }
+  .reader-page .prose { font-size: 18px; line-height: 1.8; }
+  .reader-page .prose h2 { font-size: 28px; margin-top: 40px; }
+  .reader-page .page-introduction, .companion-practice-page .page-introduction { font-size: 17px; }
+  .worksheet-page .prose td { height: 65px; }
+}
+@media (max-width: 480px) {
+  .home:not(.brutalist-preview) .hero { padding-top: 32px; }
+  .home:not(.brutalist-preview) .hero-actions { align-items: stretch; gap: 12px; }
+  .home:not(.brutalist-preview) .hero-actions .button { justify-content: center; }
+  .home:not(.brutalist-preview) .hero-actions .text-link { justify-content: center; }
+  .home-section-heading h2, .feature-copy h2 { font-size: 32px; }
+  .home-inline-links { flex-direction: column; gap: 14px; }
+  .feature-links { align-items: stretch; flex-direction: column; }
+  .feature-links .text-link { align-self: flex-start; }
+  .reader-page .page-header h1, .companion-practice-page .page-header h1 { font-size: 39px; }
+  .reader-page .prose table { font-size: 14px; }
+  .resource-actions { align-items: flex-start; flex-direction: column; }
+}
+@media print {
+  .resource-actions, .reader-page .chapter-pagination, .companion-practice-page .chapter-pagination { display: none !important; }
+  .reader-page .prose { font-size: 11pt; line-height: 1.6; }
+  .worksheet-page .main-content { width: 100%; max-width: none; }
+  .worksheet-page .page-header { padding: 0 0 10px; }
+  .worksheet-page .page-header h1 { font-size: 23pt; }
+  .worksheet-page .page-introduction, .worksheet-page .page-meta, .worksheet-page .page-kind-label { display: none; }
+  .worksheet-page .reading-layout { padding-bottom: 0; }
+  .worksheet-page .prose { font: 10pt/1.4 var(--sans); }
+  .worksheet-page .prose h2 { font: 600 14pt/1.3 var(--sans); margin: 24px 0 10px; break-after: avoid-page; }
+  .worksheet-page .table-scroll { overflow: visible !important; border: 0; margin: 12px 0; }
+  .worksheet-page .prose table { display: table; width: 100%; table-layout: fixed; font: 9pt/1.4 var(--sans); }
+  .worksheet-page .prose thead { display: table-header-group; }
+  .worksheet-page .prose tr { break-inside: avoid; }
+  .worksheet-page .prose td { height: 35px; }
+  .worksheet-page .prose th, .worksheet-page .prose td { padding: 6px 8px; min-width: 0; }
+  .worksheet-page .prose > p { orphans: 2; widows: 2; }
+  .worksheet-page .source-download { display: none; }
+}

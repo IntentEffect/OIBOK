@@ -6,6 +6,8 @@ Start with one recurring decision or workflow. Use the OIBOK toolkit to investig
 
 ## Choose a starting point
 
+[Browse the Companion activities](/companion/) for a question-led route into the tools. The new [decision authority activity](/companion/clarify-decision-authority/) includes a proposed 40-minute session and a printable, editable worksheet. This is a separate draft 0.1 supplement; Toolkit 0.1 retains its existing editions.
+
 For a small, reversible change, [review two cases with the one-page A4 worksheet](/tools/two-case-review/). You can fill it in on screen, print it or copy the prompts into your work notes.
 
 The [OIBOK Guide (draft 0.7.3)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
