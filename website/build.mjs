@@ -24,6 +24,7 @@ const siteUrl = (process.env.SITE_URL || `${config.origin}${basePath}`).replace(
 if (!/^https?:\/\//.test(siteUrl)) throw new Error('SITE_URL must be an absolute HTTP(S) URL.');
 const parsedSiteUrl = new URL(siteUrl);
 if (parsedSiteUrl.search || parsedSiteUrl.hash || parsedSiteUrl.pathname.replace(/\/+$/, '') !== basePath) throw new Error('SITE_URL must have the same path as BASE_PATH and no query or fragment.');
+const sourceRef = process.env.SOURCE_REF || process.env.GITHUB_HEAD_REF || 'main';
 const blogPosts = prepareBlogPosts(json('website/blog-posts.json'));
 const pages = [...json('website/imported-pages.json'), ...json('website/policy-pages.json'), ...json('website/extra-pages.json'), ...blogPosts];
 if (!pages.some(page => page.path === '/blog/' && page.source === 'content/blog/index.md')) throw new Error('Register the blog index at /blog/.');
@@ -44,7 +45,7 @@ fs.mkdirSync(dist, { recursive: true });
 for (const folder of ['assets', 'downloads']) fs.cpSync(path.join(root, folder), path.join(dist, folder), { recursive: true });
 fs.copyFileSync(path.join(root, 'CITATION.cff'), path.join(dist, 'CITATION.cff'));
 const assetPaths = {};
-for (const file of ['styles.css', 'client.js', 'model.css', 'model.js']) {
+for (const file of ['styles.css', 'editorial.css', 'client.js', 'model.css', 'model.js']) {
   const data = fs.readFileSync(path.join(root, 'website', file));
   const version = crypto.createHash('sha256').update(data).digest('hex').slice(0, 12);
   const extension = path.extname(file);
@@ -104,7 +105,7 @@ function writePage(pagePath, html) {
 }
 
 function renderMarkdown(source) {
-  source = rewritePublicationLinks(source, siteUrl, config.legacySiteUrls);
+  source = rewritePublicationLinks(source, siteUrl, [config.origin, ...config.legacySiteUrls]);
   // Remove the historical cover headings in the rendered copy only. Source bytes stay unchanged.
   let body = source.replace(/^(?:\uFEFF)?(?:\s*# [^\n]*\n)+\s*/, '');
   // Separate adjacent fields only in the opening metadata block before its rule.
@@ -150,6 +151,11 @@ for (const page of pages) {
   const readingDownload = hasReadingCopy ? `/downloads/reading/${page.source}` : sourceDownload;
   const chapterIndex = chapterPages.findIndex(chapter => chapter.source === page.source);
   let readingSource = source;
+  // The downloadable worksheet keeps portable canonical links. Its web view
+  // follows the selected presentation and deployment base path.
+  if (page.kind === 'companion-worksheet') {
+    readingSource = readingSource.replace(/\]\(https:\/\/oibok\.org\//g, '](/');
+  }
   if (page.path === '/knowledge/signals-and-attention/') {
     readingSource = readingSource.replace('## 11A. Signals and Attention Quality', `## 11A. Signals and Attention Quality
 
@@ -266,9 +272,9 @@ for (const page of pages) {
     ? `<p class="source-download"><a href="${basePath}${readingDownload}" download>Download the current OIBOK Markdown</a> · <a href="${basePath}${sourceDownload}" download>Archived original Markdown</a></p>`
     : `<p class="source-download"><a href="${basePath}${sourceDownload}" download>Download this page’s Markdown source</a></p>`;
   const markdown = `${siteUrl}${page.path === '/for-agents/' ? '/agents/instructions.md' : readingDownload}`;
-  writePage(page.path, renderLayout({...page,content,toc,sourcePath:page.source,basePath,siteUrl,markdown,assetPaths}));
+  writePage(page.path, renderLayout({...page,content,toc,sourcePath:page.source,basePath,siteUrl,markdown,assetPaths,sourceRef}));
 }
-writePage('/',renderLayout({title:config.title,description:config.description,content:renderHome({basePath}),basePath,siteUrl,assetPaths,isHome:true}));
+writePage('/',renderLayout({title:config.title,description:config.description,content:renderHome({basePath,blogPosts}),basePath,siteUrl,assetPaths,isHome:true}));
 // Retain the previous homepage for comparison without indexing it as publication content.
 const previousStyles = fs.readFileSync(path.join(root, 'website/archives/homepage-previous.css'));
 const previousStylesVersion = crypto.createHash('sha256').update(previousStyles).digest('hex').slice(0, 12);

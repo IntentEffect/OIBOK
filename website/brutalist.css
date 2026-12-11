@@ -315,3 +315,23 @@ body.brutalist-preview .licence-badge img { background: #f4f2e9; }
   body.brutalist-preview .brutalist-hero-copy { background: none; color: #000; }
   body.brutalist-preview .brutalist-photo { max-width: 16rem; break-inside: avoid; margin-block: 1rem; }
 }
+
+/* Keep the new editorial sections aligned with the alternate page gutters. */
+body.brutalist-preview :is(.home-questions, .home-feature, .home-model, .home-evidence) { padding-inline: 1.75rem; }
+@media (max-width: 480px) {
+  body.brutalist-preview :is(.home-questions, .home-feature, .home-model, .home-evidence) { padding-inline: 1.1rem; }
+}
+
+/* Worksheet print dimensions are shared with the standard presentation. */
+@media print {
+  body.brutalist-preview.worksheet-page .main-content { width: 100%; max-width: none; }
+  body.brutalist-preview.worksheet-page .page-header { padding: 0 0 10px; border: 0; }
+  body.brutalist-preview.worksheet-page .page-header h1 { font-size: 23pt; }
+  body.brutalist-preview.worksheet-page .reading-layout { padding: 0; max-width: none; }
+  body.brutalist-preview.worksheet-page .prose { max-width: none; font: 10pt/1.4 var(--sans); }
+  body.brutalist-preview.worksheet-page .prose h2 { font: 600 14pt/1.3 var(--sans); margin: 24px 0 10px; break-after: avoid-page; }
+  body.brutalist-preview.worksheet-page .prose table { font: 9pt/1.4 var(--sans); }
+  body.brutalist-preview.worksheet-page .prose th { background: #e9ece4; color: #232b2a; }
+  body.brutalist-preview.worksheet-page .prose th,
+  body.brutalist-preview.worksheet-page .prose td { padding: 6px 8px; }
+}
