@@ -11,6 +11,8 @@ Publish Guide, Working Companion and Silvergum draft **0.7.4**, [evidence notes 
 
 This is an editorial practice update. The hypothetical booking variations do not add results to the existing fictional trial. Source findings, access limits and proposed OIBOK questions remain distinct. Research release 1.0 and its source bytes, the eleven proposition quotations, the workforce pilot and records 0.2, Toolkit 0.1 and the visual editions retain their status. Independent review and field validation remain pending.
 
+**Publication verified, 18 December 2026.** [PR #28](https://github.com/IntentEffect/OIBOK/pull/28) deployed successfully at 17:08:21 AEDT through [run 50237401422](https://github.com/IntentEffect/OIBOK/actions/runs/50237401422). Live verification completed at 17:09:47 AEDT against [959c6c6](https://github.com/IntentEffect/OIBOK/commit/959c6c6648c73ef06af07ffc6f1e20c6fa2fc4d4): 22 pages, the deployed catalogue, search, RSS, sitemap, source discovery and all nine downloads passed 43 checks. The downloads matched the reviewed files byte for byte. The [public implementation record](/research/capacity-and-outcomes-evidence-update-2026-12-18/#publication-and-implementation-record) records publication. The article feed timestamp uses the initial deployment instant.
+
 ## 11 December 2026 · Learning and changed conditions
 
 Publish Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).
