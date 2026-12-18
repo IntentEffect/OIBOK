@@ -1,5 +1,16 @@
 # Versions and corrections
 
+## 18 December 2026 · AI contribution and recipient outcomes
+
+Publish Guide, Working Companion and Silvergum draft **0.7.4**, [evidence notes **0.9**](/research/integrated-evidence-notes/), the [two-source evidence supplement](/research/capacity-and-outcomes-evidence-update-2026-12-18/) and [The value of AI depends on the work around it](/blog/ai-value-in-the-workflow/), Article 1.0.
+
+- Add the Chapter 6 comparison that follows AI preparation or additional capacity through decisions, accepted responsibility and recipient outcomes. Add a short pointer from the Chapter 4 handoff guidance.
+- Add an optional Working Companion trace within existing outcome records, including credible alternatives, observation windows, unresolved work and effort across roles.
+- Add bounded applications to evidence notes 06 and 09. The source appraisals distinguish nonrandom capacity-triggered routing and counterfactual revenue estimates from the randomised meeting-preparation preprint and its self-reported outcomes.
+- Provide matching web, Markdown, Word and PDF editions; update current links, search, RSS and the agent catalogue. Retain prior downloads and the existing fictional observations. Silvergum carries the aligned edition references; its decision to defer AI design remains.
+
+This is an editorial practice update. The hypothetical booking variations do not add results to the existing fictional trial. Source findings, access limits and proposed OIBOK questions remain distinct. Research release 1.0 and its source bytes, the eleven proposition quotations, the workforce pilot and records 0.2, Toolkit 0.1 and the visual editions retain their status. Independent review and field validation remain pending.
+
 ## 11 December 2026 · Learning and changed conditions
 
 Publish Guide, Working Companion and Silvergum draft **0.7.3**, evidence notes **0.8**, and workforce pilot and records **0.2** to complete the remaining editorial refinements from the [4 December assessment](/research/evidence-watch-2026-12-04/#implementation-update-11-december-2026).
