@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.3)",
-    "description": "Draft 0.7.3 for practitioner review. Follow a booking through handoffs, changed rules and later reuse; examine practice, knowledge and authority.",
+    "title": "OIBOK Guide (draft 0.7.4)",
+    "description": "Draft 0.7.4 for practitioner review. Follow AI’s contribution through decisions, accepted commitments and recipient outcomes; compare credible alternatives.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
-    "component_version": "0.7.3",
+    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
+    "component_version": "0.7.4",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.3.md",
+    "source": "content/guide/guide-draft-0.7.4.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.3)",
-    "description": "The complete draft Guide, with practical refinements for AI delegation, knowledge representations, coordination and evaluation.",
+    "title": "Read the OIBOK Guide (draft 0.7.4)",
+    "description": "The complete draft Guide, with a practical comparison of AI contributions, workflow constraints, recipient outcomes and credible alternatives.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
-    "component_version": "0.7.3",
+    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
+    "component_version": "0.7.4",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.3.md",
+    "source": "content/guide/working-companion-draft-0.7.4.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.3)",
-    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.3).",
+    "title": "OIBOK Working Companion (draft 0.7.4)",
+    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.4).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
-    "component_version": "0.7.3",
+    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
+    "component_version": "0.7.4",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.3.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.4.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.3)",
+    "title": "Silvergum worked case pack (draft 0.7.4)",
     "description": "Completed fictional Practice Review, evaluation, exception, ownership and cross-team records for one connected inquiry.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.3 · Learning and changed conditions · For practitioner review · 11 December 2026",
-    "component_version": "0.7.3",
+    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
+    "component_version": "0.7.4",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,8 +269,8 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.8 · 11 December 2026",
-    "component_version": "0.8",
+    "version": "Editorial source check 0.9 · 18 December 2026",
+    "component_version": "0.9",
     "kind": "editorial-source-check"
   },
   {
@@ -355,6 +355,16 @@
     "section": "Research",
     "kind": "editorial-evidence-update",
     "version": "Editorial evidence supplement 0.1 · 10 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/capacity-and-outcomes-evidence-update-2026-12-18.md",
+    "path": "/research/capacity-and-outcomes-evidence-update-2026-12-18/",
+    "title": "18 December evidence update: AI capacity and recipient outcomes",
+    "description": "Two source appraisals and a bounded practice update on available service, preparation, workflow constraints and the results people receive.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "Editorial evidence supplement 0.1 · 18 December 2026",
     "component_version": "0.1"
   }
 ]
