@@ -2,6 +2,8 @@
 
 *The intelligence of an organisation may depend as much on its ability to change how work is organised as on its ability to perform the work itself. Emerging AI research offers a way to investigate this possibility.*
 
+**Article 1.0 · 26 December 2026**
+
 Imagine a service team with capable people, useful information and established responsibilities. A customer has accepted a quote, a scheduler has arranged the visit and a specialist is expected to carry out the work. Then the specialist becomes unavailable.
 
 The team can still understand the request. Its technology may still function. Yet the organisation now needs to do something different: reconsider who can carry the work forward, what must wait and which commitments need attention.
@@ -10,7 +12,7 @@ Does the team have the capacity to change its working arrangement without losing
 
 ## Intelligence beyond individual capability
 
-Recent research into AI agents offers an experimental perspective on this question. A December preprint by Zhang and colleagues describes teams in which agents can alter membership and maintain shared context as tasks unfold. The authors report improved results against several fixed and orchestrator-led computational arrangements.
+Recent research into AI agents offers an experimental perspective on this question. A December preprint by Zhang and colleagues describes teams in which agents can alter membership and maintain shared context as tasks unfold. The authors report improved results against several fixed and orchestrator-led computational arrangements. [^1]
 
 These experiments concern technical benchmarks. They do not establish that distributing authority improves human organisations. The way work is decomposed, computational resources are allocated and information is maintained may account for the observed differences.
 
@@ -30,7 +32,7 @@ OIBOK's research on [Coordination and Collective Action](https://oibok.org/knowl
 
 ## More structure is not necessarily better
 
-A second December preprint provides a useful counterpoint. Pulici and colleagues compare ontology-supported extraction from manufacturing logs across five small language models. The study did not establish the expected benefit of the full ontology over its vocabulary in that task.
+A second December preprint provides a useful counterpoint. Pulici and colleagues compare ontology-supported extraction from manufacturing logs across five small language models. The study did not establish the expected benefit of the full ontology over its vocabulary in that task. The real-row evaluation was small: 30 scored rows representing 23 distinct texts. [^2]
 
 This is narrow computational evidence. It does not demonstrate that ontologies are unnecessary for complex organisational reasoning.
 
@@ -42,7 +44,7 @@ The same principle applies to coordination. Adding a role, approval, agent or re
 
 The ability to alter an arrangement creates responsibilities of its own. Who may redistribute work? Who can approve a change to policy? How are affected people consulted? What happens to commitments that have already been accepted?
 
-A separate preprint by Yang and colleagues proposes persistent agent organisations with coordination and governance mechanisms. Its distinction between autonomy and assurance is useful when considering these questions, but the architecture is not evidence that autonomous organisations are reliable over long periods.
+A separate preprint by Yang and colleagues proposes persistent agent organisations with coordination and governance mechanisms. Its distinction between autonomy and assurance is useful when considering these questions, but the architecture is not evidence that autonomous organisations are reliable over long periods. [^3]
 
 A technical system may have permission to modify its own configuration without having legitimate authority to make a consequential business decision. Keep that distinction visible.
 
@@ -58,6 +60,8 @@ If the change appears useful, examine another case handled by a different respon
 
 These are proposed investigative questions, not a validated assessment. A result may justify retaining the ordinary arrangement, making a limited change or investigating further.
 
+The [Guide's working-arrangement comparison](/guide/decisions-and-handoffs/#recognise-when-the-working-arrangement-needs-to-change) and [representation comparison](/guide/work-and-knowledge/#compare-what-additional-representation-structure-contributes) develop these questions. The [Working Companion](/guide/companion/#compare-a-change-to-the-working-arrangement) provides a record for a bounded review, and [Chapter 7](/guide/retain-learning/) explains why later use matters when deciding whether an improvement has become an organisational capability.
+
 ## Beyond performing work
 
 The emerging technical research invites us to examine the arrangements that support collective performance, as well as the work those arrangements produce.
@@ -68,9 +72,12 @@ That is a hypothesis worth investigating in real work.
 
 ## References
 
-- Zhang et al. (2026), [Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/abs/2612.34628), 21 December, preprint.
-- Pulici et al. (2026), [Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs](https://arxiv.org/abs/2612.34915), 21 December, preprint.
-- Yang et al. (2026), [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967), 19 December, revised 24 December, preprint.
-- [OIBOK research release 1.0](https://oibok.org/knowledge/).
+[^1]: Zhang et al. (21 December 2026), [Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/html/2612.34628v1). arXiv preprint, version 1, especially sections 2–4.
+[^2]: Pulici et al. (21 December 2026), [Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs](https://arxiv.org/html/2612.34915v1). arXiv preprint, version 1, under review at ESWC 2027, especially sections 2–6.
+[^3]: Yang et al. (19 December 2026, revised 24 December), [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/html/2612.31967v2). arXiv preprint, version 2.
 
-*Editorial disclosure: The examples are hypothetical. Organisational implications are OIBOK interpretations and proposed practice, not demonstrated field effects. Material AI assistance supported research retrieval, comparison and drafting.*
+## Editorial note
+
+The examples are hypothetical and do not add observations to the recorded Silvergum case or change its decision to defer AI. Organisational implications are OIBOK interpretations and proposed practice, not demonstrated field effects. Material AI assistance supported research retrieval, comparison and drafting. Independent subject review and field evaluation remain pending.
+
+The [25 December Evidence Watch and implementation record](/research/evidence-watch-2026-12-25/) documents the primary-source appraisals, limits and scope of the associated Guide 0.7.5 and evidence-note 0.10 amendments. [OIBOK research release 1.0](/knowledge/) retains its existing status.

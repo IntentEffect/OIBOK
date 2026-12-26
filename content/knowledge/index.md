@@ -46,7 +46,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.4)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.5)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 
@@ -110,6 +110,8 @@ These are **draft reader editions for practitioner review**, based on research r
 | [10. Integrated and Responsible Organisational Intelligence](/knowledge/integrated-and-responsible-organisational-intelligence/) | The integrated definition, proposed mechanism, responsible exercise and limits of the whole model. |
 
 ## Follow the evidence
+
+The [25 December Evidence Watch](/research/evidence-watch-2026-12-25/), assessed and published on 26 December, connects five primary-source appraisals to Guide 0.7.5 and evidence notes 0.10. It supports proposed comparisons of working arrangements and representation components, with legitimate authority, total effort and later reuse made explicit. Technical benchmark findings and conceptual frameworks remain distinct from evidence about human organisations. Read the related article, [Intelligent organisations know when to reorganise](/blog/intelligent-organisations-know-when-to-reorganise/).
 
 The [18 December capacity and outcomes update](/research/capacity-and-outcomes-evidence-update-2026-12-18/) links Guide 0.7.4 and evidence notes 0.9 to two source appraisals. It distinguishes a useful local AI contribution from the result received and asks what service would otherwise have been available. These are practical questions to evaluate, with study findings and limitations recorded separately.
 

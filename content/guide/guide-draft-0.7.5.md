@@ -24,7 +24,7 @@ The complete Guide includes four main fictional cases, short worked examples, ni
 
 **Publication status.** Guide 0.7.5 is based on OIBOK release 1.0 and Practical Toolkit 0.1. OIBOK is a literature-grounded working synthesis. External practitioner review, field application and independent validation of the complete model and Guide remain pending. The Guide provides no certification, validated intelligence score or assurance of compliance with another standard. [Release record](https://oibok.org/research/release-record/) · [Research methodology](https://oibok.org/methodology/).
 
-**Preparation.** AI tools assisted with writing, editing and source comparison. This edition follows an AI contribution from a local improvement through decisions, accepted work and the recipient’s result. It adds service-availability alternatives and optional observations in the Working Companion. The [18 December evidence update](https://oibok.org/research/capacity-and-outcomes-evidence-update-2026-12-18/) records the supporting sources, access limits and editorial interpretation. Earlier practice additions, fictional results and the research model are retained. Independent editorial review, practitioner testing and field validation remain pending. [Research methods and AI use](https://oibok.org/methodology/).
+**Preparation.** AI tools assisted with writing, editing and source comparison. This edition adds proposed comparisons of working arrangements and knowledge representations, with matching optional records in the Working Companion and a separate Silvergum rehearsal. The [25 December evidence assessment](https://oibok.org/research/evidence-watch-2026-12-25/) records the supporting sources, access limits and editorial interpretation. Earlier practice additions, fictional results and the research model are retained. Independent editorial review, practitioner testing and field validation remain pending. [Research methods and AI use](https://oibok.org/methodology/).
 
 ## Publication rights
 
@@ -94,7 +94,7 @@ Put useful learning where people can use it. That might mean correcting a source
 
 ## How to use this guide
 
-Guide 0.7.4 adds a proposed comparison that follows an AI contribution through to the recipient’s outcome. It connects the existing booking, capacity and handoff guidance to credible alternatives for the same demand, with matching optional observations in the Working Companion. The original AI-use purpose and complete fictional booking decision in Chapter 6 are retained. The full reading view and downloads contain the same Guide text.
+Guide 0.7.5 adds proposed comparisons in Chapters 3 and 4: what vocabulary, definitions or relationships contribute to a decision, and when changed conditions call for a different working arrangement. Chapter 7 checks later use. The Companion provides optional records, and Silvergum a separate hypothetical rehearsal. The contribution-to-outcome comparison from 0.7.4 and existing fictional results remain. The web and download editions contain the same Guide text.
 
 The coordination, knowledge, shared-understanding and recovery checks introduced in Guide 0.6.3 remain. The [dated evidence appraisal](https://oibok.org/research/evidence-watch-2026-11-27/) explains their sources and limits. The working model, seven provisional diagnostic classes and fictional case results are retained.
 
@@ -920,6 +920,8 @@ An emergency workaround may restore service while leaving the next team with the
 
 Schedule a later check that fits how often the work occurs and what is at stake. The first review may establish that a change was implemented. Later cases can show whether it stays usable and whether the benefit persists. Keep completed actions and demonstrated capability separate. [\[O8\]](https://oibok.org/knowledge/organisational-memory-reflection-and-learning/); [\[O9\]](https://oibok.org/knowledge/capability-development-and-adaptation/)
 
+Return to any change retained from the [working-arrangement comparison](https://oibok.org/guide/decisions-and-handoffs/#recognise-when-the-working-arrangement-needs-to-change). Can a different authorised participant recognise the trigger, find the current responsibilities and obtain acceptance of unfinished work without the original organiser repairing every handoff? For a changed [knowledge representation](https://oibok.org/guide/work-and-knowledge/#compare-what-additional-representation-structure-contributes), use another reserved case and check whether the current source, definition and permission remain usable. Record assistance, maintenance effort and the recipient’s outcome. A successful first rehearsal supports a later question; it does not establish lasting capability.
+
 Use three practical checks:
 
 1. **Reuse:** follow a later relevant case. Can the person find current guidance, understand its scope, apply it and recognise an exception? Examine the outcome and effort.
@@ -1413,6 +1415,8 @@ The [glossary](https://oibok.org/knowledge/glossary/), [proposition and evidence
 
 **EW18.** [AI capacity, preparation and recipient outcomes: evidence update](https://oibok.org/research/capacity-and-outcomes-evidence-update-2026-12-18/), 18 December 2026. Two source appraisals inform the proposed contribution trace and comparison of available service in Chapter 6. They distinguish observed outcomes from counterfactual estimates, reported preparedness from downstream effects, and research findings from the Guide’s hypothetical booking variation. These sources do not validate the exercise or the OIBOK model.
 
+**EW25.** [Evidence watch: adaptive arrangements and knowledge representations](https://oibok.org/research/evidence-watch-2026-12-25/), report dated 25 December 2026; editorial appraisal and practice application dated 26 December 2026. Source appraisals inform the proposed comparisons in Chapters 3 and 4 and their later-use check in Chapter 7. Computational agent results and a small manufacturing-log study motivate bounded questions; they do not establish human organisational effects or validate the proposed exercises.
+
 ### Further methodological reading and licence source
 
 **NIST.** National Institute of Standards and Technology, [AI Risk Management Framework 1.0 Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/), 2023, sections 5.1 to 5.4, checked 24 November 2026. The functions Govern, Map, Measure and Manage provide further guidance for AI risk work. The source states that a revision is in progress. Its functions are not an ordered checklist, and use of this guide does not certify conformance with the framework.
@@ -1443,7 +1447,7 @@ The 0.7 preparation uses Guide 0.6.3 and [repository revision 5b224e76](https://
 
 ### Guide version and contributions
 
-**Guide 0.7.5, prepared 26 December 2026.** Adaptive arrangements and knowledge representations. Adds bounded comparisons in Chapters 3 and 4. The [25 December evidence assessment](https://oibok.org/research/evidence-watch-2026-12-25/) records source limitations and proposed applications. Independent review and field evaluation remain pending.
+**Guide 0.7.5, 26 December 2026.** Adaptive arrangements and knowledge representations. Adds bounded comparisons in Chapters 3 and 4, a later-use check in Chapter 7, matching optional Companion records and a separate proposed Silvergum rehearsal. The [25 December evidence assessment](https://oibok.org/research/evidence-watch-2026-12-25/) records source limitations and proposed applications. Earlier fictional observations, Silvergum’s decision to defer AI design, research release 1.0 and Practical Toolkit 0.1 are retained. Independent review and field evaluation remain pending.
 
 **Guide 0.7.4, 18 December 2026.** AI contribution and recipient outcomes. Adds a proposed Chapter 6 comparison following an AI contribution through decisions, accepted commitments and the recipient’s result, with a Chapter 4 pointer and matching optional Companion observations. The [dated evidence update](https://oibok.org/research/capacity-and-outcomes-evidence-update-2026-12-18/) records the two source appraisals and their limits. The hypothetical booking variation is separate from existing fictional trials. Earlier fictional observations, Silvergum’s decision to defer AI design, research release 1.0 and Practical Toolkit 0.1 are retained. Independent practitioner review and field validation remain pending.
 

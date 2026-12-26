@@ -264,7 +264,7 @@ For a separate representation comparison, select reserved fictional booking case
 
 ## Sources version and rights
 
-Case pack 0.7.5, prepared 26 December 2026, adds separate proposed rehearsals. Existing fictional records and decisions remain unchanged.
+Case pack 0.7.5, 26 December 2026, accompanies the Adaptive arrangements and knowledge representations edition. It adds separate proposed rehearsals for changing responsibilities and comparing representations, informed by the [25 December evidence assessment](https://oibok.org/research/evidence-watch-2026-12-25/). Existing fictional records and decisions remain unchanged. The new exercises supply no completed observation or field result.
 
 Case pack 0.7.4, 18 December 2026, accompanies the AI contribution and recipient outcomes edition of Guide 0.7.4. This is an edition-reference update. The Guide’s new hypothetical booking variation remains separate from this pack’s completed fictional records. Existing events, figures, decisions, the deferred AI design and the proposed rehearsal are unchanged; no new observation or field result is supplied.
 
