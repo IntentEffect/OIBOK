@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.4)",
-    "description": "Draft 0.7.4 for practitioner review. Follow AI’s contribution through decisions, accepted commitments and recipient outcomes; compare credible alternatives.",
+    "title": "OIBOK Guide (draft 0.7.5)",
+    "description": "Draft 0.7.5 for practitioner review. Compare changes to working arrangements and what vocabulary, definitions and structured relationships add to a decision.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
-    "component_version": "0.7.4",
+    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
+    "component_version": "0.7.5",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.4.md",
+    "source": "content/guide/guide-draft-0.7.5.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.4)",
-    "description": "The complete draft Guide, with a practical comparison of AI contributions, workflow constraints, recipient outcomes and credible alternatives.",
+    "title": "Read the OIBOK Guide (draft 0.7.5)",
+    "description": "The complete draft Guide, with bounded comparisons of working arrangements, knowledge representations, recipient outcomes and later reuse.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
-    "component_version": "0.7.4",
+    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
+    "component_version": "0.7.5",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.4.md",
+    "source": "content/guide/working-companion-draft-0.7.5.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.4)",
-    "description": "Draft preparation, handoff, evaluation, retention and feedback guidance to use alongside the OIBOK Guide (draft 0.7.4).",
+    "title": "OIBOK Working Companion (draft 0.7.5)",
+    "description": "Draft preparation, handoff, comparison and feedback records for working arrangements and knowledge representations, alongside the OIBOK Guide (draft 0.7.5).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
-    "component_version": "0.7.4",
+    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
+    "component_version": "0.7.5",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.4.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.5.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.4)",
-    "description": "Completed fictional Practice Review, evaluation, exception, ownership and cross-team records for one connected inquiry.",
+    "title": "Silvergum worked case pack (draft 0.7.5)",
+    "description": "Completed fictional inquiry records, with separately labelled proposed rehearsals for changing arrangements and comparing knowledge representations.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.4 · AI contribution and recipient outcomes · For practitioner review · 18 December 2026",
-    "component_version": "0.7.4",
+    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
+    "component_version": "0.7.5",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,8 +269,8 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.9 · 18 December 2026",
-    "component_version": "0.9",
+    "version": "Editorial source check 0.10 · 26 December 2026",
+    "component_version": "0.10",
     "kind": "editorial-source-check"
   },
   {
@@ -365,6 +365,16 @@
     "section": "Research",
     "kind": "editorial-evidence-update",
     "version": "Editorial evidence supplement 0.1 · 18 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/evidence-watch-2026-12-25.md",
+    "path": "/research/evidence-watch-2026-12-25/",
+    "title": "25 December evidence watch: adaptive arrangements and knowledge representations",
+    "description": "Five primary-source appraisals, their limitations and bounded applications to working arrangements, knowledge representations and accountable AI participation.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "Editorial evidence supplement 0.1 · Assessed and published 26 December 2026",
     "component_version": "0.1"
   }
 ]

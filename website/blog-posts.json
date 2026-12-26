@@ -82,5 +82,19 @@
     "kind": "blog-post",
     "version": "Article 1.0",
     "component_version": "1.0"
+  },
+  {
+    "source": "content/blog/intelligent-organisations-know-when-to-reorganise.md",
+    "path": "/blog/intelligent-organisations-know-when-to-reorganise/",
+    "title": "Intelligent organisations know when to reorganise",
+    "description": "When conditions change, compare the working arrangement, the knowledge people can use and the authority needed to change accepted commitments.",
+    "section": "Blog",
+    "author": "OIBOK",
+    "published": "2026-12-26",
+    "published_at": "2026-12-26T01:50:45Z",
+    "category": "AI and organisations",
+    "kind": "blog-post",
+    "version": "Article 1.0",
+    "component_version": "1.0"
   }
 ]

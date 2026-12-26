@@ -1,5 +1,17 @@
 # Versions and corrections
 
+## 26 December 2026 · Adaptive arrangements and knowledge representations
+
+Publish Guide, Working Companion and Silvergum draft **0.7.5**, [evidence notes **0.10**](/research/integrated-evidence-notes/), the [25 December Evidence Watch **0.1**](/research/evidence-watch-2026-12-25/) and [Intelligent organisations know when to reorganise](/blog/intelligent-organisations-know-when-to-reorganise/), Article **1.0**.
+
+- Implement EW-1225-R01 as a comparison of fixed responsibilities, owner-led revision and bounded participant-initiated changes. Guide Chapter 4 follows authority, accepted commitments, coordination effort and recipient outcomes; Chapter 7 connects successful recovery with the separate question of later reuse.
+- Implement EW-1225-R02 as a comparison of current records, shared vocabulary, definitions and structured relationships. Hold task, output requirements and assistance comparable, and include construction, correction and upkeep in the judgement.
+- Add blank Companion records and a separate hypothetical Silvergum follow-up exercise. Preserve all completed fictional observations and the original decision to defer AI.
+- Update six evidence notes with bounded applications and note 10 with the final operational-legibility article appraisal. Retain the earlier dated rationale and defer a separate construct or score. CliSO remains a technical reference.
+- Complete the website registration omitted from the first PR draft, provide matching Markdown, Word and PDF editions, and connect current pages, search, RSS, sitemap and the agent catalogue. Retain earlier downloads.
+
+The [source appraisals and implementation record](/research/evidence-watch-2026-12-25/#implementation-record) distinguish computational results, conceptual proposals, technical examples and OIBOK's proposed practices. The release is authorised AI-assisted editorial work, with independent subject review and field evaluation pending. Research release 1.0, all eleven proposition quotations and protected source bytes retain their wording and status. The broader 18 December selective-disclosure and coordination-drift recommendations are not marked fully implemented by this release.
+
 ## 18 December 2026 · AI contribution and recipient outcomes
 
 Publish Guide, Working Companion and Silvergum draft **0.7.4**, [evidence notes **0.9**](/research/integrated-evidence-notes/), the [two-source evidence supplement](/research/capacity-and-outcomes-evidence-update-2026-12-18/) and [The value of AI depends on the work around it](/blog/ai-value-in-the-workflow/), Article 1.0.
