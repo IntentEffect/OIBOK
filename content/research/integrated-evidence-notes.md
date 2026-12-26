@@ -1,6 +1,6 @@
 # Evidence behind OIBOK’s eleven propositions
 
-Editorial evidence notes, version 0.9, 18 December 2026. Each quoted claim comes from research release 1.0. All eleven propositions have a targeted appraisal. Version 0.5 added seven appraisals on 28 November; version 0.6 added bounded source context on 4 December; version 0.7 added six applications on 10 December. Version 0.8 developed notes 03, 06 and 07 and recorded the deferred candidate in note 10. This edition adds applications to notes 06 and 09, comparing the service available under different arrangements and following preparation into recipient outcomes. It preserves the distinction between source findings, OIBOK interpretation, proposed practice and governance commitments.
+Editorial evidence notes, version 0.10, prepared 26 December 2026. Each quoted claim comes from research release 1.0. All eleven propositions have a targeted appraisal. Version 0.5 added seven appraisals on 28 November; version 0.6 added bounded source context on 4 December; version 0.7 added six applications on 10 December. Version 0.8 developed notes 03, 06 and 07 and recorded the deferred candidate in note 10. Version 0.9 added applications to notes 06 and 09, comparing the service available under different arrangements and following preparation into recipient outcomes. It preserves the distinction between source findings, OIBOK interpretation, proposed practice and governance commitments.
 
 Each note states what the inspected sources support, where OIBOK extends them and what could challenge a practical judgement. Source access varies and is recorded beside each claim. These appraisals do not complete the whole bibliography audit or independently validate the propositions. Quoted claims use the current publication name, OIBOK, following the 2 December 2026 naming update. The research claims and archived source bytes are preserved; independent subject review remains pending.
 
@@ -41,6 +41,8 @@ The [18 December capacity and outcomes update](/research/capacity-and-outcomes-e
 **What could change the judgement?** Use one customer acceptance and the decision it should inform. An inbox timestamp establishes delivery. A scheduler’s contemporaneous note explaining the request provides stronger evidence of attention. If delayed and timely bookings were noticed and understood equally promptly, inspect authority and staffing before changing the notification rules. To test the prompts themselves, record whether they reveal anything a team’s usual review missed, including occasions when they add no value.
 
 ## 03 · Evidence-bearing orientation
+
+**26 December editorial application.** Compare the incremental contribution of vocabulary, definitions and relationships using reserved cases. The manufacturing extraction experiment is small and task-specific; its negative result does not establish that rich ontologies lack value in other work. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
 
 **11 December clarification: consistency, current truth and permission.** The [Olympia statement, section 3.2](https://arxiv.org/html/2611.41223v1) distinguishes a representation's logical consistency from the correctness of its facts and acceptability of an action. This expert agenda, submitted 30 November 2026, provides conceptual context rather than a demonstrated organisational effect. Its [4 December appraisal](/research/evidence-watch-2026-12-04/#ew-1204-04--ontologies-and-hybrid-memory) records the limits.
 
@@ -90,6 +92,8 @@ Bovens defines accountability through an actor's obligation to explain conduct t
 
 ## 05 · Mobilisation and execution
 
+**26 December editorial application.** Compare fixed responsibilities, owner-led revision and bounded participant-initiated revision while preserving authority and accepted commitments. Agent experiments motivate the question but do not demonstrate human organisational benefits. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
+
 **10 December application: investigate interacting revisions.** The [simulation appraisal, EW-1210-05](/research/evidence-watch-2026-12-10/#ew-1210-05), motivates a bounded rehearsal under EW-1210-R04. Trace who can change the selected plan, what each participant sees and when another change becomes effective. Compare feasible alternatives and record conflicts, waits and accepted completion. Keep the required authority and information available throughout. This application does not prescribe sequential work for human teams or establish that any particular visibility arrangement is generally best.
 
 **4 December editorial supplement.** Agent benchmarks suggest testing necessary consultation and accepted commitments separately from technical completion. This is an application to test, not a verified field intervention. [4 December source appraisals](/research/evidence-watch-2026-12-04/).
@@ -111,6 +115,8 @@ Bechky and Okhuysen compare qualitative material from one SWAT team and four fil
 **Source check, 28 November 2026.** The cited full-text sections were inspected in author-uploaded copies. The review and situated qualitative comparison support bounded investigation; they do not validate a universal execution measure.
 
 ## 06 · Consequence and evaluative feedback
+
+**26 December editorial application.** Hold output requirements and assistance constant when testing an added representation component, and examine consequential decisions and total effort. A formatting or extraction gain alone does not establish a recipient outcome. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
 
 **18 December application: compare the service available under each arrangement.** The [capacity study](https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789) motivates an OIBOK comparison of the same demand under prompt human service, delayed service, unserved demand and a plausible process change. Support the chosen alternative with case evidence. Keep estimated alternatives distinct from observed results and test whether another plausible assumption changes the decision. Follow waiting cases, later corrections and effort across roles as well as completed work. Define whether the claim concerns a usable booking or the service subsequently delivered, then observe the relevant consequence. This is proposed evaluation practice; the study does not test the booking exercise.
 
@@ -158,6 +164,8 @@ March and Sutton's methodological essay identifies causal complexity and the lim
 
 ## 08 · Capability and coherent adaptation
 
+**26 December editorial application.** Test whether a revised arrangement survives later use by another participant under changed conditions. Distinguish restoring a case from retaining the capacity to reorganise; computational results do not establish this organisational effect. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
+
 **10 December application: distinguish recovery from retained capability.** Under [EW-1210-R01](/research/evidence-watch-2026-12-10/#oibok-implications-and-revision-status), record what a change of delegation leaves the organisation able to do. Restoring one booking is one result. A different responsible person continuing another case with usable context, authority and sufficient capacity is a separate observation. Revisit the arrangement under changed conditions and account for extra staffing or expert assistance. This extends the existing recovery-versus-adaptation distinction; the new sources do not establish durable capability or validate OI-IP-008.
 
 **Additional 4 December source context.** Relevant sections of the University of Sydney's interim [Work in Progress snapshot](https://plus.sydney.edu.au/sites/default/files/2026-12/leading-ai-transition-2026-snapshot.pdf) identify expertise-development and retention concerns alongside reported learning benefits. This interview-based evidence motivates testing future judgement alongside immediate performance; it does not establish causal deskilling or long-term effects. The [source appraisal](/research/evidence-watch-2026-12-04/) records the methods and limits. The existing workforce pilot provides questions to test, not a demonstrated remedy.
@@ -182,6 +190,8 @@ Repenning and Sterman report an inductive study of two processes within one firm
 
 ## 09 · Quality of the connections
 
+**26 December editorial application.** Observe whether reallocating work repairs the relevant dependency or creates new coordination burdens. Preserve the provisional status of Connection Quality; no validated score follows from the benchmark. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
+
 **18 December application: follow the use of preparation.** The [meeting-preparation study](https://arxiv.org/html/2612.18618v1) motivates a bounded inquiry into what happens after an apparently useful contribution. In one case, connect the information available with the decision it influenced, the receiving owner’s acceptance, performed work and the recipient’s result. Keep an absent owner, missing permission, limited capacity and an unhelpful input as different explanations to examine. Record unresolved steps and returns. The trace can guide a local decision without establishing the causal importance of every connection or validating OIBOK’s organisation-level hypothesis. The [Guide inquiry](/guide/evaluate/#follow-ais-contribution-through-to-the-outcome) and [Companion addition](/guide/companion/#trace-an-ai-contribution-into-the-result) make this proposed practice inspectable.
 
 **4 December editorial supplement.** Hedges, Turner and Davis distinguish enhancing, connecting and disrupting group boundaries in a systematic literature review. This refines the prior shared-understanding discussion: a useful boundary can protect expertise or authority, while another may impede necessary coordination. The framework does not validate Connection Quality or establish an optimal boundary arrangement. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
@@ -204,6 +214,8 @@ For an AI-assisted workflow, compare accepted completions, queue age, quality an
 
 ## 10 · Responsible exercise
 
+**26 December editorial application.** The final LaPosta article, dated 14 December, is now accessible. Its conceptual diagnostic cycle proposes mapping, probing, tracing and teaching. Comparative superiority over ordinary assurance remains unestablished; the disclosed related commercial interests warrant attention. Preserve the 11 December rationale below; separate construct and score remain deferred. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
+
 **11 December candidate disposition: operational legibility remains deferred.** The [LaPosta accepted abstract](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.2029967/abstract) asks whether responsible people can obtain an adequate account, challenge its basis and reach authority in time. The publisher page checked on 11 December still identifies the formatted article as forthcoming; 28 November is its acceptance date. The abstract reports no controlled organisational validation. The [4 December appraisal](/research/evidence-watch-2026-12-04/#ew-1204-07--operational-legibility) remains a candidate pointer beside existing oversight and contestability questions. A separate OIBOK construct, indicator set or score remains deferred pending full-text appraisal and evidence of added value over ordinary assurance, training and role clarity. The UTS application below does not settle that separate question.
 
 **10 December application: preserve a route to remedy.** The [UTS governance appraisal, EW-1210-02](/research/evidence-watch-2026-12-10/#ew-1210-02), provides a contemporary reference for EW-1210-R01. In the fictional booking, withdrawing future permission does not erase an existing customer promise. Examine who can agree the next response, whether the affected person can challenge it and how outstanding work reaches a responsible owner. Assess the arrangement against declared commitments and consequences. This is an OIBOK application of governance questions, not evidence that a specified remedy is universally required or effective.
@@ -225,6 +237,8 @@ The NIST AI RMF 1.0 provides a related governance reference for AI: clear respon
 **Access check, 28 November 2026.** Bovens: the stated sections of the full publisher paper, reproduced in a public audit-library collection. NIST: the stated sections of the official 2023 framework. Independent subject review of this OIBOK application remains pending.
 
 ## 11 · AI within organisational work
+
+**26 December editorial application.** The agent-team experiments and Organizational AGI synthesis motivate examining persistent shared context, structural adaptation and operational assurance separately. Technical self-management does not confer legitimate authority or validate the integrated proposition. [Source appraisal and limitations](https://oibok.org/research/evidence-watch-2026-12-25/).
 
 **4 December editorial supplement.** New simulated benchmarks distinguish technical execution from organisational conduct; an expert white paper proposes hybrid memory and ontology support. Evaluate the actual workflow, authority and outcomes; neither source establishes a required ontology architecture or validates OIBOK. [4 December evidence watch](/research/evidence-watch-2026-12-04/).
 
@@ -286,5 +300,7 @@ The following sources support the notes added in version 0.5. The [source-access
 **Editorial disposition, 11 December 2026.** Include the representation and memory clarifications, measurement-timing example and qualified candidate pointer in editorial version 0.8. The associated Guide 0.7.3 and workforce-pilot 0.2 changes implement proposed practice for evaluation. Keep operational legibility deferred as a separate construct. Research release 1.0 and all eleven quoted propositions retain their wording and status.
 
 **Editorial disposition, 18 December 2026.** Include the service-availability comparison and preparation-to-outcome inquiry in editorial version 0.9, with the linked Guide and Companion 0.7.4 applications. The [source assessment](/research/capacity-and-outcomes-evidence-update-2026-12-18/) records capacity-based allocation, counterfactual assumptions, self-report and missing follow-up as limits. These applications do not upgrade any proposition’s evidence status. Research release 1.0 and all eleven quoted propositions retain their wording and status.
+
+**Editorial disposition, 26 December 2026.** Prepare bounded applications for notes 03, 05, 06, 08, 09, 10 and 11. Research release 1.0 and all eleven quotations remain unchanged. Publication and field evaluation are not yet established.
 
 **AI assistance.** Material AI assistance supported research retrieval, synthesis, drafting and checks for the 4, 10, 11 and 18 December additions. The source-access records state which primary passages were inspected. The 11 and 18 December changes received editorial consistency checks; no independent subject review, reproduction of the underlying studies or OIBOK field result is claimed.
