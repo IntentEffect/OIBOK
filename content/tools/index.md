@@ -4,11 +4,13 @@ Start with one recurring decision or workflow. Use the OIBOK toolkit to investig
 
 **Practical Toolkit 0.1, 22 November 2026.** These are practice resources for piloting. They do not provide a validated intelligence score, maturity measure or certification.
 
+**28 December update.** [Outcome and Learning Record 0.2](/tools/outcome-and-learning/) adds assignment, access, actual use and effect-interpretation fields. The Toolkit 0.1 bundle and A3 canvases retain their original content. [RI-01 publication record](/research/ri01-publication-record/).
+
 ## Choose a starting point
 
 For a small, reversible change, [review two cases with the one-page A4 worksheet](/tools/two-case-review/). You can fill it in on screen, print it or copy the prompts into your work notes.
 
-The [OIBOK Guide (draft 0.7.5)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
+The [OIBOK Guide (draft 0.7.6)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
 
 **Working with an AI assistant?** [Use these tools with an AI assistant or agent](/for-agents/) for a starter prompt and a method for selecting sources, comparing explanations and drafting a practical working record.
 
@@ -47,8 +49,8 @@ The Word documents include facilitation guidance, blank worksheets and worked ex
 - [Practical Toolkit Guide 0.1, Word](/downloads/toolkit/00-OIBOK-Practical-Toolkit-Guide-v0.1.docx)
 - [Practice Review, Word](/downloads/toolkit/01-OIBOK-Practice-Review-v0.1.docx)
 - [AI Opportunity and Work Design Canvas, Word](/downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.docx)
-- [Outcome and Learning Record, Word](/downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.1.docx)
-- [Complete practical toolkit, ZIP](/downloads/toolkit/OIBOK-Practical-Toolkit-v0.1.zip)
+- [Outcome and Learning Record 0.2, Word](/downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.2.docx)
+- [Archived complete Practical Toolkit 0.1, ZIP](/downloads/toolkit/OIBOK-Practical-Toolkit-v0.1.zip)
 
 ## Use the tools with evidence
 

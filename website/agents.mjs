@@ -39,6 +39,8 @@ function describeDocument(page) {
   const research = page.source.match(/^content\/research\/Project-(OI-BOK-[A-Z]+-\d{3})-/);
   const component = page.source.match(/-v(\d+(?:\.\d+)*)\.md$/)?.[1] || null;
   const tool = /^content\/tools\/\d{2}-/.test(page.source);
+  const workingResearch = ['working-research-chapter', 'working-research-register'].includes(page.kind);
+  const toolUpdate = page.kind === 'practice-tool-update';
   const agent = page.path === '/for-agents/';
   const index = page.source.endsWith('/index.md');
   const blogPost = page.kind === 'blog-post';
@@ -47,16 +49,18 @@ function describeDocument(page) {
   const researchIndex = page.path === '/knowledge/' || page.path === '/research/';
   const draft = page.status === 'draft-for-practitioner-review';
   return {
-    id: chapter?.[1] || research?.[1] || page.path.replace(/^\/|\/$/g, '').replaceAll('/', '-'),
-    kind: chapter ? 'chapter' : research ? (page.path === '/research/release-record/' ? 'release-record' : 'research-register') : tool ? 'tool' : agent ? 'agent-guide' : blogPost ? 'blog-post' : blogIndex ? 'blog-index' : draft || editorialResearch ? page.kind : index ? 'index' : page.path === '/releases/' ? 'release-notes' : 'policy',
+    id: workingResearch ? `${chapter?.[1] || research?.[1]}-working-${component}` : chapter?.[1] || research?.[1] || page.path.replace(/^\/|\/$/g, '').replaceAll('/', '-'),
+    kind: workingResearch || toolUpdate ? page.kind : chapter ? 'chapter' : research ? (page.path === '/research/release-record/' ? 'release-record' : 'research-register') : tool ? 'tool' : agent ? 'agent-guide' : blogPost ? 'blog-post' : blogIndex ? 'blog-index' : draft || editorialResearch ? page.kind : index ? 'index' : page.path === '/releases/' ? 'release-notes' : 'policy',
     ...(chapter ? { chapter: Number(chapter[2]) } : {}),
     ...(blogPost ? { author: page.author, published: page.published, published_at: page.published_at, category: page.category } : {}),
-    publication_edition: chapter || research || researchIndex ? researchRelease.version : null,
-    toolkit_version: tool || page.path === '/tools/' ? toolkitRelease.version : null,
+    publication_edition: workingResearch ? null : chapter || research || researchIndex ? researchRelease.version : null,
+    toolkit_version: toolUpdate ? null : tool || page.path === '/tools/' ? toolkitRelease.version : null,
     component_version: component || page.component_version || (agent ? agentGuide.version : null),
     version_label: page.version,
-    status: draft ? 'draft-for-practitioner-review' : chapter || research ? 'released-working-synthesis' : tool ? 'practice-resource-for-piloting' : editorialResearch ? 'editorial-evidence-supplement' : blogPost || blogIndex ? 'editorial-commentary' : 'current-editorial-guidance',
+    status: workingResearch ? 'working-research-edition' : draft ? 'draft-for-practitioner-review' : chapter || research ? 'released-working-synthesis' : tool ? 'practice-resource-for-piloting' : editorialResearch ? 'editorial-evidence-supplement' : blogPost || blogIndex ? 'editorial-commentary' : 'current-editorial-guidance',
     ...(draft ? { based_on_research_edition: researchRelease.version, review_status: 'External practitioner review and field validation pending.' } : {}),
+    ...(workingResearch ? { based_on_research_edition: researchRelease.version, review_status: 'Published working research; independent specialist review and field validation pending.' } : {}),
+    ...(toolUpdate ? { based_on_toolkit_edition: toolkitRelease.version, review_status: 'Practice resource; independent validation pending.' } : {}),
   };
 }
 
@@ -149,10 +153,10 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
   const startIds = new Set(startRoutes.map(route => byRoute(route).id));
   const groups = [
     ['Start here', startRoutes.map(byRoute)],
-    ['Knowledge', documents.filter(doc => doc.kind === 'chapter' || doc.html_url === absolute('/knowledge/') || doc.html_url === absolute('/knowledge/glossary/'))],
-    ['Practical tools', documents.filter(doc => doc.kind === 'tool' || doc.html_url === absolute('/tools/'))],
+    ['Knowledge', documents.filter(doc => ['chapter', 'working-research-chapter'].includes(doc.kind) || doc.html_url === absolute('/knowledge/') || doc.html_url === absolute('/knowledge/glossary/'))],
+    ['Practical tools', documents.filter(doc => ['tool', 'practice-tool-update'].includes(doc.kind) || doc.html_url === absolute('/tools/'))],
     ['Draft readers, Guide and visual resources', documents.filter(doc => doc.status === 'draft-for-practitioner-review')],
-    ['Research and evidence', documents.filter(doc => (['research-register', 'editorial-evidence-update', 'editorial-source-check'].includes(doc.kind) || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
+    ['Research and evidence', documents.filter(doc => (['research-register', 'working-research-register', 'editorial-evidence-update', 'editorial-source-check'].includes(doc.kind) || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
     ['Blog', documents.filter(doc => doc.kind === 'blog-post' || doc.kind === 'blog-index')],
     ['Project and reuse', documents.filter(doc => (doc.kind === 'policy' || doc.kind === 'release-notes') && !startIds.has(doc.id))],
   ];
@@ -164,6 +168,8 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     'Use the agent guide to establish the organisational question, select relevant sources, distinguish evidence from interpretation, consider alternatives and produce a practical review, canvas or evaluation plan.',
     '',
     `Research edition: OIBOK ${researchRelease.version} (${researchRelease.date}). Its chapters retain component version 0.3. Practical Toolkit ${toolkitRelease.version} (${toolkitRelease.date}). Agent guide ${agentGuide.version} (${agentGuide.date}). The proposed 1.1 editorial amendment is not a released research edition.`,
+    '',
+    `RI-01, published 28 December 2026, adds working Chapters 3, 7 and 10 at component 0.4 and working proposition/open-question registers at 0.3. These have distinct document IDs and do not replace research release 1.0. Outcome and Learning Record 0.2 is a separate practice update based on Toolkit 0.1. Read the editorial dispositions at ${absolute('/research/ri01-publication-record/')}.`,
     '',
     'The research is a working synthesis; the whole model has not been independently field validated. Tools do not provide a validated maturity score or certification. Search results help locate sources; retrieve the relevant Markdown before making evidence claims. Keep organisational evidence separate from OIBOK propositions and agent inference. Access to OIBOK grants no organisational action authority.',
     '',

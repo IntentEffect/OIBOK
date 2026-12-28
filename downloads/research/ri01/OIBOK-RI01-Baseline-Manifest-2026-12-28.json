@@ -1,0 +1,359 @@
+{
+  "repository": "IntentEffect/OIBOK",
+  "ref": "3463d479715d02083a9ba9b50c601e38df886287",
+  "retrieved": "2026-12-28",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha": "badbcb8cbdd4d700fa5b009bfd6a75ba066d9d75",
+      "characters": 40181,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/CHANGELOG.md",
+      "bytes": 40216,
+      "sha256": "364dd9de94c5c9e328d164e125882b6ca33908d71cc344dc3c4916442a37dafc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "7074747297980537c76f32fd32b048efc915d4b7",
+      "characters": 10308,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/CONTRIBUTING.md",
+      "bytes": 10312,
+      "sha256": "ecc9403d06dfbe478b62cdcf5f2590c1980065760b1ea3117e02c038d065d34a"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "sha": "7a6d0348a910eca1c8e126fed3db5e1ea845cd8e",
+      "characters": 6144,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/GOVERNANCE.md",
+      "bytes": 6144,
+      "sha256": "1ee2e1d7d52625af236f2e05781f3434631dd50d1327ee03b9be45ab646b0331"
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "sha": "e6ada2c741781dce0ef01c0d8b85d4dfc2ee8fbb",
+      "characters": 9196,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/METHODOLOGY.md",
+      "bytes": 9196,
+      "sha256": "6584d1417b34d6e76fd07dfc9b97977b6a12f303d072e8918bccef1d7bc9dcee"
+    },
+    {
+      "path": "README.md",
+      "sha": "8879b2b6012dd441541476fd1143316f5016fb7f",
+      "characters": 14530,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/README.md",
+      "bytes": 14540,
+      "sha256": "7a73be0967b17762ed7745323058f984b64fa66d6a78f90c349b31f7dfea782a"
+    },
+    {
+      "path": "content/agents/instructions.md",
+      "sha": "d7b6d8db33d479e847407c35c1a6b468643cb9ee",
+      "characters": 17125,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/agents/instructions.md",
+      "bytes": 17136,
+      "sha256": "04403942e8c765fecf52c6f8e4eed373750419ca4122661c86004c37bded9713"
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.5.md",
+      "sha": "2b69ee1598d95e4d63c76ccb30b663ee46f7cceb",
+      "characters": 207608,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/guide/guide-draft-0.7.5.md",
+      "bytes": 207745,
+      "sha256": "60849b9d4141ebb2a20a0263a265740e13ee1fd80cf5a992ddbca693ab7d7088"
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.5.md",
+      "sha": "75a71edb98398cf67459877b42a4ef169fb3ab00",
+      "characters": 39844,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/guide/silvergum-case-pack-draft-0.7.5.md",
+      "bytes": 39872,
+      "sha256": "273206cd95d36eec1799b5188cef6098e2cb48fbb2cf503060574a1784b4482a"
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.5.md",
+      "sha": "f9c1b8dec797f2b38e71f888123194a30cbb6884",
+      "characters": 45736,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/guide/working-companion-draft-0.7.5.md",
+      "bytes": 45759,
+      "sha256": "e1794a2c89d6bf42bc6aded0faa1ca682be2edbb199b723f64f3b2c1ab209f4d"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "sha": "7377ded72d11360f5a2df2da4046bb9a2a473524",
+      "characters": 27744,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "bytes": 27832,
+      "sha256": "971c75d074017a21dcfcce938404489c67204ec5df8143784feda70fd2cbd243"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha": "83da20ebc1d65e4d7dfaf45d7f54be2ba54c216c",
+      "characters": 49725,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "bytes": 49877,
+      "sha256": "d8148eaebfbde0172b98a1fbb568fdc1724381aff252682b3e823db7b6509cb1"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "sha": "7f7982807aa0955f74046dad87ae568933a65fee",
+      "characters": 59962,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "bytes": 60233,
+      "sha256": "11c42cac7b2b15349825a2320f04792ff2bbf3605e23b5080bbdfb762d8e1cad"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "sha": "dac02bc9de7737950aad335735e9ab33a73191c5",
+      "characters": 71868,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "bytes": 72183,
+      "sha256": "1453dc423f2b5a45b0101ac8dc53b47d72505957242002185576ad213ae53238"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha": "4c5a8f992769513d1febda545c5a85c455e88e10",
+      "characters": 74622,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "bytes": 74912,
+      "sha256": "5d9898b35bbcf24c65345b0336edaa7173920b13fdb7e0cd7c8b3bc464d33d91"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "sha": "c3e7d82d48148c4551dfba50af6e1ac6fa8e7d68",
+      "characters": 90356,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "bytes": 90671,
+      "sha256": "75bcc5576217b01f13b20c1a6359783625c1a5cb151f879cb337da65cb9e517c"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "sha": "8fbb33e01effef65e2e4911d27f1bc1011e4b7e0",
+      "characters": 83877,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "bytes": 84160,
+      "sha256": "d665679292f54e25416551b4ca583767e3deb9a4808dd2407943a53aa83fea18"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "sha": "357f52a9be9e89fcfc644b7ac06ff3c779e92bfc",
+      "characters": 100703,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "bytes": 101052,
+      "sha256": "2041b22ecc050e776d38791bdd349439f1277162db20f79156ab2fe3434e0d6d"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "sha": "a2fc863b18c5e97d8a36cb41910cbcb4c10525e8",
+      "characters": 107080,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "bytes": 107419,
+      "sha256": "3cd7b22ce1c0b2fdeb0e531cdf6315066cfe33ffb44f10995c17aca10fbad3bd"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "sha": "65cebf8dc6fdfff58532450f2b757fa7e56cbaa6",
+      "characters": 98905,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "bytes": 99259,
+      "sha256": "2d2d57159a423780fdb184a7cafb593f8edf8fa59cd5e84c6b0e2e999c721c70"
+    },
+    {
+      "path": "content/knowledge/index.md",
+      "sha": "9ea5613ab6e3520e39d4c4b7bc44318586a50b24",
+      "characters": 15810,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/index.md",
+      "bytes": 15843,
+      "sha256": "80bf7710b1b8544c697c7b3538f25888dca9c224686bf9d54967ae000928debd"
+    },
+    {
+      "path": "content/knowledge/knowledge-and-expertise-reader.md",
+      "sha": "e0b8544dea8b65aa4edcdc4c35b35c8f1148460d",
+      "characters": 12431,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/knowledge-and-expertise-reader.md",
+      "bytes": 12439,
+      "sha256": "027643c02c7603105fbacc7da354894811d0581f62957611dc0f9e667cdb758f"
+    },
+    {
+      "path": "content/knowledge/organisational-context-reader.md",
+      "sha": "9baaa6d8768e4ef7338eda0a3084d869b7945752",
+      "characters": 11861,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/organisational-context-reader.md",
+      "bytes": 11876,
+      "sha256": "7f09940451ed631933dd6a9983afb2f57da2fbc153ab2336a60bbf332d57a392"
+    },
+    {
+      "path": "content/knowledge/signals-and-attention-reader.md",
+      "sha": "f6dfa25a0f8502a4418b2b00d48d8c78563ca5cd",
+      "characters": 6970,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/knowledge/signals-and-attention-reader.md",
+      "bytes": 7003,
+      "sha256": "315706462c506b8ce91b5e0b6ce00acc5bc1f30415acdc1cf832e74103617075"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha": "742ecd880fd123f1d43befd470299c953624a9b3",
+      "characters": 173570,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "bytes": 175147,
+      "sha256": "ec314eddf94287be46b41feeaed4f4935238aed16dfd79f9adfd24494ac70c18"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "sha": "89d836c67f67cbb86a72488fb86c11da52cb6a09",
+      "characters": 7509,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "bytes": 7549,
+      "sha256": "d265b7b035bd9213b77866e846bf7b2f35d988a4c9890513d0cee93ebdc6d9ab"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "sha": "95fc86dd9743cd93520cd6716c8d78edba671e23",
+      "characters": 54407,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "bytes": 54611,
+      "sha256": "545d91a3b0057407eb1f655cca3cdfbf125e852829c340f5a881fd9d671685de"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "sha": "79668e4807fce9d87198433e0db00b3004d27729",
+      "characters": 121244,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "bytes": 121995,
+      "sha256": "c7f0ec9fb2172f13ae46771071e1bd9d2d4320b947ee9e7be19b0517978241b8"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "sha": "80aa4d9757b4756a0679e343f7766e4f1d013ca0",
+      "characters": 12929,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "bytes": 12965,
+      "sha256": "dd8fe8e908d5b05375587b5e8a9e43684ab94ff616f651aafd63529b48c92366"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "sha": "149bb9ec8433eaa4dad831d7ecf0dd6e8aad6503",
+      "characters": 22946,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "bytes": 23024,
+      "sha256": "a79cf005feddbefea7ce80f73f847049ada3727ccdab83411152e977f42341bd"
+    },
+    {
+      "path": "content/research/capacity-and-outcomes-evidence-update-2026-12-18.md",
+      "sha": "e33143167703f677e9f6a700590187a5b5875009",
+      "characters": 11950,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/capacity-and-outcomes-evidence-update-2026-12-18.md",
+      "bytes": 11975,
+      "sha256": "59e8c7aa9818f48f1fec3ba2b52a2855b3f62aa724014b37d60889e86162e436"
+    },
+    {
+      "path": "content/research/evidence-watch-2026-12-25.md",
+      "sha": "1c2743f34aae70b7daddc9499e418ab507676f11",
+      "characters": 10881,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/evidence-watch-2026-12-25.md",
+      "bytes": 10894,
+      "sha256": "29744ec21e07ac5d1e9d77443d21010692a0acb52dc356e03ce59b3826ee8361"
+    },
+    {
+      "path": "content/research/index.md",
+      "sha": "942d3ca0c4f91b2c2600ac0a469d55b3f5ff1fbc",
+      "characters": 9707,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/index.md",
+      "bytes": 9711,
+      "sha256": "032f61cad01a97c21e9c93e48975b94201e8eee2daeb259098d3898a291b3527"
+    },
+    {
+      "path": "content/research/integrated-evidence-notes.md",
+      "sha": "899aefd707ea7c2456d8d795f5f680f3f73e8a80",
+      "characters": 61629,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/integrated-evidence-notes.md",
+      "bytes": 61717,
+      "sha256": "df928e5ad6dd5ae56ccc75bdab7950e71cb182268ca93f626d8c7eb0a1065617"
+    },
+    {
+      "path": "content/research/working-with-ai-evidence-update.md",
+      "sha": "63878615f6c3ef31e4e9ac0e84ae07f8816ac387",
+      "characters": 13227,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/research/working-with-ai-evidence-update.md",
+      "bytes": 13240,
+      "sha256": "3245e4afe7227d134fda991be9ce4dd259ca39407f12c18f90c2d21731590652"
+    },
+    {
+      "path": "content/tools/00-OIBOK-Practical-Toolkit-Guide-v0.1.md",
+      "sha": "dbfdeef45b20c0214e9a01d419683a59fc06dc68",
+      "characters": 6811,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/00-OIBOK-Practical-Toolkit-Guide-v0.1.md",
+      "bytes": 6811,
+      "sha256": "b39b4539c83ef67d87c7302dbd488974a3d08ece8037b393b466089d24fe36d2"
+    },
+    {
+      "path": "content/tools/01-OIBOK-Practice-Review-v0.1.md",
+      "sha": "d6d74c8c4003cd423211e9d30599d9fd3c20be71",
+      "characters": 11147,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/01-OIBOK-Practice-Review-v0.1.md",
+      "bytes": 11147,
+      "sha256": "389c992f5445c0d00096bdcddd8711618df93ac602418aea0c281845cb1e093e"
+    },
+    {
+      "path": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.md",
+      "sha": "b99c239fd18e76fbf189356cca6e5d2c912fa37d",
+      "characters": 10202,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.md",
+      "bytes": 10202,
+      "sha256": "00c7491736524e3354cda33f2429a7ff73b6d468d061685cc1537f002d1a2754"
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.1.md",
+      "sha": "15d0a414ac47a2b710aa5619c99b7111ead40e45",
+      "characters": 11402,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.1.md",
+      "bytes": 11402,
+      "sha256": "77b7ecf23464061e00ba58f91e647ce07d0574101afb8a9ef58ab4f46be52642"
+    },
+    {
+      "path": "content/tools/index.md",
+      "sha": "a62be24395eed0ae93e2e3a318785d4e410bc036",
+      "characters": 6015,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/index.md",
+      "bytes": 6017,
+      "sha256": "bffce4495196c40f00cac8759dc2bd2d4ea41aaa267f6bf7628a963eb373f980"
+    },
+    {
+      "path": "content/tools/two-case-review.md",
+      "sha": "e1bf0ea46214dbf313a66dc25fe643d9b79ddb99",
+      "characters": 2467,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/two-case-review.md",
+      "bytes": 2473,
+      "sha256": "34efca2e1f7a5b99075709fa9f8bae5e499cd83ee4906f446eff3bbd806f7e12"
+    },
+    {
+      "path": "content/tools/workforce-development-review.md",
+      "sha": "744ad0feb7c403fbdeb2cb0d27d47ecc4412146e",
+      "characters": 11074,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/content/tools/workforce-development-review.md",
+      "bytes": 11089,
+      "sha256": "39af7e47d17028d3444e8e3add493b274f0454d5a0b54ee0e883e1625c62724b"
+    },
+    {
+      "path": "website/blog-posts.json",
+      "sha": "993883cff2aa5d3ec1855e8483f95328cbdcb9ff",
+      "characters": 4062,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/website/blog-posts.json",
+      "bytes": 4066,
+      "sha256": "c3af19e1e3749fd79abaf3659f1ed3c0554c16f856f3956ea9c43236638403bf"
+    },
+    {
+      "path": "website/extra-pages.json",
+      "sha": "8dd6dcacac8a8108e657a537146676a6aaa0ada7",
+      "characters": 17874,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/website/extra-pages.json",
+      "bytes": 17934,
+      "sha256": "56a9f847ffdc6bb22eb63bf57ad9d61aa85db48ae99a277cea781b0bf90d44ad"
+    },
+    {
+      "path": "website/imported-pages.json",
+      "sha": "f50aed54fb7b5b414eb16c7e6dbaec7a427df48c",
+      "characters": 9699,
+      "url": "https://github.com/IntentEffect/OIBOK/blob/3463d479715d02083a9ba9b50c601e38df886287/website/imported-pages.json",
+      "bytes": 9699,
+      "sha256": "8fc1ef6c759d7ee5de35a924c88010ca80897a0c608e1b0ce71939a5637f774c"
+    }
+  ]
+}
