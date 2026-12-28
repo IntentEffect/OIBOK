@@ -1,0 +1,28 @@
+{
+  "review_type": "AI-assisted visual publication QA, not scientific review",
+  "date": "2026-12-28",
+  "records": [
+    {
+      "file": "OIBOK-RI05-Critical-Review-v0.1-2026-12-28.pdf",
+      "pages": 6,
+      "sha256": "2e89cdc8d2d9b20e97bb17c46043fcb16f2874ff425005570a708b106292e4a3",
+      "visual_inspection": "All pages inspected at native rendered resolution; no clipping, overlap, missing glyph, blank page or stranded heading observed.",
+      "result": "pass"
+    },
+    {
+      "file": "OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.pdf",
+      "pages": 4,
+      "sha256": "e915bdf5a6ee9b24a95a760ff8dd569f586dd66aa9145df173f30fcf0bf6c1f1",
+      "visual_inspection": "All pages inspected at native rendered resolution; no clipping, overlap, missing glyph, blank page or stranded heading observed.",
+      "result": "pass"
+    },
+    {
+      "file": "OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.pdf",
+      "pages": 3,
+      "sha256": "edf6d2aaa3ee6748037acb497369f9e2ea31617ac3be3fdf7153032d5c8ca077",
+      "visual_inspection": "All pages inspected at native rendered resolution; no clipping, overlap, missing glyph, blank page or stranded heading observed.",
+      "result": "pass"
+    }
+  ],
+  "layout_adjustments": "Adjusted line and paragraph spacing, table width and padding; consolidated repeated study-plan closing text to remove sparse continuation pages."
+}

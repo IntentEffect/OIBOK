@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-28",
+  "scope": "Selected additional primary-source checks by the synthesis agent, not new core searches or independent human appraisal. The lane logs record the broader retrieval work.",
+  "records": [
+    {
+      "source_id": "RI05-A02",
+      "url": "https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf",
+      "inspected_scope": "Final publication metadata and selected participant/proposal comparison boundaries."
+    },
+    {
+      "source_id": "RI05-A06",
+      "url": "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf",
+      "inspected_scope": "June2025 methods, IV/LATE interpretation, results and sample scope; final full-method equivalence remains unverified."
+    },
+    {
+      "source_id": "RI05-A07",
+      "url": "https://fion.ac/jellyfish.pdf",
+      "inspected_scope": "Current16December manuscript, observational firm-level design and outcome/model distinction."
+    },
+    {
+      "source_id": "RI05-B01",
+      "url": "https://blueprintcdn.com/wp-content/uploads/2026/10/AI-Assistance-Autor.pdf",
+      "inspected_scope": "Dated manuscript, recruitment/attrition and redlining sample; no inferred NBER identity."
+    },
+    {
+      "source_id": "RI05-B02",
+      "url": "https://arxiv.org/html/2601.20245v3",
+      "inspected_scope": "Currentv3, 4.15/27 denominator and history notice; immediate assessment limits."
+    },
+    {
+      "source_id": "RI05-B06",
+      "url": "https://arxiv.org/html/2401.13481",
+      "inspected_scope": "Selected current primary findings on diversity and creativity."
+    },
+    {
+      "source_id": "RI05-B07",
+      "url": "https://docs.iza.org/dp18792.pdf",
+      "inspected_scope": "Immediate and one-week unaided outcomes and usage-style inference boundary."
+    },
+    {
+      "source_id": "RI05-B09",
+      "url": "https://arxiv.org/html/2604.04721v6",
+      "inspected_scope": "Currentv6, short withdrawal and replication inference boundaries."
+    },
+    {
+      "source_id": "RI05-C01",
+      "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf",
+      "inspected_scope": "Cognitive forcing and bounded verification context."
+    },
+    {
+      "source_id": "RI05-C02",
+      "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf",
+      "inspected_scope": "Checking cost and explanation conditions."
+    },
+    {
+      "source_id": "RI05-C03",
+      "url": "https://www.emmawiles.com/storage/ai_employee.pdf",
+      "inspected_scope": "813 analytic denominator, average/subgroup and preregistration qualifications."
+    },
+    {
+      "source_id": "RI05-C04",
+      "url": "https://arxiv.org/html/2606.05391v1",
+      "inspected_scope": "Qualitative practice account and limits on effectiveness inference."
+    },
+    {
+      "source_id": "RI05-C08",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584",
+      "inspected_scope": "Official2026 planning manual and methodological, non-effect role."
+    }
+  ]
+}

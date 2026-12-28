@@ -1,0 +1,79 @@
+{
+  "title": "RI-05 candidate human-AI comparison record",
+  "version": "0.1",
+  "date": "2026-12-28",
+  "status": "Published candidate recording aid for review and pretesting; all observation values are blank.",
+  "null_meaning": "Unspecified; not zero, absence, failure or success",
+  "use": "Link existing case, evaluation and outcome records. These 25 optional field groups consolidate references rather than requiring repeated entry or a new score.",
+  "record": {
+    "existing_records": {
+      "case_evaluation_and_outcome_record_references": null,
+      "decision_and_intended_claim": null,
+      "eligibility_allocation_and_horizon_reference": null
+    },
+    "arrangement_and_comparison": {
+      "roles_and_work_allocation": null,
+      "ai_tools_context_versions_and_changes": null,
+      "human_support_and_experience": null,
+      "assignment_access_use_and_crossover": null,
+      "comparison_question_and_feasible_alternative": null
+    },
+    "results_and_oversight": {
+      "independent_criteria_and_result_reference": null,
+      "total_review_correction_and_downstream_effort": null,
+      "oversight_owner_authority_and_information": null,
+      "oversight_time_competence_and_intervention": null,
+      "correction_escalation_and_recovery_evidence": null
+    },
+    "later_capability": {
+      "required_human_judgement_and_reason": null,
+      "actual_practice_feedback_and_supervision": null,
+      "later_check_case_difficulty_and_assistance": null,
+      "retention_transfer_succession_or_fallback_evidence": null
+    },
+    "distribution_and_dependence": {
+      "benefits_burdens_and_learning_opportunities_by_group": null,
+      "useful_diversity_and_quality": null,
+      "dependencies_and_alternative_support": null
+    },
+    "interpretation_and_decision": {
+      "source_provenance_version_and_assessor": null,
+      "missingness_uncertainty_and_rival_explanations": null,
+      "criterion_independence_and_permitted_inference": null,
+      "material_change_review_trigger": null,
+      "decision_owner_actions_and_review_reference": null
+    }
+  },
+  "candidate_categories": {
+    "comparison_question": [
+      "human baseline improvement",
+      "best feasible component or arrangement",
+      "offering an arrangement",
+      "effect among users under stated assumptions",
+      "later required capability",
+      "normative acceptability"
+    ],
+    "claim_type": [
+      "descriptive",
+      "associational",
+      "predictive",
+      "causal",
+      "normative"
+    ],
+    "capability_criterion_overlap": [
+      "absent on inspected evidence",
+      "present",
+      "unresolved"
+    ],
+    "missingness": [
+      "not applicable",
+      "no opportunity",
+      "horizon not matured",
+      "not recorded",
+      "unavailable",
+      "unable to adjudicate",
+      "withdrawn under agreed arrangements"
+    ]
+  },
+  "publication_record": "https://oibok.org/research/ri-05/publication-record/"
+}

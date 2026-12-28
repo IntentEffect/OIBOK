@@ -1,0 +1,128 @@
+[
+  {
+    "query_id": "A01",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"human AI collaboration\" complementary performance field experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "A02",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"generative AI\" productivity field experiment expertise heterogeneous effects",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "A03",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"AI\" \"cybernetic teammate\" experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "A04",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"AI coding tools\" randomized trial experienced developers 2025 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "A05",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"generative AI\" workflow bottlenecks review quality firm 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "A06",
+    "stream": "performance",
+    "engine": "system1",
+    "query": "\"human AI teams\" performance meta-analysis negative effects 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B01",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"generative AI\" learning skill retention randomized experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B02",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"AI assistance\" \"expertise\" \"patent\" experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B03",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"AI assistance\" skill formation randomized 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B04",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"generative AI\" critical thinking longitudinal deskilling evidence",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B05",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"generative AI\" creativity diversity experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "B06",
+    "stream": "learning",
+    "engine": "system1",
+    "query": "\"AI\" \"learning\" \"guardrails\" randomized 2025 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C01",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"human AI\" appropriate reliance cognitive forcing explanations experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C02",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"human AI\" delegation oversight randomised experiment",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C03",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"AI agents\" human oversight intervention reliability evaluation 2026",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C04",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"multi agent\" coordination failure shared state empirical study",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C05",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"AI\" \"accountability\" \"human oversight\" field study organisation",
+    "maximum_exposed_distinct_urls": 10
+  },
+  {
+    "query_id": "C06",
+    "stream": "oversight",
+    "engine": "system1",
+    "query": "\"AI agents\" evaluation standards framework NIST 2026",
+    "maximum_exposed_distinct_urls": 10
+  }
+]

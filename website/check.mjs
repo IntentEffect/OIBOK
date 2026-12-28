@@ -377,7 +377,8 @@ for(const page of draftPages){
  if(!search.some(entry=>entry.url===base+page.path || entry.url.startsWith(base+page.path+'#')))errors.push(`Draft publication: missing search entry for ${page.path}`);
 }
 if(!discovery.includes('## Draft readers, Guide and visual resources\n') || !discovery.includes('DRAFT resources for practitioner review'))errors.push('Draft publication: missing agent discovery status');
-if(fs.readFileSync(path.join(root,'content/model/reference.md'),'utf8')!==renderModelReference())errors.push('Model reference: readable content differs from interactive source');
+const modelReferenceSource=expectedPages.find(page=>page.path==='/model/reference/')?.source;
+if(!modelReferenceSource || fs.readFileSync(path.join(root,modelReferenceSource),'utf8')!==renderModelReference())errors.push('Model reference: readable content differs from interactive source');
 if(modelMetadata.version!=='0.2' || modelMetadata.researchEdition!=='1.0' || modelMetadata.areas.length!==13)errors.push('Model reference: unexpected version, research edition or area count');
 const modelPage=fs.readFileSync(path.join(dist,'model/index.html'),'utf8');
 if(!/src="[^\"]*model\.[a-f0-9]+\.js"/.test(modelPage) || !/href="[^\"]*model\.[a-f0-9]+\.css"/.test(modelPage))errors.push('Interactive model: missing versioned assets');

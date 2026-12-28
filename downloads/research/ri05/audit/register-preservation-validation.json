@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "open_source_rows": 173,
+  "open_questions": 28,
+  "ri05_dispositions": 4,
+  "proposition_rows": 182,
+  "ri05_qualified_propositions": 13,
+  "diag_counts": [
+    437,
+    205,
+    97,
+    253
+  ],
+  "comparison_optional_field_groups": 25,
+  "all_previous_json_row_fields_and_csv_cells_preserved": true,
+  "original_proposition_table_rows_preserved": true,
+  "prior_blank_annotation_template_preserved": true,
+  "empirical_questions_remain_open": true
+}

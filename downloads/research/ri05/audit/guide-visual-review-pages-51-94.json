@@ -1,0 +1,635 @@
+{
+  "review_id": "RI05-QA-GUIDE-51-95",
+  "date": "2026-12-28",
+  "document": "internal-working-copy/practitioner/render/guide/final/OIBOK-Guide-Draft-0.7.10.pdf",
+  "pdf_sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+  "scope": {
+    "first_page": 51,
+    "last_page": 94,
+    "page_count_covered": 44,
+    "native_final_pages_reopened": 41,
+    "unchanged_earlier_review_pages": [
+      57,
+      72,
+      80
+    ],
+    "method": "Re-opened and inspected every changed native full-page PNG in the final 94-page render. Three full-page figures were previously inspected and their current SHA-256 hashes are exactly identical to the original reviewed images. No contact-sheet-only inspection."
+  },
+  "status": "PASS for the assigned final range; both initial issues resolved and verified",
+  "issues": [
+    {
+      "id": "RI05-GUIDE-V01",
+      "severity": "minor_layout",
+      "pages": [
+        94,
+        95
+      ],
+      "finding": "Final governance paragraph continues with only two lines on an otherwise empty last page.",
+      "recommendation": "Keep the closing paragraph together or rebalance the final source/version pages.",
+      "status": "resolved_verified_final_render",
+      "resolution": "The complete closing governance paragraph is readable together on final page 94. The earlier two-line page 95 continuation is removed; the PDF now has 94 pages."
+    },
+    {
+      "id": "RI05-GUIDE-V02",
+      "severity": "minor_publication_metadata",
+      "pages": [
+        88,
+        91
+      ],
+      "finding": "T3 source entry on p88 names Outcome and Learning Record 0.3 and describes RI-04 fields, while current Guide edition note on p91 names version 0.4.",
+      "recommendation": "Synchronise the current T3 source entry with the adopted 0.4 record while preserving the historical fictional-results source.",
+      "status": "resolved_verified_final_render",
+      "resolution": "T3 on final page 88 correctly names Outcome and Learning Record 0.4, including optional RI-04 and RI-05 prompts. It explicitly retains version 0.1 as the source of the fictional results and states that later prompts supply no retrospective observations. The current edition note on page 91 is consistent."
+    }
+  ],
+  "other_observations": "No clipping, overlap, missing glyph, stranded heading, broken table, or diagram/caption overflow identified in final pages 51–94. Table continuations retain readable headers, text remains clear of footers, and page numbers are legible. Short section-ending and pre-landscape pages have an evident section or figure purpose. The version-history pages remain readable after local spacing changes.",
+  "separate_revisions": "A Chapter 6 opening pagination correction around pages 43–44 is outside this assigned range and belongs to the pages 1–50 reviewer. Changed-page hash comparison was used only to justify retaining the three identical figure-page inspections; all other pages in this range were re-opened because their hashes changed.",
+  "pages": [
+    {
+      "page": 51,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-51.png",
+      "sha256": "dc02c9f78f66fbe02a066195c0446b01adf03c8e7dbdf247e31dc8918637080c",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 52,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-52.png",
+      "sha256": "e2bfd0a5997d12fd401d87fdac26c8a6c360162258926c8bee1a8989e17c2f42",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 53,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-53.png",
+      "sha256": "2dae0c12886b1f3d94fda93b0f937ee1c3e003ee78df6981892e58ded6ba7e0f",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 54,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-54.png",
+      "sha256": "cbc281670bf9045714e04f8e9c9763ab816a0f1bd9293cae05fb31eccb60eb21",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 55,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-55.png",
+      "sha256": "35d966da031911edc1d169afe2787945896414f49a1b1c4bb76c601bad2a4732",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 56,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-56.png",
+      "sha256": "73311ebecbe62a000d442b41099dc07bd7da3da097bcfb1f74c87414b46ce137",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 57,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-57.png",
+      "sha256": "063ac0f997041b670c9becc51a724c454283e1f4dc52d715f4e6624daa33a8ea",
+      "inspection": "previous native full-page inspection retained after exact image-hash match"
+    },
+    {
+      "page": 58,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-58.png",
+      "sha256": "71e7e297b5f324ca0446f41e3b1d7bf27f12a431884e06d8b02503b7478bd6bc",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 59,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-59.png",
+      "sha256": "0a8dd47a5c5294478d8a3ee79a295274aec193805209ae988bd4ed5d239db694",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 60,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-60.png",
+      "sha256": "be9185e4ed658fbbfd58e17fa485c8fff2d9fc701f86f446d8640155b9e48229",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 61,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-61.png",
+      "sha256": "5e0e699a4f8d635c7888dd0a7afcbce49de43fee86f5394c14a3ef5342e1c4ff",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 62,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-62.png",
+      "sha256": "2a42c99945917abae3e018e4fd65f1559c275913a11b221124ccaebea32718cc",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 63,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-63.png",
+      "sha256": "775c53f2cde6f0b86fe69aa73480de156346359debd3ab1e70bf42ff273b0b74",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 64,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-64.png",
+      "sha256": "fae2635d5c5b9adb2d745ef2ef1bb4ecc8e57927a555191d99058743ead011be",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 65,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-65.png",
+      "sha256": "5597d979e34cb29bcd39cac9f1340d959277f273da5c2d43aeb529d26c67ac6c",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 66,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-66.png",
+      "sha256": "f28e63f551f3fd6795d817f768643c76050e6272da6f55e5795802d911083ceb",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 67,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-67.png",
+      "sha256": "5f339db3a55625abea87d880fe654d17f09253c356ebe18d8bdb67831fec73ac",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 68,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-68.png",
+      "sha256": "eb3f68517b299aa21cb83c50240e1ac72888fab37ffab5aff0a387fc5cf1afb0",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 69,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-69.png",
+      "sha256": "0759dad4984baa41352bc155ad8612350386774523adbd51eac1d3887476e869",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 70,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-70.png",
+      "sha256": "b9b3752bf9af0ba05f38b0a00ef27dbc777bf912d51c230a4377bda644e1d027",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 71,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-71.png",
+      "sha256": "316fb4526004c8a302ea24741bea91fe5f4add54d8051b05d2428ddff66f8075",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 72,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-72.png",
+      "sha256": "95677509d4f142d9eb234b46d4e708606d33b1ce480967912e4aec765bcade0f",
+      "inspection": "previous native full-page inspection retained after exact image-hash match"
+    },
+    {
+      "page": 73,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-73.png",
+      "sha256": "5288677234692aaba92aa6ce79446981b4995827dc08bfde6e918757112744b5",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 74,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-74.png",
+      "sha256": "fa4cec43a82a90d6b2ad8824f6e643e9adc4e9a5d93eeb38c7fa1bd0e79ae684",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 75,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-75.png",
+      "sha256": "829c28e4e1578f4c3095fc91851ebf61d741a0c191fcc3ca7116cba1c93c0cf1",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 76,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-76.png",
+      "sha256": "06040df4f8544db616499918fa7848644b09831d365f4a183777a2566d8565c8",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 77,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-77.png",
+      "sha256": "d39b35ac30b8464c673d817524119ad1fc4e8ab11598cf1189b2439e91638edf",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 78,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-78.png",
+      "sha256": "6bb8b5c2052b8ced85ee3d0799450c9062c48714f4fe460b1fb12b76a00ca9c3",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 79,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-79.png",
+      "sha256": "f51f5a28a0f3e40a600ebc9cd9c6bb0a9552693866bfef111e3fb49206c68c23",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 80,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-80.png",
+      "sha256": "f7acb769b7e7aa851d4a2c74232230a36e03ee8379aa46a7e37e43c7d219a9d2",
+      "inspection": "previous native full-page inspection retained after exact image-hash match"
+    },
+    {
+      "page": 81,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-81.png",
+      "sha256": "bb7889bc730be097bb275f02f7e6f11a549a772b40b440f05c7080d1730f2675",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 82,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-82.png",
+      "sha256": "66a55614799841bb7f78d662499013d9d2e0d61bffd68b482ca565ea24c279b8",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 83,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-83.png",
+      "sha256": "1a25b02dbe61ab5c7acd682ce214eff3d6bf98567725263e52821d767afe8417",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 84,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-84.png",
+      "sha256": "b641f6f7a309fff262cd27d6bfc5533fc828b1f7f1977739938dd7bfea280b15",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 85,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-85.png",
+      "sha256": "daf153f918e4fc115dff84fe6f28f7579008dffa1617a11a780106aadef19717",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 86,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-86.png",
+      "sha256": "1612b126e6c3ac88cfb6607583902b67bf083585c2578316ec12e1648b46296e",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 87,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-87.png",
+      "sha256": "6b2608fd8668ed066b5db45d7956f177ae716bc3f75383422b9755cc18ed0cea",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 88,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-88.png",
+      "sha256": "823ef9a4d7f0601ba03a41e0bcc7250c99c4a26c7f375d974e66c8a3d378ad4b",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 89,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-89.png",
+      "sha256": "920a925b04c06a778941e532a6dd755253bdabd32fa5741039e6c9e84198ba82",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 90,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-90.png",
+      "sha256": "0c2021a2cb42cf2cbfcbb04af3f6e082de48ff8e6693333c989ce74ad98fcd20",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 91,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-91.png",
+      "sha256": "9916ecdd610abef69196a0e3873d6e836a9fe210c2ec28c5b0f556b7059de482",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 92,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-92.png",
+      "sha256": "cf6c2b9d208f65261e6468d516f69718f1dedf37daa315fd36c2f01296d694a8",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 93,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-93.png",
+      "sha256": "8ac32d6dae071790838a5da5fc02a803c4c052ddd62c1fba985290521e4e31c3",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    },
+    {
+      "page": 94,
+      "path": "internal-working-copy/practitioner/render/guide/final/page-94.png",
+      "sha256": "92bccddcca25edca58a1d9bd5526f68182896bc21ebcfc5b34c3366c29ac6045",
+      "inspection": "current final native full-page PNG reopened and visually inspected"
+    }
+  ],
+  "reviewer_mutated_document": false,
+  "limits": [
+    "Pages 1–50 were assigned to another reviewer.",
+    "This is visual/editorial AI checking, not independent practitioner review or field validation.",
+    "No claim is made about live route or deployed-site integrity."
+  ],
+  "initial_review": {
+    "pdf_sha256": "65d711fdc1c4625f3cf7bc12c85fa1db384272eff168c0c73194aa30b0a320b4",
+    "scope": {
+      "first_page": 51,
+      "last_page": 95,
+      "page_count_inspected": 45,
+      "method": "Every native full-page PNG inspected with view_image, not a contact sheet. Page 78 was also re-opened alone and checked against PDF text positions to resolve a suspected lower-edge issue; no clipping was found there."
+    },
+    "status": "Two limited issues awaiting author correction and recheck",
+    "issues": [
+      {
+        "id": "RI05-GUIDE-V01",
+        "severity": "minor_layout",
+        "pages": [
+          94,
+          95
+        ],
+        "finding": "Final governance paragraph continues with only two lines on an otherwise empty last page.",
+        "recommendation": "Keep the closing paragraph together or rebalance the final source/version pages.",
+        "status": "author_acknowledged_fix_pending"
+      },
+      {
+        "id": "RI05-GUIDE-V02",
+        "severity": "minor_publication_metadata",
+        "pages": [
+          88,
+          91
+        ],
+        "finding": "T3 source entry on p88 names Outcome and Learning Record 0.3 and describes RI-04 fields, while current Guide edition note on p91 names version 0.4.",
+        "recommendation": "Synchronise the current T3 source entry with the adopted 0.4 record while preserving the historical fictional-results source.",
+        "status": "author_acknowledged_fix_pending"
+      }
+    ],
+    "pages": [
+      {
+        "page": 51,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-51.png",
+        "sha256": "dc02c9f78f66fbe02a066195c0446b01adf03c8e7dbdf247e31dc8918637080c"
+      },
+      {
+        "page": 52,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-52.png",
+        "sha256": "e2bfd0a5997d12fd401d87fdac26c8a6c360162258926c8bee1a8989e17c2f42"
+      },
+      {
+        "page": 53,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-53.png",
+        "sha256": "2dae0c12886b1f3d94fda93b0f937ee1c3e003ee78df6981892e58ded6ba7e0f"
+      },
+      {
+        "page": 54,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-54.png",
+        "sha256": "cbc281670bf9045714e04f8e9c9763ab816a0f1bd9293cae05fb31eccb60eb21"
+      },
+      {
+        "page": 55,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-55.png",
+        "sha256": "35d966da031911edc1d169afe2787945896414f49a1b1c4bb76c601bad2a4732"
+      },
+      {
+        "page": 56,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-56.png",
+        "sha256": "73311ebecbe62a000d442b41099dc07bd7da3da097bcfb1f74c87414b46ce137"
+      },
+      {
+        "page": 57,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-57.png",
+        "sha256": "063ac0f997041b670c9becc51a724c454283e1f4dc52d715f4e6624daa33a8ea"
+      },
+      {
+        "page": 58,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-58.png",
+        "sha256": "71e7e297b5f324ca0446f41e3b1d7bf27f12a431884e06d8b02503b7478bd6bc"
+      },
+      {
+        "page": 59,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-59.png",
+        "sha256": "0a8dd47a5c5294478d8a3ee79a295274aec193805209ae988bd4ed5d239db694"
+      },
+      {
+        "page": 60,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-60.png",
+        "sha256": "be9185e4ed658fbbfd58e17fa485c8fff2d9fc701f86f446d8640155b9e48229"
+      },
+      {
+        "page": 61,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-61.png",
+        "sha256": "5e0e699a4f8d635c7888dd0a7afcbce49de43fee86f5394c14a3ef5342e1c4ff"
+      },
+      {
+        "page": 62,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-62.png",
+        "sha256": "2a42c99945917abae3e018e4fd65f1559c275913a11b221124ccaebea32718cc"
+      },
+      {
+        "page": 63,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-63.png",
+        "sha256": "775c53f2cde6f0b86fe69aa73480de156346359debd3ab1e70bf42ff273b0b74"
+      },
+      {
+        "page": 64,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-64.png",
+        "sha256": "fae2635d5c5b9adb2d745ef2ef1bb4ecc8e57927a555191d99058743ead011be"
+      },
+      {
+        "page": 65,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-65.png",
+        "sha256": "5597d979e34cb29bcd39cac9f1340d959277f273da5c2d43aeb529d26c67ac6c"
+      },
+      {
+        "page": 66,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-66.png",
+        "sha256": "f28e63f551f3fd6795d817f768643c76050e6272da6f55e5795802d911083ceb"
+      },
+      {
+        "page": 67,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-67.png",
+        "sha256": "5f339db3a55625abea87d880fe654d17f09253c356ebe18d8bdb67831fec73ac"
+      },
+      {
+        "page": 68,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-68.png",
+        "sha256": "eb3f68517b299aa21cb83c50240e1ac72888fab37ffab5aff0a387fc5cf1afb0"
+      },
+      {
+        "page": 69,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-69.png",
+        "sha256": "0759dad4984baa41352bc155ad8612350386774523adbd51eac1d3887476e869"
+      },
+      {
+        "page": 70,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-70.png",
+        "sha256": "b9b3752bf9af0ba05f38b0a00ef27dbc777bf912d51c230a4377bda644e1d027"
+      },
+      {
+        "page": 71,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-71.png",
+        "sha256": "316fb4526004c8a302ea24741bea91fe5f4add54d8051b05d2428ddff66f8075"
+      },
+      {
+        "page": 72,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-72.png",
+        "sha256": "95677509d4f142d9eb234b46d4e708606d33b1ce480967912e4aec765bcade0f"
+      },
+      {
+        "page": 73,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-73.png",
+        "sha256": "5288677234692aaba92aa6ce79446981b4995827dc08bfde6e918757112744b5"
+      },
+      {
+        "page": 74,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-74.png",
+        "sha256": "fa4cec43a82a90d6b2ad8824f6e643e9adc4e9a5d93eeb38c7fa1bd0e79ae684"
+      },
+      {
+        "page": 75,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-75.png",
+        "sha256": "829c28e4e1578f4c3095fc91851ebf61d741a0c191fcc3ca7116cba1c93c0cf1"
+      },
+      {
+        "page": 76,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-76.png",
+        "sha256": "06040df4f8544db616499918fa7848644b09831d365f4a183777a2566d8565c8"
+      },
+      {
+        "page": 77,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-77.png",
+        "sha256": "d39b35ac30b8464c673d817524119ad1fc4e8ab11598cf1189b2439e91638edf"
+      },
+      {
+        "page": 78,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-78.png",
+        "sha256": "6bb8b5c2052b8ced85ee3d0799450c9062c48714f4fe460b1fb12b76a00ca9c3"
+      },
+      {
+        "page": 79,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-79.png",
+        "sha256": "f51f5a28a0f3e40a600ebc9cd9c6bb0a9552693866bfef111e3fb49206c68c23"
+      },
+      {
+        "page": 80,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-80.png",
+        "sha256": "f7acb769b7e7aa851d4a2c74232230a36e03ee8379aa46a7e37e43c7d219a9d2"
+      },
+      {
+        "page": 81,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-81.png",
+        "sha256": "bb7889bc730be097bb275f02f7e6f11a549a772b40b440f05c7080d1730f2675"
+      },
+      {
+        "page": 82,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-82.png",
+        "sha256": "66a55614799841bb7f78d662499013d9d2e0d61bffd68b482ca565ea24c279b8"
+      },
+      {
+        "page": 83,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-83.png",
+        "sha256": "1a25b02dbe61ab5c7acd682ce214eff3d6bf98567725263e52821d767afe8417"
+      },
+      {
+        "page": 84,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-84.png",
+        "sha256": "b641f6f7a309fff262cd27d6bfc5533fc828b1f7f1977739938dd7bfea280b15"
+      },
+      {
+        "page": 85,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-85.png",
+        "sha256": "daf153f918e4fc115dff84fe6f28f7579008dffa1617a11a780106aadef19717"
+      },
+      {
+        "page": 86,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-86.png",
+        "sha256": "1612b126e6c3ac88cfb6607583902b67bf083585c2578316ec12e1648b46296e"
+      },
+      {
+        "page": 87,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-87.png",
+        "sha256": "6b2608fd8668ed066b5db45d7956f177ae716bc3f75383422b9755cc18ed0cea"
+      },
+      {
+        "page": 88,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-88.png",
+        "sha256": "1cfe49f3b754b6bbbd958851155c887967826fd7fcbdaad520446d270d25c049"
+      },
+      {
+        "page": 89,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-89.png",
+        "sha256": "920a925b04c06a778941e532a6dd755253bdabd32fa5741039e6c9e84198ba82"
+      },
+      {
+        "page": 90,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-90.png",
+        "sha256": "0c2021a2cb42cf2cbfcbb04af3f6e082de48ff8e6693333c989ce74ad98fcd20"
+      },
+      {
+        "page": 91,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-91.png",
+        "sha256": "7a812bb390d118ab7cd90c3fa136833c1ea90ce09a2b64f2decb2accc6d6fcee"
+      },
+      {
+        "page": 92,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-92.png",
+        "sha256": "d7d8ee56cbf2302469cce021a912a463078fdc1efae5fc223c8e726025adf439"
+      },
+      {
+        "page": 93,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-93.png",
+        "sha256": "f7cdceff24bbfc7656369c915de95712e99f610c2c819e71e45a353d1e6debf0"
+      },
+      {
+        "page": 94,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-94.png",
+        "sha256": "a41ccb2512aaed2e663d25b8de588d6f6f6e9959b1b7b445f79755f8447eeb87"
+      },
+      {
+        "page": 95,
+        "path": "internal-working-copy/practitioner/render/guide/final/page-95.png",
+        "sha256": "2773cf337547f23990894d24da7c533c18a0f77ced13f0e85d79370beddbbf09"
+      }
+    ]
+  },
+  "final_recheck": {
+    "date": "2026-12-28",
+    "pdf_page_count": 94,
+    "pdf_sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+    "changed_pages_reopened": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "unchanged_pages_retained": [
+      57,
+      72,
+      80
+    ],
+    "removed_page": 95,
+    "outstanding_issues_in_scope": []
+  }
+}
