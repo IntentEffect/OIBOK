@@ -12,7 +12,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
-- [Read or download the OIBOK Guide (draft 0.7.10)](https://oibok.org/guide/).
+- [Read or download the OIBOK Guide (draft 0.7.11)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
 - [Explore practical tools and A3 canvases](https://oibok.org/tools/).
@@ -35,7 +35,7 @@ Agent guidance 0.1 is a website and practice addition. It does not change the OI
 
 ## Publication status
 
-**Guide 0.7.10, Working Companion 0.7.10, Silvergum case pack 0.7.10, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
+**Guide 0.7.11, Working Companion 0.7.11, Silvergum case pack 0.7.11, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
@@ -56,6 +56,8 @@ The **26 December 2026 adaptive arrangements and knowledge representations updat
 The **28 December 2026 RI-01 update** publishes the [academic review](https://oibok.org/research/organisational-intelligence-ai-transformation/), working editions of Chapters 3, 7 and 10, two reconciled working registers, Guide/Companion/Silvergum 0.7.6, Outcome and Learning Record 0.2 and editorial evidence notes 0.11. The [publication record](https://oibok.org/research/ri01-publication-record/) distinguishes these changes from research release 1.0 and records the evidence limits.
 
 The **28 December 2026 RI-02 update** publishes the [measurement and assessment review](https://oibok.org/research/organisational-intelligence-measurement-assessment/), its candidate assessment specification, feasibility pilot plan and evidence register. Working Chapter 10 **0.5**, diagnostic and traceability registers **0.3**, open-question register **0.4** and Guide/Companion/Silvergum draft **0.7.7** apply the accepted corrections and bounded proposals. The [publication record](https://oibok.org/research/ri02-publication-record/) preserves the distinction between publication, independent review and empirical validation.
+
+The **28 December 2026 RI-06 update** publishes the [organisational ontologies review](https://oibok.org/research/ri-06/), representation specification, actual audit and proposed study. Chapter 2 **0.4**, Chapter 3 **0.6**, Chapter 10 **0.9**, glossary **0.3**, PROP/TRACE **0.7**, OPEN **0.8**, DIAG **0.6** and Guide/Companion/Silvergum **0.7.11** carry the accepted integration. Eighteen appraised records and twelve qualified claims distinguish technical representation checks from organisational effects. The [publication record](https://oibok.org/research/ri-06/publication-record/) identifies preserved history and pending empirical work.
 
 The **28 December 2026 RI-05 update** publishes the [human-AI systems review](https://oibok.org/research/ri-05/), candidate comparison specification, executed audit and proposed study. Chapter 3 **0.5**, Chapters 6, 8 and 9 **0.4**, Chapter 10 **0.8**, PROP/TRACE **0.6**, OPEN **0.7**, DIAG **0.5**, Guide/Companion/Silvergum **0.7.10** and Outcome and Learning Record **0.4** carry the accepted integration. The [publication record](https://oibok.org/research/ri-05/publication-record/) preserves historical claims and identifies what remains to be tested.
 
@@ -103,7 +105,7 @@ python3 -m http.server 8000 --directory dist
 
 The check verifies internal page/download links and footnote anchors, one main heading per page, attribution, source-byte integrity, search-index destinations and agent source catalogue integrity.
 
-The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes `content/agents/instructions.md` at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
+The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes the source registered at `/for-agents/` (currently `content/agents/instructions-ri06.md`) at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
 
 Draft resources carry `draft-for-practitioner-review` in the source catalogue and a visible draft notice on their pages. The model's full readable reference provides the same practical detail without requiring JavaScript.
 

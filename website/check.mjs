@@ -326,7 +326,7 @@ for(const doc of catalogue.documents){
  if(markdown && fs.existsSync(original)){
   const bytes=fs.readFileSync(markdown);
   const source=fs.readFileSync(original);
-  const isGuide=doc.repository_path==='content/agents/instructions.md';
+  const isGuide=doc.repository_path===expectedPages.find(page=>page.path==='/for-agents/')?.source;
   const reading=Buffer.from(normalisePublicationName(source.toString('utf8')));
   const renamed=!reading.equals(source);
   const linked=isGuide?rewritePublicationLinks(source.toString('utf8'),info.siteUrl,config.legacySiteUrls):source.toString('utf8');
@@ -351,7 +351,9 @@ for(const doc of catalogue.documents){
  if(doc.repository_url!==expectedRepositoryUrl)errors.push(`Agent catalogue: incorrect repository revision for ${doc.id}`);
 }
 if(documentSources.size!==expectedSources.size || catalogue.documents.length!==info.agentDocuments)errors.push('Agent catalogue: document coverage does not match registered pages');
-const guideSource=fs.readFileSync(path.join(root,'content/agents/instructions.md'));
+const registeredAgentGuide=expectedPages.find(page=>page.path==='/for-agents/');
+if(!registeredAgentGuide)throw new Error('The agent guide must be registered at /for-agents/.');
+const guideSource=fs.readFileSync(path.join(root,registeredAgentGuide.source));
 const guideAlias=fs.readFileSync(path.join(dist,'agents/instructions.md'));
 const expectedGuide=Buffer.from(normalisePublicationName(rewritePublicationLinks(guideSource.toString('utf8'),info.siteUrl,config.legacySiteUrls)));
 if(!expectedGuide.equals(guideAlias))errors.push('Agent instructions differ from the source with the current publication name and canonical links');

@@ -1,0 +1,507 @@
+{
+  "review_id": "RI06-AI-FINAL-2026-12-28",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "pass",
+  "review_type": "AI-assisted corpus consistency critique; not independent human review or publication approval",
+  "reviewer_role": "Delegated AI assistant that assembled the RI06-E01 to RI06-E08 appraisals and the interim specification critique. Prior evidence contribution is disclosed; this is not independent human screening, peer review or specialist approval.",
+  "scope": "Substantive source/claim alignment, access and inference limits, candidate-versus-observed semantics, publication text, six-question framework, preserved propositions/grades/open questions, and blank records at the recorded file hashes. Markdown/data integrity checks are included; PDF appearance, website build/routing, CI, deployment and live verification belong to separate publication QA.",
+  "overall_result": "No unresolved blocking or substantive consistency defect remains in the reviewed snapshot. Two low-severity final-pass text issues were corrected and verified. Two earlier specification suggestions were corrected. An error in the reviewer's own interim pending-check note is explicitly corrected below while the original interim record is preserved.",
+  "unresolved_findings": [],
+  "findings": [
+    {
+      "id": "RI06-FINAL-01",
+      "severity": "low",
+      "category": "edition-summary consistency",
+      "location": "content/guide/guide-draft-0.7.11.md, How to use this guide, opening paragraph",
+      "finding": "The initial 0.7.11 snapshot described the preceding edition's Chapters 5 and 6 human-AI additions as the current edition's new contribution.",
+      "disposition": "corrected and verified",
+      "verification": "The current source and matching Markdown download say 0.7.11 extends Chapter 3 with a named competency question and six separate findings; preceding human-AI guidance is described as retained. The matching version history and Companion agree."
+    },
+    {
+      "id": "RI06-FINAL-02",
+      "severity": "low",
+      "category": "null-result interpretation",
+      "location": "content/research/ri06-organisational-ontologies.md and content/blog/when-an-organisational-ontology-helps.md, manufacturing-log preprint summary",
+      "finding": "The first text used found no overall advantage, which could be read as evidence of no benefit rather than failure to establish superiority.",
+      "disposition": "corrected and verified",
+      "verification": "Both pages now say did not establish an overall advantage. Their bounded-context wording agrees with the review, source appraisal and RI06-CL08. The landing also expressly excludes equivalence and universal uselessness."
+    },
+    {
+      "id": "RI06-FINAL-03",
+      "severity": "low",
+      "category": "reviewer correction to preserved interim record",
+      "location": "downloads/research/ri06/audit/specification-review.json, pending_completion_and_next_review item Inherited preprint inference",
+      "finding": "The reviewer's interim pending-check note incorrectly described CliSO example tests as 12 of 23 questions. The original RI06-E08 appraisal and the current corpus were already correct.",
+      "correction": "CliSO section 7 reports 23 competency questions tested on the Climate Change Knowledge Graph and 12 additional queries on example data, for 35 in the two reported groups. The 12 are not a subset of the 23.",
+      "disposition": "explicitly corrected by this final review; original interim file retained byte-for-byte as requested",
+      "verification": "Reopened the primary arXiv v1 HTML and inspected section 7/Table 2 context. The current E08 JSON/CSV/source-page description says 23 CQs on CCKG and 12 others on example data. Neither is presented as organisational outcome evidence.",
+      "primary_url": "https://arxiv.org/html/2612.34453v1#S7"
+    }
+  ],
+  "interim_dispositions": [
+    {
+      "id": "RI06-SPEC-01",
+      "status": "corrected and verified",
+      "location": "Representation specification section 5",
+      "result": "The example distinguishes retrospective evidence of authority valid at event time from evidence accessible to the actor at the time of decision. It preserves disputes about effective dates."
+    },
+    {
+      "id": "RI06-SPEC-02",
+      "status": "corrected and verified",
+      "location": "Representation specification section 7",
+      "result": "Implementation reports are described as historically reported support for specified features and exchanges; local producer-consumer interpretation still requires testing."
+    }
+  ],
+  "counts_and_trace_checks": {
+    "appraised_source_records": 18,
+    "source_record_groups": {
+      "foundation_standards_implementation": 8,
+      "technical_industrial": 8,
+      "additional_foundational_organisational": 2
+    },
+    "qualified_local_claims": 12,
+    "access_limited_leads": 2,
+    "source_page_entries": 18,
+    "unknown_source_or_claim_ids_found": 0,
+    "ledger_claim_source_ids_all_resolve": true,
+    "claim_12_is_explicit_original_design_synthesis_without_source_effect_claim": true,
+    "json_csv_rows_and_common_scalar_fields_agree": true,
+    "logged_query_strings": 38,
+    "logged_search_calls": 13,
+    "query_count_components": {
+      "foundations": {
+        "query_strings": 13,
+        "search_calls": 5
+      },
+      "empirical": {
+        "query_strings": 23,
+        "search_calls": 7
+      },
+      "additional_root": {
+        "query_strings": 2,
+        "reported_search_calls": 1
+      }
+    },
+    "query_count_method": "Foundation and empirical calls/strings were recomputed from logged batches; the additional stream has two exact strings, with one search call declared in reconciled search-counts.json. The sum is consistent. This is an activity count, not a screened-corpus denominator.",
+    "empirical_primary_access_events": 26,
+    "qualification_claim_to_source_union_mismatches": 0,
+    "new_trace_qualifications": 16,
+    "new_open_question_dispositions": 9,
+    "open_question_ids": [
+      "OI-OPEN-IQ-004",
+      "OI-OPEN-IQ-011",
+      "OI-OPEN-IQ-014",
+      "OI-OPEN-IQ-016",
+      "OI-OPEN-IQ-017",
+      "OI-OPEN-IQ-019",
+      "OI-OPEN-IQ-020",
+      "OI-OPEN-IQ-021",
+      "OI-OPEN-IQ-028"
+    ]
+  },
+  "preservation_checks": {
+    "prior_csv_rows_compared": 1559,
+    "prior_csv_rows_by_register": {
+      "TRACE": 366,
+      "OPEN": 201,
+      "DIAG": 992
+    },
+    "changed_prior_csv_fields": 0,
+    "json_existing_row_fields_preserved": true,
+    "json_changes_to_prior_scalar_paths_limited_to_metadata": [
+      "version",
+      "publication_status",
+      "previous_component_version"
+    ],
+    "original_proposition_markdown_rows_identical": 182,
+    "chapters_2_3_10_original_proposition_sections_identical": true,
+    "entire_inherited_glossary_body_retained": true,
+    "inherited_glossary_entries": 432,
+    "new_supplemental_technical_definitions": 8,
+    "core_construct_count": 47,
+    "original_diagnostic_counts": {
+      "failure_modes": 437,
+      "quality_dimensions": 205,
+      "indicator_groups": 97,
+      "semantic_indicators": 253
+    },
+    "new_permanent_proposition_ids": 0,
+    "new_evidence_grade_upgrades": 0,
+    "empirical_questions_closed": 0,
+    "protocol_frozen_hash_matches_manifest": true,
+    "baseline_file_hashes_and_lengths_checked_in_interim": 32,
+    "interim_copy_is_byte_identical": true,
+    "interim_review_sha256": "192990a516b1d003a4237ac0a79c137c16f6d2f79245200b367f6f338e826d21",
+    "matching_markdown_source_download_pairs": 10
+  },
+  "blank_record_checks": {
+    "optional_record_groups": 16,
+    "null_leaf_values_under_record": 105,
+    "all_record_leaf_values_null": true,
+    "metadata_separate_from_observation": true,
+    "null_meaning": "Unspecified, not false, zero, failure or evidence of absence",
+    "competency_question_worksheet_data_rows": 1,
+    "competency_question_worksheet_all_cells_blank": true,
+    "illustrative_scenarios": 10,
+    "all_scenarios_explicitly_not_executed": true,
+    "all_scenario_observed_results_blank": true,
+    "companion_new_test_table_record_cells_blank": true,
+    "fictional_case_changes": "Edition references and preservation record only; no retrospective tests or completed pending checks added."
+  },
+  "qualitative_checks_passed": [
+    {
+      "topic": "Source access and version fidelity",
+      "result": "Public availability is separated from inspected extent. Selective TOVE pages and limited standards sections remain disclosed. E03 uses a public manuscript with separate final metadata; E04 uses the inspected 2018 preprint rather than inaccessible final journal text; E05-E08 retain stated preprint versions. ONTOCOM and the 2016 interface paper remain access-limited leads."
+    },
+    {
+      "topic": "Evidence families and sample scope",
+      "result": "Optique E01-E03 are overlapping programme/pilot reports rather than independent organisational replications. Small participant counts are not summed into an independent sample. Lippolis E05 preserves the full-corpus GPT-4 test versus the three-story/45-CQ multi-model subset. OntoChat perceptions do not become controlled time savings."
+    },
+    {
+      "topic": "Formal and organisational inference",
+      "result": "Standards, consistency, conformance, CQs, task utility, qualitative observations and durable organisational outcomes retain separate roles. No source is said to validate OIBOK as a whole; no ontology-only causal effect is inferred from a bundled intervention."
+    },
+    {
+      "topic": "Six-question framework",
+      "result": "Coverage, logical consistency, record conformance, meaning in exchange, task/workflow utility and durable capability/outcomes align across the main review, specification, Guide, Companion, landing, blog and publication record. Research stages and chapter research tasks are distinct groupings, not competing six-part scores."
+    },
+    {
+      "topic": "Authority, time and governance",
+      "result": "Represented roles, provenance, mappings and inferred classifications do not grant permission. Valid time and recorded time are distinct from decision-time information availability. Disagreement, omitted perspectives, ownership, changed rules and costs remain explicit."
+    },
+    {
+      "topic": "Study status and comparisons",
+      "result": "Independent review, intended-user pretesting, technical execution, held-out comparison, prospective workflow study and persistence checks remain proposed. No local validator run, participant outcome, field test or fabricated effect estimate is claimed. Simpler alternatives, package confounds, adverse results, clustering, costs and later observation are addressed."
+    },
+    {
+      "topic": "Protocol transparency",
+      "result": "Adaptive purposive discovery and prior source exposure are disclosed; the protocol is not called preregistered. Search activity is not represented as exhaustive screening, citation saturation, a systematic-review denominator or independent human dual review."
+    },
+    {
+      "topic": "Publication boundary",
+      "result": "The landing, blog and publication record distinguish completed working research/editorial integration from outstanding empirical work. Technical supporting definitions do not extend the six operational capabilities or validated construct inventory."
+    }
+  ],
+  "supplementary_review_access": [
+    {
+      "date": "2026-12-28",
+      "source_id": "RI06-E08",
+      "primary_url": "https://arxiv.org/html/2612.34453v1",
+      "operations": [
+        "open URL",
+        "find 23",
+        "find twelve"
+      ],
+      "inspected_location": "Section 7, competency-question evaluation and Table 2 context",
+      "purpose": "Resolve reviewer's interim 12-of-23 error; confirm 23 CCKG questions plus 12 example-data questions.",
+      "effect_on_search_counts": "Additional direct verification only; no new search query or included source. The 38 search strings and 13 search calls remain the logged discovery totals."
+    }
+  ],
+  "reviewed_artifacts": [
+    {
+      "path": "content/blog/when-an-organisational-ontology-helps.md",
+      "sha256": "c2613c57584d23f4f6df8c96bb61fd3cfaf106846a3a0986645d15183f9b5102",
+      "bytes": 6564
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.11.md",
+      "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9",
+      "bytes": 228967
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.11.md",
+      "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130",
+      "bytes": 44587
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.11.md",
+      "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8",
+      "bytes": 58276
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.4.md",
+      "sha256": "1e0b98a17665257420a5429ed60b4b8bd0d484dc609d904f28772995ef0c2d7f",
+      "bytes": 55694
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.6.md",
+      "sha256": "a2c9538d42762ed77d318dc85bccbb372b6954940e5d6afb3fcd9c232dee2be3",
+      "bytes": 69133
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+      "sha256": "fef93ae2c3a56778094264ba99e45d62c0de3012ce08a969d6fc4d7a0ef3f64d",
+      "bytes": 140269
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.6.md",
+      "sha256": "07c51d78bd0235f0f2cf71a578dfa6b1a11f51a6a03de9b3644ba820b9ddd488",
+      "bytes": 127945
+    },
+    {
+      "path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.3.md",
+      "sha256": "3a04bf49372fb3c06c5f3a70e6c9ee4202d041331277e4757c3be606bba65456",
+      "bytes": 182440
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.8.md",
+      "sha256": "2e7380811a3f9d5e333422682424860ffb6a50798e3e3bb4493a8ec6db8ac43f",
+      "bytes": 96408
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.7.md",
+      "sha256": "59d26d00fd27319e76d8c7bfd3634453afb320c4dd208689ac3e734582ea15f8",
+      "bytes": 171321
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.7.md",
+      "sha256": "14b9fb77d3f18555dbcfee918c5052941b5a5abea365de32589e96e1cd4c340e",
+      "bytes": 72484
+    },
+    {
+      "path": "content/research/ri06-audit.md",
+      "sha256": "5c52ba7a9326146c9896d600ed8ad88f6dcd8146798aee5848f4178261550577",
+      "bytes": 6760
+    },
+    {
+      "path": "content/research/ri06-organisational-ontologies.md",
+      "sha256": "e03daec76357d5d116f8fb93b2772348ad0e3c7e557d3a67f9f48c69e0d1d1ac",
+      "bytes": 6930
+    },
+    {
+      "path": "content/research/ri06-publication-record.md",
+      "sha256": "da8c481860ad81c309bab59e0ead2a893a1a7f60b458ab5a47da820f75c2ea15",
+      "bytes": 8322
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "ec92c15ed911f6d63c94698ddab91ce1d06ba868b20b25a4cca9b9160f97c530",
+      "bytes": 28912
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.md",
+      "sha256": "3cb9e07a9fcc741b100f6dc094743b02649638a09256048d92d3ab70326d3c1f",
+      "bytes": 17343
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465",
+      "bytes": 10941
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "154b7d16cca75c4a6ba86d1af17fb14bca9971f39fdbabbae197aebc3c21cbe8",
+      "bytes": 14435
+    },
+    {
+      "path": "content/research/ri06-sources.md",
+      "sha256": "87fb641326f8720109e8da84649197a3d14d684be1b0ea0de4b790413651cbfe",
+      "bytes": 28662
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.md",
+      "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9",
+      "bytes": 228967
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.md",
+      "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130",
+      "bytes": 44587
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.md",
+      "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8",
+      "bytes": 58276
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.6.json",
+      "sha256": "5e8cfdfae65c4190a41fc88f676caefa515aa469f2e0109688d599203db6aa57",
+      "bytes": 1171497
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.6.csv",
+      "sha256": "183476abb5079dec145ef089f92d118ab247e42fb623c840dd09532dd6acc5e3",
+      "bytes": 140910
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.6.csv",
+      "sha256": "8c75b091ff2a69befcc0dbbfae6d215751773373fc82111ba868a0397ebf6d39",
+      "bytes": 23529
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.6.csv",
+      "sha256": "199e47f4ebf8165a52a566c07ae64ed57dfe02c1685d8bfb290447e921ab920c",
+      "bytes": 404769
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.6.csv",
+      "sha256": "53296e49a98e15af866de59906db6f43b39baf1ea7f7dca75054057dcfecb973",
+      "bytes": 61327
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.8.json",
+      "sha256": "b3fd5fccc6b7a1d4a8217383dad0358bb17fbcc154a63028854b08fb24d7c92c",
+      "bytes": 288893
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.8.csv",
+      "sha256": "54041d637fca665465df87a41b57126998a0d2de5af658d5f3e5ee452b8fdf85",
+      "bytes": 55010
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.8.csv",
+      "sha256": "647c35e6592214fe83f8b803da317dc09736c0e90314b20ee0cc9de032e030cc",
+      "bytes": 97767
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.7.csv",
+      "sha256": "340bf5fa2047f2b98a499a021a9c4f928a4510103860bf60fcc95362fbe6f43e",
+      "bytes": 10749
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.7.json",
+      "sha256": "b4ec5bd43342574ea4f26fe4e942fbd9fb050105609200b31a95d9ae34fb1805",
+      "bytes": 1024336
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.7.csv",
+      "sha256": "f2043c641d6c2d8ceb1a0dec68353ba93dd90781942622ff389374ff12d28c67",
+      "bytes": 26788
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.7.csv",
+      "sha256": "67c0f0273de12ea427b3179713168fdb14470c00881dce922343b74d86e74aa2",
+      "bytes": 2604
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.7.csv",
+      "sha256": "9e16f0ff2f3ad5edb75a0cd93e3ca36bc2c024ca1f4b5bba6ffe709f11e0eb2d",
+      "bytes": 28150
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.7.csv",
+      "sha256": "69b4e5ed298a211ab67a81ef937d6ece4b2d25c499eca7315e513c947e1215b5",
+      "bytes": 472595
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.7.csv",
+      "sha256": "e3e11cf9c5256172f2fa961496f5aea842fadcea15c891b0503a64ecd819efb7",
+      "bytes": 14937
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Baseline-and-Protocol-Manifest-v0.1-2026-12-28.json",
+      "sha256": "3c5c63f334b533f61c3310a83fe4985e1d9d7b51b8633875e9b54cc5a8f8af7e",
+      "bytes": 7035
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Claim-Ledger-v0.1-2026-12-28.csv",
+      "sha256": "d581405618e74f36b8a4fe8b43dd94a5a7fe98b153494170649bfbc4827301e5",
+      "bytes": 5212
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "dbe9cae12964bc3d4d25d5fe4a935c5297501d43621a96eec9e635d5b3a9a028",
+      "bytes": 7943
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Competency-Question-Worksheet-v0.1-2026-12-28.csv",
+      "sha256": "747e28c68c68abc07c1770f03036a59da8bce50745dd84f2088b31005254e9c9",
+      "bytes": 276
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "ec92c15ed911f6d63c94698ddab91ce1d06ba868b20b25a4cca9b9160f97c530",
+      "bytes": 28912
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Executed-Audit-v0.1-2026-12-28.md",
+      "sha256": "5c52ba7a9326146c9896d600ed8ad88f6dcd8146798aee5848f4178261550577",
+      "bytes": 6760
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Illustrative-Test-Scenarios-v0.1-2026-12-28.csv",
+      "sha256": "0319a570eae6e6de1e7009ead97a8c2a015366055f261625e498d5ead26c7b3e",
+      "bytes": 2205
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Publication-Record-v0.1-2026-12-28.md",
+      "sha256": "da8c481860ad81c309bab59e0ead2a893a1a7f60b458ab5a47da820f75c2ea15",
+      "bytes": 8322
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Representation-Evaluation-Template-v0.1-2026-12-28.json",
+      "sha256": "a05ef988d11367ec3a2ad6cfbe4cae1135e5fc104e13c3d167211c312c10dd88",
+      "bytes": 4325
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.md",
+      "sha256": "3cb9e07a9fcc741b100f6dc094743b02649638a09256048d92d3ab70326d3c1f",
+      "bytes": 17343
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465",
+      "bytes": 10941
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.csv",
+      "sha256": "f7893037feabece794f1e26ec2c70a9db944716f755559a2d4f4edc06068aae4",
+      "bytes": 26406
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.json",
+      "sha256": "268ad0487a75837b2bf94d7b854f707cdbcb375464b7e36ad9336da7f82b8962",
+      "bytes": 36693
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.md",
+      "sha256": "87fb641326f8720109e8da84649197a3d14d684be1b0ea0de4b790413651cbfe",
+      "bytes": 28662
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "154b7d16cca75c4a6ba86d1af17fb14bca9971f39fdbabbae197aebc3c21cbe8",
+      "bytes": 14435
+    },
+    {
+      "path": "downloads/research/ri06/audit/empirical-search-and-access.json",
+      "sha256": "ea7bd675511714529be1d229c07ab8397fc82eaf041e250471a5320b688775a5",
+      "bytes": 10626
+    },
+    {
+      "path": "downloads/research/ri06/audit/foundations-search-and-access.json",
+      "sha256": "990d4596f943d0d6dea1112f07d35b5216feae581b97de84a66c1258971f42b2",
+      "bytes": 7406
+    },
+    {
+      "path": "downloads/research/ri06/audit/ri06-integration-preservation.json",
+      "sha256": "44493ae70351d4c333239690f1c492a4f10b3bcd1a8e4ca4e1494f25934c08ad",
+      "bytes": 1415
+    },
+    {
+      "path": "downloads/research/ri06/audit/root-search-and-access.json",
+      "sha256": "e45cbc0a07cfc7d308674b47740a8b8ef2b940df3200a6f83d921b7811c6c13d",
+      "bytes": 2808
+    },
+    {
+      "path": "downloads/research/ri06/audit/search-counts.json",
+      "sha256": "eae2657d1c3b11b665795a8d702845bcb848867bce3ed47c4a95da3efdb62c7d",
+      "bytes": 338
+    },
+    {
+      "path": "downloads/research/ri06/audit/specification-review.json",
+      "sha256": "192990a516b1d003a4237ac0a79c137c16f6d2f79245200b367f6f338e826d21",
+      "bytes": 9486
+    }
+  ],
+  "reviewed_artifact_count": 59,
+  "limitations": [
+    "This review is AI-assisted and the reviewer previously contributed evidence appraisals; it is not independent human methodological or domain review.",
+    "Source and claim checks use the disclosed inspected versions and access depths. They do not claim fresh full-text reading of every source or replication of published study results.",
+    "The final-pass primary retrieval was a narrow check of the CliSO count. Its results correct the review note without adding evidence of organisational effectiveness.",
+    "Reviewed hashes identify a snapshot. Later substantive edits require a proportionate recheck.",
+    "PDF rendering, website routes, build/CI, download packaging and live deployment were not tested by this reviewer; their separate publication QA records must support those publication claims.",
+    "Future human review, user pretesting and empirical research are limitations of the programme, not unresolved defects in this editorial consistency pass."
+  ]
+}

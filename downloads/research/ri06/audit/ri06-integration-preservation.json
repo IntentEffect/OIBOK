@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "date": "2026-12-28",
+  "scope": "RI-06 chapter, glossary and additive-register publication integrity; no empirical validation",
+  "source_open_items": 173,
+  "integrated_questions": 28,
+  "ri06_dispositions": 9,
+  "trace_counts": [
+    11,
+    9,
+    103,
+    14,
+    47,
+    182
+  ],
+  "qualified_propositions": 16,
+  "diagnostic_counts": [
+    437,
+    205,
+    97,
+    253
+  ],
+  "existing_json_row_fields_and_csv_cells_preserved": true,
+  "original_proposition_table_rows_preserved": true,
+  "previous_optional_templates_preserved": true,
+  "chapter_versions": {
+    "2": "0.4",
+    "3": "0.6",
+    "10": "0.9"
+  },
+  "chapter_2_and_3_original_proposition_sections_preserved": true,
+  "chapter_10_integrated_proposition_section_preserved": true,
+  "glossary_version": "0.3",
+  "inherited_glossary_body_preserved": true,
+  "inherited_entries": 432,
+  "supplemental_technical_definitions": 8,
+  "new_core_constructs": 0,
+  "unchanged_input_files": 23,
+  "source_claim_trace": {
+    "RI06-CL01": [
+      "RI06-F01",
+      "RI06-R01"
+    ],
+    "RI06-CL02": [
+      "RI06-F03"
+    ],
+    "RI06-CL03": [
+      "RI06-F05",
+      "RI06-F07"
+    ],
+    "RI06-CL04": [
+      "RI06-F04",
+      "RI06-F06",
+      "RI06-F08"
+    ],
+    "RI06-CL05": [
+      "RI06-F02",
+      "RI06-R02"
+    ],
+    "RI06-CL10": [
+      "RI06-F03",
+      "RI06-F04",
+      "RI06-F06"
+    ],
+    "RI06-CL12": []
+  }
+}

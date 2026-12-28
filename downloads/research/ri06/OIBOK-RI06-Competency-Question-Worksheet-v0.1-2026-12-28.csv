@@ -1,0 +1,2 @@
+question_id,existing_case_id,intended_user,work_question,time_and_scope,reference_evidence,expected_answer_type,expected_unknown_or_dispute,model_and_query_version,reserved_case_status,assessor,observed_answer,correctness_and_limits,review_effort,disposition
+,,,,,,,,,,,,,,

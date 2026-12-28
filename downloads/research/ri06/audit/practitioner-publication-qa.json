@@ -1,0 +1,605 @@
+{
+  "record_id": "RI06-PRACTITIONER-QA-001",
+  "version": "0.7.11",
+  "preparation_date": "2026-12-28",
+  "date_context": "Australia/Sydney",
+  "status": "passed scoped preservation and layout checks",
+  "builder": "scripts/guide/build_ri06_update.py",
+  "runtime": "CODEX_PRIMARY_RUNTIME_PYTHON",
+  "rendering": "Two-pass DOCX rendering using the documents skill renderer, with static contents refreshed from the first PDF and checked against the final PDF.",
+  "total_final_pages": 156,
+  "checks": {
+    "all_prior_input_hashes_unchanged": true,
+    "all_original_table_XML_preserved_in_order": true,
+    "original_media_styles_and_theme_byte_identical": true,
+    "original_sections_and_inline_figure_counts_preserved": true,
+    "fictional_cases_decisions_observations_and_pending_checks_preserved": true,
+    "all_new_source_text_in_final_DOCX": true,
+    "all_download_markdown_exact_to_source": true,
+    "all_static_contents_heading_targets_verified": true,
+    "six_distinct_questions_present": [
+      "Representation coverage:",
+      "Logical consistency:",
+      "Record conformance:",
+      "Meaning preserved in exchange:",
+      "Bounded task and workflow utility:",
+      "Durable organisational capability and outcomes:"
+    ],
+    "no_maturity_scale_or_automatic_progression_stated": true,
+    "new_companion_optional_table_rows": 6,
+    "new_companion_response_cells_all_blank": true,
+    "current_Guide_opening_summary_corrected": true
+  },
+  "visual_review": {
+    "Guide": {
+      "pages": 95,
+      "all_pages_contact_sheet_review": true,
+      "individually_opened_full_render_pages_before_summary_correction": [
+        2,
+        4,
+        28,
+        29,
+        30,
+        84,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "summary_correction": {
+        "record_id": "RI06-GUIDE-SUMMARY-CORRECTION-QA",
+        "date": "2026-12-28",
+        "reviewer": "AI assistant /root/ri06_sources",
+        "status": "pass",
+        "change": "Corrected the How to use this guide opening paragraph to describe the 0.7.11 Chapter 3 representation extension and retained preceding human-AI guidance.",
+        "previous_pdf_sha256": "249c710220cc5089a9afb2e999fc7dfc9978dc47c598afad866b3a846e939e96",
+        "final_pdf_sha256": "fba0093cfcdb9e5e363fa1d1e5d7c80fc8e7ba5671cfed028645e08f37690aa1",
+        "final_docx_sha256": "4a21e5ed0d13d892be478219b7a90f3d7015be0ab7941f0089e33f9c98629368",
+        "final_page_count": 95,
+        "prior_review_page_count": 95,
+        "individual_full_render_pages_inspected_after_correction": [
+          9,
+          10
+        ],
+        "visual_findings": [
+          "Corrected summary is complete and readable on page 9 with no clipping, overlap or overflow.",
+          "Page 10 table borders and text are clean. No content or pagination change was detected outside page 9."
+        ],
+        "comparison": {
+          "method": "PyMuPDF exact text/word-coordinate comparison on all pages plus page raster comparison at 72 dpi",
+          "pages_with_identical_text_and_word_positions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ],
+          "raster_exact_page_count": 69,
+          "other_raster_differences": {
+            "pages": [
+              10,
+              11,
+              13,
+              18,
+              24,
+              25,
+              28,
+              29,
+              33,
+              36,
+              47,
+              49,
+              50,
+              51,
+              54,
+              60,
+              61,
+              64,
+              67,
+              69,
+              70,
+              76,
+              78,
+              84,
+              85
+            ],
+            "description": "At 72 dpi, each of these 25 pages differs only on one to three single-pixel vertical columns at table borders. Their text and word positions are exactly equal.",
+            "maximum_different_pixels_per_page": 574,
+            "maximum_channel_difference_out_of_255": 11
+          }
+        },
+        "prior_review_scope": "The original all-page contact-sheet review and 16 full-render page inspections refer to the previous PDF hash. Current page 9 was inspected after correction; all other pages retain identical text and word positions. Raster comparison and the inspected current table page resolve the observed minor border shading differences.",
+        "blocking_findings": [],
+        "limitations": [
+          "This is AI-assisted editorial verification, not independent human review or empirical validation."
+        ]
+      },
+      "status": "pass",
+      "blocking_findings": []
+    },
+    "Working-Companion": {
+      "pages": 39,
+      "individually_opened_full_render_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "blocking_findings": []
+    },
+    "Silvergum-Case-Pack": {
+      "pages": 22,
+      "individually_opened_full_render_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "blocking_findings": []
+    },
+    "scope_note": "Guide: all pages in contact sheets plus 16 individual full-resolution pages before a one-paragraph summary correction; subsequent changed-page inspection and pixel comparison are recorded separately. Companion and Silvergum: every final page individually opened at original render resolution. These are AI-assisted editorial checks, not independent human review or user testing."
+  },
+  "layout_decisions": [
+    "Retained original template styles, fonts, embedded diagrams, sections and all original tables.",
+    "Added one compact optional six-row blank table. Removed an initial new front paragraph and forced break after visual review to avoid sparse spill pages.",
+    "Kept inherited Companion sparse pages 10 and 32; baseline PDF text comparison confirmed their existing content and placement relative to preserved sections.",
+    "Added one Guide page and one Companion page. Silvergum remains 22 pages."
+  ],
+  "books": [
+    {
+      "book": "Guide",
+      "version": "0.7.11",
+      "docx": "downloads/guide/OIBOK-Guide-Draft-0.7.11.docx",
+      "source": "content/guide/guide-draft-0.7.11.md",
+      "original_tables": 24,
+      "final_tables": 24,
+      "sections": 19,
+      "figures": 9,
+      "fictional_XML_preservation": "verified",
+      "media_theme_styles": "byte-identical",
+      "input_sha256": {
+        "content/guide/guide-draft-0.7.10.md": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+        "downloads/guide/OIBOK-Guide-Draft-0.7.10.docx": "5c57823022b50c4130ffefa3dfbab2cd6a8dc02d3d79b3145304dfc4b3206825"
+      },
+      "pages": 95,
+      "static_contents_targets_verified": [
+        {
+          "heading": "Quick start",
+          "page": 5,
+          "heading_at_target": true
+        },
+        {
+          "heading": "How to use this guide",
+          "page": 9,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Choose the depth of the review",
+          "page": 10,
+          "heading_at_target": true
+        },
+        {
+          "heading": "1 Understand organisational intelligence",
+          "page": 12,
+          "heading_at_target": true
+        },
+        {
+          "heading": "2 Start with a worthwhile problem",
+          "page": 16,
+          "heading_at_target": true
+        },
+        {
+          "heading": "2A Diagnose what is breaking down",
+          "page": 20,
+          "heading_at_target": true
+        },
+        {
+          "heading": "3 Understand the work and its knowledge",
+          "page": 23,
+          "heading_at_target": true
+        },
+        {
+          "heading": "4 Clarify decisions coordination and execution",
+          "page": 31,
+          "heading_at_target": true
+        },
+        {
+          "heading": "5 Design how people and AI work together",
+          "page": 38,
+          "heading_at_target": true
+        },
+        {
+          "heading": "6 Evaluate the change",
+          "page": 44,
+          "heading_at_target": true
+        },
+        {
+          "heading": "7 Turn experience into lasting capability",
+          "page": 56,
+          "heading_at_target": true
+        },
+        {
+          "heading": "8 Tailor and extend the approach",
+          "page": 62,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Appendix A Worked examples",
+          "page": 66,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Appendix B Facilitating the work",
+          "page": 78,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Appendix C Research chapters and practical tools",
+          "page": 84,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Appendix D Sources and version record",
+          "page": 86,
+          "heading_at_target": true
+        }
+      ],
+      "source_text_in_final_docx": true,
+      "markdown_download_exact": true,
+      "old_inputs_unchanged": true,
+      "outputs": [
+        {
+          "path": "content/guide/guide-draft-0.7.11.md",
+          "bytes": 228967,
+          "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.md",
+          "bytes": 228967,
+          "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.docx",
+          "bytes": 2907153,
+          "sha256": "4a21e5ed0d13d892be478219b7a90f3d7015be0ab7941f0089e33f9c98629368"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.pdf",
+          "bytes": 3404697,
+          "sha256": "fba0093cfcdb9e5e363fa1d1e5d7c80fc8e7ba5671cfed028645e08f37690aa1"
+        }
+      ]
+    },
+    {
+      "book": "Working-Companion",
+      "version": "0.7.11",
+      "docx": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.docx",
+      "source": "content/guide/working-companion-draft-0.7.11.md",
+      "original_tables": 22,
+      "final_tables": 23,
+      "sections": 7,
+      "figures": 3,
+      "fictional_XML_preservation": "verified",
+      "media_theme_styles": "byte-identical",
+      "input_sha256": {
+        "content/guide/working-companion-draft-0.7.10.md": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+        "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.docx": "ae43496e8599933adace2fddfe4c174b65e97572aaaf052fc3a23fa426cb1b48"
+      },
+      "pages": 39,
+      "static_contents_targets_verified": [
+        {
+          "heading": "1 Choose the depth of the review",
+          "page": 4,
+          "heading_at_target": true
+        },
+        {
+          "heading": "2 Prepare one connected inquiry",
+          "page": 7,
+          "heading_at_target": true
+        },
+        {
+          "heading": "3 Carry the records forward",
+          "page": 10,
+          "heading_at_target": true
+        },
+        {
+          "heading": "4 Read the worked examples",
+          "page": 23,
+          "heading_at_target": true
+        },
+        {
+          "heading": "5 Review the guide in practice",
+          "page": 31,
+          "heading_at_target": true
+        },
+        {
+          "heading": "6 Blank practitioner feedback record",
+          "page": 33,
+          "heading_at_target": true
+        },
+        {
+          "heading": "7 Sources and rights",
+          "page": 37,
+          "heading_at_target": true
+        }
+      ],
+      "source_text_in_final_docx": true,
+      "markdown_download_exact": true,
+      "old_inputs_unchanged": true,
+      "outputs": [
+        {
+          "path": "content/guide/working-companion-draft-0.7.11.md",
+          "bytes": 58276,
+          "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.md",
+          "bytes": 58276,
+          "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.docx",
+          "bytes": 1073407,
+          "sha256": "617ca29cce5221840306e5c7dad7753dcd953b1d60890ecf85591a126b724f4e"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.pdf",
+          "bytes": 1313053,
+          "sha256": "80c2efbc2e7119df50e878a5f3cc1b9e0840f53e6ec0537706541d431c48f9c3"
+        }
+      ]
+    },
+    {
+      "book": "Silvergum-Case-Pack",
+      "version": "0.7.11",
+      "docx": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.docx",
+      "source": "content/guide/silvergum-case-pack-draft-0.7.11.md",
+      "original_tables": 10,
+      "final_tables": 10,
+      "sections": 1,
+      "figures": 0,
+      "fictional_XML_preservation": "verified",
+      "media_theme_styles": "byte-identical",
+      "input_sha256": {
+        "content/guide/silvergum-case-pack-draft-0.7.10.md": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+        "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.docx": "28f257e81ac7bba5e5a4baf55d195a8f769147069f68a554240a09977450179c"
+      },
+      "pages": 22,
+      "static_contents_targets_verified": [
+        {
+          "heading": "How to use this case pack",
+          "page": 2,
+          "heading_at_target": true
+        },
+        {
+          "heading": "1 Case index and sequence",
+          "page": 4,
+          "heading_at_target": true
+        },
+        {
+          "heading": "2 Completed Practice Review SG-01",
+          "page": 6,
+          "heading_at_target": true
+        },
+        {
+          "heading": "3 Completed diagnostic record DG-SG-01",
+          "page": 9,
+          "heading_at_target": true
+        },
+        {
+          "heading": "4 Completed Outcome and Learning Record OL-SG-01",
+          "page": 10,
+          "heading_at_target": true
+        },
+        {
+          "heading": "5 Completed exception and ownership records",
+          "page": 14,
+          "heading_at_target": true
+        },
+        {
+          "heading": "6 Completed cross-team decision CT-SG-01",
+          "page": 15,
+          "heading_at_target": true
+        },
+        {
+          "heading": "7 What to transfer into your own review",
+          "page": 16,
+          "heading_at_target": true
+        },
+        {
+          "heading": "8 Proposed follow-up exercise: return work and check its representation",
+          "page": 17,
+          "heading_at_target": true
+        },
+        {
+          "heading": "9 Proposed follow-up exercise: change the working arrangement",
+          "page": 20,
+          "heading_at_target": true
+        },
+        {
+          "heading": "Sources version and rights",
+          "page": 20,
+          "heading_at_target": true
+        }
+      ],
+      "source_text_in_final_docx": true,
+      "markdown_download_exact": true,
+      "old_inputs_unchanged": true,
+      "outputs": [
+        {
+          "path": "content/guide/silvergum-case-pack-draft-0.7.11.md",
+          "bytes": 44587,
+          "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.md",
+          "bytes": 44587,
+          "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.docx",
+          "bytes": 1044326,
+          "sha256": "346f7b3cf4ad290ba13dfa18094b625bb4cd68373de994423da2e3f522952a7b"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.pdf",
+          "bytes": 291177,
+          "sha256": "6ef534d3d65aebcd4bf3d32b1f287e9f7df0496419ec4f8d8c9845d82c3150bb"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No ontology implementation, reasoning test, SHACL validation, interchange experiment, competency-question execution or organisational evaluation was performed.",
+    "All new practitioner fields are proposed practice. Independent review, intended-user testing and field evaluation remain pending.",
+    "Final render images and detailed visual logs remain in task scratch. This compact record reports their actual review scope."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "initiative": "RI-06",
+    "version": "0.1",
+    "date": "2026-12-28",
+    "status": "Blank optional candidate recording aid; no observations or test results",
+    "field_group_count": 16,
+    "null_meaning": "Unspecified; not false, zero, failure or evidence of absence",
+    "implementation_status": "Not a JSON Schema, SHACL shape or executable ontology",
+    "specification": "https://oibok.org/research/ri-06/representation-specification/"
+  },
+  "record": {
+    "scope": {
+      "existing_case_id": null,
+      "workflow": null,
+      "organisational_unit": null,
+      "purpose": null,
+      "intended_user": null,
+      "decision_owner": null,
+      "period": null
+    },
+    "competency_question": {
+      "question_id": null,
+      "question": null,
+      "expected_answer_type": null,
+      "reference_evidence": null,
+      "allowed_unknown_or_abstention": null,
+      "assessment_method": null
+    },
+    "representation": {
+      "profile_id": null,
+      "profile_version": null,
+      "concepts_and_relations": null,
+      "assumptions": null,
+      "exclusions": null,
+      "implementation_reference": null
+    },
+    "sources": {
+      "evidence_refs": null,
+      "source_versions": null,
+      "asserted_by": null,
+      "producing_activity": null,
+      "verification_status": null,
+      "access_scope": null
+    },
+    "mappings": {
+      "source_term_or_record": null,
+      "target_term_or_record": null,
+      "mapping_relation": null,
+      "scope_and_direction": null,
+      "justification": null,
+      "review_owner": null,
+      "mapping_version": null
+    },
+    "declared_time": {
+      "valid_from": null,
+      "valid_to": null,
+      "observed_at": null,
+      "recorded_at": null,
+      "timezone_and_precision": null,
+      "superseded_at": null
+    },
+    "authority": {
+      "role_evidence": null,
+      "appointment_evidence": null,
+      "delegation_evidence": null,
+      "action_scope": null,
+      "conditions": null,
+      "expiry_or_revocation_check": null,
+      "execution_policy_reference": null
+    },
+    "claim_assessment": {
+      "claim_id": null,
+      "assessment_state": null,
+      "supporting_evidence": null,
+      "contrary_evidence": null,
+      "disagreement": null,
+      "assessor": null
+    },
+    "technical_checks": {
+      "representation_coverage": null,
+      "consistency_result": null,
+      "reasoner_and_semantics": null,
+      "record_conformance_result": null,
+      "shape_or_schema_version": null,
+      "data_and_target_scope": null,
+      "untested_requirements": null
+    },
+    "exchange": {
+      "producer": null,
+      "consumer": null,
+      "profile_versions": null,
+      "test_case": null,
+      "expected_interpretation": null,
+      "observed_interpretation": null,
+      "information_loss": null
+    },
+    "comparison": {
+      "alternatives": null,
+      "primary_criterion": null,
+      "independent_reference": null,
+      "reserved_case_set": null,
+      "assignment_plan": null,
+      "acceptance_and_pause_conditions": null
+    },
+    "exposure": {
+      "assigned_arrangement": null,
+      "actual_use": null,
+      "training": null,
+      "support": null,
+      "source_and_interface_versions": null,
+      "model_prompt_and_output_constraints": null,
+      "deviations": null
+    },
+    "observations": {
+      "eligible_denominator": null,
+      "pending_cases": null,
+      "task_result": null,
+      "workflow_result": null,
+      "later_result": null,
+      "errors_and_near_misses": null,
+      "missingness_and_uncertainty": null
+    },
+    "effort_and_distribution": {
+      "creation_effort": null,
+      "data_and_mapping_effort": null,
+      "training_effort": null,
+      "review_and_correction_effort": null,
+      "ongoing_maintenance_effort": null,
+      "migration_and_retirement_effort": null,
+      "affected_roles_and_recipients": null
+    },
+    "change": {
+      "change_request": null,
+      "affected_terms_mappings_consumers": null,
+      "impact_review": null,
+      "approved_version": null,
+      "migration": null,
+      "retest": null,
+      "rollback_or_retirement": null
+    },
+    "review": {
+      "reviewer": null,
+      "review_date": null,
+      "evidence_limitations": null,
+      "decision": null,
+      "rationale": null,
+      "next_check": null
+    }
+  }
+}
