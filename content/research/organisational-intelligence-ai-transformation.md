@@ -54,7 +54,7 @@ The RI-01 working editions carry the focused editorial amendments. The [publicat
 | --- | --- |
 | [Knowledge and Expertise: working edition](/knowledge/knowledge-and-expertise/working/) | Task-performance augmentation and synergy, preserving the separate meaning of capability augmentation. |
 | [Outcomes, Feedback and Evaluation: working edition](/knowledge/outcomes-feedback-and-evaluation/working/) | Assignment, access, actual use and the effect being estimated. |
-| [Integrated and Responsible Organisational Intelligence: working edition](/knowledge/integrated-and-responsible-organisational-intelligence/working/) | Fair adjacent-construct comparisons, claim-type distinctions and targeted comparative tests. |
+| [Integrated and Responsible Organisational Intelligence: working edition](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-4/) | Fair adjacent-construct comparisons, claim-type distinctions and targeted comparative tests. |
 | [Guide draft 0.7.6: Evaluate the change](/guide/evaluate/) | Practical recording of access and use within the existing evaluation process. |
 | [Outcome and Learning Record](/tools/outcome-and-learning/) | Additional exposure and interpretation prompts in the existing working record. |
 

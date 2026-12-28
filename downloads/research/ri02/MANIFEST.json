@@ -1,0 +1,95 @@
+{
+  "package": "OIBOK RI-02 working research publication",
+  "version": "0.2",
+  "date": "2026-12-28",
+  "baseline": "496a9047466bd66bb144ff8f4a3cc351bc8220c2",
+  "status": "Published working research; no empirical validation",
+  "publication_record": "https://oibok.org/research/ri02-publication-record/",
+  "files": [
+    {
+      "path": "OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+      "bytes": 35786,
+      "sha256": "0695c5cba5d0e044b62c7efbdb3cd664e9a579367520afd7ec0961ff0a978342"
+    },
+    {
+      "path": "OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.pdf",
+      "bytes": 131898,
+      "sha256": "4c35704ad9f715c35bca4f75cd63e9611a7e7d1361c44fda0598fc1572900596"
+    },
+    {
+      "path": "OIBOK-RI02-Baseline-Audit-2026-12-28.md",
+      "bytes": 18880,
+      "sha256": "a6a2c7ca5604cccbaed9899dd100a1dd74d3408a8e3c70ba2cc80f29736b1b19"
+    },
+    {
+      "path": "OIBOK-RI02-Baseline-Manifest-2026-12-28.json",
+      "bytes": 85276,
+      "sha256": "86f8b5777d578e72c7924bc85bf2bea2d3d6bd6ab4ec7d56a1c24a7248124ec2"
+    },
+    {
+      "path": "OIBOK-RI02-Claim-to-Evidence-Matrix-2026-12-28.csv",
+      "bytes": 2479,
+      "sha256": "389f5539354dc7d4e198dd7b92cba9f544bcf4f7279a515222e98cdba7253938"
+    },
+    {
+      "path": "OIBOK-RI02-Evidence-Register-2026-12-28.csv",
+      "bytes": 50459,
+      "sha256": "bc24eaa43c4b8a9843f7c637fb02c9dde212adbfe0c3497a7a358a97e8540cc1"
+    },
+    {
+      "path": "OIBOK-RI02-Evidence-Register-2026-12-28.json",
+      "bytes": 83549,
+      "sha256": "0655a6a8189056ab4362954ac969b527285d56505b0f8727406e0ab755a46d73"
+    },
+    {
+      "path": "OIBOK-RI02-Executed-Method-and-Review-Record-2026-12-28.md",
+      "bytes": 8997,
+      "sha256": "e3a30813c47271ed4a7e4bfe45163c15d2b22d4af6a927346318612506d01cfe"
+    },
+    {
+      "path": "OIBOK-RI02-Executed-Queries-2026-12-28.csv",
+      "bytes": 9523,
+      "sha256": "b1dab4788de33779f68e576384a47cb5a5c5b49e988c62b5250b6fae30b050dc"
+    },
+    {
+      "path": "OIBOK-RI02-Observation-Template-2026-12-28.csv",
+      "bytes": 402,
+      "sha256": "b8266d851fd119c96ba9034c5e9b94d2a90301f1361f23e4e50b8a7613b639fb"
+    },
+    {
+      "path": "OIBOK-RI02-Proposed-Amendments-v0.2-2026-12-28.md",
+      "bytes": 22226,
+      "sha256": "03e57abcdeef46a88f15351263d947b1b6ae0a385d6a28ca933ff20a9956b8e3"
+    },
+    {
+      "path": "OIBOK-RI02-README-2026-12-28.md",
+      "bytes": 7516,
+      "sha256": "e1af31148d5f38fc3985e410280c916810426c84c0a2695e286c4bb711d627a9"
+    },
+    {
+      "path": "OIBOK-RI02-Research-Protocol-v0.1-2026-12-28.md",
+      "bytes": 21278,
+      "sha256": "c158bcf805a5cb8913f763adb196df56f1a9591bc07dcb696a329964745e316a"
+    },
+    {
+      "path": "OIBOK-RI02-Review-v0.2-2026-12-28.md",
+      "bytes": 43421,
+      "sha256": "0b7c27fdbf3b4bab2727564e46822300a6ffdd65639daaf673538a940bb26890"
+    },
+    {
+      "path": "OIBOK-RI02-Review-v0.2-2026-12-28.pdf",
+      "bytes": 126426,
+      "sha256": "b546e25ce94abc90e010fe36104cf82e732a61edca831324757b09d5bf00119d"
+    },
+    {
+      "path": "OIBOK-RI02-Search-and-Retrieval-Log-2026-12-28.json",
+      "bytes": 200477,
+      "sha256": "125ca5c2e4aaf8190289dac3a761aeae930cfec20bc7860a0eb27df09e02080f"
+    },
+    {
+      "path": "OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md",
+      "bytes": 23657,
+      "sha256": "833c94923db4921b3adb4080c3e9620aaa418a231f41f4c45f7d6a854234db29"
+    }
+  ]
+}

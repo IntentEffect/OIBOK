@@ -30,6 +30,14 @@ Separate what a source reports from your interpretation. Say whether you inspect
 
 Check the existing source register and earlier issues before proposing research already covered. Explain what has changed if there is a replication, correction, retraction, new dataset or materially different finding. Map the proposal to the relevant chapter and proposition where possible. The [research methodology](/methodology/) explains the evidence standard in more detail.
 
+### Measurement sources and instrument lineage
+
+For a measurement contribution, record the instrument edition, language, adaptation and scoring rules used in each study. Keep participant, team and organisation counts separate. Identify reused datasets, internal split samples and pooled reanalyses so related evidence is not presented as independent replication.
+
+Link article corrections to the original source and use the corrected results. Describe exactly what was inspected: an abstract reporting validation does not provide a full appraisal of that validation. Establish instrument permissions before operational reuse, and do not reproduce proprietary item banks as an OIBOK product.
+
+The [RI-02 review](/research/organisational-intelligence-measurement-assessment/) and [evidence register](/downloads/research/ri02/OIBOK-RI02-Evidence-Register-2026-12-28.csv) illustrate the source-access and lineage fields. Contributions should state the specific interpretation and use that their evidence supports.
+
 ## Blog articles
 
 The [OIBOK blog](/blog/) welcomes perspectives, practical guidance and authorised accounts of using the ideas in real work. Propose a topic through the issue tracker or submit a draft with a short summary, intended audience, relevant OIBOK chapters and supporting sources. Suggest the author credit and disclose material AI assistance, relevant interests and any previous publication.

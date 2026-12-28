@@ -1,5 +1,15 @@
 # Versions and corrections
 
+## 28 December 2026 · Organisational intelligence measurement and assessment
+
+Publish the [RI-02 working research edition 0.2](/research/organisational-intelligence-measurement-assessment/), with a 33-source critical review, eight-card candidate assessment, six hypotheses, feasibility pilot plan, evidence and search registers, and downloadable research package.
+
+Apply ten confirmed documentation corrections and resolve one traceability-field convention in diagnostic and traceability working registers **0.3**, open-question working register **0.4** and Chapter 10 working edition **0.5**. The current inventory remains **205 quality IDs**, including **eight Sense qualities**. Q12 is identified as indicator-linked for Sense and does not create an additional quality dimension. The [publication record](/research/ri02-publication-record/) records the decisions and version boundaries.
+
+Publish Guide, Working Companion and Silvergum draft **0.7.7**, with matching Markdown, Word and PDF editions. The Guide explains how to inspect evidence in a bounded workflow without converting the proposed profile into an overall organisational score. Earlier practical editions and completed fictional observations remain available.
+
+This release improves the documentation and makes the assessment proposal inspectable. It does not establish reliability, validity, organisation-wide measurement, independent peer review or a field result, and does not constitute a complete OIBOK 1.1 release. Research release 1.0, the earlier RI-01 working editions and source fingerprints are preserved.
+
 ## 28 December 2026 · Organisational intelligence and AI transformation
 
 Publish the [RI-01 academic review](/research/organisational-intelligence-ai-transformation/), its 44-source evidence register, twelve-claim matrix, six candidate hypotheses and [public article](/blog/organisational-intelligence-and-ai-transformation/), Article **1.0**.
