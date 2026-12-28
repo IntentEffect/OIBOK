@@ -1,0 +1,13 @@
+{
+  "foundation_query_strings": 13,
+  "foundation_search_calls": 5,
+  "empirical_query_strings": 23,
+  "empirical_search_calls": 7,
+  "empirical_access_events": 26,
+  "root_query_strings": 2,
+  "root_search_calls": 1,
+  "appraised_sources": 18,
+  "unresolved_primary_leads": 2,
+  "logged_query_strings": 38,
+  "logged_search_calls": 13
+}
