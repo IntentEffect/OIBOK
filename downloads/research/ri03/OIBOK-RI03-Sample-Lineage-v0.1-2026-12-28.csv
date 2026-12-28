@@ -1,0 +1,53 @@
+canonical_report_id,report_id,study_id,sample_id,sample_overlap_status,level_of_inference,setting,design,organisation_n,team_n,workflow_n,episode_n,person_n
+RI03-R153,DIRECT-R001,,,Walker and Salek also authored QoDoS 2016; review endorsement is not independent validation.,secondary synthesis,,Systematic literature review,,,,,
+RI03-R095,DIRECT-R003,,,No linked sample identified; independence not established.,organisational theory,,Conceptual synthesis,,,,,
+RI03-R156,DIRECT-R005,ST-YOUNG2024,SAMPLE-YOUNG16,No linked sample identified; independence not established.,individual reflections,Doctoral practitioner programme,Narrative inquiry,,,,,16
+RI03-R158,DIRECT-R007,ST-GEHNER2008,SAMPLE-GEHNER3FIRMS,No linked sample identified; independence not established.,organisational case/process,Netherlands developers,Three-case theory development,3,,,,
+RI03-R160,DIRECT-R009,ST-SYRIA2020,SAMPLE-SYRIA160,No linked sample identified; independence not established.,individual organisational perceptions,Damascus private banks,Cross-sectional questionnaire,,,,,160
+RI03-R161,DIRECT-R010,ST-ALAQLA2020,SAMPLE-ALAQLA394,No linked sample identified; independence not established.,individual perceptions,Saudi private education,Cross-sectional questionnaire,,,,,394
+RI03-R169,DIRECT-R018,ST-STAP2016,SAMPLE-STAP-FRESHTECH,No linked sample identified; independence not established.,single organisational case,Dutch software firm FreshTech,Design intervention case study,1,,,,
+RI03-R172,DIRECT-R021,ST-SCHIRMER2026,SAMPLE-SCHIRMER461,No linked sample identified; independence not established.,individual perception of team episode,German employees across industries,Cross-sectional retrospective online survey,,,,,461
+RI03-R174,DIRECT-R023,,,No linked sample identified; independence not established.,theoretical mechanisms,,Conceptual model,,,,,
+RI03-R178,DIRECT-R027,ST-SCHILLING2007,SAMPLE-MARA6CASES,No linked sample identified; independence not established.,six applied cases,,Measurement development and uncontrolled before/after assessment,,,,6,44
+RI03-R180,DIRECT-R029,ST-DQQ2024,SAMPLE-DQQ205,No linked sample identified; independence not established.,individual process ratings,Professional/executive online groups,Questionnaire development,,,,,205
+RI03-R188,DIRECT-R038,ST-CEDAR-DMC2005,SAMPLE-CEDAR-YOUTH110,Confirmed partial original-cohort overlap with DMC 2018; not independent replication. S07 adultDMC 2007 uses another sample.,individual,Pittsburgh CEDAR male youth,Individual-differences validation,,,,,110
+RI03-R189,DIRECT-R039,ST-CEDAR-DMC2018,SAMPLE-CEDAR-EXPANDED416-ADULT214-PAIRED146,"Includes 2005 original cohort and subsequent expansion. Same-sample lineage, not independent replication; S07 separate community sample.",individual longitudinal,CEDAR cohort,Eleven-year follow-up,,,,,146
+RI03-R194,DIRECT-R044,ST-QODOS2016,SAMPLE-QODOS-INTERVIEW29;SAMPLE-QODOS-DEVELOPMENT120;SAMPLE-QODOS-ABSTRACT-REPRO20,Interview29 phase shared with Donelan 2015; authorsWalker/Salek also in Bujar 2017 review.,individual assessments of organisation/process,,Mixed-method instrument development,,,,,120
+RI03-R195,DIRECT-R045,,,No linked sample identified; independence not established.,organisational theory,,Conceptual propositions,,,,,
+RI03-R196,DIRECT-R046,ST-PAPAMICHAIL2007,SAMPLE-PAPAMICHAIL6,No linked sample identified; independence not established.,expert framework development,,Literature-informed qualitative interviews,,,,,6
+RI03-R197,DIRECT-R047,ST-QODOS-QUAL2015,SAMPLE-QODOS-INTERVIEW29,Confirmed shared formative interview phase with QoDoS 2016.,qualitative companion metadata,,Semi-structured interviews,,,,,29
+RI03-R203,DIRECT-R053,ST-QODOS2019,SAMPLE-QODOS2019-BASE44-RETEST32,Same instrument research group as 2016/2017; individual overlap with earlier phases not resolved.,individual repeat ratings,,Seven-day reliability/relevance study,,,,,44
+RI03-R204,DIRECT-R054,ST-QODOSCASE2022,SAMPLE-QODOSCASE-3ORG96,Same instrument research group; participant overlap across programme not resolved.,three organisational cases,,Illustrative cross-sectional application,3,,,,96
+RI03-R171,M001,MS-M001,MS-M001,not established,organisational decision episodes,,"longitudinal field study, abstract description",24,,,52,
+RI03-R295,M016,MS-M016,MS-FREDRICKSON-SERIES,Original unstable-industry study; longitudinal extension M021 is related.,organisation,,"field association, abstract only",,,,,
+RI03-R363,M093,MS-M093,MS-M093,not established,selected decision collection,"medium/large US and Canadian organisations, abstract","collection of studies, abstract only",,,,358,
+RI03-R173,M003,MS-M003,MS-M003,not established,episodes nested in organisations,Qatar,retrospective two-informant survey; PLS path model,38,,,170,
+RI03-R288,M004,MS-M004,MS-UK117-PROBABLE,"Probable common sample: 117 UK firms, 234 informants, same firm-size bounds and decision-type percentages. Sampling-frame descriptions differ. Treat as one evidence cluster until clarified.",one episode per firm,UK firms with50–500 employees,retrospective two-informant survey,117,,,117,234
+RI03-R170,M011,MS-M011,MS-M011,not established,decision/firm,"private manufacturing firms >100 employees, greater Cairo",two-stage development plus retrospective main survey,169,,,169,169
+RI03-R304,M025,MS-M025,MS-M025,not established,manager narratives,UK firms,critical-incident qualitative interviews,27,,,,27
+RI03-R312,M034,MS-M034,MS-MCKINSEY2018,M042 is a same-survey companion.,survey respondent,91 countries,2018 practitioner panel survey,,,,,1228
+RI03-R313,M035,MS-M035,MS-UK117-PROBABLE,"Probable common sample: 117 UK firms, 234 informants, same firm-size bounds and decision-type percentages. Sampling-frame descriptions differ. Treat as one evidence cluster until clarified.",one episode per firm,UK firms50–500 employees,retrospective survey,117,,,117,234
+RI03-R318,M040,MS-M040,MS-M040,not established,TMT,Chinese corporations across provinces,cross-sectional survey and SEM,,139,,,612
+RI03-R319,M041,MS-M041,MS-M041,not established,respondent; organisational independence unverified,Turkish companies,cross-sectional snowball survey with qualitative component,,,,,452
+RI03-R329,M051,MS-M051,MS-M051,not established,small groups,Munich students,randomised advocacy versus free discussion; four repeated tasks,,28,,,84
+RI03-R332,M054,MS-M054,MS-M054,not established,acquisition/firm,UK acquisitions2015–18; mostly private firms,2020retrospective survey plus archival performance,,,,109,
+RI03-R353,M075,,,not established,hypothetical multilevel system,,conceptual structural causal model; Monte Carlo simulation,,,,,
+RI03-R354,M076,,,not established,conceptual taxonomy,,working-group conceptual synthesis,,,,,
+RI03-R356,M078,,,not established,expert perceptions,Iranian health sector,Delphi-informed questionnaire; EFA/CFA,,,,,
+RI03-R371,M105,MS-M105,MS-M105,not established,cases/firm episodes,eight microcomputer firms,inductive multiple-case interviews/documents/observations,8,,,10,
+RI03-R372,M109,MS-M109,MS-M109,not established,four-person laboratory groups,students,randomised information distribution and initial-preference conditions,,57,,,228
+RI03-R165,M110,MS-M110,MS-M110,Possible shared Nutt decision collection with M093/M074; unresolved without original methods.,not verified from full methods,,,,,,,
+RI03-R179,M111,MS-M111,MS-M111,not established,executive survey,German SMEs,"survey, abstract only",,,,,155
+RI03-R072,BA023,S05-BaronHershey1988,S05-E1,E1 extracted; later experiment sections inspected without pooling their samples.,individual experimental analogue,University of Pennsylvania undergraduates,within-person outcome manipulation,,,,,20
+RI03-R073,BA025,Aiyer2023Replication,Aiyer2023-MTurk,Authors note shared survey with Ziano2023; no overlap with 1988 sample.,individual experimental analogue,US MTurk,2x2 between-person outcome/decision-maker manipulation,,,,,692
+RI03-R080,BA032,Aiyer2024EthicalReplication,Aiyer2024-MTurk,No overlap established beyond notes below; not assumed independent from all literature.,individual experimental analogue,MTurk/CloudResearch,three outcome groups; six repeated scenarios,,,,,402
+RI03-R065,BA016,MoldenHui2011,E1-124;E2-114,Two reported experiment samples; unique-person overlap not established.,individual analogue,online hypothetical decisions,two experiments,,,,,"{""E1"": 124, ""E2"": 114}"
+RI03-R089,BA041,Andersson2026-Choices13k,Choices13k-reanalysis,Reuse of Choices13k; review component contains no new primary samples.,methods/secondary individual task data,Choices13k,methods development and secondary beta-regression,,,,"13,000 aggregated decision problems; not organisations",14711
+RI03-R094,BA046,CamuffoScientificTraining,RCT1-116;RCT2-250;RCT3-132;RCT4-261,RCT1 is original Camuffo2020 trial; do not count as new replication sample.,organisational mechanism,Milan2016/2017;Turin2018;London2019,four randomised training trials,759,,,"11,463 repeated observations, not independent firms",
+RI03-R108,BA060,BansalAAAI2021Model,,Computational source; no independent human sample.,formal/computational methods,modelled human-AI delegation,utility model and computational experiments,,,,,0
+RI03-R111,BA063,SchoefferRelianceFramework,Liu2021;Schoeffer2024;Tejeda2022 reanalyses,Existing experiments reanalysed; not independent from original reports.,methods/reanalysis,three earlier empirical studies,formal framework and secondary reanalysis,,,,,
+RI03-R121,BA073,S08-BansalCHI2021,beer;books;LSAT online task samples,Task/condition samples; aggregate unique-person count not reconstructed.,bounded individual human-AI analogue,US MTurk,three task experiments with model explanation variants,,,,,
+RI03-R122,BA074,KleinbergBail,NYC2008-2013,BA077 working paper shares underlying study; cases are not unique people.,retrospective institutional analogue,"New York City,2008–2013",predictive modelling and policy simulations with quasi-random judge comparisons,,,,758027,
+RI03-R123,BA075,GuoRelianceFramework2024,,Existing empirical studies reused; illustrative200-person example is not a new sample.,formal methods,formal decision tasks and earlier experiments,decision-theoretic framework and secondary demonstrations,,,,,
+RI03-R120,BA072,S07-ADMC2007,,Relation to2005 and2018 papers investigated in direct lane; sample overlap unresolved.,"instrument lead, access-limited",,original abstract only,,,,,
+RI03-R163,ROOT-R001,ROOT-ST-HJELLE2024,ROOT-SA-HJELLE2024-MTURK,No confirmed overlap with other included reports; four scenarios within respondent are dependent.,individual task responses,online MTurk; February2023,A/B mock-up dashboards; scenario survey and PLS-SEM,,,,,524 reported final participants; exact analysed unit unresolved

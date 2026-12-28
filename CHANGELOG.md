@@ -1,5 +1,13 @@
 # Versions and corrections
 
+## 28 December 2026 · Organisational intelligence and decision effectiveness
+
+Publish [RI-03 working publication edition 0.2](/research/organisational-intelligence-decision-effectiveness/): a bounded evidence review, five candidate decision-effectiveness criteria, a staged comparative study design, integration decisions and a complete audit package. The review executed 20 exact core queries with 206 exposed URL occurrences and records 52 claim-specific appraisals. These are report and retrieval counts, not independent empirical sample counts.
+
+Separate process quality, decision-time reasonableness, implementation, consequences and revision. Apply the bounded refinements in Chapter 4 working **0.4**, Chapter 10 working **0.6**, proposition and traceability working registers **0.4**, open questions **0.5** and Guide, Working Companion and Silvergum draft **0.7.8**. The practical editions have matching Markdown, Word and PDF downloads. Preserve previous editions, proposition statements, evidence grades, inventory counts and completed fictional observations.
+
+Publication edition 0.2 changes preparation status and integration presentation. It adds no studies, participants or field results. The executed audit remains at version 0.1, with the original protocol and preparation package available. Independent human review, criterion suitability, added predictive value and causal contribution remain open. This is a dated working update, not a complete OIBOK 1.1 research release. [Publication and editorial decisions](/research/ri03-publication-record/).
+
 ## 28 December 2026 · Organisational intelligence measurement and assessment
 
 Publish the [RI-02 working research edition 0.2](/research/organisational-intelligence-measurement-assessment/), with a 33-source critical review, eight-card candidate assessment, six hypotheses, feasibility pilot plan, evidence and search registers, and downloadable research package.

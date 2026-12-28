@@ -38,10 +38,10 @@ BC11 was a semantic ambiguity, separate from the ten confirmed documentation err
 | Component | New current working edition | Earlier source retained |
 | --- | --- | --- |
 | Diagnostic and indicator index | [0.3](/research/diagnostic-index/working/) | [0.2 research baseline](/research/diagnostic-index/) |
-| Cross-chapter traceability | [0.3](/research/traceability/working/) | [0.2 research baseline](/research/traceability/) |
-| Open questions and limitations | [0.4](/research/open-questions/working/) | [RI-01 working 0.3](/research/open-questions/archive/0-3/) and [research baseline](/research/open-questions/) |
-| Chapter 10 | [0.5](/knowledge/integrated-and-responsible-organisational-intelligence/working/) | [RI-01 working 0.4](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-4/) and [research baseline](/knowledge/integrated-and-responsible-organisational-intelligence/) |
-| Guide, Working Companion and Silvergum | [Draft 0.7.7](/guide/) | Draft 0.7.6 downloads and all earlier issued editions |
+| Cross-chapter traceability | [0.3](/research/traceability/archive/0-3/) | [0.2 research baseline](/research/traceability/) |
+| Open questions and limitations | [0.4](/research/open-questions/archive/0-4/) | [RI-01 working 0.3](/research/open-questions/archive/0-3/) and [research baseline](/research/open-questions/) |
+| Chapter 10 | [0.5](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-5/) | [RI-01 working 0.4](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-4/) and [research baseline](/knowledge/integrated-and-responsible-organisational-intelligence/) |
+| Guide, Working Companion and Silvergum | [Draft 0.7.7 (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.7.pdf) | Draft 0.7.6 downloads and all earlier issued editions |
 
 The baseline for this publication is repository commit [496a9047466bd66bb144ff8f4a3cc351bc8220c2](https://github.com/IntentEffect/OIBOK/commit/496a9047466bd66bb144ff8f4a3cc351bc8220c2). All 426 files in the publication checkout matched the remote Git objects before integration. Original research-release source files and imported-source fingerprints are preserved. RI-01 working Chapters 3 and 7, the proposition register and earlier evidence notes retain their existing status.
 
