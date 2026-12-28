@@ -63,4 +63,12 @@ Independent content review, response-process work, assessor studies, appropriate
 
 The local publication build and existing automated checks passed: 228 HTML pages, 41,642 internal links and anchors, 52 unchanged imported source files, 6,718 searchable sections, 97 agent source records and the existing eight blog posts with RSS. All twelve updated CSV arrays agree with their JSON companions; 76 targeted inventory and preservation checks passed. Current and archived research editions have distinct identifiers and correctly labelled release status.
 
-The two research PDFs were inspected across all 32 pages. Practice-document checks compare the current Markdown, Word and PDF editions, contents references and preserved figures. The completed deployment and targeted live-page verification will be added to this record after publication. These website and document checks do not validate the candidate assessment.
+The two research PDFs were inspected across all 32 pages. Practice-document checks compare the current Markdown, Word and PDF editions, contents references and preserved figures. These website and document checks do not validate the candidate assessment.
+
+### Observed deployment and live verification
+
+[Pull request #31](https://github.com/IntentEffect/OIBOK/pull/31) was merged on 28 December 2026 as commit [a0e8564cc4c8daf61baec26bf3d756249ae5a4c2](https://github.com/IntentEffect/OIBOK/commit/a0e8564cc4c8daf61baec26bf3d756249ae5a4c2). [GitHub Pages publication run 52234809314](https://github.com/IntentEffect/OIBOK/actions/runs/52234809314) completed successfully, including the production build, integrity checks and deployment.
+
+Live verification completed at **16:54 AEDT on 28 December 2026**. All **63 targeted checks passed**: **20 public HTML routes** returned the expected content and edition labels, including the RI-02 research pages, current working registers, Guide resources and preserved archive routes; all **43 published download files** in the release matched their committed content hashes. The download checks included both research PDFs, the complete RI-02 package, the practical Markdown/Word/PDF editions and the updated machine-readable registers.
+
+This records successful publication and file integrity. It does not add field evidence or change the candidate assessment's validation status.
