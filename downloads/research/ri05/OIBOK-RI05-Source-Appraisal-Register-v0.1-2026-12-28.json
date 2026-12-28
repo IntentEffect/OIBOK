@@ -1,0 +1,1440 @@
+{
+  "metadata": {
+    "version": "0.1",
+    "date": "2026-12-28",
+    "record_count": 28,
+    "counting_note": "Source records are not independent study counts. Prior use, report/sample lineage, access and limits are retained.",
+    "publication_record": "https://oibok.org/research/ri-05/publication-record/"
+  },
+  "sources": [
+    {
+      "source_id": "RI05-A01",
+      "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+      "authors": [
+        "Michelle Vaccaro",
+        "Abdullah Almaatouq",
+        "Thomas W. Malone"
+      ],
+      "year": 2024,
+      "publication_status": "Peer-reviewed, Nature Human Behaviour 8, 2293–2303.",
+      "primary_url": "https://www.nature.com/articles/s41562-024-02024-1",
+      "doi": "10.1038/s41562-024-02024-1",
+      "version": "Final publication 28 October 2024; inspected author arXiv v2, 29 October 2024, linked to final DOI.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A01/A06; prior RI-01 known item; current arXiv history check.",
+      "search_query_ids": [
+        "A01",
+        "A06"
+      ],
+      "access_level": "Full relevant author text; publisher metadata. Publisher full-text open failed.",
+      "inspected_locations": [
+        "arXiv v2 §§2.1–2.2 results/moderators",
+        "§§4.1–4.4 eligibility, dependency model and sensitivity",
+        "Acknowledgements and competing interests",
+        "arXiv submission history"
+      ],
+      "design": "Preregistered systematic review; three-level random-effects meta-analysis.",
+      "setting": "Experimental human-AI task studies published January 2020–June 2023.",
+      "sample": "106 experiments; 370 effect sizes. These are dependent estimates, not 370 independent samples.",
+      "allocation_unit": "Varies across included experiments.",
+      "analysis_unit": "Effect sizes nested within experiments.",
+      "intervention_or_exposure": "Human-AI combination, heterogeneous systems and tasks.",
+      "comparator": "Both human-only and AI-only required; augmentation versus human alone distinguished from synergy versus better component.",
+      "outcomes": "Quantitative task performance; Hedges g.",
+      "horizon": "Predominantly bounded experiments; no organisational persistence outcome.",
+      "finding": [
+        "Augmentation g=0.64 (95% CI 0.53–0.74); synergy g=−0.23 (−0.39 to −0.07).",
+        "Creation subgroup synergy g=0.19 (−0.09 to 0.48), not statistically established; decision subgroup negative."
+      ],
+      "limitations": [
+        "Very high synergy heterogeneity (I²=97.7%); historical and selected tasks.",
+        "Requiring standalone comparators excludes tasks infeasible independently."
+      ],
+      "costs_and_distribution": "Task type and relative human/AI ability moderate results; full deployment costs not pooled.",
+      "funding_or_interests": "Accenture fellowship; Toyota Research Institute, MIT Quest and Singapore CREATE support. Authors declare no competing interests and funders no study role.",
+      "permitted_inference": "Comparator-dependent average task performance, not universal synergy or harm.",
+      "oi_implication": "Declare the best feasible comparator; mark synergy untested when a meaningful component arm is absent.",
+      "prior_oibok_use": "RI-01 EMP01; reappraisal of the same synthesis.",
+      "report_group_id": "RG-VACCARO-2024",
+      "sample_group_id": "SG-VACCARO-2020-2023-CORPUS",
+      "overlap_note": "Review and constituent experiments cannot count as independent corroboration; no new pooled estimate computed.",
+      "notice_check": "Current arXiv history shows v2; final DOI linked. No notice observed in inspected metadata; no exhaustive correction-registry check.",
+      "supporting_urls": [
+        "https://arxiv.org/html/2405.06087v2",
+        "https://arxiv.org/abs/2405.06087"
+      ]
+    },
+    {
+      "source_id": "RI05-A02",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Charles Ayoubi",
+        "Hila Lifshitz",
+        "Raffaella Sadun",
+        "Ethan Mollick",
+        "Lilach Mollick",
+        "Yi Han",
+        "Jeff Goldman",
+        "Hari Nair",
+        "Stew Taub",
+        "Karim R. Lakhani"
+      ],
+      "year": 2026,
+      "publication_status": "Peer-reviewed, Organization Science 37(4), 1217–1242.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.20702",
+      "doi": "10.1287/orsc.2025.20702",
+      "version": "Final article, online 12 June 2026; supersedes NBER working-paper report.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A01–A03 and earlier merged batch; final version reconciliation; selected backward-citation anchor.",
+      "search_query_ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A-K04"
+      ],
+      "access_level": "Full relevant final publisher text.",
+      "inspected_locations": [
+        "§3.2 and Table 1 design/denominators",
+        "§4 measurement; §5 and Table 2 proposal quality",
+        "§6 scope; endnotes 8–11, 17–18; acknowledgements",
+        "Bibliography selected leads"
+      ],
+      "design": "Preregistered 2×2 field experiment.",
+      "setting": "One-day virtual P&G product-development workshops, May–July 2024.",
+      "sample": "826 attendees; 791 randomly assigned workshop completers; 550 proposal units. 776 supplied complete post-task surveys.",
+      "allocation_unit": "Participants within eight business-unit/geography strata; individual or R&D/commercial pair, with or without AI.",
+      "analysis_unit": "Individual or dyad proposal; survey outcomes at participant level.",
+      "intervention_or_exposure": "GPT-4-family assistance and prompting support; individual or cross-functional pair.",
+      "comparator": "Unaided individual, unaided pair, assisted individual, assisted pair; no AI-only arm.",
+      "outcomes": "Blinded expert proposal ratings, orientation, exploratory emotional reports and idea selection.",
+      "horizon": "One workshop day; sustained innovation outcomes not observed.",
+      "finding": "Assisted individuals and unaided pairs both improved proposal ratings over unaided individuals; authors describe comparable quality. AI proposals showed more balanced technical/commercial orientation.",
+      "limitations": [
+        "No formal equivalence test for assisted individuals versus unaided pairs identified in displayed Table 2; similar scores do not establish interchangeability.",
+        "One company, newly formed pairs, short task; incomplete dyads reassigned; emotional findings exploratory/self-reported."
+      ],
+      "costs_and_distribution": "Task familiarity matters; downstream implementation, coordination and labour costs not established.",
+      "funding_or_interests": "HBS support; P&G gifts to HBS institute 2023–2025; Lakhani consulting compensation 2021–2022; P&G coauthors. Authors state intellectual independence.",
+      "permitted_inference": "Local effects of assigned work arrangements on proposal outcomes.",
+      "oi_implication": "Compare generation, integration and selection separately; do not infer replacement of every team function.",
+      "prior_oibok_use": "RI-01 EMP04 already uses final n=791; this is not a newly discovered baseline error.",
+      "report_group_id": "RG-CYBERNETIC-2025-2026",
+      "sample_group_id": "SG-PG-WORKSHOPS-2024",
+      "overlap_note": "NBER n=776 and final n=791 concern the same workshops. Endnote 8 identifies 776 complete survey cases; do not pool versions.",
+      "notice_check": "Final publisher text and known-item correction/retraction query A-K04 checked. No publisher correction/retraction found in this bounded check; third-party critiques are not notices.",
+      "supporting_urls": [
+        "https://www.nber.org/papers/w33641",
+        "https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf"
+      ]
+    },
+    {
+      "source_id": "RI05-A03",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Edward McFowland III",
+        "Ethan Mollick",
+        "Hila Lifshitz",
+        "Katherine C. Kellogg",
+        "Saran Rajendran",
+        "Lisa Krayer",
+        "François Candelon",
+        "Karim R. Lakhani"
+      ],
+      "year": 2026,
+      "publication_status": "Peer-reviewed, Organization Science; online 11 March 2026.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838",
+      "doi": "10.1287/orsc.2025.21838",
+      "version": "Final 2026 article; earlier HBS Working Paper 24-013 reports same experiment.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A02; prior RI-01 item; final publisher methods; Cybernetic backward citation.",
+      "search_query_ids": [
+        "A02"
+      ],
+      "access_level": "Full relevant final publisher text.",
+      "inspected_locations": [
+        "Design and Tables 1–2",
+        "Inside-frontier results",
+        "Outside-frontier §5, Table 7",
+        "Discussion boundary conditions"
+      ],
+      "design": "Preregistered laboratory-in-the-field randomisation.",
+      "setting": "BCG professional tasks; GPT-4 as available end of April 2023.",
+      "sample": "758 consultants: 385 inside-frontier and 373 outside-frontier participants, without overlap between task arms.",
+      "allocation_unit": "Individual, first to task arm and then no AI, GPT-4, or GPT-4 plus prompting overview.",
+      "analysis_unit": "Participant/task outcomes within the assigned arm.",
+      "intervention_or_exposure": "Company GPT-4 interface, with or without overview materials.",
+      "comparator": "Unaided professional performance after baseline task.",
+      "outcomes": "Completion, time, rated quality; outside-case binary correctness and coherence.",
+      "horizon": "Short experimental tasks; no long-term deployment follow-up.",
+      "finding": "Inside-frontier output improved. For the single outside case, correctness was 84.5% unaided versus 60.0% and 70.6% in AI arms: about −19 percentage points pooled. Table 7 arm coefficients −0.245 (SE .054) and −0.139 (SE .053).",
+      "limitations": "One firm and one selected outside case; different outcome scales across arms; subjective ratings and incentives restrict transfer.",
+      "costs_and_distribution": "Benefits depend on task capability boundary and baseline skill; no full organisational cost estimate.",
+      "funding_or_interests": "HBS Digital Data Design Institute and Division of Research and Faculty Development support; company collaboration.",
+      "permitted_inference": "Assigned-package effects for these tasks, not a universal task classifier.",
+      "oi_implication": "Include adverse adjacent tasks and quality criteria before extending a successful arrangement.",
+      "prior_oibok_use": "RI-01 EMP03; current baseline already distinguishes percentage points.",
+      "report_group_id": "RG-JAGGED-2023-2026",
+      "sample_group_id": "SG-BCG-JAGGED-2023",
+      "overlap_note": "Working paper and final report are the same experiment; two task arms are distinct participants within one firm.",
+      "notice_check": "Final publisher article/history inspected; no correction notice observed. Not an exhaustive registry check.",
+      "supporting_urls": [
+        "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf"
+      ]
+    },
+    {
+      "source_id": "RI05-A04",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "authors": [
+        "Joel Becker",
+        "Nate Rush",
+        "Beth Barnes",
+        "David Rein"
+      ],
+      "year": 2025,
+      "publication_status": "Research preprint; no peer-reviewed final verified.",
+      "primary_url": "https://arxiv.org/abs/2507.09089",
+      "doi": "10.48550/arXiv.2507.09089",
+      "version": "arXiv v2, 25 July 2025. Initial v1 inspection followed by v2 methods/results reconciliation.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A04; prior RI-01 item; arXiv current-history check and author follow-up.",
+      "search_query_ids": [
+        "A04",
+        "A-K01"
+      ],
+      "access_level": "Full relevant current author preprint text.",
+      "inspected_locations": [
+        "v2 §§2.1–2.3, 3 and 4.1",
+        "Appendix D estimation and uncertainty",
+        "Recruitment and dropout appendices",
+        "arXiv version history"
+      ],
+      "design": "Task-level randomised permission to use AI.",
+      "setting": "Mature open-source repositories, February–June 2025; developers highly familiar with their projects.",
+      "sample": "16 developers and 246 tasks; mean prior repository experience five years.",
+      "allocation_unit": "Task within developer.",
+      "analysis_unit": "Task completion time; log-linear model adjusts predicted difficulty, with clustering/bootstrap sensitivity.",
+      "intervention_or_exposure": "AI permitted, mainly Cursor Pro and Claude 3.5/3.7 Sonnet.",
+      "comparator": "AI disallowed on randomly assigned tasks.",
+      "outcomes": "Total self-recorded implementation time including review-related work; separate predicted and perceived effects.",
+      "horizon": "Each bounded real task, within the 2025 study period.",
+      "finding": "AI permission increased completion time by 19% (95% CI +2% to +39%). Developers expected 24% less time beforehand and perceived 20% less afterward.",
+      "limitations": "Small selected developer population; mature familiar repositories; task selection, tool proficiency and time recording limit transfer to other settings or newer tools.",
+      "costs_and_distribution": "Includes review-related implementation effort; subjective benefit differs from measured time.",
+      "funding_or_interests": "METR-affiliated authors; study-specific funding/competing-interest statement not identified in inspected acknowledgements.",
+      "permitted_inference": "Credible bounded negative task result for early-2025 tools; not a late-2026 productivity estimate.",
+      "oi_implication": "Measure current end-to-end work separately from confidence or perceived acceleration.",
+      "prior_oibok_use": "RI-01 EMP09 inspected v1; RI-05 updates inspection to v2, with unchanged headline result.",
+      "report_group_id": "RG-METR-2025-RCT",
+      "sample_group_id": "SG-METR-DEVELOPERS-2025-2026-PARTIAL-OVERLAP",
+      "overlap_note": "RI05-A05 includes ten returning developers; it is not independent replication. Versions v1/v2 are one report lineage.",
+      "notice_check": "arXiv current history shows v2, 25 July 2025; no subsequent revision displayed. Official 2026 follow-up and survey separately recorded.",
+      "supporting_urls": [
+        "https://arxiv.org/html/2507.09089v2",
+        "https://metr.org/blog/2026-02-24-uplift-update/"
+      ]
+    },
+    {
+      "source_id": "RI05-A05",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "authors": [
+        "Joel Becker",
+        "Nate Rush",
+        "Tom Cunningham",
+        "David Rein",
+        "Khalid Mahamud"
+      ],
+      "year": 2026,
+      "publication_status": "Primary research-team update; not peer-reviewed.",
+      "primary_url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "doi": null,
+      "version": "24 February 2026 official update.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Prior RI-01 known item; official-domain current-version search A-K01.",
+      "search_query_ids": [
+        "A-K01"
+      ],
+      "access_level": "Full primary update; underlying data not reanalysed.",
+      "inspected_locations": [
+        "Opening estimates",
+        "Selection and measurement concerns",
+        "Details of productivity study"
+      ],
+      "design": "Attempted task-randomised follow-up, with substantial selection and measurement limitations.",
+      "setting": "Open-source developer study begun August 2025, using later AI tools.",
+      "sample": "57 developers: ten returning and 47 new; 143 repositories; more than 800 tasks.",
+      "allocation_unit": "Task permission, conditional on developer and task participation.",
+      "analysis_unit": "Task time, reported separately for returning and new developers.",
+      "intervention_or_exposure": "AI allowed on assigned issues; concurrent agents increasingly used.",
+      "comparator": "No AI on assigned issues.",
+      "outcomes": "Recorded completion time; participation and withheld-task reports.",
+      "horizon": "Later-2025 follow-up reported February 2026.",
+      "finding": "Estimated time changes favoured AI: returning −18% (95% CI −38% to +9%); new −4% (−15% to +9%). Authors judge these unreliable estimates of current productivity impact.",
+      "limitations": "Avoidance of no-AI work, withheld tasks, changed compensation and concurrent-agent time attribution; both intervals include zero.",
+      "costs_and_distribution": "Pay fell from $150/hour to $50/hour; participant/task composition changed.",
+      "funding_or_interests": "METR-affiliated research team; study-specific funding disclosure not identified.",
+      "permitted_inference": "Evidence of measurement and selection problems, not established reversal or continued slowdown.",
+      "oi_implication": "Track changing participation, cases and time accounting before interpreting longitudinal headline differences.",
+      "prior_oibok_use": "RI-01 EMP10; same primary update reappraised.",
+      "report_group_id": "RG-METR-2026-FOLLOWUP",
+      "sample_group_id": "SG-METR-DEVELOPERS-2025-2026-PARTIAL-OVERLAP",
+      "overlap_note": "Ten participants overlap RI05-A04; 47 are new. Later tasks and tools differ; neither full independence nor identical panel assumed.",
+      "notice_check": "Official dated update and A-K01 search checked; later May survey identified as separate design, not a corrected RCT estimate.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2507.09089",
+        "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+      ]
+    },
+    {
+      "source_id": "RI05-A06",
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "authors": [
+        "Kevin Zheyuan Cui",
+        "Mert Demirer",
+        "Sonia Jaffe",
+        "Leon Musolff",
+        "Sida Peng",
+        "Tobias Salz"
+      ],
+      "year": 2026,
+      "publication_status": "Peer-reviewed final, Management Science 72(11), 9408–9420; detailed inspection uses earlier author manuscript.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+      "doi": "10.1287/mnsc.2025.00535",
+      "version": "Final metadata/abstract 27 February 2026; full author manuscript June 2025, whose final equivalence is unverified.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A02 author PDF; prior RI-01 ROOT02; final publisher metadata comparison.",
+      "search_query_ids": [
+        "A02",
+        "A04"
+      ],
+      "access_level": "Full relevant June 2025 author manuscript; final publisher abstract only.",
+      "inspected_locations": [
+        "Author PDF §§2.2–2.3/Table 1 design",
+        "§4.1 estimand; Table 3 results; heterogeneity",
+        "Appendix A cleaning and analytic sample denominators",
+        "Title-page registration, affiliations and funding",
+        "Final publisher abstract/history"
+      ],
+      "design": "Three company-run randomised access experiments; post-registered.",
+      "setting": "Microsoft, Accenture and anonymous Fortune 100 company; earlier GitHub Copilot workplace deployments.",
+      "sample": "4,867 analysed developers in the June 2025 manuscript: Microsoft 1,521, Accenture 316, anonymous company 3,030 after Appendix A exclusions; three organisations.",
+      "allocation_unit": "Microsoft individual/team mix; Accenture individual; anonymous company team rollout.",
+      "analysis_unit": "Developer-week; random assignment instruments adoption, weighted by period-specific compliance differences; pooled precision weighting.",
+      "intervention_or_exposure": "Access to GitHub Copilot code-completion assistance.",
+      "comparator": "Delayed/no access; imperfect take-up and later control access.",
+      "outcomes": "Completed pull requests, commits, builds and build success; proxies vary by company.",
+      "horizon": "Multi-month access experiments in 2022–2023; company-specific observation windows.",
+      "finding": "Author manuscript's pooled completed-pull-request estimate is +26.08% (SE 10.3 percentage points), a weighted-IV local average treatment effect, not access ITT. Individual trials are noisy.",
+      "limitations": "Final full methods not inspected; ad hoc company designs, post-randomisation exclusions, compliance, changing instrument strength and limited quality proxies.",
+      "costs_and_distribution": "Less experienced workers adopted more and gained more. Build success declined at Accenture; pooled build-success effect was not significant. No complete downstream quality/cost measure.",
+      "funding_or_interests": "Jaffe and Peng affiliated with Microsoft; MIT GenAI funding for Demirer/Salz; company data and experiment involvement.",
+      "permitted_inference": "Local adoption effect under IV assumptions, not universal developer acceleration or 26% less time.",
+      "oi_implication": "Record estimand, uptake and useful accepted output before comparing productivity figures.",
+      "prior_oibok_use": "RI-01 ROOT02 was abstract-only. RI-05 extends access through the author version, not new independent evidence.",
+      "report_group_id": "RG-CUI-THREE-RCTS-2025-2026",
+      "sample_group_id": "SG-CUI-THREE-COMPANIES-2022-2023",
+      "overlap_note": "Three trials in one report; manuscript/final same study lineage. Possible organisational overlap with other anonymised software datasets unresolved.",
+      "notice_check": "Final DOI/date/abstract agree on sample/headline; no notice observed. Final estimand/details still require licensed/open final full text to confirm unchanged.",
+      "supporting_urls": [
+        "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf"
+      ]
+    },
+    {
+      "source_id": "RI05-A07",
+      "title": "Artificial Intelligence in the Firm: Bottlenecks in Software Production",
+      "authors": [
+        "Fiona Chen",
+        "James Stratton"
+      ],
+      "year": 2026,
+      "publication_status": "Harvard job market working paper; not peer-reviewed final.",
+      "primary_url": "https://fion.ac/jellyfish.pdf",
+      "doi": null,
+      "version": "Current PDF dated 16 December 2026; first version 7 January 2026.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A05 SSRN lead; author current PDF; prior WAI-02 reconciliation.",
+      "search_query_ids": [
+        "A05"
+      ],
+      "access_level": "Full relevant current author PDF sections; appendix/data not comprehensively audited.",
+      "inspected_locations": [
+        "Title/abstract, §§1–2 data and measures",
+        "§4.2 identification and §4 results",
+        "§5 review mechanism",
+        "§6 model/simulations; funding/data agreement"
+      ],
+      "design": "Observational firm-adoption difference-in-differences plus calibrated production model.",
+      "setting": "Software firms on Jellyfish; January 2021–August 2026.",
+      "sample": "445 million work events; 720,542 workers at 655 firms. Model-specific analytic samples are smaller.",
+      "allocation_unit": "No random allocation; firm adoption timing.",
+      "analysis_unit": "Firm-month; firm-clustered errors; not individual events as independent treatment units.",
+      "intervention_or_exposure": "AI coding assistants, then incremental adoption of agents.",
+      "comparator": "Not-yet-adopting firms within tool-adopter samples; controls for time, firm, baseline size and platform onboarding.",
+      "outcomes": "Code activity, Jira issue/epic completion, review delays/comments and employment; later simulations separate.",
+      "horizon": "Observed adoption window to August 2026; projections extend beyond observations.",
+      "finding": "Intermediate coding gains passed through incompletely to final software-output proxies; agent adoption accompanied greater review burden. No clear aggregate employment effect detected.",
+      "limitations": "Parallel-trend/no-confounding assumptions; larger firms adopt earlier; pretrends cannot establish identification. Platform-selected firms and administrative proxies restrict transfer.",
+      "costs_and_distribution": "Review backlogs, effort and rework can constrain throughput. Model-implied labour reallocation is not directly observed.",
+      "funding_or_interests": "Stripe Economics of AI Fellowship, Harvard Stone Program and Schmidt Sciences AI at Work. Jellyfish reviewed confidentiality, not scientific content, per author disclosure.",
+      "permitted_inference": "Conditional evidence for workflow constraints; model simulations are not observed future outcomes.",
+      "oi_implication": "Follow useful completion, queues and correction work across the workflow, with the unit of inference kept visible.",
+      "prior_oibok_use": "November evidence supplement WAI-02 inspected 19 November version introduction; RI-05 updates version and methods depth. No RI-04 appraisal record found.",
+      "report_group_id": "RG-CHEN-STRATTON-2026",
+      "sample_group_id": "SG-JELLYFISH-2021-2026",
+      "overlap_note": "November/December versions use the same dataset lineage. Possible overlap with anonymised employers in other software studies unresolved.",
+      "notice_check": "Author-hosted current PDF date checked. No publisher final or independent correction registry established; moving URL requires version retention.",
+      "supporting_urls": [
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7765398&mirid=1"
+      ]
+    },
+    {
+      "source_id": "RI05-A08",
+      "title": "Generative AI at Work",
+      "authors": [
+        "Erik Brynjolfsson",
+        "Danielle Li",
+        "Lindsey Raymond"
+      ],
+      "year": 2025,
+      "publication_status": "Peer-reviewed, Quarterly Journal of Economics 140(2), 889–942.",
+      "primary_url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "doi": "10.1093/qje/qjae044",
+      "version": "Final article published 4 February 2025.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Prior RI-01 known item; Cybernetic backward citation.",
+      "search_query_ids": [],
+      "access_level": "Full relevant final publisher text through publisher Silverchair host.",
+      "inspected_locations": [
+        "§§III–IV setting, rollout and identification",
+        "Main productivity/heterogeneity results",
+        "Outage learning analysis",
+        "Acknowledgements and article history"
+      ],
+      "design": "Staggered rollout analysed by difference-in-differences; main sample not fully randomised.",
+      "setting": "One Fortune 500 business-software customer-support operation and outsourcing network.",
+      "sample": "5,172 agents; about 3 million chats; 1,636 agents observed after AI access.",
+      "allocation_unit": "Individual access timing managed under training/budget constraints, following a small initial RCT.",
+      "analysis_unit": "Agent-month; agent fixed effects and agent-clustered errors.",
+      "intervention_or_exposure": "GPT-3-based recommendations and documentation links; human agents could edit or ignore.",
+      "comparator": "Same/other agents before or without access, under rollout identification assumptions.",
+      "outcomes": "Resolved issues per hour, handling time, resolution and customer experience; outage performance.",
+      "horizon": "Main rollout fall 2020–winter 2021; repeated workplace observations.",
+      "finding": "Reported mean resolved-issues/hour gain 15%; larger gains for less-skilled/experienced agents. Highest-skilled workers had small speed gains and small quality declines; outage results are consistent with learning.",
+      "limitations": "Nonrandom rollout, one workflow and firm-specific training. Outages do not constitute a randomised long-term retention test.",
+      "costs_and_distribution": "Benefits vary by expertise; customer escalation and politeness also examined. Wages and economy-wide employment not measured.",
+      "funding_or_interests": "Stanford Digital Economy Lab financial support; company data partnership.",
+      "permitted_inference": "Plausible local effects conditional on rollout assumptions; learning evidence remains bounded.",
+      "oi_implication": "Report subgroup quality and recipient outcomes alongside throughput; separate retained capability from assisted output.",
+      "prior_oibok_use": "RI-01 EMP02; baseline already uses final 5,172 and +15%, not earlier working-paper values.",
+      "report_group_id": "RG-GENERATIVE-AI-AT-WORK-2023-2025",
+      "sample_group_id": "SG-SUPPORT-AGENTS-2020-2021",
+      "overlap_note": "Working-paper and final reports are one sample lineage, not independent studies.",
+      "notice_check": "Final publisher history inspected; 'corrected and typeset' is production metadata, not evidence of a substantive erratum. No separate notice observed.",
+      "supporting_urls": [
+        "https://oup.silverchair-cdn.com/article-minimal/7990658"
+      ]
+    },
+    {
+      "source_id": "RI05-A09",
+      "title": "Scaffolding Human–AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing",
+      "authors": [
+        "Alex Farach",
+        "Alexia Cambon",
+        "Lev Tankelevitch",
+        "Connie Hsueh",
+        "Rebecca Janssen"
+      ],
+      "year": 2026,
+      "publication_status": "Working-paper preprint.",
+      "primary_url": "https://arxiv.org/abs/2604.08678",
+      "doi": "10.48550/arXiv.2604.08678",
+      "version": "arXiv v2, 19 April 2026; revision changes table placement only according to history.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core A01 and original merged batch; current arXiv version check.",
+      "search_query_ids": [
+        "A01"
+      ],
+      "access_level": "Full relevant v1/v2 author text and current version history.",
+      "inspected_locations": [
+        "§3 design, conditions, measurement",
+        "§§4.2–4.5 results and grading",
+        "§5.5 limitations",
+        "Appendices 10–12 grading, attrition and post-hoc decisions"
+      ],
+      "design": "Pair-randomised two-arm bundled intervention, confounded with AM/PM session.",
+      "setting": "Gap Inc. AI Training Day; all participants had Microsoft Copilot access.",
+      "sample": "388 employees in 194 pairs (97 per arm). Task A produced documents from 93 control/71 treatment pairs; Task B from 123/87 individuals.",
+      "allocation_unit": "Pair, stratified by function and balanced on familiarity/job level.",
+      "analysis_unit": "Task A pair document; Task B individual with pair-clustered uncertainty.",
+      "intervention_or_exposure": "Joint discussion/transcription/AI-drafting protocol, followed by partnership framing training.",
+      "comparator": "Unstructured Copilot use, followed by standard tool training.",
+      "outcomes": "LLM-graded document quality and production; separate self-reported beliefs.",
+      "horizon": "Two sequential tasks in one event; exact fieldwork date not extracted.",
+      "finding": "Structured arm had lower Task A quality and document production. Task B's prespecified continuous quality comparison was not significant; the positive perfect-score result used a post-hoc binary threshold.",
+      "limitations": "Session confound, severe differential missing production, LLM length sensitivity and carryover prevent clean isolation of mechanisms. Task B binary effect may reflect selection.",
+      "costs_and_distribution": "Required coordination can add burden; outcome loss/nonproduction must remain visible, not only scores among completers.",
+      "funding_or_interests": "All authors affiliated with Microsoft, the tool provider; separate funding statement not identified.",
+      "permitted_inference": "Adverse/null associations in these bundled conditions; neither universal harm from scaffolding nor validated mindset training.",
+      "oi_implication": "Treat workflow protocols as testable interventions; record noncompletion, implementation friction and measurement bias.",
+      "prior_oibok_use": "No matching source found in searched baseline repository text.",
+      "report_group_id": "RG-SCAFFOLDING-GAP-2026",
+      "sample_group_id": "SG-GAP-TRAINING-EVENT",
+      "overlap_note": "v1/v2 and project page are the same experiment. Task B follows Task A in the same participants.",
+      "notice_check": "Current history explicitly says v2 only corrects appendix float placement, without changes to prose/results/numbers; no peer-reviewed final verified.",
+      "supporting_urls": [
+        "https://arxiv.org/html/2604.08678v2",
+        "https://microsoft.github.io/ai-mindset-experiment/"
+      ]
+    },
+    {
+      "source_id": "RI05-A10",
+      "title": "Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity",
+      "authors": [
+        "Joel Becker"
+      ],
+      "year": 2026,
+      "publication_status": "Primary METR survey report; not peer-reviewed.",
+      "primary_url": "https://metr.org/blog/2026-05-11-ai-usage-survey/",
+      "doi": null,
+      "version": "11 May 2026 official report.",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Known-item/current-version search A-K01 after fixed core queries.",
+      "search_query_ids": [
+        "A-K01"
+      ],
+      "access_level": "Full relevant primary report, including methodology and anomaly exclusion appendix.",
+      "inspected_locations": [
+        "Summary; methodology",
+        "Results and subgroup/validation discussion",
+        "Appendix on filtering anomalous responses"
+      ],
+      "design": "Cross-sectional convenience survey with retrospective and forecast questions.",
+      "setting": "Technical workers recruited through GitHub, academic directories, METR networks and social media, February–April 2026.",
+      "sample": "359 raw unique respondents; ten excluded for response-quality flags, leaving 349.",
+      "allocation_unit": "No random allocation.",
+      "analysis_unit": "Respondent; reported counterfactual productivity rather than observed experiment.",
+      "intervention_or_exposure": "Respondents' existing use of varied frontier AI tools.",
+      "comparator": "Hypothetical self-assessed work without AI; retrospective 2025 and forecast 2027 answers.",
+      "outcomes": "Self-reported value and speed multipliers, use patterns and qualitative examples.",
+      "horizon": "Current March 2026 beliefs plus retrospective/forecast assessments.",
+      "finding": "Median reported value multipliers differed by question (1.4–2x), while reported speed was 3x. These are perceptions, not measured causal gains.",
+      "limitations": "Convenience sample, approximately 2% response to emailed invitations, counterfactual recall and selection; internal consistency cannot establish accuracy.",
+      "costs_and_distribution": "Subgroups differ; task substitution can separate speed from useful value. Most respondents were paid; paid respondents averaged $200.",
+      "funding_or_interests": "METR contributor; study-specific external funding/competing interests not established.",
+      "permitted_inference": "Describes selected respondents' beliefs and measurement difficulties, not a current productivity treatment effect.",
+      "oi_implication": "Separate perceived acceleration, output quantity and useful value in the comparison record.",
+      "prior_oibok_use": "No matching source found in searched baseline repository text.",
+      "report_group_id": "RG-METR-2026-SURVEY",
+      "sample_group_id": "SG-METR-2026-SURVEY-OVERLAP-UNKNOWN",
+      "overlap_note": "Participant overlap with METR experimental samples not established; this is a separate design, not independent confirmation of their effects.",
+      "notice_check": "Official dated report and methodology inspected; no subsequent corrected version identified in bounded official-domain search.",
+      "supporting_urls": [
+        "https://metr.org/research/?page=2"
+      ]
+    },
+    {
+      "source_id": "RI05-B01",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "authors": [
+        "David Autor",
+        "Tanya Rodchenko",
+        "Josh Martin",
+        "Zanna Iscenko",
+        "Scott Strand",
+        "David Pearl",
+        "Melissa Ferere"
+      ],
+      "year": 2026,
+      "publication_status": "Working paper; peer review not established",
+      "primary_url": "https://blueprintcdn.com/wp-content/uploads/2026/10/AI-Assistance-Autor.pdf",
+      "doi": "10.3386/w35720",
+      "version": "MIT Blueprint working paper 2026.10, manuscript dated 7 October 2026; NBER rev0 full text inaccessible",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B02; institutional mirror and version lookup V01",
+      "search_query_ids": [
+        "B02",
+        "V01"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "MIT PDF §§3–4, Tables 1 and 3–5; attrition, contamination and funding notes"
+      ],
+      "design": "Preregistered individual randomisation within firm/experience strata",
+      "setting": "Patent practitioners in 11 Google-partner firms; 12 firm cohorts",
+      "sample": "133 randomised (90 intervention, 43 control); 105 at day 10, 98 at day 90; 91 redlining assessments",
+      "allocation_unit": "Practitioner",
+      "analysis_unit": "Practitioner; some specifications stack blinded grader ratings",
+      "intervention_or_exposure": "Evolving custom Google Labs drafting assistant plus training",
+      "comparator": "Ordinary legal tools; no assigned assistant",
+      "outcomes": "Blinded drafting ratings; later instructed unaided redlining",
+      "horizon": "About three months",
+      "finding": "Drafting improved. Unaided redlining gains concentrated among senior practitioners; junior average effect was inconclusive with mixed tails.",
+      "limitations": "Completion samples, small subgroups, no baseline redlining; possible prohibited AI use weakens some estimates. Exposure features changed.",
+      "costs_and_distribution": "Firm participation and paid time; benefits differed by experience. Organisational costs and persistence unmeasured.",
+      "funding_or_interests": "Google funded/conducted the study; employee, contractor and fellowship interests disclosed.",
+      "permitted_inference": "Bounded individual task and subsequent unaided assessment evidence; no inevitable junior deskilling or organisation-level learning conclusion.",
+      "oi_implication": "Compare assisted output with required independent judgement; specify experience and retention horizon.",
+      "prior_oibok_use": "WAI-03 in content/research/working-with-ai-evidence-update.md; earlier edition remains historical.",
+      "report_group_id": "RI05-B-R01",
+      "sample_group_id": "RI05-B-S01",
+      "overlap_note": "NBER, MIT and author/publicity routes concern the same report family; exact NBER/MIT version equivalence not verified.",
+      "notice_check": "V01 and primary metadata checked. MIT dated version used; NBER revision identity unresolved, not assumed.",
+      "supporting_urls": [
+        "https://blueprintlabs.mit.edu/research/12012/",
+        "https://www.nber.org/papers/w35720",
+        "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf"
+      ]
+    },
+    {
+      "source_id": "RI05-B02",
+      "title": "How AI Impacts Skill Formation",
+      "authors": [
+        "Judy Hanwen Shen",
+        "Alex Tamkin"
+      ],
+      "year": 2026,
+      "publication_status": "arXiv preprint",
+      "primary_url": "https://arxiv.org/html/2601.20245v3",
+      "doi": "10.48550/arXiv.2601.20245",
+      "version": "v3 submitted 23 November 2026; PDF front matter dated 24 November; v1 also inspected",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B03; arXiv versions",
+      "search_query_ids": [
+        "B03"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Main experiment methods, §4 results, Table 1, qualitative coding; v1/v3 numerical comparison"
+      ],
+      "design": "Individual randomised experiment",
+      "setting": "Crowdsourced experienced Python users learning Trio",
+      "sample": "53 completed; one preregistered exclusion; 52 analysed, 26 per arm",
+      "allocation_unit": "Developer",
+      "analysis_unit": "Developer",
+      "intervention_or_exposure": "Chat AI available during two new-library coding tasks; exact model not extracted",
+      "comparator": "Web/resources without chat AI",
+      "outcomes": "Task completion time and immediate unaided 27-mark conceptual/debugging quiz",
+      "horizon": "One session; no delayed check",
+      "finding": "AI arm scored 4.15 marks lower: 15.4 percentage points of the 27-mark maximum (d=.738, p=.010). Time difference was inconclusive (p=.391).",
+      "limitations": "Small selected sample; interaction-pattern clusters observational; immediate assessment cannot establish lasting skill loss.",
+      "costs_and_distribution": "Some completion gains coexisted with lower quiz scores; no workplace cost or career estimate.",
+      "funding_or_interests": "Anthropic-affiliated authors/Fellows programme; participant compensation disclosed.",
+      "permitted_inference": "An assistance/learning tradeoff in this task configuration, not universal harm or a causal benefit of any observed prompting style.",
+      "oi_implication": "Keep performance, independence and learning costs separate.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R02",
+      "sample_group_id": "RI05-B-S02",
+      "overlap_note": "v1 and v3 are the same study, not replication.",
+      "notice_check": "arXiv explicitly states 'V3: Corrected numerical issues'. v1 17% became 15.4%; 4.15/27, d and p unchanged. v3 also corrects balance counts, recordings (control 25→26) and preregistration URL pk6a5→w49e7; registration chronology not independently audited.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2601.20245",
+        "https://arxiv.org/pdf/2601.20245v1",
+        "https://arxiv.org/pdf/2601.20245v3",
+        "https://osf.io/w49e7"
+      ]
+    },
+    {
+      "source_id": "RI05-B03",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "authors": [
+        "Hamsa Bastani",
+        "Osbert Bastani",
+        "Alp Sungu",
+        "Haosen Ge",
+        "Özge Kabakcı",
+        "Rei Mariman"
+      ],
+      "year": 2025,
+      "publication_status": "PNAS journal article",
+      "primary_url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "doi": "10.1073/pnas.2422633122",
+      "version": "25 June 2025 article; 20 August 2025 affiliation correction inspected",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B06; known-item/correction K01",
+      "search_query_ids": [
+        "B06",
+        "K01"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Experimental Design; Main Results and Table 1; Discussion; correction paragraph"
+      ],
+      "design": "Classroom-randomised trial",
+      "setting": "One Turkish high school, 2023–24",
+      "sample": "Nearly 1,000 students; main table has 2,848 student-session observations, not unique students",
+      "allocation_unit": "Classroom",
+      "analysis_unit": "Student-session with study dependence adjustments",
+      "intervention_or_exposure": "GPT-4 Base or guarded GPT Tutor with teacher solutions/hints",
+      "comparator": "No AI",
+      "outcomes": "Assisted mathematics exercises and subsequent unaided assessment",
+      "horizon": "Four 90-minute sessions; near-term unaided tests",
+      "finding": "Both assistants improved assisted scores. Base worsened subsequent unaided scores; Tutor's unaided difference was inconclusive.",
+      "limitations": "One school; honours classes excluded; Tutor is a bundle; supplement not fully audited.",
+      "costs_and_distribution": "Teacher preparation and support differ by arm; organisational cost distribution unmeasured.",
+      "funding_or_interests": "Not extracted in this bounded recheck.",
+      "permitted_inference": "Guarded design can change the observed tradeoff. A nonsignificant Tutor effect is not proof of positive learning or equivalence.",
+      "oi_implication": "State test support explicitly; evaluate learning design locally before transferring school results to work.",
+      "prior_oibok_use": "RI-01 EMP14; the earlier manuscript already distinguishes learning from assisted performance.",
+      "report_group_id": "RI05-B-R03",
+      "sample_group_id": "RI05-B-S03",
+      "overlap_note": "Article, correction and mirrors belong to one study family.",
+      "notice_check": "Correction DOI 10.1073/pnas.2518204122 changes author affiliation, not reported results.",
+      "supporting_urls": [
+        "https://www.pnas.org/doi/10.1073/pnas.2518204122"
+      ]
+    },
+    {
+      "source_id": "RI05-B04",
+      "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+      "authors": [
+        "Hao-Ping (Hank) Lee",
+        "Advait Sarkar",
+        "Lev Tankelevitch",
+        "Ian Drosos",
+        "Sean Rintel",
+        "Richard Banks",
+        "Nicholas Wilson"
+      ],
+      "year": 2025,
+      "publication_status": "CHI 2025 conference paper; author manuscript inspected",
+      "primary_url": "https://seanrintel.com/publications/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers.pdf",
+      "doi": "10.1145/3706598.3713778",
+      "version": "Author manuscript; exact publisher-file equivalence not verified",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Known-item K02 after B04",
+      "search_query_ids": [
+        "B04",
+        "K02"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Author PDF §§3–6, participant cleaning, random-intercept models, limitations; institutional record"
+      ],
+      "design": "Cross-sectional survey plus qualitative analysis",
+      "setting": "English-speaking knowledge workers using GenAI at least weekly",
+      "sample": "319 workers; reported retained total 936 task examples",
+      "allocation_unit": "No treatment allocation",
+      "analysis_unit": "Task example; respondent random intercept",
+      "intervention_or_exposure": "Self-reported recent GenAI use",
+      "comparator": "Reported effort with versus without AI, not randomised",
+      "outcomes": "Perceived critical thinking, effort and confidence",
+      "horizon": "Retrospective survey; no longitudinal skill measure",
+      "finding": "Greater task-specific confidence in AI associated with less reported critical thinking; work shifts toward verification/integration.",
+      "limitations": "Self-report and selection; effort/critical-thinking conflation acknowledged; confidence is not objective expertise. Example-cleaning arithmetic is internally inconsistent (957 minus 11 minus 11 versus 936).",
+      "costs_and_distribution": "Reported time and knowledge barriers; no causal burden allocation estimate.",
+      "funding_or_interests": "Microsoft Research affiliations; £10 participant payment.",
+      "permitted_inference": "Mechanism hypotheses and reported work practices, not measured cognitive decline or causal deskilling.",
+      "oi_implication": "Record actual judgement and recovery performance alongside perceived ease.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R04",
+      "sample_group_id": "RI05-B-S04",
+      "overlap_note": "Author PDF, Microsoft record and CHI DOI represent one paper.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": [
+        "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+      ]
+    },
+    {
+      "source_id": "RI05-B05",
+      "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+      "authors": [
+        "Anil R. Doshi",
+        "Oliver P. Hauser"
+      ],
+      "year": 2024,
+      "publication_status": "Science Advances journal article",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/",
+      "doi": "10.1126/sciadv.adn5290",
+      "version": "Published 12 July 2024; PMC full-text copy inspected",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B05; primary access recovery K03",
+      "search_query_ids": [
+        "B05",
+        "K03"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Results: novelty/usefulness and story similarity; Materials and Methods: recruitment, allocation, evaluators and embeddings"
+      ],
+      "design": "Preregistered online randomised experiment",
+      "setting": "UK Prolific short-fiction task",
+      "sample": "293 analysed writers/stories; 600 separate evaluators",
+      "allocation_unit": "Writer",
+      "analysis_unit": "Story/ratings; evaluator dependence considered",
+      "intervention_or_exposure": "Optional one or up to five GPT-4 story ideas",
+      "comparator": "No AI ideas",
+      "outcomes": "Blind novelty/usefulness ratings; embedding similarity",
+      "horizon": "One writing task",
+      "finding": "Assisted stories rated better, especially for lower baseline creativity; stories became more similar within assistance arms.",
+      "limitations": "Nonprofessional sample, constrained stories and rating/embedding proxies; no later independent creativity test.",
+      "costs_and_distribution": "Average individual gains coexist with reduced variety; no organisational innovation or economic cost estimate.",
+      "funding_or_interests": "Not extracted in this recheck.",
+      "permitted_inference": "A local output-quality/diversity tension. Neither inevitable homogenisation nor loss of creative capability follows.",
+      "oi_implication": "Assess useful alternatives and distribution separately from average quality.",
+      "prior_oibok_use": "RI-01 EMP07; retained as historical lineage, reappraised with contrary RI05-B06.",
+      "report_group_id": "RI05-B-R05",
+      "sample_group_id": "RI05-B-S05",
+      "overlap_note": "Science, PMC and UCL routes are one article; no sample overlap established with RI05-B06.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": [
+        "https://www.science.org/doi/10.1126/sciadv.adn5290",
+        "https://discovery.ucl.ac.uk/id/eprint/10195027/"
+      ]
+    },
+    {
+      "source_id": "RI05-B06",
+      "title": "How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas: Evidence From a Large, Dynamic Experiment",
+      "authors": [
+        "Joshua Ashkinaze",
+        "Julia Mendelsohn",
+        "Qiwei Li",
+        "Ceren Budak",
+        "Eric Gilbert"
+      ],
+      "year": 2025,
+      "publication_status": "Collective Intelligence 2025 conference paper",
+      "primary_url": "https://arxiv.org/html/2401.13481",
+      "doi": "10.1145/3715928.3737481",
+      "version": "arXiv 2401.13481v3, 31 July 2025",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B05",
+      "search_query_ids": [
+        "B05"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Methods; creativity and collective-diversity results; participant flow and implementation limitations"
+      ],
+      "design": "Randomised repeated alternative-uses tasks with sequential idea chains",
+      "setting": "Online volunteers from technology/creativity communities",
+      "sample": "844 participants, 3,414 responses across up to five trials",
+      "allocation_unit": "Participant-task sequence/condition",
+      "analysis_unit": "Repeated response and chain; mixed models",
+      "intervention_or_exposure": "Low/high passive GPT-3.5 example exposure; disclosure varied",
+      "comparator": "Human-idea exposure without AI examples",
+      "outcomes": "Automated creativity scores and embedding-based collective diversity",
+      "horizon": "Short experimental chains",
+      "finding": "High exposure increased collective diversity and change; no detected average creativity gain (overall condition p=.97).",
+      "limitations": "Selected volunteers; automated metrics; limited objects, short chains and moderation changes; null not equivalence.",
+      "costs_and_distribution": "No wage or organisational cost estimate; collective effects differ from individual ratings.",
+      "funding_or_interests": "Not extracted; arXiv site-funder footer is not paper funding.",
+      "permitted_inference": "A contrary diversity result under a different design; not a direct replication or evidence of durable organisational creativity.",
+      "oi_implication": "Specify task, exposure and useful diversity before choosing a measure.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R06",
+      "sample_group_id": "RI05-B-S06",
+      "overlap_note": "Conference and arXiv reports share the experiment; distinct design/sample from Doshi/Hauser.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2401.13481",
+        "https://doi.org/10.1145/3715928.3737481"
+      ]
+    },
+    {
+      "source_id": "RI05-B07",
+      "title": "Experimental Evidence on the Learning Impact of Generative AI",
+      "authors": [
+        "Zara Contractor",
+        "Germán Reyes"
+      ],
+      "year": 2026,
+      "publication_status": "IZA discussion paper 18792",
+      "primary_url": "https://docs.iza.org/dp18792.pdf",
+      "doi": null,
+      "version": "July 2026 working paper",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B01; canonical IZA record and PDF",
+      "search_query_ids": [
+        "B01"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "§§2–5; allocation and assessment support; main and one-week results; grader and protocol-deviation notes"
+      ],
+      "design": "Random allocation to AI-allowed versus forbidden learning",
+      "setting": "Middlebury College, spring 2025",
+      "sample": "211 first-session students; 204 returned",
+      "allocation_unit": "Student assigned to computer/lab within time slot; lab AI condition randomised",
+      "analysis_unit": "Student; time-slot fixed effects, robust standard errors",
+      "intervention_or_exposure": "ChatGPT GPT-4o available during 35-minute learning/essay task",
+      "comparator": "Same learning resources without AI",
+      "outcomes": "Unaided knowledge tests; immediate assisted and later unaided essays",
+      "horizon": "Immediate and approximately one week",
+      "finding": "AI access raised immediate unaided correctness by 6.7 percentage points (p=.034); one-week gain 5.1 points (p=.027).",
+      "limitations": "Selected university sample, short horizon, lab assignment context, early protocol glitches; usage styles not randomised.",
+      "costs_and_distribution": "Compensated attendance and performance incentives; no organisational cost-benefit estimate.",
+      "funding_or_interests": "Middlebury Provost support noted.",
+      "permitted_inference": "Positive retained learning is possible in a specified setting; not a general benefit or long-term organisational persistence.",
+      "oi_implication": "Include delayed independent assessment; distinguish learning access from test access.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R07",
+      "sample_group_id": "RI05-B-S07",
+      "overlap_note": "IZA landing page, PDF and presentations refer to the same study.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": [
+        "https://iza.org/publications/dp/18792/experimental-evidence-on-the-learning-impact-of-generative-ai"
+      ]
+    },
+    {
+      "source_id": "RI05-B08",
+      "title": "Scaffold or Crutch? Immediate Benefits and an Unresolved Delayed Cost of LLM-Assisted Practice in Vocational Education",
+      "authors": [
+        "Shunping Li"
+      ],
+      "year": 2026,
+      "publication_status": "Computers 15(11), 827 journal article",
+      "primary_url": "https://www.mdpi.com/2073-431X/15/11/827",
+      "doi": "10.3390/computers15110827",
+      "version": "13 November 2026 publisher text",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B01",
+      "search_query_ids": [
+        "B01"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "§§3–4; Tables 1–4; assignment-level sensitivity, attrition, copy-adoption and funding notes"
+      ],
+      "design": "Class-randomised 2×2 training/test-access factorial",
+      "setting": "Two colleges of one vocational institution",
+      "sample": "Eight classes, 272 immediate assessments, 236 delayed",
+      "allocation_unit": "Class, not student",
+      "analysis_unit": "Student with class-level sensitivity analyses",
+      "intervention_or_exposure": "Course-adapted Qwen2.5-7B-Instruct with retrieval; practice and immediate-test access varied",
+      "comparator": "Conventional support; all delayed tests unaided",
+      "outcomes": "Procedural data-analysis scores, transfer and error detection",
+      "horizon": "Three weeks practice; three-week delayed check",
+      "finding": "Delayed training estimate −4.1/100 points; assignment-level inference inconclusive (randomisation p=.208/.333; wild bootstrap p=.114).",
+      "limitations": "Eight clusters, 13.2% attrition, unequal help channels/doses, unvalidated copying measure; model-based significance does not resolve design-level uncertainty.",
+      "costs_and_distribution": "Human support and AI prompting quotas differ; no credible metacognitive moderation or complete burden allocation.",
+      "funding_or_interests": "Chongqing education grants KJQN202504210 and 25SKGH352; no conflicts declared.",
+      "permitted_inference": "A possible delayed cost requiring better precision, not established harm or established absence.",
+      "oi_implication": "Record allocation unit and uncertainty; distinguish task transfer from organisation-wide persistence.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R08",
+      "sample_group_id": "RI05-B-S08",
+      "overlap_note": "Single study; cited reviews and trials not independent replications of this design.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": []
+    },
+    {
+      "source_id": "RI05-B09",
+      "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+      "authors": [
+        "Grace Liu",
+        "Brian Christian",
+        "Tsvetomira Dumbalska",
+        "Michiel A. Bakker",
+        "Rachit Dubey"
+      ],
+      "year": 2026,
+      "publication_status": "COLM 2026 conference paper; proceedings metadata inspected",
+      "primary_url": "https://arxiv.org/html/2604.04721v6",
+      "doi": "10.52202/087202-0651",
+      "version": "Methods/results inspected in arXiv 2604.04721v6, 13 October 2026; exact proceedings-file equivalence not verified",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Core B03; publication/version V02",
+      "search_query_ids": [
+        "B03",
+        "V02"
+      ],
+      "access_level": "Relevant primary methods and results inspected",
+      "inspected_locations": [
+        "Experiments 1–3; recruitment/exclusion flow, main and replication results, funding"
+      ],
+      "design": "Three individual randomised assistance/withdrawal experiments",
+      "setting": "US Prolific arithmetic and reading tasks",
+      "sample": "1,222 recruited; analytic samples 305, 585 and 168",
+      "allocation_unit": "Participant",
+      "analysis_unit": "Participant/problem",
+      "intervention_or_exposure": "GPT-5 assistance with full-answer capability, then unexpected removal",
+      "comparator": "No AI; replication controls also lose worked-example sidebar",
+      "outcomes": "Subsequent unaided correctness and skipped problems",
+      "horizon": "Approximately 10–15-minute sessions",
+      "finding": "Unaided correctness fell. Replication aggregate skipping difference was inconclusive (p=.239), despite the broad title.",
+      "limitations": "First study excludes on post-treatment performance; short tasks, surprise withdrawal and no delayed follow-up; usage styles observational.",
+      "costs_and_distribution": "Paid participation, no performance bonus; workplace costs and distribution unmeasured.",
+      "funding_or_interests": "NSF graduate fellowship and private support disclosed; UCLA ethics review.",
+      "permitted_inference": "Immediate withdrawal/persistence effects in these settings, not longitudinal deskilling or proven learning mechanism.",
+      "oi_implication": "Specify support removal and task expectations; test required recovery capability over time.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "report_group_id": "RI05-B-R09",
+      "sample_group_id": "RI05-B-S09",
+      "overlap_note": "Three experiments within one report family; arXiv and conference reports not separate replications.",
+      "notice_check": "Inspected source/version page; no additional notice observed. This is a bounded check, not proof that none exists.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2604.04721",
+        "https://proceedings.colm.cc/paper_files/paper/2026/hash/c2166d01fe4bcd694aba89f608737678-Abstract-Conference.html"
+      ]
+    },
+    {
+      "source_id": "RI05-C01",
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "authors": [
+        "Zana Buçinca",
+        "Maja Barbara Malaya",
+        "Krzysztof Z. Gajos"
+      ],
+      "year": 2021,
+      "publication_status": "PACMHCI 5(CSCW1), Article188",
+      "primary_url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf",
+      "doi": "10.1145/3449287",
+      "version": "April2021 author copy",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C01; author PDF; bounded notice search",
+      "search_query_ids": [
+        "C01",
+        "notice-bucinca"
+      ],
+      "access_level": "Relevant full-text sections inspected",
+      "inspected_locations": [
+        "Methods §3",
+        "Results §4 and tables",
+        "Title/footer"
+      ],
+      "design": "Mixed repeated-measures experiment",
+      "setting": "Online nutrition-substitution task with simulated AI",
+      "sample": "199 analysed from260 recruited;49 exclusions and12 exploratory-only cases omitted",
+      "allocation_unit": "Participant-condition assignment",
+      "analysis_unit": "Participant trials; mixed models",
+      "intervention_or_exposure": "Three forcing designs; simulated AI75% correct",
+      "comparator": "Two simple explanation designs and no AI",
+      "outcomes": "Incorrect-advice acceptance, task performance, subjective burden, Need for Cognition moderation",
+      "horizon": "One session;26 trials including practice",
+      "finding": "Forcing reduced wrong-advice acceptance relative to simple explanations, without eliminating it. Stronger designs were less preferred; benefit varied with cognitive motivation.",
+      "limitations": [
+        "Simulated, bounded task; post-recruitment exclusions. Reduced overreliance is not equivalent to improved total organisational performance."
+      ],
+      "costs_and_distribution": "Effort/acceptability trade-off; greater benefit among higher Need for Cognition participants.",
+      "funding_or_interests": "Funding statement not separately inspected.",
+      "permitted_inference": "Selected interface designs altered reliance in this task; no universal intervention effect.",
+      "oi_implication": "Test error correction alongside missed correct advice, review burden and subgroup effects.",
+      "prior_oibok_use": "RI01 EMP08, Evidence Register and Manuscript; same report/sample reused.",
+      "report_group_id": "Bucinca2021-CFF",
+      "sample_group_id": "Bucinca2021-online199",
+      "overlap_note": "Author, arXiv and publisher routes are one report, not replications.",
+      "notice_check": "Exact-title/DOI notice search and author page inspected; no explicit notice observed. Not exhaustive.",
+      "supporting_urls": [
+        "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml"
+      ]
+    },
+    {
+      "source_id": "RI05-C02",
+      "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+      "authors": [
+        "Helena Vasconcelos",
+        "Matthew Jörke",
+        "Madeleine Grunde-McLaughlin",
+        "Tobias Gerstenberg",
+        "Michael S. Bernstein",
+        "Ranjay Krishna"
+      ],
+      "year": 2023,
+      "publication_status": "PACMHCI 7(CSCW1), Article129",
+      "primary_url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf",
+      "doi": "10.1145/3579605",
+      "version": "Final citation/footer: April2023; filename contains2022",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C01; final author copy resolved from earlier placeholder copy",
+      "search_query_ids": [
+        "C01",
+        "notice-vasconcelos"
+      ],
+      "access_level": "Selected relevant full text inspected",
+      "inspected_locations": [
+        "§§4–6; Study1/2 samples, procedures, results",
+        "Reference9; publication footer"
+      ],
+      "design": "Controlled online maze experiments",
+      "setting": "US Prolific participants; simulated advice",
+      "sample": "Study1 N340; Study2 adds170 and reuses170 Study1 highlight-condition records. Other studies not independently extracted.",
+      "allocation_unit": "Participant explanation condition; difficulty partly within participant",
+      "analysis_unit": "Maze trials with mixed-effects models",
+      "intervention_or_exposure": "Task difficulty; easy visual versus difficult written explanations",
+      "comparator": "Prediction only; explanation modalities",
+      "outcomes": "Acceptance of incorrect advice; cost of checking",
+      "horizon": "Single-session maze tasks",
+      "finding": "Easy-to-check explanations reduced overreliance in harder mazes. Difficult written explanations did not improve on prediction-only in exploratory comparisons.",
+      "limitations": [
+        "Synthetic verification task. Cost-benefit account is the authors’ interpretation; it is not universal causal mediation."
+      ],
+      "costs_and_distribution": "Verification effort matters; predicted Study1 Need for Cognition interaction was unsupported.",
+      "funding_or_interests": "Funding statement not separately inspected.",
+      "permitted_inference": "Explanation effects depend on their verification affordances and task difficulty.",
+      "oi_implication": "Specify what a reviewer can check and at what cost; do not classify all explanations as effective or ineffective.",
+      "prior_oibok_use": "No exact title/DOI match found in searched baseline research files.",
+      "report_group_id": "Vasconcelos2023-explanations",
+      "sample_group_id": "Vasconcelos2023-shared-condition-series",
+      "overlap_note": "Studies1–2 share170 participants; do not sum reported study Ns as independent participants.",
+      "notice_check": "Final author footer and bounded title/DOI search inspected; no explicit notice observed.",
+      "supporting_urls": [
+        "https://cicl.stanford.edu/publication/vasconcelos2023explanations/"
+      ]
+    },
+    {
+      "source_id": "RI05-C03",
+      "title": "Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+      "authors": [
+        "Emma Wiles",
+        "Megan Hsu",
+        "Julie Bedard",
+        "Matthew Kropp"
+      ],
+      "year": 2026,
+      "publication_status": "Author-hosted working draft",
+      "primary_url": "https://www.emmawiles.com/storage/ai_employee.pdf",
+      "doi": null,
+      "version": "PDF19September2026; landing title/date conflict unresolved",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C02 author-hosted paper and landing; notice check",
+      "search_query_ids": [
+        "C02",
+        "wiles-notice"
+      ],
+      "access_level": "Relevant primary methods/results inspected",
+      "inspected_locations": [
+        "§§3–6",
+        "Analysis sample; F1 coding footnote; moderator discussion",
+        "Title page"
+      ],
+      "design": "Individually randomised role-framing experiment",
+      "setting": "HR/finance managers reviewing identical error-seeded documents",
+      "sample": "1261 registered;857 completed;44 attention exclusions;813 analysed. Separate1500-person survey descriptive only.",
+      "allocation_unit": "Individual manager, stratified",
+      "analysis_unit": "Manager document-review outcomes",
+      "intervention_or_exposure": "AI tool, named AI employee, human employee framing",
+      "comparator": "Same documents under alternative framing",
+      "outcomes": "F1/recall, incentivised extra-review requests, perceived responsibility",
+      "horizon": "20-minute review and post-task survey",
+      "finding": "Average review/oversight effects were statistically insignificant; adverse findings were concentrated in the reported prior org-chart subgroup.",
+      "limitations": [
+        "Org-chart status was measured, not randomised; primary moderator differs from preregistered framing measure. All-no-error F1 cases were missing. Subsequent review and final quality unobserved."
+      ],
+      "costs_and_distribution": "Additional-review requests had incentives; downstream organisational review costs not measured.",
+      "funding_or_interests": "Three BCG-affiliated coauthors; BU-affiliated first author.",
+      "permitted_inference": "Role-framing effects within this task; not effects of actual organisational agent adoption.",
+      "oi_implication": "Separate assigned authority, perceived accountability, direct checking and receiving-stage review outcomes.",
+      "prior_oibok_use": "No exact title/author-PDF match found in searched baseline research files.",
+      "report_group_id": "Wiles2026-org-chart",
+      "sample_group_id": "Wiles2026-framing813",
+      "overlap_note": "Landing describes1261 survey respondents; experiment denominator is813. Descriptive1500 survey is not a second framing experiment.",
+      "notice_check": "Landing says7January2025 and title “Oversight”; PDF says19September2026 and “Accountability”. Retain PDF version; bounded notice search found no explicit correction.",
+      "supporting_urls": [
+        "https://www.emmawiles.com/publication/ai-org-chart"
+      ]
+    },
+    {
+      "source_id": "RI05-C04",
+      "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+      "authors": [
+        "Shipi Dhanorkar",
+        "Samir Passi",
+        "Mihaela Vorvoreanu"
+      ],
+      "year": 2026,
+      "publication_status": "FAccT2026; author submitted copy inspected",
+      "primary_url": "https://arxiv.org/html/2606.05391v1",
+      "doi": "10.1145/3805689.3812402",
+      "version": "arXiv v1,3June2026",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C03 Data & Society lead; primary event bibliography; exact-title lookup",
+      "search_query_ids": [
+        "C03",
+        "resolve-agent-field-study"
+      ],
+      "access_level": "Relevant methods, findings and limitations inspected",
+      "inspected_locations": [
+        "§§3–6",
+        "arXiv metadata; author publication list"
+      ],
+      "design": "Exploratory interview study; inductive coding",
+      "setting": "Experienced professional software-agent users",
+      "sample": "17 developers;12 at authors’ employer;5 elsewhere; one screened interview excluded",
+      "allocation_unit": null,
+      "analysis_unit": "Interview accounts and themes",
+      "intervention_or_exposure": "Existing agent-use and oversight practices",
+      "comparator": null,
+      "outcomes": "Reported oversight work, challenges and heuristics",
+      "horizon": "July–August2025; approximately hour-long interviews",
+      "finding": "Participants described advance constraints, co-planning, monitoring and post hoc review; checking relied on imperfect practical heuristics.",
+      "limitations": [
+        "Snowball/intensity sample; self-report; temporal interview prompts helped shape taxonomy. Mostly small tasks and well-resourced firms; no measured intervention effectiveness."
+      ],
+      "costs_and_distribution": "Review effort salient; monetary/compute constraints mattered little in this sample.",
+      "funding_or_interests": "Authors at Microsoft;12participants at same employer.",
+      "permitted_inference": "Situated descriptions and hypotheses, not prevalence or causal effectiveness estimates.",
+      "oi_implication": "Specify oversight work, timing, resources and ability to intervene rather than merely naming a human approver.",
+      "prior_oibok_use": "No exact title/DOI match found in searched baseline research files.",
+      "report_group_id": "Dhanorkar2026-agent-oversight",
+      "sample_group_id": "Dhanorkar2025-interviews17",
+      "overlap_note": "Distinct developer study from unresolved Passi/Singh computational-biology report; no independence assumption beyond inspected settings.",
+      "notice_check": "arXiv history, author venue listing and bounded DOI notice query inspected; no explicit notice observed.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2606.05391",
+        "https://www.samirpassi.com/publications/"
+      ]
+    },
+    {
+      "source_id": "RI05-C05",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "authors": [
+        "Mert Cemri",
+        "Melissa Z. Pan",
+        "Shuyi Yang",
+        "Lakshya A. Agrawal",
+        "Bhavya Chopra",
+        "Rishabh Tiwari",
+        "Kurt Keutzer",
+        "Aditya Parameswaran",
+        "Dan Klein",
+        "Kannan Ramchandran",
+        "Matei Zaharia",
+        "Joseph E. Gonzalez",
+        "Ion Stoica"
+      ],
+      "year": 2025,
+      "publication_status": "NeurIPS2025 Datasets and Benchmarks",
+      "primary_url": "https://arxiv.org/html/2503.13657v3",
+      "doi": "10.52202/085713-4082",
+      "version": "arXiv v3,26October2025; final venue metadata checked",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "Post-core known-item lookup; primary venue and v3 methods",
+      "search_query_ids": [
+        "resolve-mast",
+        "notice-mast"
+      ],
+      "access_level": "Relevant full text inspected",
+      "inspected_locations": [
+        "§3, Table1/2, §4–5; venue abstract and arXiv history"
+      ],
+      "design": "Failure taxonomy/dataset construction and technical case studies",
+      "setting": "Coding, mathematics and general-agent benchmarks",
+      "sample": "1642traces across7frameworks; taxonomy initially developed from150traces with expert input",
+      "allocation_unit": "Framework/task/model configuration",
+      "analysis_unit": "Execution trace and failure label",
+      "intervention_or_exposure": "Multi-agent workflows; calibrated model annotation",
+      "comparator": "Configuration-specific analyses; no universal matched human comparator",
+      "outcomes": "Failure categories and task success",
+      "horizon": "Finite benchmark executions",
+      "finding": "Failures include role/state problems, inter-agent coordination and incomplete or incorrect verification. Presence of a verifier did not ensure success.",
+      "limitations": [
+        "Most corpus annotation used an LLM judge; initial human work is a subset. Benchmarks differ across systems; failure frequencies are not universal reliability rates."
+      ],
+      "costs_and_distribution": "Annotation and execution costs; human distributional effects unmeasured.",
+      "funding_or_interests": "Affiliations include UC Berkeley and Intesa Sanpaolo; funding statement not separately audited.",
+      "permitted_inference": "Candidate failure diagnostics within tested systems; no organisational validation.",
+      "oi_implication": "Record role, state, message and verification failures separately, and check final task outcomes.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "report_group_id": "Cemri2025-MAST",
+      "sample_group_id": "MAST-Data1642",
+      "overlap_note": "Earlier abstract states5frameworks/150traces; v3 expands corpus. These are versions, not independent replications.",
+      "notice_check": "Final venue, v1–v3 history and bounded title query checked; no explicit withdrawal/correction observed.",
+      "supporting_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2503.13657"
+      ]
+    },
+    {
+      "source_id": "RI05-C06",
+      "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+      "authors": [
+        "Xin Yang",
+        "Letian Li",
+        "Zimo Ji",
+        "Terry Jingchen Zhang",
+        "Wenyuan Jiang"
+      ],
+      "year": 2026,
+      "publication_status": "ICML2026 position paper, PMLR306",
+      "primary_url": "https://proceedings.mlr.press/v306/yang26dy.html",
+      "doi": "10.48550/arXiv.2608.18092",
+      "version": "Author arXiv v1 copy inspected; publisher PDF inaccessible",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C04; publisher metadata; alternate primary arXiv PDF",
+      "search_query_ids": [
+        "C04"
+      ],
+      "access_level": "Selected primary argument sections inspected",
+      "inspected_locations": [
+        "Title and §§1–2 scope/illustration",
+        "PMLR metadata; arXiv history"
+      ],
+      "design": "Position paper; synthesis and illustrative mechanism",
+      "setting": "Agents sharing mutable state",
+      "sample": null,
+      "allocation_unit": null,
+      "analysis_unit": "Conceptual concurrency hazards",
+      "intervention_or_exposure": "Proposed conflict detection, isolation and shared-resource control",
+      "comparator": null,
+      "outcomes": "No new causal effect extracted",
+      "horizon": null,
+      "finding": "Authors argue that some coordination failures reflect stale state or conflicting writes; their stated scope excludes many disjoint-input systems.",
+      "limitations": [
+        "Proposed lens, not independent experimental validation. Quantitative tables summarize other reports and are not additional samples."
+      ],
+      "costs_and_distribution": "Correctness, efficiency and scalability trade-offs require local evaluation.",
+      "funding_or_interests": "Funding statement not inspected.",
+      "permitted_inference": "A defensive design hypothesis for shared-state coordination.",
+      "oi_implication": "Identify state ownership, update rules and recovery before assigning multiple agents concurrent authority.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "report_group_id": "Yang2026-concurrency-position",
+      "sample_group_id": null,
+      "overlap_note": "Cites MAST and other benchmarks; do not count those estimates again.",
+      "notice_check": "Publisher and repository checked. arXiv identifier2608 contrasts with displayed6June2026 submission date; discrepancy retained. No dedicated notice query.",
+      "supporting_urls": [
+        "https://arxiv.org/pdf/2608.18092",
+        "https://arxiv.org/abs/2608.18092"
+      ]
+    },
+    {
+      "source_id": "RI05-C07",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "authors": [
+        "Sahan Paliskara",
+        "Nattaput Namchittai",
+        "Andrew Lampinen"
+      ],
+      "year": 2026,
+      "publication_status": "Preprint; no peer-reviewed venue verified",
+      "primary_url": "https://arxiv.org/html/2610.00583v1",
+      "doi": null,
+      "version": "v1; displayed30September2026; arXiv DOI marked pending",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C04 mirror discovery resolved to primary arXiv",
+      "search_query_ids": [
+        "C04",
+        "notice-worse-together"
+      ],
+      "access_level": "Relevant full text inspected",
+      "inspected_locations": [
+        "§§3–8",
+        "AppendixE exceptions selected",
+        "arXiv metadata"
+      ],
+      "design": "Simulated multi-user, tool-using agent benchmark",
+      "setting": "Shared token budgets, appointments, reservations and merge queues",
+      "sample": "77scenarios/4environments; up to5models; default20episodes per scenario/formation with exceptions",
+      "allocation_unit": "Scenario-model-formation execution",
+      "analysis_unit": "Episode and scenario outcomes",
+      "intervention_or_exposure": "Separate user agents; communication and selected mitigations",
+      "comparator": "Single coordinator; silent team; solo where meaningful",
+      "outcomes": "Environment-scored group outcomes; behaviour labels",
+      "horizon": "Finite simulated episodes",
+      "finding": "Separate agents often underperformed a coordinator; direction/size varied by model, setting and mitigation. Some lead-based conditions exceeded the coordinator.",
+      "limitations": [
+        "No human field trial. Unequal model coverage/API exclusions; intervals conditional on chosen scenarios. Behaviour judges lacked human validation; outcomes mechanically scored."
+      ],
+      "costs_and_distribution": "High/stochastic token costs; aggregate utility can conceal unequal simulated-user outcomes.",
+      "funding_or_interests": "Anthropic Fellows Program support; Anthropic-affiliated coauthor.",
+      "permitted_inference": "Technical coordination risks and candidate mitigations in these simulated environments.",
+      "oi_implication": "Compare formations on final shared outcomes, per-user effects, review/communication costs and recovery; additional agents are not assumed beneficial.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "report_group_id": "Paliskara2026-WorseTogether",
+      "sample_group_id": "WorseTogether77scenarios",
+      "overlap_note": "MAMUBench subset has74scenarios/3environments; not a separate study. MAST citations are background.",
+      "notice_check": "v1 metadata and bounded title notice query inspected; no explicit notice observed. DOI registration pending in retrieved metadata.",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2610.00583"
+      ]
+    },
+    {
+      "source_id": "RI05-C08",
+      "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+      "authors": [
+        "Theodore Jensen",
+        "Mark Przybocki",
+        "Monica Kodwani",
+        "Kristen Greene",
+        "Patrick Hall",
+        "Razvan Amironesei",
+        "Craig Greenberg"
+      ],
+      "year": 2026,
+      "publication_status": "NIST AI200-3 planning manual",
+      "primary_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584",
+      "doi": "10.6028/NIST.AI.200-3",
+      "version": "September2026; publication18September2026",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C06 official publication page and PDF",
+      "search_query_ids": [
+        "C06"
+      ],
+      "access_level": "Relevant official guidance inspected",
+      "inspected_locations": [
+        "§§1–3 scope/design",
+        "§§5–6 logs, sampling, implementation",
+        "Publication metadata"
+      ],
+      "design": "Evaluation planning guidance",
+      "setting": "Context-specific AI application evaluations",
+      "sample": null,
+      "allocation_unit": null,
+      "analysis_unit": "Guidance elements; no outcome sample",
+      "intervention_or_exposure": null,
+      "comparator": null,
+      "outcomes": "Plans for model tests, human testing and contextual measures",
+      "horizon": null,
+      "finding": "Manual separates target concept, context, application/scenario allocation, human testing and traceable logs. User testing need not occur in the field.",
+      "limitations": [
+        "Not an efficacy study, universal standard, certification or proof of agent oversight effectiveness."
+      ],
+      "costs_and_distribution": "Sampling, expertise, resources and annotation design constrain interpretation.",
+      "funding_or_interests": "Official NIST publication.",
+      "permitted_inference": "A current official evaluation-planning resource.",
+      "oi_implication": "Specify context, comparator, sampled users, tested version and observations before evaluating an agent-enabled work arrangement.",
+      "prior_oibok_use": "OPEN v0.6 preserves ARIA programme note at source heading29.12; this2026manual is a distinct document.",
+      "report_group_id": "NIST-ARIA-200-3-2026",
+      "sample_group_id": null,
+      "overlap_note": "Programme/pilot references do not turn this manual into an independent empirical report.",
+      "notice_check": "Official dated page/PDF inspected; no correction notice observed there. No dedicated notice query.",
+      "supporting_urls": [
+        "https://www.nist.gov/publications/aria-evaluation-planning-manual-elements-aria-style-ai-evaluations"
+      ]
+    },
+    {
+      "source_id": "RI05-C09",
+      "title": "Announcing the AI Agent Standards Initiative for Interoperable and Secure Innovation",
+      "authors": [
+        "NIST / CAISI"
+      ],
+      "year": 2026,
+      "publication_status": "Official initiative announcement",
+      "primary_url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "doi": null,
+      "version": "17February2026; page updated18February2026",
+      "retrieved_date": "2026-12-28",
+      "retrieval_route": "C06 official announcement",
+      "search_query_ids": [
+        "C06"
+      ],
+      "access_level": "Official announcement inspected",
+      "inspected_locations": [
+        "Date and initiative scope; three pillars"
+      ],
+      "design": "Institutional announcement",
+      "setting": "Agent standards, protocols and defensive design research",
+      "sample": null,
+      "allocation_unit": null,
+      "analysis_unit": null,
+      "intervention_or_exposure": null,
+      "comparator": null,
+      "outcomes": null,
+      "horizon": "Future development programme",
+      "finding": "Announces work toward agent interoperability and security standards; it does not announce completed universal standards.",
+      "limitations": [
+        "No empirical evaluation or final standard established by this page. Later deliverables require separate verification."
+      ],
+      "costs_and_distribution": "Not evaluated.",
+      "funding_or_interests": "US government programme announcement.",
+      "permitted_inference": "Status and direction of an official standards initiative at the inspected date.",
+      "oi_implication": "Keep standards maturity/version status visible; do not substitute an initiative announcement for operational assurance.",
+      "prior_oibok_use": "Baseline OPEN notes emerging agent standards; exact announcement match not found in searched research sources.",
+      "report_group_id": "NIST-agent-initiative2026",
+      "sample_group_id": null,
+      "overlap_note": "Not an independent empirical sample or replacement for ARIA.",
+      "notice_check": "Official dated announcement inspected; later deliverables not fully traced.",
+      "supporting_urls": []
+    }
+  ]
+}

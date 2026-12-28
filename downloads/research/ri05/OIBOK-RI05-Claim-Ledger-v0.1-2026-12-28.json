@@ -1,0 +1,189 @@
+{
+  "version": "0.1",
+  "date": "2026-12-28",
+  "research_initiative": "RI-05",
+  "publication_note": "First working publication of this bounded review. Findings, interpretations and proposals are qualified separately; historical proposition wording and grades remain unchanged.",
+  "publication_record": "https://oibok.org/research/ri-05/publication-record/",
+  "claims": [
+    {
+      "claim_id": "RI05-CL01",
+      "claim_type": "Comparative synthesis and methodological implication",
+      "claim": "Improvement over a human baseline differs from superiority to the best feasible alternative. Specify the work arrangement and comparison before interpreting performance.",
+      "source_record_ids": [
+        "RI05-A01",
+        "RI05-A02"
+      ],
+      "qualification": "Source contrasts, task feasibility, outcome and analysis unit differ. Similar observed scores are not a formal equivalence result.",
+      "interpretation_limit": "Do not infer synergy, team replacement or general organisational superiority from a human-baseline gain.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL02",
+      "claim_type": "Conditional empirical synthesis",
+      "claim": "Useful results and total work depend on task and workflow. Record accepted completion and review, correction, coordination and exception effort alongside generation speed.",
+      "source_record_ids": [
+        "RI05-A03",
+        "RI05-A04",
+        "RI05-A05",
+        "RI05-A06",
+        "RI05-A07",
+        "RI05-A08",
+        "RI05-A09",
+        "RI05-A10"
+      ],
+      "qualification": "Evidence includes experiments, observational adoption, a limited follow-up and a self-report survey. Positive, adverse and inconclusive findings retain their own estimands.",
+      "interpretation_limit": "Do not combine these into a universal productivity effect, causal time trend, or measured reversal based on perceptions.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL03",
+      "claim_type": "Distributional synthesis and editorial proposal",
+      "claim": "Examine benefits, burdens and learning opportunities by relevant experience, role and recipient. Record assignment, access and actual use separately.",
+      "source_record_ids": [
+        "RI05-A02",
+        "RI05-A06",
+        "RI05-A08",
+        "RI05-B01",
+        "RI05-B05"
+      ],
+      "qualification": "Effect heterogeneity is context-specific. Some subgroups are measured rather than randomised; estimates among affected adopters differ from access-assignment effects.",
+      "interpretation_limit": "Do not assume novices or experts always benefit more, or treat observed user groups as causal treatment arms.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL04",
+      "claim_type": "Learning and measurement synthesis",
+      "claim": "Current assisted output, immediate independent performance, later transfer and organisational persistence are distinct observations.",
+      "source_record_ids": [
+        "RI05-A08",
+        "RI05-B01",
+        "RI05-B02",
+        "RI05-B03",
+        "RI05-B09"
+      ],
+      "qualification": "Specify assistance, task, horizon, attrition and relevant prior experience. Short withdrawal and quiz results do not observe long-term organisational capability.",
+      "interpretation_limit": "Do not equate tool-supported success with retained expertise or immediate loss with inevitable long-term deskilling.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL05",
+      "claim_type": "Conditional learning synthesis",
+      "claim": "Later learning effects are mixed. Test the required judgement, practice and feedback under support conditions relevant to the work.",
+      "source_record_ids": [
+        "RI05-B01",
+        "RI05-B02",
+        "RI05-B03",
+        "RI05-B07",
+        "RI05-B08",
+        "RI05-B09"
+      ],
+      "qualification": "Positive, adverse and inconclusive results coexist; usage-style contrasts can be observational. No-gain is not decline, and non-significance is not equivalence.",
+      "interpretation_limit": "Do not prescribe universal tool withdrawal, claim every guardrail works, or infer a causal learning strategy from self-selected behaviour.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL06",
+      "claim_type": "Conditional diversity synthesis",
+      "claim": "Quality, similarity and collective diversity answer different questions; diversity effects depend on task and exposure arrangement.",
+      "source_record_ids": [
+        "RI05-B05",
+        "RI05-B06"
+      ],
+      "qualification": "The compared studies use different tasks and measures. Independent contributions before synthesis remain a candidate arrangement to test.",
+      "interpretation_limit": "Do not claim AI always reduces or always increases useful diversity, or that RI01-H6 is confirmed.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL07",
+      "claim_type": "Human-factors synthesis and editorial proposal",
+      "claim": "Describe oversight through available evidence, time, competence, support, authority and an actual intervention opportunity.",
+      "source_record_ids": [
+        "RI05-C01",
+        "RI05-C02",
+        "RI05-C04"
+      ],
+      "qualification": "Experiments are bounded verification tasks; field accounts describe practice rather than measured effectiveness. Effort and preference trade-offs matter.",
+      "interpretation_limit": "Do not treat sign-off or explanations as proof of control, or claim explanations are universally ineffective.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL08",
+      "claim_type": "Qualified authority finding and normative distinction",
+      "claim": "Responsibility and intervention rights should be explicit; effects of organisational framing require further evidence.",
+      "source_record_ids": [
+        "RI05-C03",
+        "RI05-C04"
+      ],
+      "qualification": "The inspected framing experiment has inconclusive average effects and a measured prior-adoption moderator with preregistration qualifications.",
+      "interpretation_limit": "Do not claim randomised organisational adoption or a general causal effect of AI appearing on an organisation chart.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL09",
+      "claim_type": "Technical mechanism synthesis with transfer limits",
+      "claim": "Agent evidence motivates local checks of shared state, handoffs, permissions, verification and recovery.",
+      "source_record_ids": [
+        "RI05-C05",
+        "RI05-C06",
+        "RI05-C07"
+      ],
+      "qualification": "Technical traces, artificial multi-user scenarios and a position argument have different evidence roles; borrowed results are not independent samples.",
+      "interpretation_limit": "Do not translate benchmark rates into organisational reliability or assume a coordinator universally resolves failures.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL10",
+      "claim_type": "Evidence-lifecycle and methodological proposal",
+      "claim": "Retain report and deployment versions, access depth, sample lineage and material-change review triggers. Distinguish empirical results from guidance and announcements.",
+      "source_record_ids": [
+        "RI05-A02",
+        "RI05-A04",
+        "RI05-A06",
+        "RI05-A07",
+        "RI05-B01",
+        "RI05-B02",
+        "RI05-B03",
+        "RI05-B04",
+        "RI05-B09",
+        "RI05-C03",
+        "RI05-C06",
+        "RI05-C07",
+        "RI05-C08",
+        "RI05-C09"
+      ],
+      "qualification": "Version differences, inaccessible finals, corrected wording and metadata conflicts remain visible. Notice checks are bounded.",
+      "interpretation_limit": "Do not invent version equivalence, independent corroboration, a universal expiry date, completed standards or certified effectiveness.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL11",
+      "claim_type": "Bounded evidence-map conclusion",
+      "claim": "None of the 28 appraised records directly establishes the incremental validity or intervention benefit of the full OIBOK architecture over a suitable alternative.",
+      "source_record_ids": [],
+      "qualification": "This is a conclusion about the inspected corpus, not an exhaustive absence claim. Existing human-factors and workflow explanations remain credible alternatives.",
+      "interpretation_limit": "Do not claim OIBOK validated, no relevant evidence anywhere, or no possible benefit.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    },
+    {
+      "claim_id": "RI05-CL12",
+      "claim_type": "Candidate specification and proposed research",
+      "claim": "Use selected comparison observations within existing case and outcome records, then independently review, pretest and evaluate their usefulness and burden.",
+      "source_record_ids": [],
+      "qualification": "The 25 optional field groups are organising proposals with null values. Independent human review, recruitment and field validation remain future work.",
+      "interpretation_limit": "Do not present a mandatory assessment, validated scale, overall OI score, approved study or collected results.",
+      "status": "Working review finding or editorial proposal as labelled; no new field validation",
+      "identifiers_scope": "Local RI-05 ledger; no new permanent proposition identifiers"
+    }
+  ]
+}

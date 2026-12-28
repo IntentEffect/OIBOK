@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-28",
+  "structural_status": "PASS",
+  "visual_status": "PASS; final combined record in qa-report.json",
+  "artifacts": [
+    {
+      "path": "content/guide/guide-draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.docx",
+      "sha256": "5c57823022b50c4130ffefa3dfbab2cd6a8dc02d3d79b3145304dfc4b3206825",
+      "bytes": 2905433
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.pdf",
+      "sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+      "bytes": 3391114
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.docx",
+      "sha256": "ae43496e8599933adace2fddfe4c174b65e97572aaaf052fc3a23fa426cb1b48",
+      "bytes": 1071985
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.pdf",
+      "sha256": "64d137d70352be7d502f5b0064a862aed143c68321c912514e31b610a30f8ecd",
+      "bytes": 1301905
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.docx",
+      "sha256": "28f257e81ac7bba5e5a4baf55d195a8f769147069f68a554240a09977450179c",
+      "bytes": 1044207
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.pdf",
+      "sha256": "6f5da46d59e7f55972493fea1d1b51e1ddab51d36a92f2dffef4782a61f526bc",
+      "bytes": 290594
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.docx",
+      "sha256": "df74b3eeb0ab1ae743afbf32550317115fce1e465f64e1757729d05bc9fff208",
+      "bytes": 71783
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.pdf",
+      "sha256": "6e2c454ee0e66e85d9b3be1e1da030af2b37df12a6bd1d02b80e431ecd6dae84",
+      "bytes": 248595
+    },
+    {
+      "path": "scripts/guide/build_ri05_update.py",
+      "sha256": "3e3bec81d8365d2892f11ad72c21bee8ddbae4a04ed1dc1d1a5a84a5ad3c38f1",
+      "bytes": 7790
+    },
+    {
+      "path": "scripts/toolkit/build_outcome_04.py",
+      "sha256": "4f8b531b50f569b3e2f0123141bab8f5ebb06a840f70abe7df6e261d276fa431",
+      "bytes": 5944
+    }
+  ],
+  "documents": [
+    {
+      "book": "Guide",
+      "version": "0.7.10",
+      "pages": 94,
+      "render_directory": "internal-working-copy/practitioner/render/guide/final",
+      "markdown_identity": true,
+      "published_pdf_is_reviewed_render": true,
+      "original_tables_preserved": 24,
+      "new_table_count": 0,
+      "sections_preserved": 19,
+      "figures_preserved": 9,
+      "fictional_case_XML": "exact; Silvergum permits current edition label substitution only",
+      "original_media_styles_theme": "byte-identical",
+      "source_text_present": true,
+      "toc_entries": [
+        {
+          "heading": "Quick start",
+          "page": 5
+        },
+        {
+          "heading": "How to use this guide",
+          "page": 9
+        },
+        {
+          "heading": "Choose the depth of the review",
+          "page": 10
+        },
+        {
+          "heading": "1 Understand organisational intelligence",
+          "page": 12
+        },
+        {
+          "heading": "2 Start with a worthwhile problem",
+          "page": 16
+        },
+        {
+          "heading": "2A Diagnose what is breaking down",
+          "page": 20
+        },
+        {
+          "heading": "3 Understand the work and its knowledge",
+          "page": 23
+        },
+        {
+          "heading": "4 Clarify decisions coordination and execution",
+          "page": 31
+        },
+        {
+          "heading": "5 Design how people and AI work together",
+          "page": 38
+        },
+        {
+          "heading": "6 Evaluate the change",
+          "page": 44
+        },
+        {
+          "heading": "7 Turn experience into lasting capability",
+          "page": 56
+        },
+        {
+          "heading": "8 Tailor and extend the approach",
+          "page": 62
+        },
+        {
+          "heading": "Appendix A Worked examples",
+          "page": 66
+        },
+        {
+          "heading": "Appendix B Facilitating the work",
+          "page": 78
+        },
+        {
+          "heading": "Appendix C Research chapters and practical tools",
+          "page": 84
+        },
+        {
+          "heading": "Appendix D Sources and version record",
+          "page": 86
+        }
+      ],
+      "new_research_links_in_docx_and_pdf": [
+        "https://oibok.org/research/ri-05/comparison-specification/",
+        "https://oibok.org/research/ri-05/review/"
+      ],
+      "page_sha256": {
+        "page-1.png": "885323d7291aaf845c48495ac1b5bedb636de8325a7f4bb34bb8e80a7e8a5d0b",
+        "page-2.png": "b9d8d5b5b772583f4aebaa1d1aeb64e14ce3a5124d7f8664a1d3452139d44c50",
+        "page-3.png": "4c50e500b08a8bda19e62d656c5c7363bbd577866c0e4f230e1d5061dcf4b89c",
+        "page-4.png": "de8f0af858f753a5896e97f59d4b15aebb74a31dbd4965ed63b837de06d572a6",
+        "page-5.png": "2229075bfbe8c16534019c05cfee67a867f6059f34d500577850b54cdd989143",
+        "page-6.png": "f7221fbf3523f327253e59639fccf8d5b813dd4ef810ce7276ea1b0f26f65eaf",
+        "page-7.png": "90e276d8971c191dbe943e2667c431b143c27d55ac51da1fef6209f52697c7b0",
+        "page-8.png": "fbbbbbd7a0a99a413a8b9a8127e38ff1b78f211f5ada010c156e0d04c5fe7fff",
+        "page-9.png": "51feb6c544444ffe1b95e885f12ff10588aab7bf7839a3e29e03270b55e703d0",
+        "page-10.png": "9cab181344187481f8442792b133b473159aaf92857557a5c1fe98ec9a2d28a0",
+        "page-11.png": "0dde9312e9ed0b3ffa00cc9b8487f8ceda3b08d54f8321fde636b0216bc8c122",
+        "page-12.png": "650797fb0cfd13585d5895939c35d9d9611dd3552b1a044b894d0b7b6726259e",
+        "page-13.png": "5b4ab83980e4ff2ab950298635f3b1bc58fbdb7a4402b9c7bbbf065a9d89c60c",
+        "page-14.png": "03df8433f375120a104fa733591042b10e73ec38121be5415deb4fef0b1594d4",
+        "page-15.png": "d887a429dd001046df11c3ab19af3063fb7f0590303f36e126e290c4b6e4e093",
+        "page-16.png": "8f261fca83511d0cbdecc41c204a9e2666aa0dfa9792bd0f37e3b1c3abf7ca02",
+        "page-17.png": "425d592e90228c2ddc076269c7b5b86455a455a791af0dbd2104bdbd0e8c5722",
+        "page-18.png": "0f82e39ea0b989df2150ee4be62d93c46065f4a711818ec98204da9fd7ba3b0c",
+        "page-19.png": "1aa0abce778b75690843024ae5c1a47fb146151165c14ce0884ab45d8a86db73",
+        "page-20.png": "eb9d64527255bd586bc1f38c81708e73b31848b7dfcb870f3a0148be5417b96c",
+        "page-21.png": "a87e0f1462e8077402cadbe8fb10a7b0c4bcafbcb87b89a60f38d853a127dbd2",
+        "page-22.png": "1fb72e2359f651bb80f18f9e7a05fc7429f735e4bbc6448565aba65d4e4d8f8e",
+        "page-23.png": "0a4a2a8940938ae31286d183a6a5a5e6af84c48892b63aa049cd0e24014a3733",
+        "page-24.png": "88e87c3212e16e6992e803401144d4c80028577b901b03ec2768627e9ad5c965",
+        "page-25.png": "5b3c607742f2aecdb80dfb4890dbbeca8ea42e2d9d71ebc61bc0b50f31d93641",
+        "page-26.png": "4dfb0d9bceb32c35de1e21fee8d4532e4e573b68061d9bf532af10657b5aaedd",
+        "page-27.png": "091dbdabefe3f7ab4848086050afce5f6f8e207e4bddf5f323714ccd82489197",
+        "page-28.png": "b4a0fad888761580fbccda5f6a726fd7f12c6439bc8146bc998427ed4d06366e",
+        "page-29.png": "8b065eed6faa8e51186f2058b4c0e0770c8dfd1a0ffb80aebb839718a7a2f685",
+        "page-30.png": "b5f478af5d0ae5469891b7220933880b1e78b6f50c3c3d05a23284626ffcb95e",
+        "page-31.png": "81e0ed8b29c0da80bcabccd1131457c48674fff3bda1801352516d013dc5d770",
+        "page-32.png": "227cc29b850fa0fe74ecc1e523f275675ee85fc5c5ae3130c45b7bc59d96bf5f",
+        "page-33.png": "24bfeea6ac217dd46d50cf65b22488bb6f676f340a3ad05a5f8e7fd5b7cf0a5e",
+        "page-34.png": "036000b8acbbfe3be2643bb3d9d72df7abab9c22c750b0fc9a35e67827789b5d",
+        "page-35.png": "64aee20c9d1b998ce125e3edfe8c3ddd3340d876d71420b46fb2832ce9df8a77",
+        "page-36.png": "8cbb2f6289dc8157dab758c9a5ad5337651c532f4d199f31b9dd5ded05c721c7",
+        "page-37.png": "eb2ab93555b5cf92dbf787c8ea98af3e811f15b8f4443bd35436957dd3459c26",
+        "page-38.png": "d4c5cee848131d45670342c14ca1f78aaaae41abef250c1dbb97f38b12eecf3a",
+        "page-39.png": "1c312094cc84f3788f1a22544405e5e1d97a953c13db3f6dc942908aa4c94065",
+        "page-40.png": "e68fb4bcda3f9a78a0c50e8220864ad9b31b4b3bdcbf2a79e8667f39a4d6c28e",
+        "page-41.png": "caabc6d555ce8ecbc05fe63aa4db93481d954b70cd7ee6c74615d3db923c7ddc",
+        "page-42.png": "a35cff5784bf0704604e7f07b6c2273f1e8c04087eef543acbbeb0ee6cccc8ba",
+        "page-43.png": "b2026050286255c362f4c19824e108a0fe6b24dbb9c22cad95ad9bfaf5b0161f",
+        "page-44.png": "5676d9db7951e90f0dd25424b8ec7ffdeedd2e38d6a296808ee8a6f69500146d",
+        "page-45.png": "76c56480ff3a861fd0bfec8ebc2a086f0b266953bfb70633d2c278bfef56f719",
+        "page-46.png": "0ad57bf86b02a03956ab6afd370363227f7ee12c89eade6485f13a437c3cedb5",
+        "page-47.png": "7690d950eeb5084acde21f507de2c0601d0797302a08aac1eaf718b7b73cf39e",
+        "page-48.png": "3aa3889fdbba7584aa12eb1cd774523ec3fecf76e247a4ec4456428dd2649fc9",
+        "page-49.png": "071132c9bf38e793b4fc366d467654f3a005ba036b724d74ce8b789a2e3ff962",
+        "page-50.png": "a64b2e54b6ae6eb4e7fb50bb95754fd37eb0278fe4f1b4a9f7f6cef7af13655f",
+        "page-51.png": "dc02c9f78f66fbe02a066195c0446b01adf03c8e7dbdf247e31dc8918637080c",
+        "page-52.png": "e2bfd0a5997d12fd401d87fdac26c8a6c360162258926c8bee1a8989e17c2f42",
+        "page-53.png": "2dae0c12886b1f3d94fda93b0f937ee1c3e003ee78df6981892e58ded6ba7e0f",
+        "page-54.png": "cbc281670bf9045714e04f8e9c9763ab816a0f1bd9293cae05fb31eccb60eb21",
+        "page-55.png": "35d966da031911edc1d169afe2787945896414f49a1b1c4bb76c601bad2a4732",
+        "page-56.png": "73311ebecbe62a000d442b41099dc07bd7da3da097bcfb1f74c87414b46ce137",
+        "page-57.png": "063ac0f997041b670c9becc51a724c454283e1f4dc52d715f4e6624daa33a8ea",
+        "page-58.png": "71e7e297b5f324ca0446f41e3b1d7bf27f12a431884e06d8b02503b7478bd6bc",
+        "page-59.png": "0a8dd47a5c5294478d8a3ee79a295274aec193805209ae988bd4ed5d239db694",
+        "page-60.png": "be9185e4ed658fbbfd58e17fa485c8fff2d9fc701f86f446d8640155b9e48229",
+        "page-61.png": "5e0e699a4f8d635c7888dd0a7afcbce49de43fee86f5394c14a3ef5342e1c4ff",
+        "page-62.png": "2a42c99945917abae3e018e4fd65f1559c275913a11b221124ccaebea32718cc",
+        "page-63.png": "775c53f2cde6f0b86fe69aa73480de156346359debd3ab1e70bf42ff273b0b74",
+        "page-64.png": "fae2635d5c5b9adb2d745ef2ef1bb4ecc8e57927a555191d99058743ead011be",
+        "page-65.png": "5597d979e34cb29bcd39cac9f1340d959277f273da5c2d43aeb529d26c67ac6c",
+        "page-66.png": "f28e63f551f3fd6795d817f768643c76050e6272da6f55e5795802d911083ceb",
+        "page-67.png": "5f339db3a55625abea87d880fe654d17f09253c356ebe18d8bdb67831fec73ac",
+        "page-68.png": "eb3f68517b299aa21cb83c50240e1ac72888fab37ffab5aff0a387fc5cf1afb0",
+        "page-69.png": "0759dad4984baa41352bc155ad8612350386774523adbd51eac1d3887476e869",
+        "page-70.png": "b9b3752bf9af0ba05f38b0a00ef27dbc777bf912d51c230a4377bda644e1d027",
+        "page-71.png": "316fb4526004c8a302ea24741bea91fe5f4add54d8051b05d2428ddff66f8075",
+        "page-72.png": "95677509d4f142d9eb234b46d4e708606d33b1ce480967912e4aec765bcade0f",
+        "page-73.png": "5288677234692aaba92aa6ce79446981b4995827dc08bfde6e918757112744b5",
+        "page-74.png": "fa4cec43a82a90d6b2ad8824f6e643e9adc4e9a5d93eeb38c7fa1bd0e79ae684",
+        "page-75.png": "829c28e4e1578f4c3095fc91851ebf61d741a0c191fcc3ca7116cba1c93c0cf1",
+        "page-76.png": "06040df4f8544db616499918fa7848644b09831d365f4a183777a2566d8565c8",
+        "page-77.png": "d39b35ac30b8464c673d817524119ad1fc4e8ab11598cf1189b2439e91638edf",
+        "page-78.png": "6bb8b5c2052b8ced85ee3d0799450c9062c48714f4fe460b1fb12b76a00ca9c3",
+        "page-79.png": "f51f5a28a0f3e40a600ebc9cd9c6bb0a9552693866bfef111e3fb49206c68c23",
+        "page-80.png": "f7acb769b7e7aa851d4a2c74232230a36e03ee8379aa46a7e37e43c7d219a9d2",
+        "page-81.png": "bb7889bc730be097bb275f02f7e6f11a549a772b40b440f05c7080d1730f2675",
+        "page-82.png": "66a55614799841bb7f78d662499013d9d2e0d61bffd68b482ca565ea24c279b8",
+        "page-83.png": "1a25b02dbe61ab5c7acd682ce214eff3d6bf98567725263e52821d767afe8417",
+        "page-84.png": "b641f6f7a309fff262cd27d6bfc5533fc828b1f7f1977739938dd7bfea280b15",
+        "page-85.png": "daf153f918e4fc115dff84fe6f28f7579008dffa1617a11a780106aadef19717",
+        "page-86.png": "1612b126e6c3ac88cfb6607583902b67bf083585c2578316ec12e1648b46296e",
+        "page-87.png": "6b2608fd8668ed066b5db45d7956f177ae716bc3f75383422b9755cc18ed0cea",
+        "page-88.png": "823ef9a4d7f0601ba03a41e0bcc7250c99c4a26c7f375d974e66c8a3d378ad4b",
+        "page-89.png": "920a925b04c06a778941e532a6dd755253bdabd32fa5741039e6c9e84198ba82",
+        "page-90.png": "0c2021a2cb42cf2cbfcbb04af3f6e082de48ff8e6693333c989ce74ad98fcd20",
+        "page-91.png": "9916ecdd610abef69196a0e3873d6e836a9fe210c2ec28c5b0f556b7059de482",
+        "page-92.png": "cf6c2b9d208f65261e6468d516f69718f1dedf37daa315fd36c2f01296d694a8",
+        "page-93.png": "8ac32d6dae071790838a5da5fc02a803c4c052ddd62c1fba985290521e4e31c3",
+        "page-94.png": "92bccddcca25edca58a1d9bd5526f68182896bc21ebcfc5b34c3366c29ac6045"
+      }
+    },
+    {
+      "book": "Working-Companion",
+      "version": "0.7.10",
+      "pages": 38,
+      "render_directory": "internal-working-copy/practitioner/render/working-companion/final",
+      "markdown_identity": true,
+      "published_pdf_is_reviewed_render": true,
+      "original_tables_preserved": 21,
+      "new_table_count": 1,
+      "sections_preserved": 7,
+      "figures_preserved": 3,
+      "fictional_case_XML": "exact; Silvergum permits current edition label substitution only",
+      "original_media_styles_theme": "byte-identical",
+      "source_text_present": true,
+      "toc_entries": [
+        {
+          "heading": "1 Choose the depth of the review",
+          "page": 4
+        },
+        {
+          "heading": "2 Prepare one connected inquiry",
+          "page": 7
+        },
+        {
+          "heading": "3 Carry the records forward",
+          "page": 10
+        },
+        {
+          "heading": "4 Read the worked examples",
+          "page": 22
+        },
+        {
+          "heading": "5 Review the guide in practice",
+          "page": 30
+        },
+        {
+          "heading": "6 Blank practitioner feedback record",
+          "page": 32
+        },
+        {
+          "heading": "7 Sources and rights",
+          "page": 36
+        }
+      ],
+      "new_research_links_in_docx_and_pdf": [
+        "https://oibok.org/research/ri-05/comparison-specification/",
+        "https://oibok.org/research/ri-05/review/"
+      ],
+      "page_sha256": {
+        "page-1.png": "526a59cdb8b1dfcffee3a68032f3eecbeb49091f337d9dedda19b662534917b0",
+        "page-2.png": "501f6d749d525613844f2ba2d5388ff06ebd88f15009205129c9fd58b32000e8",
+        "page-3.png": "15d3de9b4a1c1ae7f802488ec7ba8087032d1191f6325c26f6317bf760954db6",
+        "page-4.png": "1c9a4d77699ad91a68b33da6bc0d4d8211a601d6ff7ac020289bfaa07ccb8a08",
+        "page-5.png": "b89fbadfbceb142527c393173ad2861f7c54d0ebf6694ea47434f2b0d59471d5",
+        "page-6.png": "61c0452b0dbf5472af43047ecfada27fbb3548eb0f26da4b899e0fed929f892d",
+        "page-7.png": "c816226b7ba3f92e5e96654f28f1faf05cc3572f0cd15171d698b12f506f2e61",
+        "page-8.png": "c7c18a7500f3c1a5f5c0b91ad574381579f8fe2d7bfd988a1b85fda22daa2e11",
+        "page-9.png": "e73576d4a67f38edaf684f2d2d1e3d79ec54cb13bd326f03eff2997ef16f0081",
+        "page-10.png": "f9d4b5ccaccaf601d20a777002735aad453364d6ea93939125fa5ce8f155aa87",
+        "page-11.png": "ac0c834010c6869fa6a2e8b4fc8346ac464405c5795ac4545ee4966b16966238",
+        "page-12.png": "142b98b4c95fc1e2d6bea77b220a26e979974c03cd86d7ffd881a6e3f4edc10d",
+        "page-13.png": "f8a98903dbe8ad56250420ef598ebf62945bce0ec13a08859f7b6fd988065524",
+        "page-14.png": "f4bf5bc06bd4a44eeb080a1423eb2f66bae45f791cbf4f6144b685d3088df776",
+        "page-15.png": "db2644e15e3611a5b4b98e851f05b4654cb5737ef9e9bcf23177a8bbfbe49bb8",
+        "page-16.png": "cdbed6abe9d93ab048a98fb2a04aeba09656f1c955faf7f49f93efd1e40e51ad",
+        "page-17.png": "1c11939b3f5b0b532fa0a536f5a6bfb7d2553c328b8cabdc5256fea5cd72b895",
+        "page-18.png": "ef1bd67a5f6e6fd8eb6e8e61cacae1abee583fec2a0228959a2ea333cc69b0d7",
+        "page-19.png": "8272ecae54681f72092d6e04a370bfeb4a82237cf8295d505305532b1d09f1b2",
+        "page-20.png": "d417f49e76bcbd74caf179adcdcda7a568800ca5dd85473f61a711c446e42879",
+        "page-21.png": "140209b978b46b88628aca3d2612e7e9641ca32cce732b833a9b5ab490c74665",
+        "page-22.png": "225235715c3dcbfe111387b1cebc5a418bebfee363697117850ca2bef530cc90",
+        "page-23.png": "9f087cbf96cf5baa49f8f550017492f198b56d2902769c47ee41b0f505cd8114",
+        "page-24.png": "e70c94f64c4acf9f51c87fd5281b850ef59d01b3e7a3a3ef4511faddfe3fb866",
+        "page-25.png": "a2416b4ef4039718cd34e5dfdfedd2ae1e2ced94fd8bd831a12176c147287257",
+        "page-26.png": "bf20174d5737b1043ea58d6fa7a13c22dbf7fe37ccbdb98b53c94662e5d55a4b",
+        "page-27.png": "7629ce6fd8ddace53896995b7cba0c977f9131dc8ba39dfa00b4211a30dd9c64",
+        "page-28.png": "ceacb2d37bd7259db53f1c2f6002c550a894e2182a67de9e998d3b75edfdf349",
+        "page-29.png": "92aed66fe817b83e0ac0cb202d036a93821ac98145f4b184784e7c551ea8ce24",
+        "page-30.png": "ae58f13f865f7a8b42144a46fd33b3ca6657550de331215173b8ddaa6b95c37d",
+        "page-31.png": "86d44bef945c61ecbff8f696a8554bfd606accfe264aece39ccf8a46ad4edc06",
+        "page-32.png": "7b07242fefce6d7c9031f43f09f774d8a82d31fe16377c5055c43d206c66698f",
+        "page-33.png": "ad108abd0ee7091d78cf7fb5e5d4f6962f12ac05f1968b076d100d88692c912b",
+        "page-34.png": "5f7c3efb4e949e4f0e8dce9a39a2450bc4958e03b90a54a0646de3b3a5d9cbf2",
+        "page-35.png": "a1621bab727ed120aaf7e53eb3aa2834dac4e196e984ae3dcb2ad654ec9ad122",
+        "page-36.png": "22232a214827a06e4dc839b6e3c51cc69b2432c7f70ccfed171241cf06bb9915",
+        "page-37.png": "24d0c2bad29cefca96372abf8ff2dbeb83e6e50b5f6ccfd7fc42e4aac4aa8ed5",
+        "page-38.png": "bd23dfa8f35911b357322c51292be3e00216e1a6b4f678f64d87cb2bbeb0d4a8"
+      }
+    },
+    {
+      "book": "Silvergum-Case-Pack",
+      "version": "0.7.10",
+      "pages": 22,
+      "render_directory": "internal-working-copy/practitioner/render/silvergum-case-pack/final",
+      "markdown_identity": true,
+      "published_pdf_is_reviewed_render": true,
+      "original_tables_preserved": 10,
+      "new_table_count": 0,
+      "sections_preserved": 1,
+      "figures_preserved": 0,
+      "fictional_case_XML": "exact; Silvergum permits current edition label substitution only",
+      "original_media_styles_theme": "byte-identical",
+      "source_text_present": true,
+      "toc_entries": [
+        {
+          "heading": "How to use this case pack",
+          "page": 2
+        },
+        {
+          "heading": "1 Case index and sequence",
+          "page": 4
+        },
+        {
+          "heading": "2 Completed Practice Review SG-01",
+          "page": 6
+        },
+        {
+          "heading": "3 Completed diagnostic record DG-SG-01",
+          "page": 9
+        },
+        {
+          "heading": "4 Completed Outcome and Learning Record OL-SG-01",
+          "page": 10
+        },
+        {
+          "heading": "5 Completed exception and ownership records",
+          "page": 14
+        },
+        {
+          "heading": "6 Completed cross-team decision CT-SG-01",
+          "page": 15
+        },
+        {
+          "heading": "7 What to transfer into your own review",
+          "page": 16
+        },
+        {
+          "heading": "8 Proposed follow-up exercise: return work and check its representation",
+          "page": 17
+        },
+        {
+          "heading": "9 Proposed follow-up exercise: change the working arrangement",
+          "page": 20
+        },
+        {
+          "heading": "Sources version and rights",
+          "page": 20
+        }
+      ],
+      "new_research_links_in_docx_and_pdf": [],
+      "page_sha256": {
+        "page-1.png": "e05aa88f6db31b3efaded448b141e44ade002da3f59959cfa329eb59032b9ba1",
+        "page-2.png": "2126f4b9191472a56306f6697c4aa197c1d9c61c5424e6b56972b33aa5f0889c",
+        "page-3.png": "ed96fd02f9a4a8bd5bf57dbe3b2495ebccbea2b262be2fc43404877828af2ee6",
+        "page-4.png": "f16e7fad2be36056b9ba16df890de199ca68cb42e76387a8bb168dbd21a8a33d",
+        "page-5.png": "1296814c01b6943ed2f0a205504c97d53eb34d418b15a63f1bfec9b63c03d35e",
+        "page-6.png": "ecf3cb1b38229d3aa22179c8935ede8964359acc39105f76596e25c5479342d8",
+        "page-7.png": "356b763ed8d3e872a4ad473514b6e1c2895a9ecfa748ba4bfdd813e17c6e6b63",
+        "page-8.png": "084aab28606df5f92dc29dd302fc136795caddaca43c300ab530e56fe0434233",
+        "page-9.png": "a0f23a2ced2c40b51e23e491ae3ceae718bb5365603bfdc2cdff16e6c0064d6e",
+        "page-10.png": "85e4d9e648eb333a18d4e08e668dfd89fa3d346e427fefa96cedf74c0cb5a701",
+        "page-11.png": "48e799a20f7649729fc00fef560a6927aef4385d4a74842e8aff517673957375",
+        "page-12.png": "38fa878929e1a5baaebad9dccfa712c8fab9db31aa347f5ab8a9633d86b1e86f",
+        "page-13.png": "c2c8ed3d63ce5c3b42df525193ed1aa68de52be0fb7c2d81dad1a12cfec40adb",
+        "page-14.png": "59e65450ce31ba852ded1523fa663dea894a2fc3ea994a7579407940214cba70",
+        "page-15.png": "ef8a2155c1fed5beaec8250fd0d756a838987785580c235390c0c5877326e01a",
+        "page-16.png": "746313e5edb13f0020f8f184d3e122fa5583aeeb431813fcab6068a32f8c3004",
+        "page-17.png": "fd856d9b1b340a726961e8d9227c9676c4373a2747cb03fadcae9358cb8170af",
+        "page-18.png": "095531ad0545521288bd1c0ec855728fcec41912b4119b971f4bdf99156eb01c",
+        "page-19.png": "e66ce9c5e56f59ea558e09d27cd054805ffc9aee21e54842987c0335de37fb39",
+        "page-20.png": "ae61c22b520b1a463e762cb2b6f0232ae7bb3252da87d6640cbdce3b517fa04e",
+        "page-21.png": "f8ff50c4be136a5eca8409da4ed893585633ecd3eebfda7ad851ea5f5ecb8cf2",
+        "page-22.png": "f301964d1b31d54c8f524f33a6cbc62b7cd973cb375e25b1d9808721d529b46e"
+      }
+    },
+    {
+      "book": "Outcome and Learning Record",
+      "version": "0.4",
+      "pages": 10,
+      "render_directory": "internal-working-copy/practitioner/render/outcome04",
+      "markdown_identity": true,
+      "published_pdf_is_reviewed_render": true,
+      "original_tables_preserved": 4,
+      "sections_preserved": 1,
+      "fictional_Harbour_XML": "exact",
+      "original_media_styles_theme": "byte-identical",
+      "new_section_text_present": true,
+      "new_research_and_pilot_links_in_docx_and_pdf": [
+        "https://oibok.org/research/ri-05/comparison-specification/",
+        "https://oibok.org/research/ri-05/review/",
+        "https://oibok.org/research/workforce-development-pilot/"
+      ],
+      "page_sha256": {
+        "page-1.png": "09535cf800403e5b53793f162dd2255beb6b779d9fd727e0bdba5b6a0db7f522",
+        "page-2.png": "fb540650b6b49798dd891f842ccddd9b6091adf3d2b528fc7c4d15f038132ae6",
+        "page-3.png": "4d5112a9b8e67bb950ae3944f93600d29e66b930bd116e3d4696d690bc10df20",
+        "page-4.png": "c20acfafd3226c59d4106560dae6f1c6efd7b0ecb4846cbcb1a769fda39770fd",
+        "page-5.png": "c18c470a8a7dae600804ece88f77202242a1f23b921171288ecb1885e4bec3ce",
+        "page-6.png": "e5b3b3551ba0d5bfd223da25f2e50a4a84c9bda8082b2513b50521a8c5c7d341",
+        "page-7.png": "0342353cceb20486c7a2ca88e32ced9917e24fa16fd3d3417e8dd5b4d7eea75f",
+        "page-8.png": "27e79bb88ff96a2b9f0e039762712325581f8e9980cd3a81791aa92d07d4925b",
+        "page-9.png": "e67734531e38e4f874162c1f512378f9dd579a6b74250fddee44219f56a69738",
+        "page-10.png": "d0a49468fb8b45234d3a97edc0ef8c894a7ea7e7577ba3b9ba2e3befff38340e"
+      }
+    }
+  ],
+  "old_edition_files_unchanged": [
+    "content/guide/guide-draft-0.7.9.md",
+    "downloads/guide/OIBOK-Guide-Draft-0.7.9.docx",
+    "downloads/guide/OIBOK-Guide-Draft-0.7.9.md",
+    "downloads/guide/OIBOK-Guide-Draft-0.7.9.pdf",
+    "content/guide/working-companion-draft-0.7.9.md",
+    "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.docx",
+    "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.md",
+    "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.pdf",
+    "content/guide/silvergum-case-pack-draft-0.7.9.md",
+    "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.docx",
+    "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.md",
+    "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.pdf",
+    "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+    "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.3.docx"
+  ],
+  "routes": [
+    {
+      "path": "/guide/read/",
+      "source": "content/guide/guide-draft-0.7.10.md"
+    },
+    {
+      "path": "/guide/companion/",
+      "source": "content/guide/working-companion-draft-0.7.10.md"
+    },
+    {
+      "path": "/guide/silvergum/",
+      "source": "content/guide/silvergum-case-pack-draft-0.7.10.md"
+    },
+    {
+      "path": "/tools/outcome-and-learning/",
+      "source": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md"
+    },
+    {
+      "path": "/research/ri-05/review/",
+      "source": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md"
+    },
+    {
+      "path": "/research/ri-05/comparison-specification/",
+      "source": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md"
+    },
+    {
+      "path": "/research/workforce-development-pilot/",
+      "source": "content/research/workforce-development-pilot.md"
+    }
+  ],
+  "editorial_checks": {
+    "guide_T3_current_outcome_reference": "0.4, with original fictional source version0.1 retained",
+    "optional_fields": "No mandatory full candidate inventory or new score",
+    "identifiers": "Existing case and evaluation IDs retained",
+    "later_capability": "Work requirement, assistance condition, observation horizon and pending status retained",
+    "support": "No routine requirement to remove ordinary support",
+    "validation": "Recording and teaching proposals remain pending independent review, user testing and field evaluation",
+    "fictional_results": "No new results, retrospective comparisons or completed pending checks"
+  },
+  "visual_notes": [
+    "Guide chapter6 opening moved together before its landscape figure; final governance orphan removed.",
+    "Companion redundant purpose paragraph removed to avoid an almost-empty continuation page.",
+    "Companion p31 short continuation is inherited: identical text occupies p30 of0.7.9. Original section and case XML retained.",
+    "Retained sparse section openings before landscape figures were inspected; no new clipping or overlap identified.",
+    "Some tool-displayed page images appeared to omit repeated running headers/footers. Direct PDF inspection verified the correct Guide header and version footer on all93 pages after the cover, with valid bounding boxes, nonwhite text and alpha255. No PDF header/footer defect remains; no restyling was performed."
+  ],
+  "header_footer_verification": {
+    "status": "PASS",
+    "pages_checked": 93,
+    "missing": 0,
+    "receipt": "internal-working-copy/practitioner/guide-header-footer-check.json"
+  }
+}

@@ -1,5 +1,7 @@
 # Body of knowledge
 
+**28 December 2026: organisational intelligence in human-AI systems.** The [RI-05 publication](/research/ri-05/) adds a bounded review of performance, learning, oversight and agent evidence, an optional comparison specification and a proposed evaluation pathway. Five working chapters, the research registers, Guide/Companion 0.7.10 and Outcome and Learning Record 0.4 carry the accepted changes. [Read the publication decisions](/research/ri-05/publication-record/). Independent human review and empirical validation remain open.
+
 **28 December 2026: organisational intelligence and organisational performance.** The [RI-04 publication](/research/ri-04/) adds a bounded critical review, four candidate performance domains, an executed audit and a proposed evaluation pathway. Working Chapters 4, 7 and 10, the research registers, Guide/Companion 0.7.9 and Outcome and Learning Record 0.3 apply the accepted changes. [Read the publication decisions](/research/ri-04/publication-record/). Independent validation and general causal effects remain open.
 
 **28 December 2026: organisational intelligence and decision effectiveness.** The [RI-03 review](/research/organisational-intelligence-decision-effectiveness/) publishes five candidate criteria, a comparative study design and working updates to Chapters 4 and 10, the research registers and Guide draft 0.7.8. [Read the publication decisions](/research/ri03-publication-record/). OIBOK's additional predictive value and causal contribution remain open research questions.
@@ -54,7 +56,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.9)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.10)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 

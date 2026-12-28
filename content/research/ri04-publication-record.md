@@ -33,12 +33,12 @@ The [Study and Integration Plan](/research/ri-04/study-design/) gives the ration
 | --- | --- | --- |
 | Chapter 4, Decision and Authority | [0.5](/knowledge/decision-and-authority/working/) | [0.4](/knowledge/decision-and-authority/archive/0-4/) |
 | Chapter 7, Outcomes, Feedback and Evaluation | [0.5](/knowledge/outcomes-feedback-and-evaluation/working/) | [0.4](/knowledge/outcomes-feedback-and-evaluation/archive/0-4/) |
-| Chapter 10, Integrated and Responsible Organisational Intelligence | [0.7](/knowledge/integrated-and-responsible-organisational-intelligence/working/) | [0.6](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-6/) |
-| Propositions and evidence | [0.5](/research/propositions/working/) | [0.4](/research/propositions/archive/0-4/) |
-| Cross-chapter traceability | [0.5](/research/traceability/working/) | [0.4](/research/traceability/archive/0-4/) |
-| Open questions | [0.6](/research/open-questions/working/) | [0.5](/research/open-questions/archive/0-5/) |
-| Diagnostic and indicator index | [0.4](/research/diagnostic-index/working/) | [0.3](/research/diagnostic-index/archive/0-3/) |
-| Guide, Companion and Silvergum | [Draft 0.7.9](/guide/) | All draft 0.7.8 sources and downloads retained |
+| Chapter 10, Integrated and Responsible Organisational Intelligence | [0.7](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-7/) | [0.6](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-6/) |
+| Propositions and evidence | [0.5](/research/propositions/archive/0-5/) | [0.4](/research/propositions/archive/0-4/) |
+| Cross-chapter traceability | [0.5](/research/traceability/archive/0-5/) | [0.4](/research/traceability/archive/0-4/) |
+| Open questions | [0.6](/research/open-questions/archive/0-6/) | [0.5](/research/open-questions/archive/0-5/) |
+| Diagnostic and indicator index | [0.4](/research/diagnostic-index/archive/0-4/) | [0.3](/research/diagnostic-index/archive/0-3/) |
+| Guide, Companion and Silvergum | [Guide 0.7.9 PDF (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.9.pdf) | All draft 0.7.8 sources and downloads retained |
 | Outcome and Learning Record | [0.3](/tools/outcome-and-learning/) | [0.2](/tools/outcome-and-learning/archive/0-2/) |
 
 The integration baseline is commit [2642622747ec5834ccf19371d1524fbf15b5f2ba](https://github.com/IntentEffect/OIBOK/commit/2642622747ec5834ccf19371d1524fbf15b5f2ba). All 21 documents in the RI-04 baseline manifest matched that checkout before integration. All 95 files listed in the original review-package manifest matched their byte sizes and SHA-256 digests.

@@ -1,0 +1,285 @@
+{
+  "note": "Identifiers organise known links and unknown overlap; different identifiers do not prove independent samples. Review/constituent overlap is retained in the source notes.",
+  "records": [
+    {
+      "source_id": "RI05-A01",
+      "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+      "report_group_id": "RG-VACCARO-2024",
+      "sample_group_id": "SG-VACCARO-2020-2023-CORPUS",
+      "overlap_note": "Review and constituent experiments cannot count as independent corroboration; no new pooled estimate computed.",
+      "prior_oibok_use": "RI-01 EMP01; reappraisal of the same synthesis.",
+      "version": "Final publication 28 October 2024; inspected author arXiv v2, 29 October 2024, linked to final DOI.",
+      "primary_url": "https://www.nature.com/articles/s41562-024-02024-1"
+    },
+    {
+      "source_id": "RI05-A02",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "report_group_id": "RG-CYBERNETIC-2025-2026",
+      "sample_group_id": "SG-PG-WORKSHOPS-2024",
+      "overlap_note": "NBER n=776 and final n=791 concern the same workshops. Endnote 8 identifies 776 complete survey cases; do not pool versions.",
+      "prior_oibok_use": "RI-01 EMP04 already uses final n=791; this is not a newly discovered baseline error.",
+      "version": "Final article, online 12 June 2026; supersedes NBER working-paper report.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.20702"
+    },
+    {
+      "source_id": "RI05-A03",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+      "report_group_id": "RG-JAGGED-2023-2026",
+      "sample_group_id": "SG-BCG-JAGGED-2023",
+      "overlap_note": "Working paper and final report are the same experiment; two task arms are distinct participants within one firm.",
+      "prior_oibok_use": "RI-01 EMP03; current baseline already distinguishes percentage points.",
+      "version": "Final 2026 article; earlier HBS Working Paper 24-013 reports same experiment.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838"
+    },
+    {
+      "source_id": "RI05-A04",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "report_group_id": "RG-METR-2025-RCT",
+      "sample_group_id": "SG-METR-DEVELOPERS-2025-2026-PARTIAL-OVERLAP",
+      "overlap_note": "RI05-A05 includes ten returning developers; it is not independent replication. Versions v1/v2 are one report lineage.",
+      "prior_oibok_use": "RI-01 EMP09 inspected v1; RI-05 updates inspection to v2, with unchanged headline result.",
+      "version": "arXiv v2, 25 July 2025. Initial v1 inspection followed by v2 methods/results reconciliation.",
+      "primary_url": "https://arxiv.org/abs/2507.09089"
+    },
+    {
+      "source_id": "RI05-A05",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "report_group_id": "RG-METR-2026-FOLLOWUP",
+      "sample_group_id": "SG-METR-DEVELOPERS-2025-2026-PARTIAL-OVERLAP",
+      "overlap_note": "Ten participants overlap RI05-A04; 47 are new. Later tasks and tools differ; neither full independence nor identical panel assumed.",
+      "prior_oibok_use": "RI-01 EMP10; same primary update reappraised.",
+      "version": "24 February 2026 official update.",
+      "primary_url": "https://metr.org/blog/2026-02-24-uplift-update/"
+    },
+    {
+      "source_id": "RI05-A06",
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "report_group_id": "RG-CUI-THREE-RCTS-2025-2026",
+      "sample_group_id": "SG-CUI-THREE-COMPANIES-2022-2023",
+      "overlap_note": "Three trials in one report; manuscript/final same study lineage. Possible organisational overlap with other anonymised software datasets unresolved.",
+      "prior_oibok_use": "RI-01 ROOT02 was abstract-only. RI-05 extends access through the author version, not new independent evidence.",
+      "version": "Final metadata/abstract 27 February 2026; full author manuscript June 2025, whose final equivalence is unverified.",
+      "primary_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535"
+    },
+    {
+      "source_id": "RI05-A07",
+      "title": "Artificial Intelligence in the Firm: Bottlenecks in Software Production",
+      "report_group_id": "RG-CHEN-STRATTON-2026",
+      "sample_group_id": "SG-JELLYFISH-2021-2026",
+      "overlap_note": "November/December versions use the same dataset lineage. Possible overlap with anonymised employers in other software studies unresolved.",
+      "prior_oibok_use": "November evidence supplement WAI-02 inspected 19 November version introduction; RI-05 updates version and methods depth. No RI-04 appraisal record found.",
+      "version": "Current PDF dated 16 December 2026; first version 7 January 2026.",
+      "primary_url": "https://fion.ac/jellyfish.pdf"
+    },
+    {
+      "source_id": "RI05-A08",
+      "title": "Generative AI at Work",
+      "report_group_id": "RG-GENERATIVE-AI-AT-WORK-2023-2025",
+      "sample_group_id": "SG-SUPPORT-AGENTS-2020-2021",
+      "overlap_note": "Working-paper and final reports are one sample lineage, not independent studies.",
+      "prior_oibok_use": "RI-01 EMP02; baseline already uses final 5,172 and +15%, not earlier working-paper values.",
+      "version": "Final article published 4 February 2025.",
+      "primary_url": "https://academic.oup.com/qje/article/140/2/889/7990658"
+    },
+    {
+      "source_id": "RI05-A09",
+      "title": "Scaffolding Human–AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing",
+      "report_group_id": "RG-SCAFFOLDING-GAP-2026",
+      "sample_group_id": "SG-GAP-TRAINING-EVENT",
+      "overlap_note": "v1/v2 and project page are the same experiment. Task B follows Task A in the same participants.",
+      "prior_oibok_use": "No matching source found in searched baseline repository text.",
+      "version": "arXiv v2, 19 April 2026; revision changes table placement only according to history.",
+      "primary_url": "https://arxiv.org/abs/2604.08678"
+    },
+    {
+      "source_id": "RI05-A10",
+      "title": "Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity",
+      "report_group_id": "RG-METR-2026-SURVEY",
+      "sample_group_id": "SG-METR-2026-SURVEY-OVERLAP-UNKNOWN",
+      "overlap_note": "Participant overlap with METR experimental samples not established; this is a separate design, not independent confirmation of their effects.",
+      "prior_oibok_use": "No matching source found in searched baseline repository text.",
+      "version": "11 May 2026 official report.",
+      "primary_url": "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+    },
+    {
+      "source_id": "RI05-B01",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "report_group_id": "RI05-B-R01",
+      "sample_group_id": "RI05-B-S01",
+      "overlap_note": "NBER, MIT and author/publicity routes concern the same report family; exact NBER/MIT version equivalence not verified.",
+      "prior_oibok_use": "WAI-03 in content/research/working-with-ai-evidence-update.md; earlier edition remains historical.",
+      "version": "MIT Blueprint working paper 2026.10, manuscript dated 7 October 2026; NBER rev0 full text inaccessible",
+      "primary_url": "https://blueprintcdn.com/wp-content/uploads/2026/10/AI-Assistance-Autor.pdf"
+    },
+    {
+      "source_id": "RI05-B02",
+      "title": "How AI Impacts Skill Formation",
+      "report_group_id": "RI05-B-R02",
+      "sample_group_id": "RI05-B-S02",
+      "overlap_note": "v1 and v3 are the same study, not replication.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "v3 submitted 23 November 2026; PDF front matter dated 24 November; v1 also inspected",
+      "primary_url": "https://arxiv.org/html/2601.20245v3"
+    },
+    {
+      "source_id": "RI05-B03",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "report_group_id": "RI05-B-R03",
+      "sample_group_id": "RI05-B-S03",
+      "overlap_note": "Article, correction and mirrors belong to one study family.",
+      "prior_oibok_use": "RI-01 EMP14; the earlier manuscript already distinguishes learning from assisted performance.",
+      "version": "25 June 2025 article; 20 August 2025 affiliation correction inspected",
+      "primary_url": "https://www.pnas.org/doi/10.1073/pnas.2422633122"
+    },
+    {
+      "source_id": "RI05-B04",
+      "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+      "report_group_id": "RI05-B-R04",
+      "sample_group_id": "RI05-B-S04",
+      "overlap_note": "Author PDF, Microsoft record and CHI DOI represent one paper.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "Author manuscript; exact publisher-file equivalence not verified",
+      "primary_url": "https://seanrintel.com/publications/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers.pdf"
+    },
+    {
+      "source_id": "RI05-B05",
+      "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+      "report_group_id": "RI05-B-R05",
+      "sample_group_id": "RI05-B-S05",
+      "overlap_note": "Science, PMC and UCL routes are one article; no sample overlap established with RI05-B06.",
+      "prior_oibok_use": "RI-01 EMP07; retained as historical lineage, reappraised with contrary RI05-B06.",
+      "version": "Published 12 July 2024; PMC full-text copy inspected",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/"
+    },
+    {
+      "source_id": "RI05-B06",
+      "title": "How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas: Evidence From a Large, Dynamic Experiment",
+      "report_group_id": "RI05-B-R06",
+      "sample_group_id": "RI05-B-S06",
+      "overlap_note": "Conference and arXiv reports share the experiment; distinct design/sample from Doshi/Hauser.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "arXiv 2401.13481v3, 31 July 2025",
+      "primary_url": "https://arxiv.org/html/2401.13481"
+    },
+    {
+      "source_id": "RI05-B07",
+      "title": "Experimental Evidence on the Learning Impact of Generative AI",
+      "report_group_id": "RI05-B-R07",
+      "sample_group_id": "RI05-B-S07",
+      "overlap_note": "IZA landing page, PDF and presentations refer to the same study.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "July 2026 working paper",
+      "primary_url": "https://docs.iza.org/dp18792.pdf"
+    },
+    {
+      "source_id": "RI05-B08",
+      "title": "Scaffold or Crutch? Immediate Benefits and an Unresolved Delayed Cost of LLM-Assisted Practice in Vocational Education",
+      "report_group_id": "RI05-B-R08",
+      "sample_group_id": "RI05-B-S08",
+      "overlap_note": "Single study; cited reviews and trials not independent replications of this design.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "13 November 2026 publisher text",
+      "primary_url": "https://www.mdpi.com/2073-431X/15/11/827"
+    },
+    {
+      "source_id": "RI05-B09",
+      "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+      "report_group_id": "RI05-B-R09",
+      "sample_group_id": "RI05-B-S09",
+      "overlap_note": "Three experiments within one report family; arXiv and conference reports not separate replications.",
+      "prior_oibok_use": "No exact earlier source ID located in the inspected baseline research files.",
+      "version": "Methods/results inspected in arXiv 2604.04721v6, 13 October 2026; exact proceedings-file equivalence not verified",
+      "primary_url": "https://arxiv.org/html/2604.04721v6"
+    },
+    {
+      "source_id": "RI05-C01",
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "report_group_id": "Bucinca2021-CFF",
+      "sample_group_id": "Bucinca2021-online199",
+      "overlap_note": "Author, arXiv and publisher routes are one report, not replications.",
+      "prior_oibok_use": "RI01 EMP08, Evidence Register and Manuscript; same report/sample reused.",
+      "version": "April2021 author copy",
+      "primary_url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf"
+    },
+    {
+      "source_id": "RI05-C02",
+      "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+      "report_group_id": "Vasconcelos2023-explanations",
+      "sample_group_id": "Vasconcelos2023-shared-condition-series",
+      "overlap_note": "Studies1–2 share170 participants; do not sum reported study Ns as independent participants.",
+      "prior_oibok_use": "No exact title/DOI match found in searched baseline research files.",
+      "version": "Final citation/footer: April2023; filename contains2022",
+      "primary_url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf"
+    },
+    {
+      "source_id": "RI05-C03",
+      "title": "Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+      "report_group_id": "Wiles2026-org-chart",
+      "sample_group_id": "Wiles2026-framing813",
+      "overlap_note": "Landing describes1261 survey respondents; experiment denominator is813. Descriptive1500 survey is not a second framing experiment.",
+      "prior_oibok_use": "No exact title/author-PDF match found in searched baseline research files.",
+      "version": "PDF19September2026; landing title/date conflict unresolved",
+      "primary_url": "https://www.emmawiles.com/storage/ai_employee.pdf"
+    },
+    {
+      "source_id": "RI05-C04",
+      "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+      "report_group_id": "Dhanorkar2026-agent-oversight",
+      "sample_group_id": "Dhanorkar2025-interviews17",
+      "overlap_note": "Distinct developer study from unresolved Passi/Singh computational-biology report; no independence assumption beyond inspected settings.",
+      "prior_oibok_use": "No exact title/DOI match found in searched baseline research files.",
+      "version": "arXiv v1,3June2026",
+      "primary_url": "https://arxiv.org/html/2606.05391v1"
+    },
+    {
+      "source_id": "RI05-C05",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "report_group_id": "Cemri2025-MAST",
+      "sample_group_id": "MAST-Data1642",
+      "overlap_note": "Earlier abstract states5frameworks/150traces; v3 expands corpus. These are versions, not independent replications.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "version": "arXiv v3,26October2025; final venue metadata checked",
+      "primary_url": "https://arxiv.org/html/2503.13657v3"
+    },
+    {
+      "source_id": "RI05-C06",
+      "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+      "report_group_id": "Yang2026-concurrency-position",
+      "sample_group_id": null,
+      "overlap_note": "Cites MAST and other benchmarks; do not count those estimates again.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "version": "Author arXiv v1 copy inspected; publisher PDF inaccessible",
+      "primary_url": "https://proceedings.mlr.press/v306/yang26dy.html"
+    },
+    {
+      "source_id": "RI05-C07",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "report_group_id": "Paliskara2026-WorseTogether",
+      "sample_group_id": "WorseTogether77scenarios",
+      "overlap_note": "MAMUBench subset has74scenarios/3environments; not a separate study. MAST citations are background.",
+      "prior_oibok_use": "No exact title/arXiv match found in searched baseline research files.",
+      "version": "v1; displayed30September2026; arXiv DOI marked pending",
+      "primary_url": "https://arxiv.org/html/2610.00583v1"
+    },
+    {
+      "source_id": "RI05-C08",
+      "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+      "report_group_id": "NIST-ARIA-200-3-2026",
+      "sample_group_id": null,
+      "overlap_note": "Programme/pilot references do not turn this manual into an independent empirical report.",
+      "prior_oibok_use": "OPEN v0.6 preserves ARIA programme note at source heading29.12; this2026manual is a distinct document.",
+      "version": "September2026; publication18September2026",
+      "primary_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584"
+    },
+    {
+      "source_id": "RI05-C09",
+      "title": "Announcing the AI Agent Standards Initiative for Interoperable and Secure Innovation",
+      "report_group_id": "NIST-agent-initiative2026",
+      "sample_group_id": null,
+      "overlap_note": "Not an independent empirical sample or replacement for ARIA.",
+      "prior_oibok_use": "Baseline OPEN notes emerging agent standards; exact announcement match not found in searched research sources.",
+      "version": "17February2026; page updated18February2026",
+      "primary_url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+    }
+  ]
+}

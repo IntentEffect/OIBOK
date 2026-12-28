@@ -1,0 +1,225 @@
+{
+  "review_id": "RI05-QA-CONSISTENCY-01",
+  "date": "2026-12-28",
+  "review_type": "Cross-agent AI consistency and adversarial review; not independent human peer review",
+  "reviewer": "RI-05 performance evidence and chapter-integration agent",
+  "independence_disclosure": "The reviewer did not draft the three root synthesis documents or the claim ledger, but authored lane A source profiles and five chapter additions. This is a separate consistency pass, not blind review or independence from every extraction decision.",
+  "scope": "Substantive support, counterevidence, denominators and estimands, author interpretation versus OIBOK inference, publication and validation boundaries, protocol deviations, optional recording burden and practitioner-case preservation.",
+  "result": "Pass for bounded working publication after two limited interpretability/burden corrections were applied by the author. No outstanding substantive blocker identified within the inspected scope.",
+  "root_drafts_edited_by_reviewer": false,
+  "inspected_files": [
+    {
+      "path": "internal-working-copy/drafts/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "1612cf3a4a843bacdbb8985d64f1a6d612a4e57a8cd0988e53858eb3c8176c6c"
+    },
+    {
+      "path": "internal-working-copy/drafts/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md",
+      "sha256": "35d68333ffb55c2537dca8db9c1e2639958de0855eddaaf06839a93ccc98ed20"
+    },
+    {
+      "path": "internal-working-copy/drafts/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "6a8518c018fc338126505a4133d097f0936f8d38406e96d51e54402908b702ef"
+    },
+    {
+      "path": "internal-working-copy/drafts/OIBOK-RI05-Human-AI-Comparison-Record-Template-v0.1-2026-12-28.json",
+      "sha256": "17d2e32fe27bbdf9eb8637ef2c8011c0d6334799aaa55859288bcc9fbfab7a85"
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "7d057d4fe3d1c62500c76de9c2e70baf8c7538e7ae38fff710f1a533afe7eac2"
+    },
+    {
+      "path": "internal-working-copy/performance/sources.json",
+      "sha256": "39a446d3677e590a979e63ac8c36b37a65547cbc25aead338dc3221e907c9872"
+    },
+    {
+      "path": "internal-working-copy/learning/sources.json",
+      "sha256": "0da149d436d1fd73ea94ca9004912b448532ec012355f79183be659628a1418f"
+    },
+    {
+      "path": "internal-working-copy/oversight/sources.json",
+      "sha256": "e0b3e227c710486d50a4539dfb95bd221c579d12664c523512f7dbb6906afb01"
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.10.md",
+      "sha256": "8656c0fad4f1ed81824fce0ebfdafcc333e02722ab31378158e0017fbdf2943a"
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.10.md",
+      "sha256": "137d76f48d9c2befadee5dd4a15879215ec1da15f692290d64b709fe7d1740da"
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c"
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c"
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.9.md",
+      "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87"
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.9.md",
+      "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d"
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.9.md",
+      "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034"
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+      "sha256": "5146a8e79c4615407e1ddfeb0fd71f3867f4a69bb6dfe3ae4cfd44912ac6d156"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Core-search accounting and protocol provenance",
+      "result": "Pass",
+      "detail": "Reconciled 18 exact singleton query IDs: 182 exposed occurrences, 170 within the intended first-ten bounds, 12 overflow occurrences. The additional 21 original A batch exposures remain separately labelled and unattributed. Amendments RI05-A01 and RI05-A02 disclose replay and citation-chain limitations; counts are not presented as independent studies."
+    },
+    {
+      "check": "Claim ledger and source identifiers",
+      "result": "Pass",
+      "detail": "All 12 claim records reference existing members of the 28-profile A/B/C set. The 28 profiles are not treated as 28 independent experiments. No missing source identifiers."
+    },
+    {
+      "check": "Performance estimands and competing results",
+      "result": "Pass after clarification",
+      "detail": "Augmentation versus best-component comparison, P&G non-equivalence, Jagged adverse-task result, Cui IV/LATE, METR experimental slowdown versus inconclusive follow-up and perception survey, and Chen observational outcomes versus model projections remain distinct."
+    },
+    {
+      "check": "Learning, retention and diversity",
+      "result": "Pass",
+      "detail": "Beneficial and adverse local learning findings remain visible. No-assistance checks are justified by required work rather than imposed universally. Coding v3 denominators, tutor-null limits, patent manuscript/final-access boundary, assignment-level uncertainty, non-replication and conditional diversity are retained."
+    },
+    {
+      "check": "Oversight and normative claims",
+      "result": "Pass",
+      "detail": "Reported checking is separated from demonstrated intervention. Wiles full-sample inconclusiveness, non-random prior organisational status and changed principal moderator are explicit. Interview heuristics, benchmark agents, conceptual arguments and guidance are not presented as causal field evidence or validated requirements."
+    },
+    {
+      "check": "Whole-framework and practitioner boundary",
+      "result": "Pass",
+      "detail": "Editorial integration is not claimed to validate the OIBOK framework, a new scale, thresholds, field deployment or all historical propositions. Existing fictional outcomes and pending observations remain unchanged."
+    },
+    {
+      "check": "Optional comparison record",
+      "result": "Pass",
+      "detail": "All 25 record field groups are null. Metadata and candidate categories are separate. The record is optional, reuses existing references and has no overall score or observed participant data."
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "RI05-QA-C01",
+      "severity": "moderate",
+      "location": "Critical Review section 3.2, Cui paragraph",
+      "issue": "The original numeric paragraph stated 26.08% and its standard error without naming the completed-pull-request outcome or analysed population, allowing a productivity or time-saving misreading.",
+      "recommendation": "Name completed pull requests and 4,867 analysed developers; retain IV/LATE, access-ITT distinction and inspected author-manuscript limit.",
+      "status": "resolved_verified",
+      "resolution": "Current inspected draft now states a 26.08% increase in completed pull requests across 4,867 analysed developers, with the original estimand and version qualifications retained."
+    },
+    {
+      "issue_id": "RI05-QA-C02",
+      "severity": "moderate",
+      "location": "Critical Review section 3.3, workflow recording paragraph",
+      "issue": "The original statement that all listed workflow fields remain necessary could make every field mandatory, despite a decision-specific optional specification.",
+      "recommendation": "Keep result criteria and eligible-work denominators tied to the claim; include unfinished work, waiting and correction only where material to the inference.",
+      "status": "resolved_verified",
+      "resolution": "Current draft scopes those effort fields to material effects on inference and states that recording follows the claim and decision."
+    }
+  ],
+  "publication_state_check": "Comparison Specification now identifies itself as a working publication edition. An earlier review-draft/future-reconciliation description was synchronised by the author; no remaining publication-state contradiction identified in the inspected files.",
+  "targeted_primary_rechecks": [
+    {
+      "source_id": "RI05-B02",
+      "url": "https://arxiv.org/html/2601.20245v3",
+      "web_ref": "turn412746767view0",
+      "checked": "53 complete participants, one exclusion and 52 analysed; 4.15 points on a 27-point quiz; task/time limits rather than general workplace capability."
+    },
+    {
+      "source_id": "RI05-B08",
+      "url": "https://www.mdpi.com/2073-431X/15/11/827",
+      "web_ref": "turn412746767view1",
+      "checked": "272 students in eight classes; attrition and delayed outcome; assignment-level uncertainty distinguished from individual-model significance."
+    },
+    {
+      "source_id": "RI05-C03",
+      "url": "https://www.emmawiles.com/storage/ai_employee.pdf",
+      "web_refs": [
+        "turn412746767view2",
+        "turn289838891view0"
+      ],
+      "checked": "Full-sample versus prior-org-chart subgroup, observed moderator, departure from primary preregistered moderator, identical error-seeded documents and unobserved downstream review."
+    }
+  ],
+  "practitioner_review": {
+    "result": "Pass for inspected Markdown substance; PDF visual review is a separate task.",
+    "evidence_file": "internal-working-copy/review/practitioner-preservation-check.json",
+    "checks": [
+      "Full prior-to-current diffs read for Guide, Working Companion, Silvergum Case Pack and Outcome and Learning Record.",
+      "Guide worked-example appendix, Silvergum case sections and Harbour Services outcome section verified byte-identical within the recorded spans.",
+      "New comparison prompts are optional and link existing identifiers.",
+      "Support withdrawal is conditional on a genuine required capability question; ordinary support is allowed.",
+      "No fictional observed result, pending observation, scale-validation claim or new field result was added."
+    ]
+  },
+  "remaining_limits": [
+    "This is AI-assisted consistency checking, not independent human methodological review, dual screening, intended-user pretesting or field validation.",
+    "No raw participant datasets were independently reanalysed. B/C conclusions rely on their recorded primary appraisals, with targeted rechecks of consequential methods rather than every table.",
+    "Final full-method equivalence for the Cui publication and patent final-versus-author version remains unresolved; those access limits are retained in the review.",
+    "Wiles landing/PDF metadata conflict and the bounded search/citation-chain deviations remain disclosed.",
+    "The bounded search and deferred queue cannot establish exhaustive coverage through the cutoff.",
+    "Markdown substance review does not establish final PDF layout quality, live route correctness or deployed-site integrity."
+  ],
+  "final_narrative_addendum": {
+    "date": "2026-12-28",
+    "result": "Pass; no new substantive issue found",
+    "checks": [
+      "Re-read specification sections 5–6. Every observation field starts null; descriptive metadata and candidate categories are correctly separated. The template still has 25 optional null record groups.",
+      "Re-read the complete final study and integration plan after closing consolidation. Independent review, intended-user pretesting, feasibility, prospective comparison and replication/transfer remain in the staged table. No allocation, sample, completed study or validity claim is invented.",
+      "The final study plan preserves feasible comparisons, estimand/exposure distinctions, outcome independence, later-assistance conditions, counterevidence, analysis assumptions, separate OIBOK-added-value testing and all accepted editorial destinations.",
+      "All three current draft Markdown files match their publication-download Markdown copies byte-for-byte."
+    ],
+    "current_files": [
+      {
+        "draft_path": "internal-working-copy/drafts/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md",
+        "download_path": "downloads/research/ri05/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md",
+        "sha256": "1612cf3a4a843bacdbb8985d64f1a6d612a4e57a8cd0988e53858eb3c8176c6c",
+        "copies_identical": true
+      },
+      {
+        "draft_path": "internal-working-copy/drafts/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md",
+        "download_path": "downloads/research/ri05/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md",
+        "sha256": "999f7083f9f235f782e02d77d7991e8422b99ec345cdc3855d91039f12bccfb9",
+        "copies_identical": true
+      },
+      {
+        "draft_path": "internal-working-copy/drafts/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+        "download_path": "downloads/research/ri05/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+        "sha256": "668eecd6d1bd51b2442efe8f2dc5972790238b3f36f06690a22d02fd05d4416c",
+        "copies_identical": true
+      }
+    ],
+    "separate_guide_followup": "Complete: final Guide visual review passes for pages 51–94 after both source-edition/layout corrections. The final PDF has 94 pages; SHA-256 fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9. Detailed scope and retained initial findings are in guide-pages-51-95-visual-review.json. This does not extend the root synthesis review to human peer review or live-site validation."
+  },
+  "guide_final_visual_receipt": {
+    "path": "internal-working-copy/review/guide-pages-51-95-visual-review.json",
+    "pdf_path": "internal-working-copy/practitioner/render/guide/final/OIBOK-Guide-Draft-0.7.10.pdf",
+    "pdf_sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+    "page_count": 94,
+    "range": [
+      51,
+      94
+    ],
+    "status": "PASS",
+    "new_native_page_inspections": 41,
+    "identical_prior_figure_inspections_retained": [
+      57,
+      72,
+      80
+    ],
+    "outstanding_issues": []
+  }
+}

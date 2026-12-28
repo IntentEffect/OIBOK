@@ -12,7 +12,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
-- [Read or download the OIBOK Guide (draft 0.7.9)](https://oibok.org/guide/).
+- [Read or download the OIBOK Guide (draft 0.7.10)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
 - [Explore practical tools and A3 canvases](https://oibok.org/tools/).
@@ -35,7 +35,7 @@ Agent guidance 0.1 is a website and practice addition. It does not change the OI
 
 ## Publication status
 
-**Guide 0.7.9, Working Companion 0.7.9, Silvergum case pack 0.7.9, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
+**Guide 0.7.10, Working Companion 0.7.10, Silvergum case pack 0.7.10, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
@@ -56,6 +56,8 @@ The **26 December 2026 adaptive arrangements and knowledge representations updat
 The **28 December 2026 RI-01 update** publishes the [academic review](https://oibok.org/research/organisational-intelligence-ai-transformation/), working editions of Chapters 3, 7 and 10, two reconciled working registers, Guide/Companion/Silvergum 0.7.6, Outcome and Learning Record 0.2 and editorial evidence notes 0.11. The [publication record](https://oibok.org/research/ri01-publication-record/) distinguishes these changes from research release 1.0 and records the evidence limits.
 
 The **28 December 2026 RI-02 update** publishes the [measurement and assessment review](https://oibok.org/research/organisational-intelligence-measurement-assessment/), its candidate assessment specification, feasibility pilot plan and evidence register. Working Chapter 10 **0.5**, diagnostic and traceability registers **0.3**, open-question register **0.4** and Guide/Companion/Silvergum draft **0.7.7** apply the accepted corrections and bounded proposals. The [publication record](https://oibok.org/research/ri02-publication-record/) preserves the distinction between publication, independent review and empirical validation.
+
+The **28 December 2026 RI-05 update** publishes the [human-AI systems review](https://oibok.org/research/ri-05/), candidate comparison specification, executed audit and proposed study. Chapter 3 **0.5**, Chapters 6, 8 and 9 **0.4**, Chapter 10 **0.8**, PROP/TRACE **0.6**, OPEN **0.7**, DIAG **0.5**, Guide/Companion/Silvergum **0.7.10** and Outcome and Learning Record **0.4** carry the accepted integration. The [publication record](https://oibok.org/research/ri-05/publication-record/) preserves historical claims and identifies what remains to be tested.
 
 The **28 December 2026 RI-04 update** publishes the [organisational-performance review](https://oibok.org/research/ri-04/), candidate criteria, executed audit and proposed study. Working Chapters 4 and 7 **0.5**, Chapter 10 **0.7**, PROP/TRACE **0.5**, OPEN **0.6**, DIAG **0.4**, Guide/Companion/Silvergum **0.7.9** and Outcome and Learning Record **0.3** apply the accepted integration. The [publication record](https://oibok.org/research/ri-04/publication-record/) preserves the evidence boundaries, original proposition rows and historical editions.
 
