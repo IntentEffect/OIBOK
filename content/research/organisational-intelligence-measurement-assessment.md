@@ -39,10 +39,10 @@ The [baseline audit](/downloads/research/ri02/OIBOK-RI02-Baseline-Audit-2026-12-
 | Working component | Edition | Scope |
 | --- | --- | --- |
 | [Diagnostic and indicator index](/research/diagnostic-index/working/) | 0.3 | Counts, family tables, eight Sense appendix rows and Timeliness collision metadata. |
-| [Cross-chapter traceability](/research/traceability/working/) | 0.3 | Current counts and an explicit distinction between dimension-linked and indicator-linked families. |
-| [Open questions and limitations](/research/open-questions/working/) | 0.4 | Dated dispositions that separate an implemented source inventory from open empirical questions. |
-| [Chapter 10: integrated and responsible organisational intelligence](/knowledge/integrated-and-responsible-organisational-intelligence/working/) | 0.5 | Reconciled counts, bounded assessment interpretation and a measurement research programme. |
-| [OIBOK Guide](/guide/), [Working Companion](/guide/companion/) and [Silvergum case pack](/guide/silvergum/) | Draft 0.7.7 | A practical explanation and links to the candidate assessment, with earlier fictional observations retained. |
+| [Cross-chapter traceability](/research/traceability/archive/0-3/) | 0.3 | Current counts and an explicit distinction between dimension-linked and indicator-linked families. |
+| [Open questions and limitations](/research/open-questions/archive/0-4/) | 0.4 | Dated dispositions that separate an implemented source inventory from open empirical questions. |
+| [Chapter 10: integrated and responsible organisational intelligence](/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-5/) | 0.5 | Reconciled counts, bounded assessment interpretation and a measurement research programme. |
+| [OIBOK Guide 0.7.7 (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.7.pdf), [Working Companion 0.7.7 (archived)](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.7.pdf) and [Silvergum case pack 0.7.7 (archived)](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.7.pdf) | Draft 0.7.7 | A practical explanation and links to the candidate assessment, with earlier fictional observations retained. |
 
 The released OIBOK 1.0 sources remain the historical research baseline. These dated working editions do not constitute a complete OIBOK 1.1 release. The [publication record](/research/ri02-publication-record/) links earlier working editions and explains the traceability convention resolved during integration.
 
@@ -52,7 +52,7 @@ The proposed pilot involves three organisations, two workflows in each and four 
 
 The [pilot plan](/research/ri02-pilot/) separates initial content and response-process work, feasibility, agreement, construct validity, additional value, change sensitivity and context transfer. An outcome cannot provide independent criterion evidence when its value, or information derived from that value, is also used to score the predictor assessment. Larger and appropriately designed studies would be required before stronger interpretations.
 
-RI-03, Organisational Intelligence and Decision Effectiveness, can build on these definitions and develop independent outcome criteria. It remains a planned research initiative.
+**Later update, 28 December 2026:** [RI-03: organisational intelligence and decision effectiveness](/research/organisational-intelligence-decision-effectiveness/) now publishes the bounded review, five candidate independent criteria and a proposed comparative study. Its [publication record](/research/ri03-publication-record/) identifies the later working editions; the RI-02 review and issued downloads retain their original evidence and status.
 
 ## Downloads
 
