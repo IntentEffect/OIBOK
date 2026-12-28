@@ -1,0 +1,106 @@
+{
+  "package": "OIBOK RI-04 initiation package",
+  "version": "0.1",
+  "date": "2026-12-28",
+  "prepared_for_timezone": "Australia/Sydney",
+  "frozen_at_utc": "2026-12-28 08:13:40 UTC",
+  "algorithm": "SHA-256",
+  "scope": "Every other file in the archive; this manifest and the ZIP container are excluded to avoid self-reference",
+  "files": [
+    {
+      "path": "OIBOK-RI04-Amendment-Template-v0.1-2026-12-28.csv",
+      "bytes": 363,
+      "sha256": "5a3a065c9ceec6a585f4342a2ebcdf7939ca3fd618b7cee1af13ba290bfef0a9"
+    },
+    {
+      "path": "OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+      "bytes": 628,
+      "sha256": "19884ce539ba88ac0ee8e8c487d379626f25d22ecd92262ec9846e5cd9286ca8"
+    },
+    {
+      "path": "OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+      "bytes": 75700,
+      "sha256": "e86ff6c08bd6015b39a6032b7956743559f7f8a223fa2af3b10d2c3bb3d0fed7"
+    },
+    {
+      "path": "OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+      "bytes": 622,
+      "sha256": "e336ed1da8c69f842bff76e21e226ef043f15a4a54830fd617327d90cf90d634"
+    },
+    {
+      "path": "OIBOK-RI04-Claim-Ledger-Template-v0.1-2026-12-28.csv",
+      "bytes": 795,
+      "sha256": "2e770612e3dca08cf22ce95f7c07d38a0a997bdc3e55ef22b1bdbba94455dd6f"
+    },
+    {
+      "path": "OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "bytes": 16227,
+      "sha256": "355fea084440a6da0be792730da8046c3cd3ef09e5e415c5a1dd27a9e96922e9"
+    },
+    {
+      "path": "OIBOK-RI04-Package-Validation-v0.1-2026-12-28.json",
+      "bytes": 8894,
+      "sha256": "6e647b9233e7db4175bcdcad1a19fb81de2a5d41739d603a311254bb61f19958"
+    },
+    {
+      "path": "OIBOK-RI04-Performance-Card-Template-v0.1-2026-12-28.json",
+      "bytes": 1559,
+      "sha256": "22e681a0100284e259cae77c68f4fad1dde774e983692dec7dac0abf9215539e"
+    },
+    {
+      "path": "OIBOK-RI04-Preparation-Search-and-Access-Log-v0.1-2026-12-28.json",
+      "bytes": 40766,
+      "sha256": "773e34754b822f109a0e1b45b31f90639aac1455511df34768580ceedc319bd1"
+    },
+    {
+      "path": "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "bytes": 22088,
+      "sha256": "ce97f5635bddbc9205201dc046586501acd9d8adb87c5dc37c65ca1d60cd004d"
+    },
+    {
+      "path": "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+      "bytes": 34897,
+      "sha256": "d7b3f720ebb4924ee3806463ac18c1bf8e99e0890463f6ad534cf823637c53f2"
+    },
+    {
+      "path": "OIBOK-RI04-Protocol-and-Search-Plan-v0.1-2026-12-28.pdf",
+      "bytes": 188099,
+      "sha256": "eaac3088563d6e40bcd1ae0c4b25f061636ba0f9718a980a75478e3d57b1e6c2"
+    },
+    {
+      "path": "OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "bytes": 30704,
+      "sha256": "75b6385fcf94bf74d0e7c426efc267f661d14e4ad3486b8d1fcf5bd15c65fc68"
+    },
+    {
+      "path": "OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+      "bytes": 761,
+      "sha256": "05679a34e96bcb34e5ae65a7f72df768c495d416394b84722d4c1e9a6bde6e36"
+    },
+    {
+      "path": "OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+      "bytes": 626,
+      "sha256": "453466f7937b21eeee8d0d5a049ca2806e00315a8ab80497b937a2fa7fe6d78f"
+    },
+    {
+      "path": "OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+      "bytes": 6864,
+      "sha256": "33769949d13f8883ea3b0be24cc820d5a400108dfb678b299e7b42aaee070d80"
+    },
+    {
+      "path": "OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+      "bytes": 21157,
+      "sha256": "d9f3035df3b3dfb67ac0371beeb4d8ea285eb5ce8581dc647cb4a170ab78a887"
+    },
+    {
+      "path": "OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+      "bytes": 2335,
+      "sha256": "71f0d036c931ecae8eb2131539a88e567606dcd90f6c71a4e7bf53f517970fde"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8561,
+      "sha256": "85bbee8f0bdfb2be531ba22448d05c3421653e2885fd9ebe884c6bd4c02bb6fb"
+    }
+  ]
+}

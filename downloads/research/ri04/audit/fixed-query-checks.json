@@ -1,0 +1,602 @@
+[
+  {
+    "query_id": "Q01",
+    "expected_query": "(\"organizational intelligence\" OR \"organisational intelligence\") (\"organizational performance\" OR \"organisational performance\" OR \"firm performance\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q01"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:57:50+00:00"
+    ],
+    "exposed_url_occurrences": 9,
+    "distinct_input_url_strings": 9,
+    "retained_distinct_input_urls": 9,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      9
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q02",
+    "expected_query": "(\"organizational intelligence\" OR \"organisational intelligence\") (effectiveness OR productivity OR \"service performance\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q02"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 11,
+    "distinct_input_url_strings": 11,
+    "retained_distinct_input_urls": 11,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      11
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q03",
+    "expected_query": "(\"organizational intelligence\" OR \"organisational intelligence\") (longitudinal OR experiment OR \"panel data\" OR \"causal effect\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q03"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 9,
+    "distinct_input_url_strings": 9,
+    "retained_distinct_input_urls": 9,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      9
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q04",
+    "expected_query": "(\"organizational intelligence\" OR \"organisational intelligence\") (performance OR effectiveness) (replication OR limitations OR \"mixed findings\" OR \"negative relationship\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q04"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 11,
+    "distinct_input_url_strings": 11,
+    "retained_distinct_input_urls": 11,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      11
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q05",
+    "expected_query": "\"absorptive capacity\" (\"firm performance\" OR \"organizational performance\") (\"meta-analysis\" OR longitudinal OR nonlinear)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q05"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:01+00:00"
+    ],
+    "exposed_url_occurrences": 8,
+    "distinct_input_url_strings": 8,
+    "retained_distinct_input_urls": 8,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      8
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q06",
+    "expected_query": "\"dynamic capabilities\" (\"organizational performance\" OR \"firm performance\") (\"meta-analysis\" OR \"environmental dynamism\" OR \"null\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q06"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q07",
+    "expected_query": "(\"organizational learning\" OR \"organisational learning\") performance (longitudinal OR persistence OR \"meta-analysis\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q07"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:08+00:00"
+    ],
+    "exposed_url_occurrences": 11,
+    "distinct_input_url_strings": 11,
+    "retained_distinct_input_urls": 11,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      11
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q08",
+    "expected_query": "(\"knowledge integration\" OR \"transactive memory\") (\"organizational performance\" OR \"firm performance\" OR \"acquisition performance\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q08"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:09+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q09",
+    "expected_query": "(\"relational coordination\" OR \"coordination quality\") (performance OR quality OR efficiency) (organization OR organisation OR service)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q09"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:10+00:00"
+    ],
+    "exposed_url_occurrences": 12,
+    "distinct_input_url_strings": 12,
+    "retained_distinct_input_urls": 12,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      12
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q10",
+    "expected_query": "(\"decision effectiveness\" OR \"strategic decision process\") (\"firm performance\" OR \"organizational performance\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "mechanisms::MECH-Q10"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:12+00:00"
+    ],
+    "exposed_url_occurrences": 15,
+    "distinct_input_url_strings": 15,
+    "retained_distinct_input_urls": 15,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      15
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q11",
+    "expected_query": "\"management practices\" (\"firm performance\" OR productivity) (experiment OR randomized OR randomised)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q11"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:11+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q12",
+    "expected_query": "(\"organizational resilience\" OR \"organisational resilience\" OR \"adaptive capacity\") (performance OR recovery) (longitudinal OR \"panel data\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q12"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:16+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q13",
+    "expected_query": "(\"organizational performance\" OR \"organisational performance\") (measurement OR \"construct validity\" OR multidimensional)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q13"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:08+00:00"
+    ],
+    "exposed_url_occurrences": 9,
+    "distinct_input_url_strings": 9,
+    "retained_distinct_input_urls": 9,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      9
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q14",
+    "expected_query": "(\"firm performance\" OR \"organizational performance\") (\"subjective measures\" OR \"objective measures\" OR \"common method bias\" OR \"criterion contamination\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q14"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:32+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q15",
+    "expected_query": "(\"organizational performance\" OR \"organisational performance\") (multilevel OR aggregation OR \"within firm\" OR \"between firms\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q15"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:32+00:00"
+    ],
+    "exposed_url_occurrences": 13,
+    "distinct_input_url_strings": 13,
+    "retained_distinct_input_urls": 13,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      13
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q16",
+    "expected_query": "(\"organizational capability\" OR \"organisational capability\") (\"public service performance\" OR \"nonprofit performance\" OR \"service outcomes\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q16"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q17",
+    "expected_query": "(\"organizational learning\" OR \"absorptive capacity\" OR \"organizational intelligence\") (SME OR \"small business\") performance",
+    "event_count": 1,
+    "audit_event_ids": [
+      "direct::RI04-D-Q17"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:02+00:00"
+    ],
+    "exposed_url_occurrences": 11,
+    "distinct_input_url_strings": 11,
+    "retained_distinct_input_urls": 11,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      11
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q18",
+    "expected_query": "(\"organizational capability\" OR \"management practices\" OR \"organizational learning\") performance (costs OR workload OR harms OR \"unintended consequences\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q18"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:20+00:00"
+    ],
+    "exposed_url_occurrences": 12,
+    "distinct_input_url_strings": 12,
+    "retained_distinct_input_urls": 12,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      12
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q19",
+    "expected_query": "(\"organizational performance\" OR \"firm performance\") (capability OR learning) (endogeneity OR \"reverse causality\" OR \"selection bias\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q19"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:32+00:00"
+    ],
+    "exposed_url_occurrences": 12,
+    "distinct_input_url_strings": 12,
+    "retained_distinct_input_urls": 12,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      12
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q20",
+    "expected_query": "(\"organizational capability\" OR \"organisational capability\") performance (mediation OR \"time lag\" OR longitudinal)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q20"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:32+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q21",
+    "expected_query": "(\"organizational performance\" OR \"firm performance\") (\"incremental validity\" OR \"out of sample\" OR \"predictive validity\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "methods::Q21"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:32+00:00"
+    ],
+    "exposed_url_occurrences": 9,
+    "distinct_input_url_strings": 9,
+    "retained_distinct_input_urls": 9,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      9
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q22",
+    "expected_query": "(\"dynamic capabilities\" OR \"organizational learning\" OR \"knowledge management\") performance (\"negative effect\" OR \"null findings\" OR \"inverted U\" OR \"mixed results\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q22"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:24+00:00"
+    ],
+    "exposed_url_occurrences": 12,
+    "distinct_input_url_strings": 12,
+    "retained_distinct_input_urls": 12,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      12
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q23",
+    "expected_query": "(\"artificial intelligence\" OR \"AI adoption\") (\"firm performance\" OR \"organizational performance\") (longitudinal OR experiment OR costs)",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q23"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:28+00:00"
+    ],
+    "exposed_url_occurrences": 13,
+    "distinct_input_url_strings": 13,
+    "retained_distinct_input_urls": 13,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      13
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  },
+  {
+    "query_id": "Q24",
+    "expected_query": "(\"AI adoption\" OR \"AI assistance\" OR automation) (organization OR organisation OR firm) (deskilling OR dependence OR \"distributional effects\" OR \"long term\")",
+    "event_count": 1,
+    "audit_event_ids": [
+      "interventions::I-Q24"
+    ],
+    "exact_single_query_match": true,
+    "system1_only": true,
+    "no_domain_or_recency_filters": true,
+    "actual_timestamps_utc": [
+      "2026-12-28T08:58:34+00:00"
+    ],
+    "exposed_url_occurrences": 10,
+    "distinct_input_url_strings": 10,
+    "retained_distinct_input_urls": 10,
+    "declared_cap": 20,
+    "cap_obeyed": true,
+    "all_exposed_rows_have_decision": true,
+    "rank_supplied_count": 0,
+    "raw_event_exposure_count": [
+      10
+    ],
+    "counts_note": "URL strings are counted before output redaction when present in lane inputs. Source-provider hit estimates are not denominators."
+  }
+]

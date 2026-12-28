@@ -1,0 +1,3865 @@
+[
+  {
+    "audit_occurrence_id": "direct::D-Q01-01",
+    "audit_report_group_id": "REPORT-c6a0b785a81a",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q01-02",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q01-06",
+    "audit_report_group_id": "REPORT-4f1a5a6af933",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q01-08",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-02",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-03",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-04",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-05",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q03-09",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q04-01",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q04-06",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q04-07",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q16-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-Q17-07",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O01-03",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O01-04",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O02-01",
+    "audit_report_group_id": "REPORT-4f1a5a6af933",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O02-02",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-02",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-03",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-04",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-05",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-06",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S01-07",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-01",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-02",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-03",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-04",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-05",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S02-06",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S03-01",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S03-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O03-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O03-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O03-04",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O04-01",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O04-05",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O04-06",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O05-03",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O05-04",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O05-05",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O06-04",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O06-05",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S05-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S05-02",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S06-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S06-03",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S06-04",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S06-05",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S07-01",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S07-02",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S07-05",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O07-01",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S08-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S08-02",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S08-03",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-02",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-03",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-06",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-08",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-09",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S09-10",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S10-01",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S10-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S10-03",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-01",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-02",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-03",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-04",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-05",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-06",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K01-08",
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-01",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-02",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-03",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-04",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-06",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-08",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K02-09",
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K03-01",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K03-02",
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K04-01",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K04-02",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K04-03",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K04-05",
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-01",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-02",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-03",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-04",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-05",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K05-06",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K06-01",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K06-02",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K06-04",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K06-05",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K08-01",
+    "audit_report_group_id": "REPORT-4f1a5a6af933",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K08-03",
+    "audit_report_group_id": "REPORT-4f1a5a6af933",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O09-02",
+    "audit_report_group_id": "REPORT-c6a0b785a81a",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O10-01",
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O10-02",
+    "audit_report_group_id": "REPORT-c6a0b785a81a",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O11-01",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O11-03",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S11-01",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S11-03",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S12-01",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S12-02",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S12-03",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-01",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-02",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-03",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-04",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-05",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-06",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-07",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-08",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S13-09",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K09-01",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K10-01",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K10-05",
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K11-01",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O12-01",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S14-01",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-S14-02",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O13-01",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O13-03",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-O14-01",
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K12-01",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "direct::D-K12-02",
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "direct"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q05-02",
+    "audit_report_group_id": "REPORT-6f600638bbb0",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-01",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-05",
+    "audit_report_group_id": "REPORT-482e74c8b970",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-06",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-07",
+    "audit_report_group_id": "REPORT-a1880eeb8e3c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-08",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q06-10",
+    "audit_report_group_id": "REPORT-44de1d7271d5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q07-01",
+    "audit_report_group_id": "REPORT-ec29cdf8bd50",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q07-06",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q07-08",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q08-02",
+    "audit_report_group_id": "REPORT-dfca9b809c19",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q10-04",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-Q10-06",
+    "audit_report_group_id": "REPORT-0b2e813aa16b",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-C-P01-F-01",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-C-P01-F-02",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-C-P01-F-03",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-C-P01-F-04",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-C-P01-F-07",
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-01",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-02",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-03",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-04",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-05",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-06",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-07",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P02-08",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P03-01",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P03-02",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P03-03",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P03-04",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-K-P03-05",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-01",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-02",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-04",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-06",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-07",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-ARG-08",
+    "audit_report_group_id": "REPORT-265228205285",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-01",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-02",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-03",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-04",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-05",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-BAUM-06",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-OH-01",
+    "audit_report_group_id": "REPORT-ec29cdf8bd50",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P02-01",
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "link_basis": [
+      "exact_doi"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P03-01",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P03-02",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P03-03",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P03-04",
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P05-01",
+    "audit_report_group_id": "REPORT-dfca9b809c19",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P05-02",
+    "audit_report_group_id": "REPORT-dfca9b809c19",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-P05-03",
+    "audit_report_group_id": "REPORT-dfca9b809c19",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-PU-01",
+    "audit_report_group_id": "REPORT-6f600638bbb0",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-PU-02",
+    "audit_report_group_id": "REPORT-6f600638bbb0",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-01",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-02",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-03",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-04",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-05",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-SCHILKE-06",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-WIL-01",
+    "audit_report_group_id": "REPORT-a1880eeb8e3c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-WIL-02",
+    "audit_report_group_id": "REPORT-a1880eeb8e3c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-N-WIL-04",
+    "audit_report_group_id": "REPORT-a1880eeb8e3c",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-DCMF-01",
+    "audit_report_group_id": "REPORT-482e74c8b970",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-DCMF-02",
+    "audit_report_group_id": "REPORT-482e74c8b970",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-DCMF-08",
+    "audit_report_group_id": "REPORT-482e74c8b970",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-LEARNING-01",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-LEARNING-02",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-LEARNING-04",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-LEARNING-06",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-LEARNING-07",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-RECONFIG-01",
+    "audit_report_group_id": "REPORT-44de1d7271d5",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-RECONFIG-02",
+    "audit_report_group_id": "REPORT-44de1d7271d5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-RECONFIG-03",
+    "audit_report_group_id": "REPORT-44de1d7271d5",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-01",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-02",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-03",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-04",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-07",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-S-SCHILKE-08",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-CIT-0165",
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "mechanisms::MECH-CIT-0184",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "mechanisms"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-01",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-02",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-03",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-04",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-06",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-07",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-08",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-09",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q11-10",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q12-01",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q12-08",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q18-05",
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q18-07",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q23-01",
+    "audit_report_group_id": "REPORT-a0198beabf34",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q23-05",
+    "audit_report_group_id": "REPORT-5bca78e24cb5",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-Q23-09",
+    "audit_report_group_id": "REPORT-a1c1cf83a19b",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-01",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-02",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-03",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-04",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-05",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-C01-06",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-01",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-02",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-03",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-04",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-05",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-06",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-07",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S01-08",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-01",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-02",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-03",
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-04",
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-05",
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-06",
+    "audit_report_group_id": "REPORT-3b7efa68a133",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S02-07",
+    "audit_report_group_id": "REPORT-3b7efa68a133",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-01",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-02",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-03",
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-04",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-05",
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-06",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-07",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V01-08",
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-01",
+    "audit_report_group_id": "REPORT-a0198beabf34",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-02",
+    "audit_report_group_id": "REPORT-a0198beabf34",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-03",
+    "audit_report_group_id": "REPORT-a0198beabf34",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-05",
+    "audit_report_group_id": "REPORT-5bca78e24cb5",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-06",
+    "audit_report_group_id": "REPORT-5bca78e24cb5",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-07",
+    "audit_report_group_id": "REPORT-a1c1cf83a19b",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V02-10",
+    "audit_report_group_id": "REPORT-3b7efa68a133",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-01",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-02",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-03",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-04",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-05",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-06",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-07",
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-08",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V03-09",
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-O07-01",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-O07-02",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-O07-03",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-O07-04",
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-01",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-02",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "exact_doi"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-03",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-04",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-05",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-06",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-07",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-08",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-S03-09",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V04-01",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V04-02",
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "link_basis": [
+      "exact_doi"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "interventions::I-V04-03",
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "interventions"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S01",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S02",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S03",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S04",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S07",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S08",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S09",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S10",
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-C05-S11",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K01-S01",
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K01-S02",
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K01-S05",
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K01-S06",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S01",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S02",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S03",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S04",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S05",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K03-S06",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K04-S01",
+    "audit_report_group_id": "REPORT-e5bc808d4e90",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K04-S03",
+    "audit_report_group_id": "REPORT-e5bc808d4e90",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K04-S04",
+    "audit_report_group_id": "REPORT-e5bc808d4e90",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K04-S05",
+    "audit_report_group_id": "REPORT-e5bc808d4e90",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K05-S01",
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K05-S02",
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K05-S03",
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K05-S04",
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-K05-S06",
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S01",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S02",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S03",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S04",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S05",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-M19-S06",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S01",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S02",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S03",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S05",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S06",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M06-S07",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M07-S01",
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M08-S01",
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M08-S03",
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M08-S05",
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M08-S06",
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S01",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S02",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S03",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S04",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S05",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S06",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S07",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M09-S08",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S01",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S02",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S03",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S04",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S05",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M12-S06",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M13-S01",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M13-S02",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M14-S01",
+    "audit_report_group_id": "REPORT-1ead347a87a1",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M16-S01",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M16-S02",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M16-S04",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M16-S05",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M16-S11",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M17-S01",
+    "audit_report_group_id": "REPORT-c8ee6fbb547e",
+    "link_basis": [
+      "exact_doi",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-M17-S08",
+    "audit_report_group_id": "REPORT-c8ee6fbb547e",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S01",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S02",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S03",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S04",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S05",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S07",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-N-RESOLVE-S10",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S01",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S02",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S03",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S04",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S05",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S06",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S07",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S08",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "canonical_url"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R01-S09",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S01",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S02",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S03",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S04",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S05",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S06",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S07",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R02-S08",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S01",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S02",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S03",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S04",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S05",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S06",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S07",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R03-S08",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R04-S01",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R04-S02",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R04-S04",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::METHODS-R04-S05",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S01",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S02",
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S03",
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S06",
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S07",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q13-S09",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q14-S02",
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q14-S04",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q14-S05",
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q14-S07",
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q15-S05",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q15-S10",
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q15-S13",
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q19-S01",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q19-S05",
+    "audit_report_group_id": "REPORT-c8ee6fbb547e",
+    "link_basis": [
+      "exact_doi",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q19-S06",
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q19-S09",
+    "audit_report_group_id": "REPORT-fb76da9d8c16",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q19-S10",
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q20-S08",
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "link_basis": [
+      "exact_normalised_title",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q21-S03",
+    "audit_report_group_id": "REPORT-1ead347a87a1",
+    "link_basis": [
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::Q21-S04",
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "link_basis": [
+      "exact_doi",
+      "exact_normalised_title",
+      "canonical_url",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M01-F040",
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M01-F077",
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "link_basis": [
+      "exact_normalised_title"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M02-B007",
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "link_basis": [
+      "known_title_prefix_in_printed_bibliography"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M02-B089",
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "link_basis": [
+      "known_title_prefix_in_printed_bibliography",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M02-B134",
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "link_basis": [
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  },
+  {
+    "audit_occurrence_id": "methods::M02-B136",
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "link_basis": [
+      "known_title_prefix_in_printed_bibliography",
+      "lane_explicit_link"
+    ],
+    "source_lane": "methods"
+  }
+]

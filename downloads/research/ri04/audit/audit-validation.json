@@ -1,0 +1,161 @@
+{
+  "generated_at_utc": "2026-12-28T09:28:13.408290+00:00",
+  "technical_status": "pass",
+  "errors": 0,
+  "warnings": 1,
+  "issues": [
+    {
+      "code": "tool_ref_not_in_exported_exposure_metadata",
+      "severity": "warning",
+      "message": "Some appraisal tool references are not indexed in search/occurrence metadata; inspect their recorded source events/raw locations if needed. This does not infer a fabricated reference.",
+      "context": {
+        "references": [
+          {
+            "audit_appraisal_id": "mechanisms::MECH-ARG",
+            "reference_id": "turn307480115view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I01",
+            "reference_id": "turn831997214view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I02",
+            "reference_id": "turn241760397view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I02",
+            "reference_id": "turn220955180view2"
+          },
+          {
+            "audit_appraisal_id": "interventions::I03",
+            "reference_id": "turn198455793view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I04",
+            "reference_id": "turn198455793view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I05",
+            "reference_id": "turn819936292view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I06",
+            "reference_id": "turn936020072view2"
+          },
+          {
+            "audit_appraisal_id": "interventions::I06",
+            "reference_id": "turn676171119view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I07",
+            "reference_id": "turn936020072view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I07",
+            "reference_id": "turn676171119view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I08",
+            "reference_id": "turn831997214view3"
+          },
+          {
+            "audit_appraisal_id": "interventions::I08",
+            "reference_id": "turn756403289view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I09",
+            "reference_id": "turn833250463view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I09",
+            "reference_id": "turn711222459view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I09",
+            "reference_id": "turn198455793view2"
+          },
+          {
+            "audit_appraisal_id": "interventions::I10",
+            "reference_id": "turn833250463view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I10",
+            "reference_id": "turn676171119view4"
+          },
+          {
+            "audit_appraisal_id": "interventions::I10",
+            "reference_id": "turn711222459view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I11",
+            "reference_id": "turn483049136view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I11",
+            "reference_id": "turn596721333view0"
+          },
+          {
+            "audit_appraisal_id": "interventions::I11",
+            "reference_id": "turn715187060view3"
+          },
+          {
+            "audit_appraisal_id": "interventions::I12",
+            "reference_id": "turn253059610view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I12",
+            "reference_id": "turn596721333view1"
+          },
+          {
+            "audit_appraisal_id": "interventions::I12",
+            "reference_id": "turn175469664view2"
+          }
+        ]
+      }
+    },
+    {
+      "code": "global_sequence_overlap",
+      "severity": "execution_note",
+      "message": "One lane began its predefined known-item check one second before another lane began the final fixed query. Each lane completed its own six fixed queries before its ancillary work, as attested by the lane reviewers. This is a global execution-order deviation, not a changed query strategy, eligibility rule or favourable source selection.",
+      "context": {
+        "last_fixed_start": "2026-12-28T08:58:34+00:00",
+        "first_noncore_start": "2026-12-28T08:58:33+00:00",
+        "first_noncore_phase": "known_item",
+        "seconds_overlap": 1.0
+      }
+    },
+    {
+      "code": "independent_sample_count_unknown",
+      "severity": "limitation",
+      "message": "No independent-study or sample denominator is derived from appraisals. Report versions, follow-ups, pooled studies and possible population overlap remain linked.",
+      "context": {}
+    },
+    {
+      "code": "citation_coverage_partial",
+      "severity": "limitation",
+      "message": "A01 permits bounded forward discovery. Exposed deferred records and advertised-but-unenumerated totals remain separate; provider lists do not constitute a citation census.",
+      "context": {}
+    },
+    {
+      "code": "report_appraisal_partial",
+      "severity": "limitation",
+      "message": "Pending report queues and claim-specific access limits are preserved. Completing title-level screening does not complete full-text appraisal of all candidate reports.",
+      "context": {}
+    },
+    {
+      "code": "unpersisted_retrieval_before_retry",
+      "severity": "limitation",
+      "message": "Direct O11 records an immediate retry after a prior retrieval response failed to persist. The prior raw response and exact timestamp are unavailable; fixed-query logs are unaffected.",
+      "context": {}
+    }
+  ],
+  "checks": {
+    "required_input_files_present": true,
+    "fixed_queries_exact": true,
+    "core_caps_obeyed": true,
+    "source_files_unchanged": true,
+    "excluded_due_to_arbitrary_cap_detected": false,
+    "raw_content_exported": false
+  },
+  "scientific_completion_note": "A technically valid audit does not upgrade access depth, causal inference, independence or evidence coverage."
+}
