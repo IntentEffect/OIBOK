@@ -1,5 +1,13 @@
 # Versions and corrections
 
+## 28 December 2026 · Organisational intelligence and AI transformation
+
+Publish the [RI-01 academic review](/research/organisational-intelligence-ai-transformation/), its 44-source evidence register, twelve-claim matrix, six candidate hypotheses and [public article](/blog/organisational-intelligence-and-ai-transformation/), Article **1.0**.
+
+Apply the accepted amendments in working Chapters **3, 7 and 10, version 0.4**, working proposition and open-question registers **0.3**, Guide/Companion/Silvergum draft **0.7.6**, Outcome and Learning Record **0.2** and integrated evidence notes **0.11**. The [publication record](/research/ri01-publication-record/) records the six dispositions, responsibility, evidence limits and release checks.
+
+The changes clarify neighbouring constructs, augmentation and synergy, responsible-use commitments, assignment and actual use, and comparative research designs. Historical research release **1.0**, original source bytes, stable identifiers, earlier practical editions and completed fictional observations are preserved. This is not a complete OIBOK 1.1 research release; no independent review, field result or whole-model validity score is claimed.
+
 ## 26 December 2026 · Adaptive arrangements and knowledge representations
 
 Publish Guide, Working Companion and Silvergum draft **0.7.5**, [evidence notes **0.10**](/research/integrated-evidence-notes/), the [25 December Evidence Watch **0.1**](/research/evidence-watch-2026-12-25/) and [Intelligent organisations know when to reorganise](/blog/intelligent-organisations-know-when-to-reorganise/), Article **1.0**.

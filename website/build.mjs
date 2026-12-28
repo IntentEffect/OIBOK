@@ -56,8 +56,15 @@ for (const file of ['styles.css', 'client.js', 'model.css', 'model.js']) {
 }
 const search = [];
 const pageRecords = [];
-const chapterPages = pages.filter(page => /^content\/knowledge\/Project-OI-BOK-\d{3}-/.test(page.source));
+const chapterPages = pages.filter(page => /^content\/knowledge\/Project-OI-BOK-\d{3}-/.test(page.source) && page.kind !== 'working-research-chapter');
 const readerForChapter = chapter => chapter && pages.find(page => page.kind === 'reader-chapter' && page.path === `${chapter.path}reader/`);
+const ri01WorkingRoutes = new Map([
+  ['/knowledge/knowledge-and-expertise/', '/knowledge/knowledge-and-expertise/working/'],
+  ['/knowledge/outcomes-feedback-and-evaluation/', '/knowledge/outcomes-feedback-and-evaluation/working/'],
+  ['/knowledge/integrated-and-responsible-organisational-intelligence/', '/knowledge/integrated-and-responsible-organisational-intelligence/working/'],
+  ['/research/propositions/', '/research/propositions/working/'],
+  ['/research/open-questions/', '/research/open-questions/working/'],
+]);
 const evidenceWatch = '/research/evidence-watch-2026-11-27/';
 const laterEvidence = {
   '/knowledge/organisational-context/': `Examine the common meaning needed for action while retaining useful specialist differences. [Read the compatible-understanding appraisal](${evidenceWatch}#ew-03-compatible-understanding) and [Guide practice checks](/guide/work-and-knowledge/#check-that-different-views-can-work-together).`,
@@ -155,10 +162,10 @@ for (const page of pages) {
 
 > **Editorial clarification, 25 November 2026.** OIBOK proposed the eight qualities below. Joseph et al. provide background on organisational attention. [See the source check](/knowledge/signals-and-attention/reader/#where-the-evidence-ends).`);
   }
-  if (page.path === '/knowledge/integrated-and-responsible-organisational-intelligence/') {
+  if (['/knowledge/integrated-and-responsible-organisational-intelligence/', '/knowledge/integrated-and-responsible-organisational-intelligence/working/'].includes(page.path)) {
     readingSource = readingSource.replace('- 429 defined terms;', '- 429 defined terms in the original chapter. **Correction, 25 November 2026.** The [final consistency record](/research/consistency-record/) confirms **432 unique terms** in the released glossary.');
   }
-  if (page.path === '/knowledge/integrated-and-responsible-organisational-intelligence/') {
+  if (['/knowledge/integrated-and-responsible-organisational-intelligence/', '/knowledge/integrated-and-responsible-organisational-intelligence/working/'].includes(page.path)) {
     const noteSections = {
       '001': '01--persistent-organisational-capacity',
       '003': '03--evidence-bearing-orientation',
@@ -200,6 +207,18 @@ for (const page of pages) {
   }
 
   let content = renderMarkdown(readingSource);
+  if (ri01WorkingRoutes.has(page.path)) {
+    content = `<aside class="publication-note" aria-label="Later working edition"><strong>RI-01 update, 28 December 2026.</strong> <a href="${basePath}${ri01WorkingRoutes.get(page.path)}">Read the updated working edition</a> and its <a href="${basePath}/research/ri01-publication-record/">editorial decision record</a>. The historical release 1.0 text remains below.</aside>` + content;
+  }
+  if (['working-research-chapter', 'working-research-register'].includes(page.kind)) {
+    content = `<aside class="publication-note" aria-label="Working research edition"><strong>${escape(page.version)}</strong><p>This dated working edition incorporates the accepted RI-01 amendments. The <a href="${basePath}/research/ri01-publication-record/">publication record</a> identifies its scope and preserved history. Independent specialist review and field validation remain pending; this is not a complete OIBOK 1.1 research release.</p></aside>` + content;
+  }
+  if (['/research/ri01-manuscript/', '/research/ri01-claims/', '/research/ri01-hypotheses/', '/research/ri01-corrections/'].includes(page.path)) {
+    content = `<aside class="publication-note" aria-label="Review publication status"><strong>RI-01 review 0.1, published 28 December 2026.</strong> This page preserves the original review text and its preparation-stage labels. Read the <a href="${basePath}/research/ri01-publication-record/">editorial decisions and applied working updates</a> for subsequent implementation. Independent academic peer review remains pending.</aside>` + content;
+  }
+  if (page.kind === 'practice-tool-update') {
+    content = `<aside class="publication-note" aria-label="Practice resource edition"><strong>Outcome and Learning Record 0.2.</strong> This practice update adds access-and-use fields. The <a href="${basePath}/tools/outcome-and-learning/archive/0-1/">archived record 0.1</a> and Toolkit 0.1 package retain their original content. The record is not a validated assessment instrument.</aside>` + content;
+  }
   if (page.path === '/guide/chapter-six-review/') {
     content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/downloads/guide/OIBOK-Guide-Draft-0.7.pdf">Guide 0.7 Chapter 6 (archived)</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;
   }
@@ -236,7 +255,7 @@ for (const page of pages) {
   }
   if (page.path === '/blog/') content += renderBlogIndex({posts:blogPosts,basePath});
   indexPage(page, content);
-  if (page.path === '/research/propositions/') content = formatPropositionRegister(content);
+  if (['/research/propositions/', '/research/propositions/working/'].includes(page.path)) content = formatPropositionRegister(content);
   const toc = [...content.matchAll(/<h([23])\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g)].map(m=>({level:Number(m[1]),id:m[2],text:plain(m[3])}));
   if (page.kind === 'interactive-model') content += renderModel({basePath});
   const sourceTarget = path.join(dist, sourceDownload);
