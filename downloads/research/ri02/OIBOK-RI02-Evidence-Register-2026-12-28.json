@@ -1,0 +1,1402 @@
+{
+  "title": "OIBOK RI-02 Evidence Register",
+  "version": "0.2",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "Published working research edition, 28 December 2026; bounded critical review; no field validation; no independent human peer review",
+  "baseline_commit": "496a9047466bd66bb144ff8f4a3cc351bc8220c2",
+  "source_count": 33,
+  "counting_rule": "Core publication/instrument records, not independent studies. DIR10 correction is a version attachment. Methods papers and practitioner material are distinct from empirical validation.",
+  "access_counts": {
+    "relevant_full_text_sections": 24,
+    "restricted_access": 9
+  },
+  "permissions": "Links and compact appraisals only; no third-party questionnaire item banks reproduced. Establish use permissions before administering an existing instrument.",
+  "records": [
+    {
+      "id": "DIR01",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Albrecht, K. (2002). Organizational Intelligence Profile: Preliminary Assessment Questionnaire. Karl Albrecht International.",
+      "doi": null,
+      "primary_url": "https://karlalbrecht.com/wordpress/wp-content/uploads/2014/12/Albrecht-OrganizationalIntelligenceProfile-Qnr.pdf",
+      "source_type": "Original practitioner instrument",
+      "version": {
+        "year": 2002,
+        "status": "Original copyright date; current official-hosted copy"
+      },
+      "construct": "Perceived organisational intelligence",
+      "instrument_family": "Albrecht OI Profile",
+      "intended_use": "Preliminary organisational diagnosis",
+      "measurement_model": "Seven-domain ratings; latent specification unreported",
+      "dimensions_items": {
+        "domains": 7,
+        "items": 49,
+        "response_categories": 5
+      },
+      "unit_sample_design": "Individuals rate an organisation; no development sample reported. Practitioner questionnaire, not an empirical validation report.",
+      "findings": "Instrument availability and intended use established. None reported in this document.",
+      "limitations": "Availability does not establish measurement validity; permissions constrain reuse.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://karlalbrecht.com/wordpress/wp-content/uploads/2014/12/Albrecht-OrganizationalIntelligenceProfile-Qnr.pdf",
+        "host": "Author",
+        "inspected_locations": [
+          "pp.1-3: provenance, rights, purpose, domain/item counts"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Base version; later translations/reductions must be distinguished.",
+      "proposed_OIBOK_use": "Comparator inventory, not a ready-made OIBOK instrument.",
+      "unsupported_interpretations": [
+        "Seven Albrecht domains equal OIBOK capabilities",
+        "Validated OIBOK total score"
+      ],
+      "eligibility": "Included: original instrument provenance",
+      "not_verified": []
+    },
+    {
+      "id": "DIR02",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Mohammadreza Zarbakhsh, Hamidreza Alipour, Karim Dawabin Zahra, & Mahrabi Taleghani. (2011). Standardization of Albrecht's Organizational Intelligence of the Personnel and Principals of the Junior High Schools of the West of Mazandaran Province. Australian Journal of Basic and Applied Sciences, 5(10), 990-995.",
+      "doi": null,
+      "primary_url": "https://www.ajbasweb.com/old/ajbas/2011/October-2011/990-995.pdf",
+      "source_type": "Dedicated measurement-property study",
+      "version": {
+        "year": 2011,
+        "status": "Published PDF",
+        "bibliographic_note": "Author names transcribed as printed; surname parsing not independently verified."
+      },
+      "construct": "Perceived OI",
+      "instrument_family": "Albrecht adaptation",
+      "intended_use": "Local standardisation",
+      "measurement_model": "PCA/Varimax; no confirmatory seven-domain test",
+      "dimensions_items": {
+        "administered_items": 49,
+        "proposed_domains": 7,
+        "reported_components": 6
+      },
+      "unit_sample_design": "302 Iranian school personnel/principals; 2010-2011 population census. Alpha, item-total correlations, PCA.",
+      "findings": "Alpha=.968; six components explain 72.759%. Internal consistency and exploratory structure only.",
+      "limitations": "Underspecified scale conversion; table/narrative inconsistencies; no independent confirmation or organisational aggregation.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected+table-images",
+        "source_url": "https://www.ajbasweb.com/old/ajbas/2011/October-2011/990-995.pdf",
+        "host": "Publisher",
+        "inspected_locations": [
+          "p.992 methods/Table1",
+          "pp.993-994 Tables2-4"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "One local adaptation sample; not the original Albrecht development sample.",
+      "proposed_OIBOK_use": "Structure uncertainty requires investigation; six components do not disprove OI.",
+      "unsupported_interpretations": [
+        "Seven domains universally confirmed",
+        "OIBOK validation"
+      ],
+      "eligibility": "Included: independent, dedicated measurement study",
+      "not_verified": []
+    },
+    {
+      "id": "DIR03",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Erçetin, Ş. Ş., Çetin, B., & Potas, N. (2007). Multi-Dimensional Organizational Intelligence Scale (Muldimorins). World Applied Sciences Journal, 2(3), 151-157.",
+      "doi": null,
+      "primary_url": "https://www.idosi.org/wasj/wasj2(3)/1.pdf",
+      "source_type": "Original scale-development study",
+      "version": {
+        "year": 2007,
+        "status": "Published image-only PDF"
+      },
+      "construct": "School OI competencies",
+      "instrument_family": "MULDIMORINS",
+      "intended_use": "School diagnosis",
+      "measurement_model": "PCA plus CFA of seven overlapping subscale totals",
+      "dimensions_items": {
+        "items": 60,
+        "subscales": 7,
+        "scoring_note": "Items contribute to multiple subscales."
+      },
+      "unit_sample_design": "258 Turkish respondents:177 teachers,81 administrators; Ankara/Denizli. Focus-group development; same-sample exploratory/confirmatory analyses.",
+      "findings": "General alpha=.98; subscales=.93-.96; CFA RMSEA=.049. Internal consistency and structure evidence.",
+      "limitations": "Overlapping item membership complicates subscale independence; no independent CFA sample or organisational aggregation verified.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected+table-images",
+        "source_url": "https://www.idosi.org/wasj/wasj2(3)/1.pdf",
+        "host": "Publisher",
+        "inspected_locations": [
+          "pp.152-153 development/methods",
+          "pp.154-156 Tables2-3/CFA"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Original 60-item version; DIR 04 uses a later 67-item family version.",
+      "proposed_OIBOK_use": "Alternative direct-OI operationalisation, not a substitute for OIBOK content validation.",
+      "unsupported_interpretations": [
+        "All MULDIMORINS versions interchangeable",
+        "School respondent validity establishes organisation-level validity"
+      ],
+      "eligibility": "Included: original alternative-OI development",
+      "not_verified": []
+    },
+    {
+      "id": "DIR04",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Albanna, S. I. (2024). Adaptation of Organizational Intelligence Scale into Arabic Language. Hacettepe Üniversitesi Eğitim Fakültesi Dergisi, 39(3), 306-325.",
+      "doi": "10.16986/huje.2024.526",
+      "primary_url": "https://doi.org/10.16986/huje.2024.526",
+      "source_type": "Translation/measurement-property study",
+      "version": {
+        "year": 2024,
+        "status": "Published article; indexed primary excerpts"
+      },
+      "construct": "Perceived school OI",
+      "instrument_family": "Erçetin/Potas/Açıkalın scale adaptation",
+      "intended_use": "Arabic-language assessment",
+      "measurement_model": "Seven-domain CFA",
+      "dimensions_items": {
+        "administered_items": 67,
+        "domains": 7
+      },
+      "unit_sample_design": "400 Gaza secondary-school teachers; 2018-2019. Translation checks, alpha, CFA, AVE.",
+      "findings": "Alpha=.977; indexed discussion recommends removing six low-loading items. Reported internal consistency/structural evidence; tables not fully appraised.",
+      "limitations": "Full PDF retrieval failed; no invariance or organisational aggregation established here.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "AB+indexed-primary-sections",
+        "source_url": "https://doi.org/10.16986/huje.2024.526",
+        "host": "Author institution/publisher index",
+        "inspected_locations": [
+          "Institutional abstract",
+          "Publisher-indexed discussion (#page=9); full tables not inspected"
+        ],
+        "failures": [
+          "https://efdergi.hacettepe.edu.tr/yonetim/plugins/uploads/files/4481-published.pdf",
+          "https://doi.org/10.16986/huje.2024.526"
+        ]
+      },
+      "sample_lineage": "Related to DIR 03, but changed item count/version; separate teacher sample.",
+      "proposed_OIBOK_use": "Translation and version tracking are necessary.",
+      "unsupported_interpretations": [
+        "Validated 61-item final instrument established by this appraisal",
+        "Cross-language equivalence demonstrated",
+        "OIBOK validity"
+      ],
+      "eligibility": "Included with restricted access",
+      "not_verified": []
+    },
+    {
+      "id": "DIR05",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. W. (2010). Evidence for a collective intelligence factor in the performance of human groups. Science, 330(6004), 686-688.",
+      "doi": "10.1126/science.1193147",
+      "primary_url": "https://doi.org/10.1126/science.1193147",
+      "source_type": "Original group-performance experiments",
+      "version": {
+        "year": 2010,
+        "online_date": "2010-09-30",
+        "issue_date": "2010-10-29",
+        "status": "Published article"
+      },
+      "construct": "General group task-performance ability",
+      "instrument_family": "Collective-intelligence task batteries",
+      "intended_use": "Predict other group-task performance",
+      "measurement_model": "Exploratory/CFA single-factor c",
+      "dimensions_items": {
+        "tasks": "Five core tasks; ten-task subset in Study2"
+      },
+      "unit_sample_design": "699 people; 40 three-person groups and 152 two-to-five-person groups. Random group assignment; task batteries; separate criterion tasks.",
+      "findings": "Dominant factor; Study 1 criterion correlation r=.52. Initial structural/criterion evidence.",
+      "limitations": "Small-group task setting; correlates do not establish causal mechanisms.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://ofew.berkeley.edu/sites/default/files/evidence_for_a_collective_intelligence_factor_in_the_performance_of_human_groups_woolley_et_al.pdf",
+        "host": "University-hosted published article",
+        "inspected_locations": [
+          "pp.687-688 methods/results"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Both samples reanalysed in DIR 08; also included in DIR 11.",
+      "proposed_OIBOK_use": "Performance assessments warrant comparison with capability perceptions.",
+      "unsupported_interpretations": [
+        "Small-group c validates organisational OIBOK",
+        "Correlation establishes demographic or interaction prescriptions"
+      ],
+      "eligibility": "Included: foundational performance measure",
+      "not_verified": []
+    },
+    {
+      "id": "DIR06",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Engel, D., Woolley, A. W., Jing, L. X., Chabris, C. F., & Malone, T. W. (2014). Reading the Mind in the Eyes or Reading between the Lines? Theory of Mind Predicts Collective Intelligence Equally Well Online and Face-To-Face. PLOS ONE, 9(12), e115212.",
+      "doi": "10.1371/journal.pone.0115212",
+      "primary_url": "https://doi.org/10.1371/journal.pone.0115212",
+      "source_type": "Conceptual replication/medium experiment",
+      "version": {
+        "year": 2014,
+        "date": "2014-12-16",
+        "status": "Published full text"
+      },
+      "construct": "Group task-performance c",
+      "instrument_family": "Online CI battery",
+      "intended_use": "Cross-medium performance measurement",
+      "measurement_model": "Dominant common performance factor",
+      "dimensions_items": {
+        "task_count": null,
+        "scope": "Expanded battery spanning generation, choice, execution, memory and sensing; exact count not asserted."
+      },
+      "unit_sample_design": "272 participants; 68 four-person groups, face-to-face or text-only. Randomised medium; factor analysis and associations.",
+      "findings": "First factor explains 49%/41% by medium; social-perception associations. Cross-medium structural evidence.",
+      "limitations": "Individual IQ unmeasured; single-session groups.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://doi.org/10.1371/journal.pone.0115212",
+        "host": "Publisher",
+        "inspected_locations": [
+          "Methods:Participants/Tasks",
+          "Results",
+          "Discussion"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Same research programme as DIR 05; independent participant sample, reanalysed in DIR 08/DIR 11; reused in Engel 2015 US sample.",
+      "proposed_OIBOK_use": "Communication medium and task sampling require explicit specifications.",
+      "unsupported_interpretations": [
+        "Organisational validity",
+        "Demonstrated independence from individual IQ"
+      ],
+      "eligibility": "Included: performance-battery replication",
+      "not_verified": []
+    },
+    {
+      "id": "DIR07",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Bates, T. C., & Gupta, S. (2017). Smart groups of smart people: Evidence for IQ as the origin of collective intelligence in the performance of human groups. Intelligence, 60, 46-56.",
+      "doi": "10.1016/j.intell.2016.11.004",
+      "primary_url": "https://doi.org/10.1016/j.intell.2016.11.004",
+      "source_type": "Independent replication/competing-model study",
+      "version": {
+        "year": 2017,
+        "status": "University-hosted accepted manuscript"
+      },
+      "construct": "Group cognitive performance versus member IQ",
+      "instrument_family": "Modified CI task batteries",
+      "intended_use": "Test competing explanations",
+      "measurement_model": "Factor analyses/regressions/joint SEM",
+      "dimensions_items": {
+        "tasks": "Five in Studies2-3"
+      },
+      "unit_sample_design": "312 people; 26/40/40 groups across three studies. UK/India samples; joint modelling of Studies 2-3.",
+      "findings": "Group factor recovered; member IQ strongly associated; social-factor interpretation differed. Evidence about discriminant/incremental explanations.",
+      "limitations": "Selected tasks, changed turn-taking measurement, data-informed SEM modifications; not causal identification.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/30119288/BatesGruptaI2016SmartGroupsOfSmartPeople.pdf",
+        "host": "Author university",
+        "inspected_locations": [
+          "Manuscript pp.3-16 methods/results/limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Three distinct samples; combined analysis reuses Studies 2-3; included in DIR 11.",
+      "proposed_OIBOK_use": "Specify rival constructs and task-selection effects.",
+      "unsupported_interpretations": [
+        "No group intelligence exists",
+        "All organisational capability reduces to IQ"
+      ],
+      "eligibility": "Included: independent competing-model evidence",
+      "not_verified": []
+    },
+    {
+      "id": "DIR08",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Credé, M., & Howardson, G. (2017). The structure of group task performance - A second look at 'collective intelligence': Comment on Woolley et al. (2010). Journal of Applied Psychology, 102(10), 1483-1492.",
+      "doi": "10.1037/apl0000176",
+      "primary_url": "https://doi.org/10.1037/apl0000176",
+      "source_type": "Critical reanalysis/simulation",
+      "version": {
+        "year": 2017,
+        "manuscript_uploaded": "2016-10-04",
+        "status": "Author-deposited accepted manuscript; not version of record"
+      },
+      "construct": "Generality of c",
+      "instrument_family": "Existing CI task batteries",
+      "intended_use": "Audit structural/reliability claims",
+      "measurement_model": "CFA/reliability and multilevel simulation",
+      "dimensions_items": {
+        "batteries": 6
+      },
+      "unit_sample_design": "Existing groups:40,152,68,116,25,86; Study 2 CFA assumes 107. Reanalyse correlations; simulate nested individual scores.",
+      "findings": "Uneven loadings/low consistency challenge generality; artifact interpretations contested. Critical structural/reliability evidence, not new replication.",
+      "limitations": "Some correlation-only data; simulation assumptions disputed in DIR 09.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://www.researchgate.net/profile/Marcus-Crede/publication/308399872_The_structure_of_group_task_performance_A_second_look_at_the_evidence_for_the_collective_intelligence_construct/links/57f3f5be08ae280dd0b738a2/The-structure-of-group-task-performance-A-second-look-at-the-evidence-for-the-collective-intelligence-construct.pdf",
+        "host": "Author-deposited manuscript",
+        "inspected_locations": [
+          "Manuscript pp.6-17",
+          "Table1/Table3;footnotes1-2"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "DIR 05 both samples; DIR 06; Engel 2015 two samples; Barlow/Dennis 2014.",
+      "proposed_OIBOK_use": "Compare alternative structures; model levels explicitly.",
+      "unsupported_interpretations": [
+        "Definitive disproof of all CI",
+        "Six independent new replications"
+      ],
+      "eligibility": "Included: substantive psychometric critique",
+      "not_verified": []
+    },
+    {
+      "id": "DIR09",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Woolley, A. W., Kim, Y., & Malone, T. W. (2018). Measuring Collective Intelligence in Groups: A Reply to Credé and Howardson. MIT Sloan Research Paper No.5431-18.",
+      "doi": "10.2139/ssrn.3187373",
+      "primary_url": "https://doi.org/10.2139/ssrn.3187373",
+      "source_type": "Author reply/working paper",
+      "version": {
+        "date_written": "2018-06-01",
+        "posted": "2018-06-05",
+        "revised": "2018-07-01",
+        "status": "Working paper"
+      },
+      "construct": "Generality/measurement of c",
+      "instrument_family": "CI task batteries",
+      "intended_use": "Respond to DIR 08",
+      "measurement_model": "Not independently appraised",
+      "dimensions_items": null,
+      "unit_sample_design": "New sample details not verified. Argument/reanalysis; full text inaccessible.",
+      "findings": "Disputes strength/artifact interpretations; accepts need for improved measurement. Counterargument, not independently confirmed validation.",
+      "limitations": "Abstract-only access; working-paper status.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "AB",
+        "source_url": "https://doi.org/10.2139/ssrn.3187373",
+        "host": "Author-deposited SSRN record",
+        "inspected_locations": [
+          "Abstract/version metadata"
+        ],
+        "failures": [
+          "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3187373"
+        ]
+      },
+      "sample_lineage": "Replies to DIR 08 about earlier studies; do not count separately as replication.",
+      "proposed_OIBOK_use": "Represent the methodological dispute fairly.",
+      "unsupported_interpretations": [
+        "Critique conclusively resolved",
+        "Peer-reviewed independent replication"
+      ],
+      "eligibility": "Included: necessary counterargument with restricted access",
+      "not_verified": []
+    },
+    {
+      "id": "DIR10",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Riedl, C., Kim, Y. J., Gupta, P., Malone, T. W., & Woolley, A. W. (2021). Quantifying collective intelligence in human groups. Proceedings of the National Academy of Sciences,118(21),e2005737118.",
+      "doi": "10.1073/pnas.2005737118",
+      "primary_url": "https://doi.org/10.1073/pnas.2005737118",
+      "source_type": "Pooled-data/meta-analytic study",
+      "version": {
+        "date": "2021-05-17",
+        "status": "Corrected online article",
+        "correction": {
+          "citation": "Correction for Riedl et al., Quantifying collective intelligence in human groups. (2022). PNAS,119(19),e2204380119.",
+          "date": "2022-05-03",
+          "doi": "10.1073/pnas.2204380119",
+          "url": "https://doi.org/10.1073/pnas.2204380119",
+          "changes": "AVE44%→19.6%; three-indicator fit irrelevant; eight-task CFI=.833/RMSEA=.052. Authors retain major conclusions."
+        }
+      },
+      "construct": "Group task-performance c",
+      "instrument_family": "POGS",
+      "intended_use": "Battery calibration/prediction",
+      "measurement_model": "Two-stage random-effects meta-CFA",
+      "dimensions_items": {
+        "task_types": 8,
+        "per_study": "4-8"
+      },
+      "unit_sample_design": "22 samples; 1356 groups; 5279 people; group sizes 2-7. Pooled correlations; leave-one-task-out prediction.",
+      "findings": "Corrected AVE 19.6%; held-out-task mean r=.40. Structural and within-battery criterion evidence.",
+      "limitations": "Platform-specific pool; held-out tasks are not organisational outcomes.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected+correction",
+        "source_url": "https://doi.org/10.1073/pnas.2005737118",
+        "host": "Publisher",
+        "inspected_locations": [
+          "Methods/Results",
+          "2022 correction"
+        ],
+        "failures": [
+          "https://www.pnas.org/doi/suppl/10.1073/pnas.2005737118/suppl_file/pnas.2005737118.sapp.pdf"
+        ]
+      },
+      "sample_lineage": "Pooled existing POGS samples; exact crosswalk unavailable without supplement; do not add 1356 to overlapping-study totals.",
+      "proposed_OIBOK_use": "Maintain version and sample-lineage records.",
+      "unsupported_interpretations": [
+        "44% corrected AVE",
+        "Exhaustive literature meta-analysis",
+        "OIBOK validation"
+      ],
+      "eligibility": "Included: corrected pooled measurement evidence; correction not a separate study",
+      "not_verified": []
+    },
+    {
+      "id": "DIR11",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Graf-Drasch, V., Gimpel, H., Barlow, J. B., & Dennis, A. R. (2022). Task structure as a boundary condition for collective intelligence. Personnel Psychology,75(3),739-761.",
+      "doi": "10.1111/peps.12489",
+      "primary_url": "https://doi.org/10.1111/peps.12489",
+      "source_type": "Quantitative synthesis/reanalysis",
+      "version": {
+        "year": 2022,
+        "first_online": "2021-10-29",
+        "status": "Published full text"
+      },
+      "construct": "Task-contingent group CI",
+      "instrument_family": "Multiple CI batteries",
+      "intended_use": "Test boundary conditions",
+      "measurement_model": "Study-level comparisons and pooled-correlation EFA",
+      "dimensions_items": {
+        "papers": 12,
+        "studies": 21,
+        "meta_analysis_studies": 17
+      },
+      "unit_sample_design": "1419 groups overall; 907 groups/3218 people in meta-analysis. Task-structure coding; pooled correlations; alternative-factor analysis.",
+      "findings": "Generality supported for well-structured tasks; ill-structured tasks favour multiple factors. Boundary/structural evidence.",
+      "limitations": "Sparse ill-structured-task data; exact factor count uncertain.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://doi.org/10.1111/peps.12489",
+        "host": "Publisher",
+        "inspected_locations": [
+          "§3/Table2",
+          "§§4-5",
+          "§6.1"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Reuses DIR 05/06/07 and other studies; authors exclude known duplicate samples.",
+      "proposed_OIBOK_use": "Define task universe before generalising scores.",
+      "unsupported_interpretations": [
+        "A universal four-factor alternative established",
+        "New independent participant sample",
+        "No CI in any ill-structured context"
+      ],
+      "eligibility": "Included: task-boundary measurement evidence",
+      "not_verified": []
+    },
+    {
+      "id": "DIR12",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Rowe, L. I., Hattie, J., & Munro, J. (2024). High-performing teams: Is collective intelligence the answer? PLOS ONE,19(8),e0307945.",
+      "doi": "10.1371/journal.pone.0307945",
+      "primary_url": "https://doi.org/10.1371/journal.pone.0307945",
+      "source_type": "Independent factor/criterion study",
+      "version": {
+        "date": "2024-08-12",
+        "status": "Published full text",
+        "data_collection": "2016 project"
+      },
+      "construct": "Small-group cognitive performance",
+      "instrument_family": "Five-subtest group battery",
+      "intended_use": "Compare factor/criterion explanations",
+      "measurement_model": "EFA/parallel analysis; competing SEM",
+      "dimensions_items": {
+        "group_subtests": 5
+      },
+      "unit_sample_design": "85 Australian university students; 29 groups of 2-5. Group battery; immediate Moon Landing criterion; optional academic results.",
+      "findings": "Two-factor model preferred; criterion association weak/non-significant. Mixed structural/criterion evidence.",
+      "limitations": "Small group sample; exploratory selection; selective academic-outcome availability.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected",
+        "source_url": "https://doi.org/10.1371/journal.pone.0307945",
+        "host": "Publisher",
+        "inspected_locations": [
+          "Methods/Participants",
+          "RQ1/RQ3",
+          "Limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "New experiment relative to early CI studies; publication delay noted.",
+      "proposed_OIBOK_use": "Test alternative models and external criteria; report uncertainty.",
+      "unsupported_interpretations": [
+        "Non-significance proves no CI",
+        "Preferred factors universally validated"
+      ],
+      "eligibility": "Included: independent structural/criterion evidence",
+      "not_verified": []
+    },
+    {
+      "id": "DIR13",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Aubouin-Bonnaventure, J., Chevalier, S., Morel, N., Gillet, N., & Fouquereau, E. (2025). Collective intelligence in work teams: a new multilevel construct and scale. Current Psychology,44,10375-10391.",
+      "doi": "10.1007/s12144-025-07818-8",
+      "primary_url": "https://doi.org/10.1007/s12144-025-07818-8",
+      "source_type": "Original multilevel scale development",
+      "version": {
+        "date": "2025-05-06",
+        "status": "Publisher metadata; author-deposited manuscript methods"
+      },
+      "construct": "Perceived team information processes",
+      "instrument_family": "W-TCIS",
+      "intended_use": "Individual/team assessment",
+      "measurement_model": "Three correlated factors/second-order equivalent fit; multilevel CFA",
+      "dimensions_items": {
+        "items": 12,
+        "domains": [
+          "Information sharing",
+          "Inclusive decision making",
+          "Team learning"
+        ]
+      },
+      "unit_sample_design": "EFA 408/CFA 619 French workers; multilevel 226 students in 54 teams. Item development; EFA/CFA; agreement/ICC; concurrent regressions.",
+      "findings": "Structure/consistency supported; adds beyond coordination for perceived outcomes. Multilevel and concurrent incremental evidence.",
+      "limitations": "Author manuscript; team-level sample students; same-time self-reports; invariance untested.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "FT-selected(author)+publisher-AB",
+        "source_url": "https://www.researchgate.net/publication/391472511_Collective_intelligence_in_work_teams_a_new_multilevel_construct_and_scale",
+        "host": "Author/publisher",
+        "inspected_locations": [
+          "Studies2-4",
+          "Limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": "Four development studies; distinct from performance-battery c.",
+      "proposed_OIBOK_use": "Promising process comparator; retain level/method distinctions.",
+      "unsupported_interpretations": [
+        "Prospective outcome prediction established",
+        "Higher-order factor proves performance synergy",
+        "Workplace-team generalisation or OIBOK validation"
+      ],
+      "eligibility": "Included: recent direct multilevel instrument development",
+      "not_verified": []
+    },
+    {
+      "id": "DIR14",
+      "stream": "direct_OI_and_collective_intelligence",
+      "citation": "Blanchard, M. D., Aidman, E., Stankov, L., & Kleitman, S. (2025). A recipe for dyadic collective intelligence for well-structured tasks: mix equal parts cognitive ability and confidence plus a pinch of social sensitivity. Cognitive Research: Principles and Implications,10,63.",
+      "doi": "10.1186/s41235-025-00655-0",
+      "primary_url": "https://doi.org/10.1186/s41235-025-00655-0",
+      "source_type": "Dyadic performance study by a separate author team",
+      "version": {
+        "date": "2025-09-24",
+        "status": "Published article"
+      },
+      "construct": "Well-structured-task dyadic CI",
+      "instrument_family": "CHC-guided task battery",
+      "intended_use": "Test predictors/profiles",
+      "measurement_model": "CI factor; estimation details not verified",
+      "dimensions_items": {
+        "group_tasks": 3
+      },
+      "unit_sample_design": "105 undergraduate dyads. Individual intelligence/confidence/social measures; latent profiles.",
+      "findings": "IQ/confidence strongest predictors; social sensitivity replicated; turn-taking/gender findings not replicated. Abstract-level evidence; detailed measurement estimates unverified.",
+      "limitations": "Dyads and bounded tasks; methods retrieval failed.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "AB",
+        "source_url": "https://doi.org/10.1186/s41235-025-00655-0",
+        "host": "Publisher",
+        "inspected_locations": [
+          "Abstract"
+        ],
+        "failures": [
+          "Find Participants/factor analysis returned access errors"
+        ]
+      },
+      "sample_lineage": "New 2025 publication; relationship to other author datasets unverified.",
+      "proposed_OIBOK_use": "Assess task/context and individual-resource comparators.",
+      "unsupported_interpretations": [
+        "General organisation-level effect",
+        "Validated OIBOK score",
+        "Full methods independently appraised"
+      ],
+      "eligibility": "Included with restricted access: recent performance evidence; sample independence unverified",
+      "not_verified": []
+    },
+    {
+      "id": "ADJ01",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Yang, B., Watkins, K. E., & Marsick, V. J. (2004). The construct of the learning organization: Dimensions, measurement, and validation. Human Resource Development Quarterly, 15(1), 31-55.",
+      "doi": "10.1002/hrdq.1086",
+      "primary_url": "https://doi.org/10.1002/hrdq.1086",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "2004 development: 42-item learning form reduced to 21 items; separate performance criteria.",
+        "publication_date": "2004; publisher first online 2004-02-26",
+        "study_date": "Not established in inspected passages."
+      },
+      "construct": "Learning-organisation culture.",
+      "instrument_family": "DLOQ",
+      "intended_use": "Research and organisational diagnosis.",
+      "measurement_model": "Seven correlated latent factors; CFA and nomological SEM.",
+      "dimensions_items": "Continuous learning; inquiry/dialogue; team learning; embedded systems; empowerment; system connection; strategic leadership.",
+      "unit_sample_design": "836 convenience respondents, one per organisation; random 418/418 development/confirmation split.",
+      "findings": "Refined confirmatory CFI=.91, RMSEA=.08; initial 42-item fit weaker. Reliability supported.",
+      "limitations": "Perceptual criteria; discriminant evidence incomplete; internal split is not independent external replication.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://assets.csom.umn.edu/assets/21929.pdf#page=1",
+        "host": "Author-affiliated university-hosted published PDF, indexed full text",
+        "inspected_locations": [
+          "pp.36-39: development, sample and analysis",
+          "pp.46-49, Tables 4-5: refinement and measurement results",
+          "pp.51-53: validity limits and one respondent per organisation"
+        ],
+        "failures": [
+          "ADJ-Q004: publisher HTML inaccessible",
+          "ADJ-Q007: publisher PDF and bare university URL inaccessible; indexed university PDF subsequently retrieved in ADJ-Q011"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "DLOQ_Yang2004_836",
+        "relationship": "Foundational DLOQ development record; two halves of one pooled convenience sample, not two external populations.",
+        "related_records": [
+          "ADJ02",
+          "ADJ03"
+        ],
+        "prior_review": "RI-02 protocol lead reappraised beyond abstract; not an RI-01 empirical dataset."
+      },
+      "proposed_OIBOK_use": "Candidate Learn/culture comparator; establish aggregation and separate criteria.",
+      "unsupported_interpretations": "Does not validate OIBOK, universal thresholds or organisational causal effects.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Calendar collection dates; cross-sector measurement invariance; responsiveness."
+      ]
+    },
+    {
+      "id": "ADJ02",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Song, J. H., Joo, B.-K., & Chermack, T. J. (2009). The Dimensions of Learning Organization Questionnaire (DLOQ): A validation study in a Korean context. Human Resource Development Quarterly, 20(1), 43-64.",
+      "doi": "10.1002/hrdq.20007",
+      "primary_url": "https://onlinelibrary.wiley.com/doi/10.1002/hrdq.20007",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Korean translation; exact form/item count not verified.",
+        "publication_date": "2009-03-12 online; Spring 2009 issue",
+        "study_date": "Not established."
+      },
+      "construct": "Learning-organisation culture.",
+      "instrument_family": "DLOQ",
+      "intended_use": "Cross-context score validation.",
+      "measurement_model": "CFA, internal consistency and item correlations; detailed specification unavailable.",
+      "dimensions_items": "DLOQ family; item/version equivalence not established from abstract.",
+      "unit_sample_design": "1,529 cases nested in 11 firms within two Korean conglomerates; forward/back translation.",
+      "findings": "Authors report supportive factor and internal-consistency evidence.",
+      "limitations": "Abstract cannot establish nesting treatment, invariance, fit thresholds, reliability coefficients or outcome validity.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "publisher_abstract",
+        "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/hrdq.20007",
+        "host": "Primary publisher metadata/abstract and references",
+        "inspected_locations": [
+          "Abstract; publisher bibliographic metadata"
+        ],
+        "failures": [
+          "ADJ-Q014: publisher PDF inaccessible; HTML labelled Free Access but returned abstract/references only"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "DLOQ_Song2009_Korea_1529",
+        "relationship": "DLOQ adaptation; no sample overlap established with ADJ01. Song & Chermack 2008 and AHRD 2008 proceedings are related leads, not counted as independent confirmations because overlap is unresolved.",
+        "related_records": [
+          "ADJ01",
+          "ADJ03"
+        ],
+        "prior_review": "New RI-02 limited-access appraisal."
+      },
+      "proposed_OIBOK_use": "Require version, translation and clustered-sample documentation.",
+      "unsupported_interpretations": "No demonstrated OI validity or country-score comparability.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Exact item count; detailed results; cluster correction; relation to2008 samples."
+      ]
+    },
+    {
+      "id": "ADJ03",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Pereira, G. U., Machado, W. L., & Oliveira, M. Z. (2022). Questionário Dimensões da Organização que Aprende (DLOQ): Validação para o Contexto Brasileiro. Revista Psicologia: Organizações e Trabalho, 22(1), 1858-1866.",
+      "doi": "10.5935/rpot/2022.1.21656",
+      "primary_url": "https://pepsic.scielo.org/scielo.php?pid=S1984-66572022000100008&script=sci_arttext",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Brazilian 46-item learning-culture adaptation; performance dimensions omitted.",
+        "publication_date": "2022, January-March issue; accepted 2021-11-18",
+        "study_date": "Data collection began second half 2019."
+      },
+      "construct": "Learning-organisation culture.",
+      "instrument_family": "DLOQ",
+      "intended_use": "Contextual instrument adaptation.",
+      "measurement_model": "Seven-factor CFA compared with one factor; reliability and network analysis.",
+      "dimensions_items": "Seven DLOQ domains;46 items.",
+      "unit_sample_design": "188 employees in five convenience-sampled private Brazilian IT firms; cognitive interviews informed adaptation.",
+      "findings": "Seven-factor structure preferred; reported alphas .87-.94. Interviews identified uninformed guessing on performance questions, which were removed.",
+      "limitations": "Small sector-specific clustered sample; complete theory/performance model untested.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://pepsic.scielo.org/scielo.php?pid=S1984-66572022000100008&script=sci_arttext",
+        "host": "Primary journal full text in Portuguese, with English abstract; AI-assisted interpretation",
+        "inspected_locations": [
+          "Método: Participantes, Instrumento, Procedimentos",
+          "Resultados: CFA and reliability",
+          "Discussão: removal of performance domains and limitations; HTML lines237-246"
+        ],
+        "failures": [
+          "ADJ-Q009: PDF find failed after initial PDF retrieval; journal HTML supplied methods/results"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "DLOQ_Pereira2022_Brazil_188",
+        "relationship": "New contextual sample and adapted form; not interchangeable with ADJ01's 21-item research form. Earlier Brazilian DLOQ-A validations are lineage leads, not counted again.",
+        "related_records": [
+          "ADJ01",
+          "ADJ02"
+        ],
+        "prior_review": "New RI-02 full-text reappraisal."
+      },
+      "proposed_OIBOK_use": "Add respondent-knowledge checks and an explicit insufficient-evidence response.",
+      "unsupported_interpretations": "No causal performance evidence, universal Brazilian validity or invariant cross-country scores.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Measurement invariance; cluster-adjusted CFA; longitudinal responsiveness."
+      ]
+    },
+    {
+      "id": "ADJ04",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Flatten, T. C., Engelen, A., Zahra, S. A., & Brettel, M. (2011). A measure of absorptive capacity: Scale development and validation. European Management Journal, 29(2), 98-116.",
+      "doi": "10.1016/j.emj.2010.11.002",
+      "primary_url": "https://www.sciencedirect.com/science/article/abs/pii/S0263237310000952",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Final 2011 journal article; exact retained item count unverified here.",
+        "publication_date": "2011, April issue",
+        "study_date": "Not established."
+      },
+      "construct": "Processing and using external knowledge.",
+      "instrument_family": "Absorptive capacity  -  Flatten development",
+      "intended_use": "Multidimensional capability measurement.",
+      "measurement_model": "Reflective measures of four dimensions; competing factor specifications and second-sample replication.",
+      "dimensions_items": "Acquisition, assimilation, transformation, exploitation.",
+      "unit_sample_design": "Pretests and two German-company surveys; membership-frame sampling. Exact achieved sample sizes unavailable in preview.",
+      "findings": "Publisher reports development/validation; preview confirms sequential qualitative and quantitative design.",
+      "limitations": "Full coefficients, attrition and model comparisons not inspected.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "publisher_abstract_and_preview",
+        "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0263237310000952",
+        "host": "Primary publisher summary, introduction and section snippets",
+        "inspected_locations": [
+          "Summary",
+          "Introduction: sequential design",
+          "Section snippets: pre-testing, data collection, analyses and theoretical implications; lines54-65"
+        ],
+        "failures": [
+          "ADJ-Q004/Q013: publisher PDF returned download-error page",
+          "ADJ-Q007: article page inaccessible; abstract/preview route retrievedADJ-Q018"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "ACAP_Flatten2011_two_surveys",
+        "relationship": "Final journal development record. Flatten et al. 2009 conference abstract is a potential precursor with overlapping authors/design; not an independent dataset. ADJ06 uses Tu-family instrumentation, not direct revalidation of this scale.",
+        "related_records": [
+          "ADJ05",
+          "ADJ06"
+        ],
+        "prior_review": "RI-02 protocol lead reappraised; access remains partial."
+      },
+      "proposed_OIBOK_use": "Comparator for Know/Learn/Adapt claims and external-knowledge processes.",
+      "unsupported_interpretations": "Do not treat R&D intensity or these scale dimensions as a validated OI score.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Final item count; achieved sample denominators; coefficient tables; cross-context invariance."
+      ]
+    },
+    {
+      "id": "ADJ05",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Camisón, C., & Forés, B. (2010). Knowledge absorptive capacity: New insights for its conceptualization and measurement. Journal of Business Research, 63(7), 707-715.",
+      "doi": "10.1016/j.jbusres.2009.04.022",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0148296309001477",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Final 2010 article; separate from Flatten's instrument.",
+        "publication_date": "2010, July issue",
+        "study_date": "Not established."
+      },
+      "construct": "Potential and realised external-knowledge capacity.",
+      "instrument_family": "Absorptive capacity  -  Camisón/Forés",
+      "intended_use": "Construct operationalisation.",
+      "measurement_model": "Two multidimensional multi-item scales; CFA/SEM.",
+      "dimensions_items": "Potential and realised capacities; detailed item counts/measurement hierarchy not verified.",
+      "unit_sample_design": "952 Spanish firms; respondent and nesting details not established from accessible text.",
+      "findings": "Authors report psychometric support for both scales.",
+      "limitations": "Abstract/introduction cannot verify coefficients, sampling, invariance or competing-model results.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "publisher_abstract_and_preview",
+        "source_url": "https://www.sciencedirect.com/science/article/pii/S0148296309001477",
+        "host": "Primary publisher abstract, introduction and limited preview",
+        "inspected_locations": [
+          "Abstract:952 firms and CFA",
+          "Introduction: two multidimensional models; lines53-57"
+        ],
+        "failures": [
+          "ADJ-Q009/Q011: direct publisher retrieval initially inaccessible; indexed publisher result retrievedADJ-Q017"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "ACAP_CamisonFores2010_Spain952",
+        "relationship": "Alternative development family; not a replication of ADJ04. A2011 same-author industrial-district paper also reports952 firms; potential dataset overlap, not counted as confirmation.",
+        "related_records": [
+          "ADJ04",
+          "ADJ06"
+        ],
+        "prior_review": "New RI-02 limited-access appraisal."
+      },
+      "proposed_OIBOK_use": "Prespecify the ACAP comparator rather than treating all ACAP measures as equivalent.",
+      "unsupported_interpretations": "No universal scoring equivalence, direct OI validation or causal performance interpretation.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Precise hierarchy; item count; detailed reliability/validity results; independence from later952-firm papers."
+      ]
+    },
+    {
+      "id": "ADJ06",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Knoppen, D., Saris, W., & Moncagatta, P. (2022). Absorptive capacity dimensions and the measurement of cumulativeness. Journal of Business Research, 139, 312-324.",
+      "doi": "10.1016/j.jbusres.2021.09.065",
+      "primary_url": "https://www.sciencedirect.com/science/article/abs/pii/S0148296321007177",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Final 2022 journal article.",
+        "publication_date": "2022, February issue; DOI contains2021",
+        "study_date": "Not established."
+      },
+      "construct": "Cumulative external-knowledge capability.",
+      "instrument_family": "Absorptive capacity  -  Tu-family reassessment",
+      "intended_use": "Measurement-model reassessment.",
+      "measurement_model": "Formative versus reflective SEM; simplex and Mokken models.",
+      "dimensions_items": "Existing Tu etal.2006 instrument; item count not verified.",
+      "unit_sample_design": "Purchasing-function setting; achieved sample and nesting unavailable in inspected publisher preview.",
+      "findings": "Authors favour formative relationships and report support for cumulative knowledge processes.",
+      "limitations": "Numerical fit comparisons and alternative specifications could not be independently appraised.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "publisher_indexed_abstract_and_preview",
+        "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0148296321007177",
+        "host": "Primary publisher-indexed abstract, introduction and empirical-test preview; university bibliographic record",
+        "inspected_locations": [
+          "Abstract",
+          "Introduction: Tu instrument and research questions",
+          "Empirical test preview: purchasing function"
+        ],
+        "failures": [
+          "ADJ-Q011/Q018: direct publisher main/abstract pages inaccessible despite indexed previews",
+          "ADJ-Q010/Q016: no accessible primary full text recovered"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "ACAP_Knoppen2022_Tu_application",
+        "relationship": "Critical alternative-model study in another ACAP instrument lineage; not a failed replication of Flatten or a new OI scale.",
+        "related_records": [
+          "ADJ04",
+          "ADJ05"
+        ],
+        "prior_review": "New RI-02 limited-access appraisal."
+      },
+      "proposed_OIBOK_use": "Compare justified reflective, composite and process interpretations before scoring OIBOK.",
+      "unsupported_interpretations": "Does not prove all capability constructs must be formative or establish longitudinal development.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Sample denominator; numerical model comparisons; temporal design; full model assumptions."
+      ]
+    },
+    {
+      "id": "ADJ07",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Lewis, K. (2003). Measuring transactive memory systems in the field: Scale development and validation. Journal of Applied Psychology, 88(4), 587-604.",
+      "doi": "10.1037/0021-9010.88.4.587",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/12940401/",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Original 15-item field scale.",
+        "publication_date": "2003, August",
+        "study_date": "Not established."
+      },
+      "construct": "Team knowledge specialisation and coordination.",
+      "instrument_family": "Transactive memory systems  -  Lewis",
+      "intended_use": "Team-level research.",
+      "measurement_model": "Second-order TMS; three first-order latent factors, five items each.",
+      "dimensions_items": "Specialisation, credibility, coordination.",
+      "unit_sample_design": "124 laboratory teams, 64 MBA consulting teams, 27 technology-company teams; last sample 146 members / 11 firms. Aggregation assessed.",
+      "findings": "Factor, internal-consistency, convergence, discriminant and externally rated performance evidence.",
+      "limitations": "Small organisational team sample; self-report manifestations; some CFA specifications allow correlated wording errors.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://www.researchgate.net/profile/Kyle-Lewis-5/publication/10597070_Measuring_Transactive_Memory_Systems_in_the_Field_Scale_Development_and_Validation/links/558317e208ae8bf4ba6f892f/Measuring-Transactive-Memory-Systems-in-the-Field-Scale-Development-and-Validation.pdf",
+        "host": "Published PDF under identified author profile; publication metadata verified in PubMed",
+        "inspected_locations": [
+          "pp.591-594: scale model and Study 1",
+          "pp.596-600: Studies 2/3, aggregation and criterion evidence",
+          "pp.600-602: discussion and limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": {
+        "dataset_id": "TMS_Lewis2003_3studies",
+        "relationship": "Three development/validation datasets within one paper; not three independent publications. ADJ08 is a later translation/adaptation.",
+        "related_records": [
+          "ADJ08"
+        ],
+        "prior_review": "New RI-02 full-text appraisal."
+      },
+      "proposed_OIBOK_use": "Candidate comparator for distributed Know/Mobilise claims at team level.",
+      "unsupported_interpretations": "Team TMS scores cannot establish organisation-wide OI or causal field effects.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Organisation-wide aggregation; cross-language invariance; responsiveness thresholds."
+      ]
+    },
+    {
+      "id": "ADJ08",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Ohura, T., Fukuhara, K., Sato, H., Kato, M., Todo, E., & Nakayama, T. (2026). Development and validation of the Japanese version of a scale for measuring transactive memory systems for rehabilitation professionals. Asian Journal of Occupational Therapy, 22(1), 40-48.",
+      "doi": "10.11596/asiajot.22.40",
+      "primary_url": "https://www.jstage.jst.go.jp/article/asiajot/22/1/22_40/_article/-char/en",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Japanese 15-item, three-domain translation; original author checked back-translation.",
+        "publication_date": "Released 2026-04-25 ; 2026-07-28 correction concerns licence/copyright statements.",
+        "study_date": "Initial data collected 2019-10-02 to 2019-10-16; retest 2-4 weeks later."
+      },
+      "construct": "Perceived team knowledge coordination.",
+      "instrument_family": "Transactive memory systems  -  Lewis Japanese adaptation",
+      "intended_use": "Rehabilitation-team assessment.",
+      "measurement_model": "Three-factor CFA and test-retest assessment.",
+      "dimensions_items": "Specialisation, credibility, coordination;15 items.",
+      "unit_sample_design": "223 analysable therapists/three institutions; retest 27 from one institution.",
+      "findings": "RMSEA=.048; credibility alpha=.603; total retest ICC=.567, domains .354/.428/.532.",
+      "limitations": "Small retest sample. Variable intervals and possible changes in team membership were proposed explanations; their contribution was not established.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://www.jstage.jst.go.jp/article/asiajot/22/1/22_40/_pdf/-char/en",
+        "host": "Primary journal OA PDF; corrected licensing version",
+        "inspected_locations": [
+          "pp.41-43: translation, sampling, collection dates and flow diagram",
+          "p.45: Fig. 2 and Tables 4-5",
+          "p.46: contextual reliability interpretation and limitations",
+          "Journal metadata: publication and licence-correction dates"
+        ],
+        "failures": []
+      },
+      "sample_lineage": {
+        "dataset_id": "TMS_Ohura2026_Japan2019_223",
+        "relationship": "New clinical 2019 dataset; translation of ADJ07, not an AI-era team study. Back-translation involvement does not make it independent instrument development.",
+        "related_records": [
+          "ADJ07"
+        ],
+        "prior_review": "New RI-02 full-text appraisal."
+      },
+      "proposed_OIBOK_use": "Separate temporal stability, real team change and context-specific applicability.",
+      "unsupported_interpretations": "Not evidence that every TMS use fails; no patient-outcome or OI validation.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "ICC confidence intervals/type; stable-team replication; sensitivity to intervention."
+      ]
+    },
+    {
+      "id": "ADJ09",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Mikalef, P., & Gupta, M. (2021). Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance. Information & Management, 58(3), 103434.",
+      "doi": "10.1016/j.im.2021.103434",
+      "primary_url": "https://doi.org/10.1016/j.im.2021.103434",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Original 2021 instrument.",
+        "publication_date": "2021, final journal article",
+        "study_date": "Calendar collection dates not established."
+      },
+      "construct": "Bundling AI-related organisational resources.",
+      "instrument_family": "Organisational AI capability  -  Mikalef/Gupta",
+      "intended_use": "Organisational capability and nomological research.",
+      "measurement_model": "Third-order composite/formative; formative higher tiers; mixed first-order indicators.",
+      "dimensions_items": "Three resource groups; eight domains covering data, technology, basic resources, skills, coordination, change capacity and risk.",
+      "unit_sample_design": "Nine content experts; 143 US senior technology respondents; single-source cross-sectional survey.",
+      "findings": "Reflective reliability/validity and composite assessment reported; several nonsignificant formative weights retained.",
+      "limitations": "Selected sample and common-source associations; no causal validation.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2980958/1-s2.0-S0378720621000082-main.pdf#page=8",
+        "host": "Author-affiliated institutional published PDF, indexed full text",
+        "inspected_locations": [
+          "§§4.1-4.3/Table 2: higher-order composite model",
+          "§4.4: experts, sample and collection",
+          "§§4.5-4.6/Tables 5-8: formative, reflective and composite assessment",
+          "§5.3: limitations"
+        ],
+        "failures": [
+          "ADJ-Q004/Q009: publisher PDF returned error page",
+          "ADJ-Q009: bare institutional PDF redirected to JavaScript repository; indexed PDF retrievedADJ-Q013"
+        ]
+      },
+      "sample_lineage": {
+        "dataset_id": "AIcap_MikalefGupta2021_US143",
+        "relationship": "Same study as RI-01 ORG02, reappraised for instrument properties. ADJ10 adapts the family with distinct participants and overlapping authors; not wholly independent-author validation.",
+        "related_records": [
+          "ADJ10"
+        ],
+        "prior_review": "RI-01 ORG02 lead plus fresh targeted full-text appraisal."
+      },
+      "proposed_OIBOK_use": "Use the broad organisational construct as an AI comparator, not technical model accuracy.",
+      "unsupported_interpretations": "Not proof of OI necessity, causal effects or universally optimal resource weights.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Longitudinal invariance; independent representative replication; OI incremental validity."
+      ]
+    },
+    {
+      "id": "ADJ10",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Mikalef, P., Lemmer, K., Schaefer, C., Ylinen, M., Fjørtoft, S. O., Torvatn, H. Y., Gupta, M., & Niehaves, B. (2023). Examining how AI capabilities can foster organizational performance in public organizations. Government Information Quarterly, 40(2), 101797.",
+      "doi": "10.1016/j.giq.2022.101797",
+      "primary_url": "https://doi.org/10.1016/j.giq.2022.101797",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Adapted 2023 instrument.",
+        "publication_date": "Online 2023-01-04; final 2023 issue",
+        "study_date": "Late October 2021 to early June 2022; manuscript prints 'Hune'."
+      },
+      "construct": "AI resource capability and perceived public outcomes.",
+      "instrument_family": "Organisational AI capability  -  public-sector adaptation",
+      "intended_use": "Municipal capability/use-outcome research.",
+      "measurement_model": "Mixed reflective/formative hierarchical PLS-SEM.",
+      "dimensions_items": "Tangible, human and intangible resources; public-sector adaptation.",
+      "unit_sample_design": "168 usable municipality responses / 197 received; Norway 62%, Germany 32%, Finland 6%; senior-technology key informants.",
+      "findings": "Reflective reliability/AVE/HTMT and formative VIF assessed. Cognitive-engagement/performance association negative despite positive hypothesis.",
+      "limitations": "Subjective snapshot; uneven geography; no temporally identified mediation.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://cris.tuni.fi/ws/portalfiles/portal/84905564/Examining_how_AI_capabilities.pdf",
+        "host": "Primary published OA PDF in author-affiliated Tampere repository",
+        "inspected_locations": [
+          "§4.1: sample, dates, languages and collection",
+          "§4.2/Appendix A: adapted instrument",
+          "§5.1/Tables 2-4: measurement assessment",
+          "§5.2/Fig. 2: structural results",
+          "§6.3: limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": {
+        "dataset_id": "AIcap_Mikalefetal2023_municipal168",
+        "relationship": "Same study as RI-01 ORG05, reappraised. Distinct from ADJ09's US private-firm dataset; overlapping authors and adapted measure, not fully independent replication.",
+        "related_records": [
+          "ADJ09"
+        ],
+        "prior_review": "RI-01 ORG05 lead plus fresh targeted methods/measurement appraisal."
+      },
+      "proposed_OIBOK_use": "Require context-specific outcomes and comparator adaptation checks.",
+      "unsupported_interpretations": "No general negative citizen-engagement effect, causal mediation or cross-country score equivalence.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Country measurement invariance; objective outcomes; persistent capability; OI incremental validity."
+      ]
+    },
+    {
+      "id": "ADJ11",
+      "stream": "adjacent_capability_instruments",
+      "citation": "Chiva, R., Alegre, J., & Lapiedra, R. (2007). Measuring organisational learning capability among the workforce. International Journal of Manpower, 28(3/4), 224-242.",
+      "doi": "10.1108/01437720710755227",
+      "primary_url": "https://doi.org/10.1108/01437720710755227",
+      "source_type": "Instrument development, adaptation or measurement-model study",
+      "version": {
+        "description": "Original 14-item instrument.",
+        "publication_date": "2007, June",
+        "study_date": "Not established."
+      },
+      "construct": "Conditions facilitating organisational learning.",
+      "instrument_family": "Organisational learning capability  -  Chiva/Alegre/Lapiedra",
+      "intended_use": "Workforce learning-capability research/diagnosis.",
+      "measurement_model": "Second-order factor; five first-order domains; maximum-likelihood CFA.",
+      "dimensions_items": "Experimentation, risk taking, external interaction, dialogue, participative decisions.",
+      "unit_sample_design": "157 shop-floor respondents / 255 invited in eight Spanish tile firms; four expert pretesters.",
+      "findings": "Factor and internal-consistency support; risk-taking composite reliability=.65. Pairwise discriminant comparisons reported.",
+      "limitations": "Eight clustered firms, narrow workforce/industry; wider comparability untested.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_targeted_sections",
+        "source_url": "https://www.researchgate.net/publication/242026262_Measuring_organisational_learning_capability_among_the_workforce",
+        "host": "Identified author Ricardo Chiva's uploaded published full text; publisher DOI metadata",
+        "inspected_locations": [
+          "pp.231-233/Table III: sample and response rates",
+          "pp.233-236/Fig. 2/Tables IV-V: CFA, reliability and validity",
+          "pp.237-239: organisation comparisons and limitations"
+        ],
+        "failures": []
+      },
+      "sample_lineage": {
+        "dataset_id": "OLC_Chiva2007_Spain157_8firms",
+        "relationship": "Distinct OLC family, not DLOQ short form. Same-author emotional-intelligence/job-satisfaction application also reports 157 workers/eight tile firms; potential sample reuse, not counted independently.",
+        "related_records": [
+          "ADJ01",
+          "ADJ03"
+        ],
+        "prior_review": "New RI-02 targeted full-text appraisal."
+      },
+      "proposed_OIBOK_use": "Candidate learning-conditions comparator; distinguish conditions from demonstrated learning outcomes.",
+      "unsupported_interpretations": "Not validated OIBOK capabilities, change sensitivity or universal firm rankings.",
+      "eligibility": "Included for relevant adjacent instrument evidence",
+      "not_verified": [
+        "Multilevel measurement invariance; independent cross-sector validation; responsiveness."
+      ]
+    },
+    {
+      "id": "MET01",
+      "stream": "measurement_methods",
+      "citation": "Kane, M. T. (2013). Validating the Interpretations and Uses of Test Scores. Journal of Educational Measurement, 50(1), 1-73.",
+      "doi": "10.1111/jedm.12000",
+      "primary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jedm.12000",
+      "source_type": "Conceptual validity framework",
+      "version": "Published article; abstract accessed",
+      "construct": "Interpretations and uses of assessment results",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "Not an empirical OIBOK sample",
+      "findings": "Validity concerns the claims and uses attached to assessment results. More ambitious interpretations require stronger evidence; support for one use does not establish every other use.",
+      "limitations": "Full 73-page treatment was not retrieved. No detailed procedural claims are extracted.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "abstract_or_preview",
+        "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jedm.12000",
+        "inspected_locations": "Publisher abstract; attempted epdf redirected to abstract"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "State a bounded interpretation and intended decision before collecting evidence. Do not label an entire instrument universally valid.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET02",
+      "stream": "measurement_methods",
+      "citation": "Jarvis, C. B.; MacKenzie, S. B.; Podsakoff, P. M. (2003). A Critical Review of Construct Indicators and Measurement Model Misspecification in Marketing and Consumer Research. Journal of Consumer Research, 30(2), 199-218.",
+      "doi": "10.1086/376806",
+      "primary_url": "https://www.bauer.uh.edu/mark/papers/Jarvis_JCR_2003.pdf",
+      "source_type": "Conceptual criteria, literature audit and simulation",
+      "version": "Published paper hosted by University of Houston",
+      "construct": "Construct-indicator relationships",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "Marketing measurement-model audit and simulation; not organisations assessed with OIBOK",
+      "findings": "Reflective and formative specifications imply different relationships between constructs and indicators. Interchangeability, covariation and the effect of removing indicators require conceptual examination; model misspecification can bias estimated relationships.",
+      "limitations": "The reviewed domain is marketing. The paper does not identify OIBOK's correct model.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://www.bauer.uh.edu/mark/papers/Jarvis_JCR_2003.pdf",
+        "inspected_locations": "pp.199-203; Table 1; review method pp.206-207; discussion pp.213-214"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Keep the initial evidence profile descriptive. Any later latent scale or composite requires its own definition and justification.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET03",
+      "stream": "measurement_methods",
+      "citation": "Chan, D. (1998). Functional Relations Among Constructs in the Same Content Domain at Different Levels of Analysis: A Typology of Composition Models. Journal of Applied Psychology, 83(2), 234-246.",
+      "doi": "10.1037/0021-9010.83.2.234",
+      "primary_url": "https://iacmr.org/wp-content/uploads/sites/26/2026/05/2.-Chan-1998-JAP-composition-models.pdf",
+      "source_type": "Conceptual multilevel framework",
+      "version": "Published paper; institutional metadata cross-checked",
+      "construct": "Individual, team and organisational construct relationships",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "No new OIBOK sample",
+      "findings": "Cross-level inference needs an explicit composition model. Individual responses do not acquire organisational meaning merely by averaging; within-group agreement matters for consensus interpretations, while dispersion can itself be meaningful.",
+      "limitations": "A theoretical typology, not empirical evidence that a particular OIBOK aggregation is appropriate. Institutional download failed; published-paper copy accessed through IACMR.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://iacmr.org/wp-content/uploads/sites/26/2026/05/2.-Chan-1998-JAP-composition-models.pdf",
+        "inspected_locations": "Abstract; pp.237-239 direct consensus, referent-shift and dispersion; discussion pp.243-244"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Record respondent, episode, workflow, team and organisation separately, and retain disagreement.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET04",
+      "stream": "measurement_methods",
+      "citation": "LeBreton, J. M.; Senter, J. L. (2008). Answers to 20 Questions About Interrater Reliability and Interrater Agreement. Organizational Research Methods, 11(4), 815-852.",
+      "doi": "10.1177/1094428106296642",
+      "primary_url": "https://pure.psu.edu/en/publications/answers-to-20-questions-about-interrater-reliability-and-interrat/",
+      "source_type": "Methods review/tutorial",
+      "version": "2008 issue; 2007 online-first",
+      "construct": "Raters and nested units",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "No new OIBOK sample",
+      "findings": "The article examines interrater reliability and agreement and their role in aggregating lower-level observations in multilevel research.",
+      "limitations": "Full tutorial not retrieved. No thresholds or specific recommendations from uninspected sections are imported.",
+      "access": {
+        "classification": "restricted_access",
+        "detail": "abstract_or_preview",
+        "source_url": "https://pure.psu.edu/en/publications/answers-to-20-questions-about-interrater-reliability-and-interrat/",
+        "inspected_locations": "Institutional indexed abstract and publication metadata; publisher and author-copy opens failed"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Pre-specify the agreement and reliability estimands appropriate to the codebook; retain raw independent judgements before adjudication.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET05",
+      "stream": "measurement_methods",
+      "citation": "Boateng, G. O.; Neilands, T. B.; Frongillo, E. A.; Melgar-Quiñonez, H. R.; Young, S. L. (2018). Best Practices for Developing and Validating Scales for Health, Social, and Behavioral Research: A Primer. Frontiers in Public Health, 6, 149.",
+      "doi": "10.3389/fpubh.2018.00149",
+      "primary_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2018.00149/full",
+      "source_type": "Methodological primer",
+      "version": "Published open-access primer",
+      "construct": "Scale development and intended respondent population",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "Illustrative methodological examples; no OIBOK assessment sample",
+      "findings": "Define the domain, examine suitable existing instruments, use expert and target-population input, pretest understanding, and evaluate relevant measurement properties.",
+      "limitations": "The scale-development guidance is not proof that heterogeneous OIBOK observations form a latent scale. Generic sample rules are not a power analysis.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2018.00149/full",
+        "inspected_locations": "Table 1; Phase 1 domain/content sections; Phase 2 cognitive interviews; scale-evaluation sections inspected in protocol scoping"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Review domain coverage and usability first. Size subsequent studies for the actual estimands and clustered design.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET06",
+      "stream": "measurement_methods",
+      "citation": "Flake, J. K.; Fried, E. I. (2020). Measurement Schmeasurement: Questionable Measurement Practices and How to Avoid Them. Advances in Methods and Practices in Psychological Science, 3(4), 456-465.",
+      "doi": "10.1177/2515245920952393",
+      "primary_url": "https://data.ku.edu/sites/data/files/images/flake2020.pdf",
+      "source_type": "Methodological analysis",
+      "version": "Published paper hosted by University of Kansas",
+      "construct": "Measurement decisions and reporting",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "No new OIBOK sample",
+      "findings": "Transparent reporting should expose construct definition, measure selection, administration, quantification and modifications. Transparency enables scrutiny but does not itself establish validity.",
+      "limitations": "Not a scale-development tutorial and not empirical validation of OIBOK.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://data.ku.edu/sites/data/files/images/flake2020.pdf",
+        "inspected_locations": "pp.456-460; Table 1 and transparency discussion"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Freeze codebook versions, disclose changes and justify adaptations. Keep the initial profile explicitly unvalidated.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET07",
+      "stream": "measurement_methods",
+      "citation": "Podsakoff, P. M.; MacKenzie, S. B.; Lee, J.-Y.; Podsakoff, N. P. (2003). Common Method Biases in Behavioral Research: A Critical Review of the Literature and Recommended Remedies. Journal of Applied Psychology, 88(5), 879-903.",
+      "doi": "10.1037/0021-9010.88.5.879",
+      "primary_url": "https://scispace.com/pdf/common-method-biases-in-behavioral-research-a-critical-53ocysaemj.pdf",
+      "source_type": "Critical methodological review",
+      "version": "Published paper copy; citation checked against author institution",
+      "construct": "Measurement source and method effects",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "No OIBOK participant sample",
+      "findings": "Shared respondents, contexts and item formats can bias relationships. Design remedies include separating predictor and criterion sources or occasions; remedies have costs and cannot guarantee elimination of all bias.",
+      "limitations": "A methods review, not a finding that every same-source association is spurious.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://scispace.com/pdf/common-method-biases-in-behavioral-research-a-critical-53ocysaemj.pdf",
+        "inspected_locations": "Abstract; procedural remedies pp.886-887; discussion pp.896-899"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Separate baseline capability evidence from subsequent outcomes and document residual source dependence.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    },
+    {
+      "id": "MET08",
+      "stream": "measurement_methods",
+      "citation": "Putnick, D. L.; Bornstein, M. H. (2016). Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research. Developmental Review, 41, 71-90.",
+      "doi": "10.1016/j.dr.2016.06.004",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5145197/",
+      "source_type": "Methodological review with reporting survey",
+      "version": "Author manuscript in PMC; final published citation verified",
+      "construct": "Comparisons across groups or occasions",
+      "instrument_family": "Methodology",
+      "intended_use": "Inform assessment design and interpretation",
+      "measurement_model": "Method guidance; no OIBOK model estimated",
+      "dimensions_items": "Not applicable",
+      "unit_sample_design": "126 articles containing 269 invariance tests",
+      "findings": "A scale can change meaning across groups or time. Comparisons require appropriate equivalence evidence, with model choices, group sizes, missing-data handling and tests reported transparently.",
+      "limitations": "Focuses on CFA-based measurement invariance, not a ready-made equivalence test for a qualitative OIBOK profile.",
+      "access": {
+        "classification": "relevant_full_text_sections",
+        "detail": "full_text_relevant_sections",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5145197/",
+        "inspected_locations": "Introduction; Results/Table 1; recommendations including minimum reporting details"
+      },
+      "sample_lineage": "No new OIBOK participant sample; methodological literature is not an independent organisational validation sample",
+      "proposed_OIBOK_use": "Evaluate cross-context code meaning and observation opportunity. Use statistical invariance tests only for suitable quantitative scale components.",
+      "unsupported_interpretations": "This source does not validate OIBOK or determine its correct model.",
+      "eligibility": "Included for method guidance, not OIBOK empirical validation",
+      "not_verified": []
+    }
+  ],
+  "edition_provenance": "Publication edition of the completed v0.1 register. Source records, access classes, findings, limitations, corrections and sample-lineage fields are unchanged. Publication adds no empirical evidence.",
+  "publication_record": "https://oibok.org/research/ri02-publication-record/"
+}
