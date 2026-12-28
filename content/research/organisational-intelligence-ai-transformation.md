@@ -64,6 +64,7 @@ OIBOK retains **Orient, Coordinate and Improve** and its six operational capabil
 
 Use these files to inspect or reuse the review while preserving its date and qualifications:
 
+- [OIBOK-RI01-Review-Package-2026-12-28.zip](/downloads/research/ri01/OIBOK-RI01-Review-Package-2026-12-28.zip): complete dated review package, including the manuscript, evidence register and supporting records.
 - [OIBOK-RI01-Manuscript-2026-12-28.pdf](/downloads/research/ri01/OIBOK-RI01-Manuscript-2026-12-28.pdf): formatted reading edition.
 - [OIBOK-RI01-Manuscript-2026-12-28.md](/downloads/research/ri01/OIBOK-RI01-Manuscript-2026-12-28.md): complete manuscript source.
 - [OIBOK-RI01-Proposed-Amendments-2026-12-28.md](/downloads/research/ri01/OIBOK-RI01-Proposed-Amendments-2026-12-28.md): preserved amendment proposal; consult the publication record for its disposition.
