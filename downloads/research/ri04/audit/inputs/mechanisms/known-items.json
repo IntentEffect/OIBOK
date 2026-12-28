@@ -1,0 +1,47 @@
+[
+  {
+    "seed_id": "P01",
+    "record_id": "MECH-P01",
+    "core_retrieved": true,
+    "core_occurrences": [
+      "MECH-Q06-01",
+      "MECH-Q06-08"
+    ],
+    "known_item_query_event": null,
+    "match": "Title and DOI 10.1111/joms.12213",
+    "inspection": "Publisher abstract and complete visible references; full methods not accessible",
+    "disposition": "included_claim_bounded"
+  },
+  {
+    "seed_id": "P02",
+    "record_id": "MECH-P02",
+    "core_retrieved": false,
+    "core_occurrences": [],
+    "known_item_query_event": "MECH-K-P02",
+    "match": "Title and DOI 10.1002/smj.2026",
+    "inspection": "Publisher abstract and complete visible references; full methods not accessible",
+    "disposition": "included_claim_bounded"
+  },
+  {
+    "seed_id": "P03",
+    "record_id": "MECH-P03",
+    "core_retrieved": false,
+    "core_occurrences": [],
+    "known_item_query_event": "MECH-K-P03",
+    "match": "Title and DOI 10.1287/orsc.1090.0446",
+    "inspection": "Publisher/institutional abstract and metadata; publisher reference and citing-list headings did not expose lists",
+    "disposition": "included_claim_bounded"
+  },
+  {
+    "seed_id": "P05",
+    "record_id": "MECH-P05",
+    "core_retrieved": true,
+    "core_occurrences": [
+      "MECH-Q08-02"
+    ],
+    "known_item_query_event": null,
+    "match": "Title and DOI 10.1111/joms.13074",
+    "inspection": "Publisher methods, measures, results and limitations inspected; supplement item bank not inspected",
+    "disposition": "included_claim_bounded"
+  }
+]

@@ -1,0 +1,306 @@
+{
+  "generated_at_utc": "2026-12-28T09:28:13.408290+00:00",
+  "lane_inputs": [
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/queries.json",
+      "kind": "frozen_query_input",
+      "bytes": 15323,
+      "original_sha256": "ef041f7faf953e501fd2f21e431a3863d35f451c6edf51b5ecfe503ddc6a1000",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/amendments.json",
+      "kind": "amendments",
+      "bytes": 2409,
+      "original_sha256": "89b346777aa5c1e436ce215d3696a656ca2cba83527d28746d9d381e6adcf4de",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/execution.json",
+      "kind": "lane_execution",
+      "bytes": 131674,
+      "original_sha256": "98b66a0342093bf5ee869f2e9756e98ff36adca9c3326c3aba7221d52acf8ca9",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/screening.json",
+      "kind": "lane_screening",
+      "bytes": 274743,
+      "original_sha256": "c9cdc530b5c0b247c298c952dbf74e66400b4523dc5eebd5ebe4854f9e10c4df",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/studies.json",
+      "kind": "lane_studies",
+      "bytes": 42080,
+      "original_sha256": "152aca089f561104cace2708b6c121aa2f1d4f988013ec2b7fe7ef492e221893",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/citations.json",
+      "kind": "lane_citations",
+      "bytes": 39251,
+      "original_sha256": "149dafeafdc137a601cc819d0b60608f07b3ef144cb140be45bf35168cf82ac8",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/known-items.json",
+      "kind": "lane_known-items",
+      "bytes": 581,
+      "original_sha256": "99a4ef1317f0163f89da43eea62e7de6165b4fd27b651f1db5feaaa4dc8dd1c7",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/summary.json",
+      "kind": "lane_summary",
+      "bytes": 1656,
+      "original_sha256": "8561dcb862820b713f34740e8f9deceac5591948fb66a0201f4f5567555a0e5a",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/execution.json",
+      "kind": "lane_execution",
+      "bytes": 127755,
+      "original_sha256": "321d446ca9f35728c567a2f93639bb8d5e9a4b26f2d139033790a6f3b0b779d2",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/screening.json",
+      "kind": "lane_screening",
+      "bytes": 481207,
+      "original_sha256": "32aeee22d7a6bdf72e446ae79ffffa665ebc936408da16fdf8ebdc542b18fbcf",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/studies.json",
+      "kind": "lane_studies",
+      "bytes": 49450,
+      "original_sha256": "a0ad369a4d8c00843c646579f850a13ef3eaae075a7b0eba2dbfeab1caad24d0",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/citations.json",
+      "kind": "lane_citations",
+      "bytes": 324110,
+      "original_sha256": "36fdfdc56aa5f141355bccd5b3276ac1c7506d2ba00aebfecea1a790223addd1",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/known-items.json",
+      "kind": "lane_known-items",
+      "bytes": 1530,
+      "original_sha256": "30cb617e054dd9d6cfab53385deac3026f47251e374799205f10fdd93852d9ed",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/deferred.json",
+      "kind": "lane_deferred",
+      "bytes": 274989,
+      "original_sha256": "952b633e6168366908b960ba585505002bfd2248d5992b861513f04748034448",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/interventions/execution.json",
+      "kind": "lane_execution",
+      "bytes": 41580,
+      "original_sha256": "23ee32ed711b09543e3a81c46e754b4c252631ad500dcb3a28593437350921c0",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/interventions/screening.json",
+      "kind": "lane_screening",
+      "bytes": 129426,
+      "original_sha256": "11ff8137e8ad38d73e1c85009aae34e2fc8cd5f618bce1d6bab50603afbf0f42",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/interventions/studies.json",
+      "kind": "lane_studies",
+      "bytes": 39351,
+      "original_sha256": "67b70591a125490afd5ae35dde709dea7b14db7fce417110ff6bd21240a73c87",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/interventions/citations.json",
+      "kind": "lane_citations",
+      "bytes": 145462,
+      "original_sha256": "28beeb61992f31df6edd0a609f9cbbb8a7537dae04e7b23efcee1b5683ab7a43",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/interventions/known-items.json",
+      "kind": "lane_known-items",
+      "bytes": 1034,
+      "original_sha256": "4d259885cd6bcc807e90547bf6352121eccec74e9a596aa7105bf747decac3fe",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/execution.json",
+      "kind": "lane_execution",
+      "bytes": 105424,
+      "original_sha256": "68d320fd017675ce7b01f811c23cc2baad8c98bbb0006e9f9553bfe0c741c6a4",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/screening.json",
+      "kind": "lane_screening",
+      "bytes": 235270,
+      "original_sha256": "2fcae0302d3f60988715bec779222aa30fcd4c6c90092dd7d197c80428970c83",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/studies.json",
+      "kind": "lane_studies",
+      "bytes": 38501,
+      "original_sha256": "7c03122787bf65d841e83634d564be3e7327daf8cb8f3dc19a28b137b55a373b",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/citations.json",
+      "kind": "lane_citations",
+      "bytes": 314542,
+      "original_sha256": "1d7c773af9d77378aabc8e4657de4257290c1db8104d72fb0158a24e03476a7c",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/known-items.json",
+      "kind": "lane_known-items",
+      "bytes": 1337,
+      "original_sha256": "fabe9f128e03253f972a7652c2e090332e5a010f131328b6ceddfd85eae390b1",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/summary.json",
+      "kind": "lane_summary",
+      "bytes": 294,
+      "original_sha256": "ad6d52ff86ba7d31b4b373062f1ef56a7367ef3d9aaf79f7ca7347a9e453eaeb",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04_review/OIBOK-RI04-Claim-Ledger-v0.1-2026-12-28.json",
+      "kind": "review_claim_ledger",
+      "bytes": 10192,
+      "original_sha256": "140c74ea5f918fd8ad150a8db82c9611e1318011294350a7bdb717de7c909667",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04_review/OIBOK-RI04-Critical-Review-v0.1-2026-12-28.md",
+      "kind": "review_source_id_input",
+      "bytes": 31123,
+      "original_sha256": "b1d8a1c064cd30312254bef77518f925276e030410f5fe476a69b2ad01279d57",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04_review/OIBOK-RI04-Performance-Specification-v0.1-2026-12-28.md",
+      "kind": "review_source_id_input",
+      "bytes": 17741,
+      "original_sha256": "cc8ac25a1ae8447de45c3d7652551835f90b1aa3c65cd50958effc0684e7b94b",
+      "unchanged_during_aggregation": true
+    },
+    {
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04_review/OIBOK-RI04-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "kind": "review_source_id_input",
+      "bytes": 16442,
+      "original_sha256": "f329c12a3b75e38175a9db4623a76ea764d4b7af8ed929ba66478993852c8bea",
+      "unchanged_during_aggregation": true
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "filename": "OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "original_sha256": "75b6385fcf94bf74d0e7c426efc267f661d14e4ad3486b8d1fcf5bd15c65fc68",
+      "packaged_sha256": "75b6385fcf94bf74d0e7c426efc267f661d14e4ad3486b8d1fcf5bd15c65fc68",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "original_sha256": "355fea084440a6da0be792730da8046c3cd3ef09e5e415c5a1dd27a9e96922e9",
+      "packaged_sha256": "355fea084440a6da0be792730da8046c3cd3ef09e5e415c5a1dd27a9e96922e9",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+      "original_sha256": "33769949d13f8883ea3b0be24cc820d5a400108dfb678b299e7b42aaee070d80",
+      "packaged_sha256": "33769949d13f8883ea3b0be24cc820d5a400108dfb678b299e7b42aaee070d80",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+      "original_sha256": "e86ff6c08bd6015b39a6032b7956743559f7f8a223fa2af3b10d2c3bb3d0fed7",
+      "packaged_sha256": "e86ff6c08bd6015b39a6032b7956743559f7f8a223fa2af3b10d2c3bb3d0fed7",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+      "original_sha256": "d7b3f720ebb4924ee3806463ac18c1bf8e99e0890463f6ad534cf823637c53f2",
+      "packaged_sha256": "d7b3f720ebb4924ee3806463ac18c1bf8e99e0890463f6ad534cf823637c53f2",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "original_sha256": "ce97f5635bddbc9205201dc046586501acd9d8adb87c5dc37c65ca1d60cd004d",
+      "packaged_sha256": "ce97f5635bddbc9205201dc046586501acd9d8adb87c5dc37c65ca1d60cd004d",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+      "original_sha256": "d9f3035df3b3dfb67ac0371beeb4d8ea285eb5ce8581dc647cb4a170ab78a887",
+      "packaged_sha256": "d9f3035df3b3dfb67ac0371beeb4d8ea285eb5ce8581dc647cb4a170ab78a887",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+      "original_sha256": "453466f7937b21eeee8d0d5a049ca2806e00315a8ab80497b937a2fa7fe6d78f",
+      "packaged_sha256": "453466f7937b21eeee8d0d5a049ca2806e00315a8ab80497b937a2fa7fe6d78f",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+      "original_sha256": "05679a34e96bcb34e5ae65a7f72df768c495d416394b84722d4c1e9a6bde6e36",
+      "packaged_sha256": "05679a34e96bcb34e5ae65a7f72df768c495d416394b84722d4c1e9a6bde6e36",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+      "original_sha256": "71f0d036c931ecae8eb2131539a88e567606dcd90f6c71a4e7bf53f517970fde",
+      "packaged_sha256": "71f0d036c931ecae8eb2131539a88e567606dcd90f6c71a4e7bf53f517970fde",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+      "original_sha256": "19884ce539ba88ac0ee8e8c487d379626f25d22ecd92262ec9846e5cd9286ca8",
+      "packaged_sha256": "19884ce539ba88ac0ee8e8c487d379626f25d22ecd92262ec9846e5cd9286ca8",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    },
+    {
+      "filename": "OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+      "source_path": "/workspace/scratch/d7db475f74c1/output/ri04/OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+      "original_sha256": "e336ed1da8c69f842bff76e21e226ef043f15a4a54830fd617327d90cf90d634",
+      "packaged_sha256": "e336ed1da8c69f842bff76e21e226ef043f15a4a54830fd617327d90cf90d634",
+      "credential_redaction_applied": false,
+      "role": "Historical protocol/preparation baseline; status text is preserved and not recast as current execution."
+    }
+  ]
+}

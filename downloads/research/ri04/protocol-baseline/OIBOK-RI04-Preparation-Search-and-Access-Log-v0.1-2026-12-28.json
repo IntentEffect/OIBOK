@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.0",
+  "initiative": "RI-04",
+  "package_version": "0.1",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "phase": "preprotocol_reconnaissance",
+  "purpose": "Disclose known-item preparation, requests, source locators and access dispositions without distributing raw source bodies.",
+  "counts": {
+    "system1_search_query": 8,
+    "system2_search_query": 5,
+    "open": 21,
+    "click": 1,
+    "find": 1,
+    "web_tool_calls": 13,
+    "query_strings": 13,
+    "search_bearing_calls": 8,
+    "formal_core_queries_executed": 0,
+    "main_review_inclusions": 0,
+    "completed_full_appraisals": 0,
+    "retained_response_locator_records": 60
+  },
+  "requests": [
+    {
+      "request_id": "PREP-METHODS-B01",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "methods_preparation_agent",
+      "source_record": "methods-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "system2_search_query": [
+          {
+            "q": "\"Organizational Performance as a Dependent Variable\" \"March\" \"Sutton\""
+          },
+          {
+            "q": "\"Measuring Organizational Performance\" \"Richard\" \"2009\""
+          },
+          {
+            "q": "\"Measurement of Business Performance in Strategy Research\" \"1986\""
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [],
+      "query_attribution": "batch_request_members_preserved",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-METHODS-B02",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "methods_preparation_agent",
+      "source_record": "methods-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "system2_search_query": [
+          {
+            "q": "\"Functional relations among constructs in the same content domain\" \"Chan\" \"1998\""
+          },
+          {
+            "q": "\"A critique of the cross-lagged panel model\" \"Hamaker\" \"2015\""
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://www.gsb.stanford.edu/faculty-research/research/publications/organizational-performance-dependent-variable"
+          },
+          {
+            "ref_id": "https://journals.sagepub.com/doi/full/10.1177/0149206308330560"
+          },
+          {
+            "ref_id": "https://journals.aom.org/doi/10.5465/amr.1986.4283976"
+          },
+          {
+            "ref_id": "https://repub.eur.nl/pub/19615/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "event_id": "O01",
+          "operation": "open",
+          "requested_url": "https://www.gsb.stanford.edu/faculty-research/research/publications/organizational-performance-dependent-variable",
+          "outcome": "tool_internal_error_not_accessible",
+          "web_reference": "turn942534756view0",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "O02",
+          "operation": "open",
+          "requested_url": "https://journals.sagepub.com/doi/full/10.1177/0149206308330560",
+          "observed_url": "https://journals.sagepub.com/doi/abs/10.1177/0149206308330560",
+          "outcome": "redirect_to_publisher_abstract_page",
+          "web_reference": "turn942534756view1",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "O03",
+          "operation": "open",
+          "requested_url": "https://journals.aom.org/doi/10.5465/amr.1986.4283976",
+          "outcome": "tool_internal_error_not_accessible",
+          "web_reference": "turn942534756view2",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "O04",
+          "operation": "open",
+          "requested_url": "https://repub.eur.nl/pub/19615/",
+          "outcome": "institutional_metadata_and_abstract_retrieved",
+          "web_reference": "turn942534756view3",
+          "article_full_text_retrieved": false
+        }
+      ],
+      "query_attribution": "batch_request_members_preserved",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-METHODS-B03",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "methods_preparation_agent",
+      "source_record": "methods-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"Organizational Performance as a Dependent Variable\" \"1997\" \"10.1287\"",
+            "domains": [
+              "pubsonline.informs.org",
+              "gsb.stanford.edu"
+            ]
+          },
+          {
+            "q": "\"Measurement of Business Performance in Strategy Research\" \"Venkatraman\" \"Ramanujam\" \"801\"",
+            "domains": [
+              "journals.aom.org"
+            ]
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://ink.library.smu.edu.sg/soss_research/224/"
+          },
+          {
+            "ref_id": "https://research-portal.uu.nl/en/publications/a-critique-of-the-cross-lagged-panel-model/"
+          }
+        ],
+        "click": [
+          {
+            "ref_id": "turn942534756view3",
+            "id": 25
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "event_id": "O05",
+          "operation": "open",
+          "requested_url": "https://ink.library.smu.edu.sg/soss_research/224/",
+          "outcome": "institutional_metadata_and_abstract_retrieved",
+          "web_reference": "turn261704718view0",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "O06",
+          "operation": "open",
+          "requested_url": "https://research-portal.uu.nl/en/publications/a-critique-of-the-cross-lagged-panel-model/",
+          "outcome": "tool_internal_error_not_accessible",
+          "web_reference": "turn261704718view1",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "C01",
+          "operation": "click",
+          "source_ref": "turn942534756view3",
+          "link_id": 25,
+          "resolved_initial_url": "https://repub.eur.nl/pub/19615/publisher%27s%20version",
+          "observed_url": "https://journals.sagepub.com/doi/10.1177/0149206308330560",
+          "outcome": "redirect_to_restricted_publisher_abstract_page",
+          "web_reference": "turn261704718view2",
+          "article_full_text_retrieved": false
+        }
+      ],
+      "query_attribution": "batch_request_members_preserved",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-METHODS-B04",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "methods_preparation_agent",
+      "source_record": "methods-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698"
+          },
+          {
+            "ref_id": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf"
+          }
+        ],
+        "find": [
+          {
+            "ref_id": "turn261704718view2",
+            "pattern": "March"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "event_id": "O07",
+          "operation": "open",
+          "requested_url": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698",
+          "outcome": "publisher_metadata_and_abstract_retrieved",
+          "web_reference": "turn543301131view0",
+          "article_full_text_retrieved": false
+        },
+        {
+          "event_id": "O08",
+          "operation": "open",
+          "requested_url": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf",
+          "outcome": "original_repository_pdf_opened",
+          "web_reference": "turn543301131view1",
+          "pages_in_accessible_pdf": 16
+        },
+        {
+          "event_id": "F01",
+          "operation": "find",
+          "requested_ref": "turn261704718view2",
+          "outcome": "tool_internal_error_source_url_not_accessible",
+          "web_reference": "turn543301131view2"
+        }
+      ],
+      "query_attribution": "batch_request_members_preserved",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-S01",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:56:17 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension\""
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12213",
+          "ref_id": "turn856431613search0",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 2,
+          "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/joms.12213",
+          "ref_id": "turn856431613search1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 3,
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+          "ref_id": "turn856431613search2",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 4,
+          "url": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656",
+          "ref_id": "turn856431613search3",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 5,
+          "url": "https://ideas.repec.org/a/bla/jomstd/v53y2016i8p1348-1380.html",
+          "ref_id": "turn856431613search4",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 6,
+          "url": "https://econpapers.repec.org/article/blajomstd/v_3a53_3ay_3a2016_3ai_3a8_3ap_3a1348-1380.htm",
+          "ref_id": "turn856431613search5",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 7,
+          "url": "https://www.researchgate.net/publication/301565086_Dynamic_Capabilities_and_Organizational_Performance_A_Meta-Analytic_Evaluation_and_Extension",
+          "ref_id": "turn856431613search6",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 8,
+          "url": "https://books.google.com/books/about/Dynamic_Capabilities_and_Organizational.html?id=Uh3azwEACAAJ",
+          "ref_id": "turn856431613search7",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        },
+        {
+          "exposed_order": 9,
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/joms.12213",
+          "ref_id": "turn856431613search8",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P01"
+        }
+      ],
+      "retrieval_attempts": [],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-S02",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:56:17 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"Too Much of a Good Thing\" \"Absorptive Capacity\" \"Firm Performance\" Wales"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026",
+          "ref_id": "turn142073916search0",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 2,
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.2026",
+          "ref_id": "turn142073916search1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 3,
+          "url": "https://econpapers.repec.org/article/blastratm/v_3a34_3ay_3a2013_3ai_3a5_3ap_3a622-633.htm",
+          "ref_id": "turn142073916search2",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 4,
+          "url": "https://ideas.repec.org/a/bla/stratm/v34y2013i5p622-633.html",
+          "ref_id": "turn142073916search3",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 5,
+          "url": "https://researchconnect.suny.edu/en/publications/too-much-of-a-good-thing-absorptive-capacity-firm-performance-and/",
+          "ref_id": "turn142073916search4",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 6,
+          "url": "https://syklibrary.ndu.edu.pk/libmax/opac/ArticleDetail.aspx?id=35335",
+          "ref_id": "turn142073916search5",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 7,
+          "url": "https://www.anzam.org/wp-content/uploads/pdf-manager/1616_ANZAM-2014-111.PDF#page=18",
+          "ref_id": "turn142073916search8",
+          "selection_disposition": "incidental_unselected_preparation_exposure",
+          "selection_reason": "Incidental conference-paper citation exposure; not selected or appraised in the five-seed scope."
+        },
+        {
+          "exposed_order": 8,
+          "url": "https://www.ruralinnovations.org/articles/wales-2012-too-much-good-thing-absorptive.html",
+          "ref_id": "turn142073916search6",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        },
+        {
+          "exposed_order": 9,
+          "url": "https://www.researchgate.net/publication/242348344_Too_much_of_a_good_thing_Absorptive_capacity_firm_performance_and_the_moderating_role_of_entrepreneurial_orientation",
+          "ref_id": "turn142073916search7",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P02"
+        }
+      ],
+      "retrieval_attempts": [],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-S03",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:56:17 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"A Relational Model of How High-Performance Work Systems Work\""
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/A-relational-model-of-how-high-performance/9924084957401921?institution=01BRAND_INST&recordUsage=false&skipUsageReporting=true",
+          "ref_id": "turn316484543search0",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P03"
+        },
+        {
+          "exposed_order": 2,
+          "url": "https://www.researchgate.net/publication/220520994_A_Relational_Model_of_How_High-Performance_Work_Systems_Work",
+          "ref_id": "turn316484543search1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P03"
+        },
+        {
+          "exposed_order": 3,
+          "url": "https://bfarras.com.br/wp-content/uploads/2022/11/Livro-texto-Relational_coordination_and_healthcare_management_-1.pdf#page=28",
+          "ref_id": "turn316484543search3",
+          "selection_disposition": "incidental_unselected_preparation_exposure",
+          "selection_reason": "Incidental relational-coordination book exposure; not selected or appraised."
+        },
+        {
+          "exposed_order": 4,
+          "url": "https://www.scienceopen.com/document?vid=c7c6ae83-b730-4c03-8e13-3d2bd6e60f76",
+          "ref_id": "turn316484543search2",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P03"
+        }
+      ],
+      "retrieval_attempts": [],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-S04",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:56:17 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"Does Management Matter? Evidence from India\" Bloom"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://ideas.repec.org/a/oup/qjecon/v128y2013i1p1-51.html",
+          "ref_id": "turn517979744search0",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P04"
+        },
+        {
+          "exposed_order": 2,
+          "url": "https://ideas.repec.org/p/cep/cepdps/dp1042.html",
+          "ref_id": "turn517979744search1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P04"
+        },
+        {
+          "exposed_order": 3,
+          "url": "https://ideas.repec.org/p/nbr/nberwo/16658.html",
+          "ref_id": "turn517979744search2",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P04"
+        },
+        {
+          "exposed_order": 4,
+          "url": "https://ideas.repec.org/p/ecl/stabus/2074.html",
+          "ref_id": "turn517979744search3",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P04"
+        },
+        {
+          "exposed_order": 5,
+          "url": "https://www.nber.org/digest/jun11/does-management-matter",
+          "ref_id": "turn517979744search4",
+          "selection_disposition": "incidental_unselected_preparation_exposure",
+          "selection_reason": "Secondary digest of the selected trial; not a separate empirical seed."
+        },
+        {
+          "exposed_order": 6,
+          "url": "https://ideas.repec.org/p/sip/dpaper/10-014.html",
+          "ref_id": "turn517979744search5",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study.",
+          "seed_id": "P04"
+        },
+        {
+          "exposed_order": 7,
+          "url": "https://www.theigc.org/sites/default/files/2014/10/Bloom-et-al-2012-Policy-Brief.pdf#page=3",
+          "ref_id": "turn517979744search6",
+          "selection_disposition": "incidental_unselected_preparation_exposure",
+          "selection_reason": "Policy brief associated with the selected trial; not treated as independent evidence."
+        },
+        {
+          "exposed_order": 8,
+          "url": "https://nbloom.people.stanford.edu/sites/g/files/sbiybj24291/files/media/file/syllabus_247_2022.pdf#page=8",
+          "ref_id": "turn517979744search7",
+          "selection_disposition": "incidental_unselected_preparation_exposure",
+          "selection_reason": "Syllabus citation exposure; not an empirical seed."
+        }
+      ],
+      "retrieval_attempts": [],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-O01",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:56:41 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12213"
+          },
+          {
+            "ref_id": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.2026"
+          },
+          {
+            "ref_id": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446"
+          },
+          {
+            "ref_id": "https://doi.org/10.1093/qje/qjs044"
+          },
+          {
+            "ref_id": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.2026",
+          "ref_id": "turn820000416view1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study."
+        },
+        {
+          "exposed_order": 2,
+          "url": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446",
+          "ref_id": "turn820000416view2",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study."
+        },
+        {
+          "exposed_order": 3,
+          "url": "https://doi.org/10.1093/qje/qjs044",
+          "ref_id": "turn820000416view3",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study."
+        },
+        {
+          "exposed_order": 4,
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+          "ref_id": "turn820000416view4",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study."
+        }
+      ],
+      "retrieval_attempts": [
+        {
+          "request_order": 1,
+          "requested_ref_or_url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12213",
+          "lineno": null,
+          "returned_ref_id": "turn820000416view0",
+          "status": "failed_tool_access"
+        },
+        {
+          "request_order": 2,
+          "requested_ref_or_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.2026",
+          "lineno": null,
+          "returned_ref_id": "turn820000416view1",
+          "status": "retrieved"
+        },
+        {
+          "request_order": 3,
+          "requested_ref_or_url": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446",
+          "lineno": null,
+          "returned_ref_id": "turn820000416view2",
+          "status": "retrieved"
+        },
+        {
+          "request_order": 4,
+          "requested_ref_or_url": "https://doi.org/10.1093/qje/qjs044",
+          "lineno": null,
+          "returned_ref_id": "turn820000416view3",
+          "status": "retrieved"
+        },
+        {
+          "request_order": 5,
+          "requested_ref_or_url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+          "lineno": null,
+          "returned_ref_id": "turn820000416view4",
+          "status": "retrieved"
+        }
+      ],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "RI04-PERF-O02",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "performance_preparation_agent",
+      "source_record": "performance-scoping-log.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": "2026-12-28 07:58:20 UTC",
+      "timestamp_status": "recorded",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656"
+          },
+          {
+            "ref_id": "turn820000416view4",
+            "lineno": 239
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "exposed_order": 1,
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+          "ref_id": "turn561751247view1",
+          "selection_disposition": "route_or_version_of_selected_seed",
+          "selection_reason": "Known-item retrieval route, metadata record or alternate version; not counted as an independent study."
+        }
+      ],
+      "retrieval_attempts": [
+        {
+          "request_order": 1,
+          "requested_ref_or_url": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656",
+          "lineno": null,
+          "returned_ref_id": "turn561751247view0",
+          "status": "failed_tool_access"
+        },
+        {
+          "request_order": 2,
+          "requested_ref_or_url": "turn820000416view4",
+          "lineno": 239,
+          "returned_ref_id": "turn561751247view1",
+          "status": "retrieved"
+        }
+      ],
+      "query_attribution": "single_known_item_query_or_open_request_order",
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-ROOT-METHOD-VERIFY",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "root",
+      "source_record": "root-method-verification.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698"
+          },
+          {
+            "ref_id": "https://repub.eur.nl/pub/19615/"
+          },
+          {
+            "ref_id": "https://ink.library.smu.edu.sg/soss_research/224/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "response_order": 1,
+          "response_ref": "turn852699817view0",
+          "requested_locator": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698",
+          "observed_url": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698",
+          "linked_source_id": "M01",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 2,
+          "response_ref": "turn852699817view1",
+          "requested_locator": "https://repub.eur.nl/pub/19615/",
+          "observed_url": "https://repub.eur.nl/pub/19615/",
+          "linked_source_id": "M02",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 3,
+          "response_ref": "turn852699817view2",
+          "requested_locator": "https://ink.library.smu.edu.sg/soss_research/224/",
+          "observed_url": "https://ink.library.smu.edu.sg/soss_research/224/",
+          "linked_source_id": "M04",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        }
+      ],
+      "query_attribution": "open_request_provenance",
+      "tool_result_is_error": false,
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-ROOT-LEAD-SEARCH",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "root",
+      "source_record": "root-lead-verification-raw.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "\"Unveiling the nexus of organizational intelligence, resilience capacity and financial performance\""
+          },
+          {
+            "q": "\"Investigating the Relationship\" \"Organizational Intelligence\" \"Golestan\" \"Nurses\""
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "response_order": 1,
+          "response_ref": "turn236561700search0",
+          "requested_locator": null,
+          "observed_url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+          "linked_source_id": "L02",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 2,
+          "response_ref": "turn236561700search7",
+          "requested_locator": null,
+          "observed_url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+          "linked_source_id": null,
+          "disposition": "incidental_preparation_exposure_not_selected",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 3,
+          "response_ref": "turn236561700search1",
+          "requested_locator": null,
+          "observed_url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+          "linked_source_id": "L02",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 4,
+          "response_ref": "turn236561700search2",
+          "requested_locator": null,
+          "observed_url": "https://www.researchgate.net/publication/353438209_Investigating_the_Relationship_between_Work-Family_Conflict_WFC_and_Organizational_Intelligence_with_the_Mediating_Role_of_Perceived_Organizational_Support_and_Job_Performance_of_Nurses_in_Golestan_Ho",
+          "linked_source_id": "L01",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 5,
+          "response_ref": "turn236561700search3",
+          "requested_locator": null,
+          "observed_url": "https://www.academia.edu/97946092/Investigating_the_Relationship_between_Work_Family_Conflict_WFC_and_Organizational_Intelligence_with_the_Mediating_Role_of_Perceived_Organizational_Support_and_Job_Performance_of_Nurses_in_Golestan_Hospital_of_Ahvaz_City_Khuzestan_Iran?force_claim_to_highlight=true",
+          "linked_source_id": "L01",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 6,
+          "response_ref": "turn236561700search8",
+          "requested_locator": null,
+          "observed_url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf#page=1",
+          "linked_source_id": "L01",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 7,
+          "response_ref": "turn236561700search4",
+          "requested_locator": null,
+          "observed_url": "https://paperity.org/p/280561978/investigating-the-relationship-between-work-family-conflict-wfc-and-organizational",
+          "linked_source_id": "L01",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 8,
+          "response_ref": "turn236561700search5",
+          "requested_locator": null,
+          "observed_url": "https://avesis.yildiz.edu.tr/yayin/2a5976b1-8778-4b22-bcf7-3a92f63cbdd2/unveiling-the-nexus-of-organizational-intelligence-resilience-capacity-and-financial-performance",
+          "linked_source_id": "L02",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 9,
+          "response_ref": "turn236561700search6",
+          "requested_locator": null,
+          "observed_url": "https://avesis.yildiz.edu.tr/aakgun/yayinlar",
+          "linked_source_id": null,
+          "disposition": "incidental_preparation_exposure_not_selected",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        }
+      ],
+      "query_attribution": "batch_only",
+      "tool_result_is_error": false,
+      "formal_review_search": false
+    },
+    {
+      "request_id": "PREP-ROOT-LEAD-OPEN",
+      "phase": "preprotocol_reconnaissance",
+      "actor": "root",
+      "source_record": "root-lead-opens-raw.json",
+      "client_date": "2026-12-28",
+      "timestamp_utc": null,
+      "timestamp_status": "not_logged",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://doi.org/10.1108/MD-12-2023-2284"
+          },
+          {
+            "ref_id": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full"
+          },
+          {
+            "ref_id": "https://doi.org/10.52547/pcnm.9.3.1"
+          }
+        ],
+        "response_length": "long"
+      },
+      "response_locators": [
+        {
+          "response_order": 1,
+          "response_ref": "turn131787930view0",
+          "requested_locator": "https://doi.org/10.1108/MD-12-2023-2284",
+          "observed_url": null,
+          "linked_source_id": "L02",
+          "disposition": "retrieval_failed",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 2,
+          "response_ref": "turn131787930view1",
+          "requested_locator": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+          "observed_url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+          "linked_source_id": "L02",
+          "disposition": "known_preparation_source_locator",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        },
+        {
+          "response_order": 3,
+          "response_ref": "turn131787930view2",
+          "requested_locator": "https://doi.org/10.52547/pcnm.9.3.1",
+          "observed_url": null,
+          "linked_source_id": "L01",
+          "disposition": "retrieval_failed",
+          "eligibility_decision": null,
+          "full_appraisal_completed": false
+        }
+      ],
+      "query_attribution": "open_request_provenance",
+      "tool_result_is_error": false,
+      "formal_review_search": false
+    }
+  ],
+  "counting_notes": [
+    "Preparation requests are not executions of the 24 formal core queries and do not form a screening denominator.",
+    "Requests, exposed URL occurrences, reports, studies, independent samples and organisational units are different quantities.",
+    "Methods preparation preserved requests and source-access decisions but not a complete census of unselected search exposures; none has been invented retrospectively.",
+    "Performance exposure order is retained as supplied. Root search results from a batched two-query request are not assigned to individual queries without evidence.",
+    "Root verification calls and methods calls have no logged exact timestamp. Their client date is known; timestamp_utc remains null with not_logged status.",
+    "Raw provider replies, third-party abstracts and full bodies remain outside the distributed package. Access descriptions and source limitations are in the preparation source register.",
+    "A failed direct open is retained even when an indexed abstract or institutional alternative was available."
+  ],
+  "independent_human_review": false,
+  "formal_review_executed": false
+}

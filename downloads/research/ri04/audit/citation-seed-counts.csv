@@ -1,0 +1,8 @@
+﻿seed_id,backward_occurrences,backward_complete_bibliographic_occurrences,backward_incomplete_intext_mentions,backward_title_screened_occurrences,forward_exposed_occurrences,forward_title_screened_occurrences,forward_screened_distinct_identifier_groups,forward_deferred_occurrences,coverage_note
+M01,39,39,0,39,100,20,20,80,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+M02,141,141,0,141,0,0,0,0,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+P01,308,308,0,308,0,0,0,0,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+P02,45,45,0,45,6,6,6,0,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+P03,20,20,0,20,0,0,0,0,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+P04,55,55,0,55,100,20,20,80,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.
+L02,45,0,45,0,4,4,2,0,Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records.

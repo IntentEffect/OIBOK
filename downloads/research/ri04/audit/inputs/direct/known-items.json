@@ -1,0 +1,23 @@
+[
+  {
+    "lead_id": "L01",
+    "study_id": "RI04-D-S01",
+    "core_retrieved": true,
+    "core_occurrences": [
+      "D-Q04-01"
+    ],
+    "known_item_fallback_required": false,
+    "identity": "Nurse WFC/OI study; journal-year/DOI uncertainty retained."
+  },
+  {
+    "lead_id": "L02",
+    "study_id": "RI04-D-S02",
+    "core_retrieved": true,
+    "core_occurrences": [
+      "D-Q03-01"
+    ],
+    "known_item_fallback_required": false,
+    "additional_exact_title_event": "RI04-D-S01",
+    "purpose": "Access and citation discovery, not a recovery of an absent core seed."
+  }
+]

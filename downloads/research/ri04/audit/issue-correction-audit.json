@@ -1,0 +1,285 @@
+[
+  {
+    "note_id": "NOTE-c22f50d5ac04",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "direct::RI04-D-O11"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:06:34+00:00",
+    "status": "executed",
+    "details": {
+      "logging_note": "Same open request was attempted immediately before this event, but a malformed apply_patch terminator prevented raw persistence and output. This event is the recorded retry; previous exact UTC and raw response are unavailable."
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-60a62b709f34",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "direct::RI04-D-LOCAL-keskin"
+    ],
+    "actual_timestamp_utc": "2026-12-28T08:59:38.579794+00:00",
+    "status": "failed",
+    "details": {
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-2138d846c245",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "direct::RI04-D-LOCAL-perils"
+    ],
+    "actual_timestamp_utc": "2026-12-28T08:59:38.581880+00:00",
+    "status": "failed",
+    "details": {
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-2423282486f2",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O05"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:00:24+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/smj.343/full",
+        "https://journals.aom.org/doi/abs/10.5465/255932",
+        "https://www.tandfonline.com/doi/full/10.1080/14479338.2018.1428105"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-6867ff1645f4",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O06"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:02:58+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://journals.aom.org/doi/10.5465/255932",
+        "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.343"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-415d6e1b262f",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O08"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:06:59+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0024630117300638",
+        "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5",
+        "https://onlinelibrary.wiley.com/doi/10.1002/job.623"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-cf929dc90b01",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O09"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:07:17+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.623",
+        "https://doi.org/10.1108/TLO-06-2025-0145"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-b6d98b4b3fbc",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-F03"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:07:22+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe",
+        "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-38b741e9bd6e",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O10"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:07:27+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-39a3977c04bf",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-O13"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:11:32+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656",
+        "https://researchconnect.suny.edu/en/publications/too-much-of-a-good-thing-absorptive-capacity-firm-performance-and/",
+        "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/A-relational-model-of-how-high-performance/9924084957401921?institution=01BRAND_INST&recordUsage=false&skipUsageReporting=true"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-e05e06c2e33a",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-HTTP-P01"
+    ],
+    "actual_timestamp_utc": "2026-12-28T08:59:22.662862+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-5c3f31f849b9",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-HTTP-P02"
+    ],
+    "actual_timestamp_utc": "2026-12-28T08:59:26.577195+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-cbdc2d2e5433",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "mechanisms::MECH-HTTP-P03"
+    ],
+    "actual_timestamp_utc": "2026-12-28T08:59:30.080744+00:00",
+    "status": "executed",
+    "details": {
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-dcdf1ccd6863",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "interventions::I-DL-local-retrievals-02-1"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:04:57.348229+00:00",
+    "status": "failed",
+    "details": {},
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-515f9c346b7f",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "interventions::I-DL-local-retrievals-03-3"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:06:23.586230+00:00",
+    "status": "failed",
+    "details": {},
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-8213068b987c",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "interventions::I-DL-local-retrievals-04-1"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:07:25.318546+00:00",
+    "status": "failed",
+    "details": {},
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-ff52280e8434",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "interventions::I-DL-local-retrievals-04-2"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:07:25.319315+00:00",
+    "status": "failed",
+    "details": {},
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-72e7e54fcda4",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "methods::METHODS-N-M10"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:08:11+00:00",
+    "status": "executed",
+    "details": {
+      "amendment_note": "Initial DOI was incorrect; exact-title event METHODS-N-RESOLVE verifies 10.1016/j.jom.2002.07.001. This original query is preserved, not counted as a valid notice check."
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-241b78fc6aae",
+    "note_type": "recorded_execution_issue_or_correction",
+    "audit_event_ids": [
+      "methods::METHODS-N-RESOLVE"
+    ],
+    "actual_timestamp_utc": "2026-12-28T09:08:24+00:00",
+    "status": "executed",
+    "details": {
+      "resolution": "Ketokivi/Schroeder DOI corrected; notice DOI 10.1177/01492063211024457 belongs to Jensen et al.2013, not Vagnani2015."
+    },
+    "interpretation": "Retained from the execution metadata. An access failure is not evidence of study ineligibility or a null result."
+  },
+  {
+    "note_id": "NOTE-GLOBAL-SEQUENCING",
+    "note_type": "execution_sequencing_note",
+    "audit_event_ids": [
+      "mechanisms::MECH-K-P02",
+      "interventions::I-Q24"
+    ],
+    "details": {
+      "last_fixed_start": "2026-12-28T08:58:34+00:00",
+      "first_noncore_start": "2026-12-28T08:58:33+00:00",
+      "first_noncore_phase": "known_item",
+      "seconds_overlap": 1.0
+    },
+    "interpretation": "One lane began its predefined known-item check one second before another lane began the final fixed query. Each lane completed its own six fixed queries before its ancillary work, as attested by the lane reviewers. This is a global execution-order deviation, not a changed query strategy, eligibility rule or favourable source selection."
+  }
+]

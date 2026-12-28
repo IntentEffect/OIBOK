@@ -1,0 +1,62 @@
+{
+  "template_status": "Optional candidate annotation for one actual observation; not a completed assessment, validated scale or required survey",
+  "template_version": "0.4",
+  "date": "2026-12-28",
+  "null_meaning": "Unspecified; not zero, success, absence, a failure or an empirical observation",
+  "record": {
+    "case_id": null,
+    "observation_id": null,
+    "source_indicator_id": null,
+    "evidence_role": null,
+    "performance_card_id_and_version": null,
+    "intended_claim": null,
+    "inference_level": null,
+    "capability_criterion_overlap": null,
+    "overlap_reason_and_permitted_inference": null,
+    "source_and_assessor_overlap": null,
+    "capability_observation_cutoff": null,
+    "criterion_observation_horizon": null,
+    "eligible_population_and_denominator": null,
+    "missingness_state": null,
+    "ascertainment_or_detection_change": null,
+    "collection_implementation_and_maintenance_burden": null,
+    "affected_parties_and_distribution": null,
+    "later_opportunity_and_persistence": null,
+    "provenance_and_owner": null
+  },
+  "candidate_values": {
+    "intended_claim": [
+      "descriptive",
+      "associational",
+      "predictive",
+      "causal",
+      "normative"
+    ],
+    "capability_criterion_overlap": [
+      "absent on inspected evidence",
+      "present",
+      "unresolved"
+    ],
+    "missingness_state": [
+      "not applicable",
+      "no opportunity",
+      "horizon not matured",
+      "not recorded",
+      "unavailable",
+      "unable to adjudicate",
+      "withdrawn under study arrangements"
+    ]
+  },
+  "evidence_role_guidance": {
+    "DCE": "Record a specified capability behaviour at its observation cutoff; do not define it by the later performance result being tested.",
+    "PCE": "Record process enactment or a control as a proposed mechanism. Its existence or use alone does not establish the outcome or a causal effect.",
+    "TCE": "Distinguish handoff acceptance from the later delivered result. Shared acceptance content needs an overlap check before prediction or validation.",
+    "ENC": "Record resources, access or other enabling conditions as context or candidate comparators; their presence is not realised performance.",
+    "GVE": "Record purpose, authority, accountability and affected perspectives. Legitimate governance and observed consequences answer different questions.",
+    "OCE": "Use an independently specified criterion with eligible population, reference, denominator, horizon, missingness and cost; outcome evidence is not standalone capability proof.",
+    "RSE": "Preserve signals, disputed failures, coverage and ascertainment changes. More recorded errors can reflect better detection rather than worse underlying quality.",
+    "LAE": "Record later opportunities, use, changed support and maintained results. Keep future observations out of earlier predictors and do not infer persistence from one episode."
+  },
+  "specification_route": "/research/ri-04/performance-specification/",
+  "interpretation": "Keep capability, outcome and risk evidence separate. Shared outcome content precludes independent validity claims until repaired. Attach only relevant fields to the existing case and outcome record; no overall score or automatic aggregation."
+}

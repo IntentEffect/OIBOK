@@ -1,0 +1,944 @@
+[
+  {
+    "dependency_id": "DEP-b77999af34dc",
+    "appraisal_ids": [
+      "direct::RI04-D-S01"
+    ],
+    "report_group_ids": [
+      "REPORT-274346ab8ab7"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Preparation lead L01; reuse does not create new corroboration.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-8cfb29e6bdda",
+    "appraisal_ids": [
+      "direct::RI04-D-S02"
+    ],
+    "report_group_ids": [
+      "REPORT-8d236ee073c5"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Preparation lead L02.2025 repository/accepted proof and2026 issue are one report, not independent studies.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-76fcc544c7fe",
+    "appraisal_ids": [
+      "direct::RI04-D-S03"
+    ],
+    "report_group_ids": [
+      "REPORT-abc72bce15a7"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "2019 Altındağ thesis exposed in Q01 also describes495 managers; plausible shared survey, exact linkage not verified. Count conservatively as one family.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-a5282080c9cc",
+    "appraisal_ids": [
+      "direct::RI04-D-S05"
+    ],
+    "report_group_ids": [
+      "REPORT-461b91b70af7"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Two survey samples within one report. Independence/overlap between participating firms unknown. Do not describe as a longitudinal panel.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-e5f1a9eb8ed5",
+    "appraisal_ids": [
+      "direct::RI04-D-S06"
+    ],
+    "report_group_ids": [
+      "REPORT-2e310a752f18"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Root flags possible shared2008 NHS trusts/population with Ogbonnaya etal2023 DOI10.1111/joms.12881. Exact overlap unverified. Do not count these as certainly independent corroboration.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-3d92a789e56a",
+    "appraisal_ids": [
+      "direct::RI04-D-S09"
+    ],
+    "report_group_ids": [
+      "REPORT-d1e6036f21c0"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "related_reports": [
+        {
+          "title": "Developing the personal and functional skills and strategic thinking of university sports managers",
+          "authors": [
+            "Hasan Ali Mohaisen",
+            "Hamidreza Mirsafian"
+          ],
+          "year": 2024,
+          "doi": "10.62540/mjss.2024.1.6.21",
+          "journal": "Mustansiriyah Journal of Sports Science6(1):247–258",
+          "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559"
+        },
+        {
+          "title": "JPPW sports-manager OI intervention report; title metadata unresolved",
+          "url": "https://journalppw.com/index.php/jppw/article/download/9971/6485/11624",
+          "year": null
+        }
+      ],
+      "assessment": "Same university,20 participants,10/10 groups,authors and follow-up;2024 and JPPW methods cite2020 and ethicsIR.UI.REC.1399.065. Plausible common study; exact lineage not conclusively established."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-54207b87d02b",
+    "appraisal_ids": [
+      "direct::RI04-D-S10"
+    ],
+    "report_group_ids": [
+      "REPORT-1bc32cf61257"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Publisher cites Castrogiovanni/Macy1985 conference paper as a possible precursor; sample linkage unresolved, not independent corroboration.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-0f1c3b50658b",
+    "appraisal_ids": [
+      "direct::RI04-D-S11"
+    ],
+    "report_group_ids": [
+      "REPORT-2076e3ab3109"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Related earlier Liaquat/Escartín two-wave study is cited; sample independence not checked. Do not assume separate samples.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-fd99f26a5e2a",
+    "appraisal_ids": [
+      "mechanisms::MECH-P01"
+    ],
+    "report_group_ids": [
+      "REPORT-77f0c8a3cfbc"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Preparation seed P01.",
+      "dependencies": "Underlying studies may overlap other dynamic-capability records here; no independent vote or sample sum added. Exact overlap unresolved."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-4199a4836b3b",
+    "appraisal_ids": [
+      "mechanisms::MECH-P01"
+    ],
+    "report_group_ids": [
+      "REPORT-77f0c8a3cfbc"
+    ],
+    "relationship": "review_primary_study_dependence",
+    "certainty": "overlap_not_resolved",
+    "basis": "Pooled review and its primary studies are not independent cohorts; exact underlying overlap not reconciled.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-1bbd320f9ef5",
+    "appraisal_ids": [
+      "mechanisms::MECH-P02"
+    ],
+    "report_group_ids": [
+      "REPORT-57bfe3b970ae"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "P02 seed; earlier OIBOK reading does not constitute replication.",
+      "dependencies": "Potential overlap with other Wales/Parida/Patel SME reports needs sample-level checking."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-559fc7f593a7",
+    "appraisal_ids": [
+      "mechanisms::MECH-P03"
+    ],
+    "report_group_ids": [
+      "REPORT-40fb71b2aa55"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "P03 seed.",
+      "dependencies": "2008 AOM conference report, DOI 10.5465/ambpp.2008.33622315, appears a companion. Gittell 2002 nine-hospital coordination report is a possible overlapping cohort. Neither counted independently pending verification."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-62046bde569f",
+    "appraisal_ids": [
+      "mechanisms::MECH-P05"
+    ],
+    "report_group_ids": [
+      "REPORT-dfca9b809c19"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Reused RI03 M054; the online 2024 and issue 2025 article are one report.",
+      "dependencies": "One acquisition survey sample, multiple mediators and outcomes; no independent replication count."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-687057f73cfa",
+    "appraisal_ids": [
+      "mechanisms::MECH-WIL"
+    ],
+    "report_group_ids": [
+      "REPORT-a1880eeb8e3c"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Authors state data also used in Schlömer et al. 2013; one sample and overlapping outcome components."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-47d697a42606",
+    "appraisal_ids": [
+      "mechanisms::MECH-ARG"
+    ],
+    "report_group_ids": [
+      "REPORT-265228205285"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Reanalyses historical shipyard data used by Rapping (1965); multiple models are not independent studies."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-29f955f053e5",
+    "appraisal_ids": [
+      "mechanisms::MECH-PU"
+    ],
+    "report_group_ids": [
+      "REPORT-6f600638bbb0"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Potential overlap with other ACAP reviews and primary studies unresolved; do not sum study or organisation counts across reviews."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-b4999be84088",
+    "appraisal_ids": [
+      "mechanisms::MECH-PU"
+    ],
+    "report_group_ids": [
+      "REPORT-6f600638bbb0"
+    ],
+    "relationship": "review_primary_study_dependence",
+    "certainty": "overlap_not_resolved",
+    "basis": "Pooled review and its primary studies are not independent cohorts; exact underlying overlap not reconciled.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-84a1c9214407",
+    "appraisal_ids": [
+      "mechanisms::MECH-BAUM"
+    ],
+    "report_group_ids": [
+      "REPORT-d0c42d15ad30"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Unknown overlap with other Baum studies; no assumed independence."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-f966eefddd4b",
+    "appraisal_ids": [
+      "mechanisms::MECH-FRED"
+    ],
+    "report_group_ids": [
+      "REPORT-0b2e813aa16b"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "DOI 10.2307/255932 appears as JSTOR alias; one article. Other Fredrickson settings may be distinct but not appraised here."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-62a352b08dd7",
+    "appraisal_ids": [
+      "mechanisms::MECH-SCHILKE"
+    ],
+    "report_group_ids": [
+      "REPORT-a82e0339416c"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval then author-hosted paper.",
+      "dependencies": "2012 AOM abstract DOI 10.5465/AMBPP.2012.14737abstract shares 279-firm design, probable companion; one sample. Possible overlap with capability-scale studies unresolved."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-dbde6246cf02",
+    "appraisal_ids": [
+      "mechanisms::MECH-GIROD"
+    ],
+    "report_group_ids": [
+      "REPORT-44de1d7271d5"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core ORA lead; publisher full report subsequently inspected.",
+      "dependencies": "2012 conference abstract and related Girod/Whittington organisational-change work may share events. Multiple outcomes/lags are one panel, not replications."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-dbd8333ca16a",
+    "appraisal_ids": [
+      "mechanisms::MECH-RINGOV"
+    ],
+    "report_group_ids": [
+      "REPORT-482e74c8b970"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Earlier mutual-fund work by Ringov (2003–2007 window) may overlap; no independent corroboration claimed."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-8ae9cb3f69b1",
+    "appraisal_ids": [
+      "mechanisms::MECH-DIMILIA"
+    ],
+    "report_group_ids": [
+      "REPORT-aa8faf460b24"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Other Di Milia/Birdi organisational datasets may overlap; unknown."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-c4c0a28f3ec2",
+    "appraisal_ids": [
+      "mechanisms::MECH-OH"
+    ],
+    "report_group_ids": [
+      "REPORT-ec29cdf8bd50"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Cohort overlap with other Korean firm studies unresolved."
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-656da06f8096",
+    "appraisal_ids": [
+      "interventions::I01"
+    ],
+    "report_group_ids": [
+      "REPORT-8faf8cebbbb9"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Bloom-India-2008",
+      "versions": "2010/2011 working papers and final 2013 are one experiment; I11 is follow-up, not replication"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-36cd9471483d",
+    "appraisal_ids": [
+      "interventions::I02"
+    ],
+    "report_group_ids": [
+      "REPORT-50649c52b17d"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Friebel-bakery-2021",
+      "versions": "2024 ECONtribute,2025 NBER/CEPR,2026 RF are companion versions"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-9adbd77f4887",
+    "appraisal_ids": [
+      "interventions::I03"
+    ],
+    "report_group_ids": [
+      "REPORT-c40180b44136"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Haas-Hansen-consulting-proposals",
+      "versions": "Author final manuscript matched to 2005 published report"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-72969a6f0c9e",
+    "appraisal_ids": [
+      "interventions::I04"
+    ],
+    "report_group_ids": [
+      "REPORT-e4a74b6ec1a4"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Sigma-Alpha-Beta",
+      "versions": "Online 2014, issue 2016; repository citation year inconsistent, publisher metadata used"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-985ab78c62a8",
+    "appraisal_ids": [
+      "interventions::I05"
+    ],
+    "report_group_ids": [
+      "REPORT-a526bc9d5f3b"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Ilseven-Puranam-resilience-methods"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-ab6900999dfe",
+    "appraisal_ids": [
+      "interventions::I06"
+    ],
+    "report_group_ids": [
+      "REPORT-a0198beabf34"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Kim-startup-AI-mapping",
+      "versions": "Former title Reimagining the Firm with AI; one cohort"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-3a86b8fa2b8f",
+    "appraisal_ids": [
+      "interventions::I07"
+    ],
+    "report_group_ids": [
+      "REPORT-5bca78e24cb5"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Census-industrial-AI-2025",
+      "versions": "2026 conference presentations same working-paper programme"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-3473d427eec5",
+    "appraisal_ids": [
+      "interventions::I08"
+    ],
+    "report_group_ids": [
+      "REPORT-a1c1cf83a19b"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Canada-SDTIU-AI-2019-2021",
+      "versions": "Related Future Skills project summary is not another study"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-0a0c291d3e24",
+    "appraisal_ids": [
+      "interventions::I09"
+    ],
+    "report_group_ids": [
+      "REPORT-3b7efa68a133"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Generative-AI-customer-support",
+      "versions": "Use final 2025 sample/estimate, not earlier working-paper 14%/larger-sample headlines"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-e6eff7a15e30",
+    "appraisal_ids": [
+      "interventions::I10"
+    ],
+    "report_group_ids": [
+      "REPORT-f7a98ed58d25"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Li-China-resilience-2009-2022"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-fc2c3e33869f",
+    "appraisal_ids": [
+      "interventions::I11"
+    ],
+    "report_group_ids": [
+      "REPORT-18a142dcdace"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Bloom-India-2008",
+      "relation": "Follow-up of I01, no new independent randomisation"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-376ed9472af9",
+    "appraisal_ids": [
+      "interventions::I12"
+    ],
+    "report_group_ids": [
+      "REPORT-6a10de5f9851"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": {
+      "group": "Gosnell-VAA-2014",
+      "versions": "2017 title A New Approach to an Age-Old Problem;2019 WP;2020 final same experiment"
+    },
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-7fa9ec1584ab",
+    "appraisal_ids": [
+      "methods::RI04-M01"
+    ],
+    "report_group_ids": [
+      "REPORT-3c9aa18937c8"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-b25091491269",
+    "appraisal_ids": [
+      "methods::RI04-M02"
+    ],
+    "report_group_ids": [
+      "REPORT-fc5022452b20"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-77c33686e960",
+    "appraisal_ids": [
+      "methods::RI04-M03"
+    ],
+    "report_group_ids": [
+      "REPORT-b4ed784b3faa"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "1985 working paper and1986 journal article are versions of one contribution, not independent evidence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-3738724f72bd",
+    "appraisal_ids": [
+      "methods::RI04-M04"
+    ],
+    "report_group_ids": [
+      "REPORT-e5bc808d4e90"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-714db58be87f",
+    "appraisal_ids": [
+      "methods::RI04-M05"
+    ],
+    "report_group_ids": [
+      "REPORT-020e53eb73fc"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-527603762ce6",
+    "appraisal_ids": [
+      "methods::RI04-M06"
+    ],
+    "report_group_ids": [
+      "REPORT-23e147b7554c"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Same reported firm count, firm-years and period as RI04-M07; treat as overlapping data, not independent replication.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-0abf171cf026",
+    "appraisal_ids": [
+      "methods::RI04-M07"
+    ],
+    "report_group_ids": [
+      "REPORT-b6ff6c997b8a"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Overlapping sample with RI04-M06; two reports are not two independent datasets.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-54f84fed8266",
+    "appraisal_ids": [
+      "methods::RI04-M08"
+    ],
+    "report_group_ids": [
+      "REPORT-29bccabb20cf"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-082c4aac9e13",
+    "appraisal_ids": [
+      "methods::RI04-M09"
+    ],
+    "report_group_ids": [
+      "REPORT-a6cfb93afd75"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-49a21b7c50c4",
+    "appraisal_ids": [
+      "methods::RI04-M10"
+    ],
+    "report_group_ids": [
+      "REPORT-9f4994375d41"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-56e9bc18bd2d",
+    "appraisal_ids": [
+      "methods::RI04-M12"
+    ],
+    "report_group_ids": [
+      "REPORT-002e0114b79d"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "2008 NHS staff/patient sources plausibly overlap the127-trust Perils of Partial Reform report in direct lane. Exact overlapping organisations unknown; not independent corroboration.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-7542c24283b2",
+    "appraisal_ids": [
+      "methods::RI04-M13"
+    ],
+    "report_group_ids": [
+      "REPORT-e84c2d5b03da"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-c4548ad247f6",
+    "appraisal_ids": [
+      "methods::RI04-M14"
+    ],
+    "report_group_ids": [
+      "REPORT-1ead347a87a1"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-9e19ddb8ba83",
+    "appraisal_ids": [
+      "methods::RI04-M16"
+    ],
+    "report_group_ids": [
+      "REPORT-6ec02d1b9342"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "Conference abstract2013, online2014 and issue2017 are one report lineage, not replications.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-ebd6b6b9dc1d",
+    "appraisal_ids": [
+      "methods::RI04-M17"
+    ],
+    "report_group_ids": [
+      "REPORT-c8ee6fbb547e"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-7794c3c70eec",
+    "appraisal_ids": [
+      "methods::RI04-M18"
+    ],
+    "report_group_ids": [
+      "REPORT-fb76da9d8c16"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "No cross-report overlap established in this lane; absence of a link is not proof of independence.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-71aefff35a72",
+    "appraisal_ids": [
+      "methods::RI04-M19"
+    ],
+    "report_group_ids": [
+      "REPORT-e7edce2f0aa9"
+    ],
+    "relationship": "lane_recorded_lineage",
+    "certainty": "as_qualified_in_source",
+    "basis": "A synthesis of prior primary reports, not independent corroboration of any underlying studies reused elsewhere in RI04.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-d3d3a7134876",
+    "appraisal_ids": [
+      "methods::RI04-M19"
+    ],
+    "report_group_ids": [
+      "REPORT-e7edce2f0aa9"
+    ],
+    "relationship": "review_primary_study_dependence",
+    "certainty": "overlap_not_resolved",
+    "basis": "Pooled review and its primary studies are not independent cohorts; exact underlying overlap not reconciled.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-6d6d57222b00",
+    "appraisal_ids": [
+      "interventions::I01",
+      "interventions::I11"
+    ],
+    "report_group_ids": [
+      "REPORT-8faf8cebbbb9",
+      "REPORT-18a142dcdace"
+    ],
+    "relationship": "same_experiment_followup",
+    "certainty": "explicit_in_lane_records",
+    "basis": "Shared lineage group Bloom-India-2008; preserve separate reports and analyses.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-ed861e0046f9",
+    "appraisal_ids": [
+      "direct::RI04-D-S06",
+      "methods::RI04-M12"
+    ],
+    "report_group_ids": [
+      "REPORT-2e310a752f18",
+      "REPORT-002e0114b79d"
+    ],
+    "relationship": "possible_shared_population_or_dataset",
+    "certainty": "unresolved",
+    "basis": "Both concern English NHS hospital trusts with a2008 observation window. Root reviewer flagged plausible overlapping trusts; exact sample/data-source linkage is unknown.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-85d7cc072511",
+    "appraisal_ids": [
+      "methods::RI04-M06",
+      "methods::RI04-M07"
+    ],
+    "report_group_ids": [
+      "REPORT-23e147b7554c",
+      "REPORT-b6ff6c997b8a"
+    ],
+    "relationship": "same_reported_firm_dataset",
+    "certainty": "explicit_in_lane_records",
+    "basis": "Both methods records describe4,868 firms and37,262 firm-years with the same period; retain separate reports and do not count them as independent samples.",
+    "external_related_identity": null,
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-04fa01c0f97e",
+    "appraisal_ids": [
+      "direct::RI04-D-S09"
+    ],
+    "report_group_ids": [
+      "REPORT-d1e6036f21c0"
+    ],
+    "relationship": "companion_report_candidate",
+    "certainty": "unresolved",
+    "basis": "possible_related_report_or_shared_sample",
+    "external_related_identity": {
+      "title": "Developing the personal and functional skills and strategic thinking of university sports managers",
+      "authors": [
+        "Hasan Ali Mohaisen",
+        "Hamidreza Mirsafian"
+      ],
+      "year": 2024,
+      "doi": "10.62540/mjss.2024.1.6.21",
+      "journal": "Mustansiriyah Journal of Sports Science6(1):247–258",
+      "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559"
+    },
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  },
+  {
+    "dependency_id": "DEP-04fa01c0f97e",
+    "appraisal_ids": [
+      "direct::RI04-D-S09"
+    ],
+    "report_group_ids": [
+      "REPORT-d1e6036f21c0"
+    ],
+    "relationship": "companion_report_candidate",
+    "certainty": "unresolved",
+    "basis": "possible_related_report_or_shared_sample",
+    "external_related_identity": {
+      "title": "JPPW sports-manager OI intervention report; title metadata unresolved",
+      "url": "https://journalppw.com/index.php/jppw/article/download/9971/6485/11624",
+      "year": null
+    },
+    "independent_evidence_rule": "Do not count linked versions, follow-ups or possibly overlapping samples as certainly independent corroboration."
+  }
+]

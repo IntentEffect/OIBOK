@@ -1,5 +1,7 @@
 # Research and evidence
 
+**28 December 2026: organisational intelligence and organisational performance.** The [RI-04 publication](/research/ri-04/) adds a bounded critical review, four candidate performance domains, an executed audit and a proposed evaluation pathway. Working Chapters 4, 7 and 10, the research registers, Guide/Companion 0.7.9 and Outcome and Learning Record 0.3 apply the accepted changes. [Read the publication decisions](/research/ri-04/publication-record/). Independent validation and general causal effects remain open.
+
 **28 December 2026: organisational intelligence and decision effectiveness.** The [RI-03 review](/research/organisational-intelligence-decision-effectiveness/) publishes five candidate criteria, a comparative study design and working updates to Chapters 4 and 10, the research registers and Guide draft 0.7.8. [Read the publication decisions](/research/ri03-publication-record/). OIBOK's additional predictive value and causal contribution remain open research questions.
 
 **28 December 2026: organisational intelligence measurement and assessment.** The [RI-02 review](/research/organisational-intelligence-measurement-assessment/) publishes a candidate evidence profile, a validation plan and corrected working editions of the diagnostic, traceability and open-question registers and Chapter 10. [Read the editorial decisions](/research/ri02-publication-record/). The assessment remains unvalidated; the historical research release remains available.
