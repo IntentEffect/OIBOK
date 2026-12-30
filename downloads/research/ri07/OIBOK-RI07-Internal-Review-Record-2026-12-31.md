@@ -173,3 +173,7 @@ The integrated additions preserve the review's substantive boundaries. Chapter 1
 The build adds qualifications rather than observations, revised evidence grades or empirical closure. DIAG's role guidance is explicitly optional and does not reassess an indicator or an organisation. The study remains proposed; independent human scrutiny and field evidence remain outstanding. No material contradiction with the manuscript, specification or study plan was found in the inspected changes.
 
 The build script was read and its resulting files were checked without executing it again or editing the root integration. This follow-up does not certify final site routes, rendered documents or later changes to the package. Those checks should use the final integrated files.
+
+## 9. Final publication metadata consistency
+
+The generated agent catalogue initially retained Agent guide 0.1 while the registered current source was Agent guide 0.2. The catalogue metadata now declares 0.2 dated 31 December 2026. The reading index labels the RI-02/RI-03 edition list as historical and separately identifies current RI-07 editions. This changes current discovery metadata; it leaves archived source guides and historical research files unchanged. The subsequent full local build and site check passed, including 380 HTML pages, 80,360 internal links and anchors, and 173 agent source records. The final integrity and package manifests incorporate this correction. Deployment identity and live download checks are recorded separately in the publication receipt.

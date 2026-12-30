@@ -2,10 +2,11 @@
   "initiative": "RI-07",
   "date": "2026-12-31",
   "baseline_commit": "aedf3b1ac8458f365d5ff22324f3913825b8ee21",
-  "baseline_files_unchanged": 903,
+  "baseline_files_unchanged": 902,
   "permitted_current_index_updates": [
     "README.md",
     "CHANGELOG.md",
+    "website/agents.mjs",
     "website/extra-pages.json",
     "website/blog-posts.json",
     "content/research/index.md",

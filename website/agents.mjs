@@ -7,7 +7,7 @@ import { publicationCreator, publicationCreatorCredit } from './publication-cred
 
 const researchRelease = { version: '1.0', date: '2026-08-15' };
 const toolkitRelease = { version: '0.1', date: '2026-11-22' };
-const agentGuide = { version: '0.1', date: '2026-11-22' };
+const agentGuide = { version: '0.2', date: '2026-12-31' };
 
 // Adapt publication links in served copies without changing the authored or imported sources.
 export function rewritePublicationLinks(text, siteUrl, legacySiteUrls = []) {
@@ -171,7 +171,9 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     '',
     `RI-01, published 28 December 2026, adds working Chapters 3, 7 and 10 at component 0.4 and working proposition/open-question registers at 0.3. These have distinct document IDs and do not replace research release 1.0. Outcome and Learning Record 0.2 is a separate practice update based on Toolkit 0.1. Read the editorial dispositions at ${absolute('/research/ri01-publication-record/')}.`,
     '',
-    `RI-02 and RI-03, published 28 December 2026, add bounded assessment and decision-effectiveness research. Current working editions include Chapter 4 at 0.4, Chapter 10 at 0.6, proposition and traceability registers at 0.4, and open questions at 0.5. RI-03 supplies five candidate criteria and a comparative study proposal. Added predictive value and causal contribution remain open; read ${absolute('/research/ri03-publication-record/')}.`,
+    `RI-02 and RI-03, published 28 December 2026, added bounded assessment and decision-effectiveness research. The historical working editions introduced at that publication included Chapter 4 at 0.4, Chapter 10 at 0.6, proposition and traceability registers at 0.4, and open questions at 0.5. RI-03 supplies five candidate criteria and a comparative study proposal. Added predictive value and causal contribution remain open; read ${absolute('/research/ri03-publication-record/')}.`,
+    '',
+    `Current RI-07 working editions, dated 31 December 2026: Chapter 1 at 0.4, Chapter 2 at 0.5, Chapter 5 at 0.4 and Chapter 10 at 0.10; PROP and TRACE registers at 0.8, OPEN at 0.9 and DIAG at 0.7; Guide, Working Companion and Silvergum at 0.7.12. Outcome and Learning Record 0.4 is reused. Independent human review and empirical evaluation remain open. Read the publication record at ${absolute('/research/ri-07/publication-record/')}.`,
     '',
     'The research is a working synthesis; the whole model has not been independently field validated. Tools do not provide a validated maturity score or certification. Search results help locate sources; retrieve the relevant Markdown before making evidence claims. Keep organisational evidence separate from OIBOK propositions and agent inference. Access to OIBOK grants no organisational action authority.',
     '',
