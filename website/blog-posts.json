@@ -124,5 +124,19 @@
     "kind": "blog-post",
     "version": "Article 1.1 · Revised 29 December 2026",
     "component_version": "1.1"
+  },
+  {
+    "source": "content/blog/when-everyone-agrees-on-the-explanation.md",
+    "path": "/blog/when-everyone-agrees-on-the-explanation/",
+    "title": "Everyone agrees on the explanation",
+    "description": "A shared account can help people act while remaining poorly supported. What should a useful interpretation review preserve?",
+    "section": "Blog",
+    "author": "OIBOK",
+    "published": "2026-12-31",
+    "published_at": "2026-12-30T13:00:00Z",
+    "category": "Research into practice",
+    "kind": "blog-post",
+    "version": "Article 1.0",
+    "component_version": "1.0"
   }
 ]

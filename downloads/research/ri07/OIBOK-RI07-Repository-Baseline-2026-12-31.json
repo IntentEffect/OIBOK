@@ -1,0 +1,4616 @@
+{
+  "date": "2026-12-31",
+  "commit": "aedf3b1ac8458f365d5ff22324f3913825b8ee21",
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "7007aa4280ce3ffee407ee6bba34044a5a9441231b082a206e70a2a33c44aa13",
+      "bytes": 292
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "sha256": "6584d1417b34d6e76fd07dfc9b97977b6a12f303d072e8918bccef1d7bc9dcee",
+      "bytes": 9196
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "0b2bbdb24acfea1f38a701d4ce91fb843f7035f6a894f516f83a4029079b69fd",
+      "bytes": 807
+    },
+    {
+      "path": "README.md",
+      "sha256": "8c1264f635f135c324ff231aae2dc24aa82836006bd636255b85787723c19795",
+      "bytes": 18111
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ab4098bcee8168f11f5cd08fc3f763fc9c721a7451b28a91c0235a3463057c78",
+      "bytes": 49787
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "sha256": "1ee2e1d7d52625af236f2e05781f3434631dd50d1327ee03b9be45ab646b0331",
+      "bytes": 6144
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "0b7fc2608b6d990314e908569407a6058b4a29175167c6d91ca0070c946661be",
+      "bytes": 20140
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "c1267c75dcfd34327c80fa791f40ec88e2213ce3eacb9c798b2416d46ab7cffa",
+      "bytes": 11323
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "8af80f1f5c81cfab76899f09c584d4c0c8d2ddf9c00bfcca3fabc145a2cc3ae6",
+      "bytes": 65
+    },
+    {
+      "path": "website/agents.mjs",
+      "sha256": "575e5407a130bc55970349f36ccbdddf17259caa9f9a0bce5514dd35b6abb5e9",
+      "bytes": 14694
+    },
+    {
+      "path": "website/client.js",
+      "sha256": "3b9c88dff3a566bbf573083fe6e69764909adc4df48c434eb90000c230e2da17",
+      "bytes": 11837
+    },
+    {
+      "path": "website/blog.mjs",
+      "sha256": "fd3017935f07f215461bee7f785b671cfc554bd31d15172c5c1e5646359fc184",
+      "bytes": 4989
+    },
+    {
+      "path": "website/model.mjs",
+      "sha256": "9fd583c3b1cffa5a9dcae8a8cc820ea1f14882ffe8897ebcd970ce655b9ee0a6",
+      "bytes": 15172
+    },
+    {
+      "path": "website/model-data.json",
+      "sha256": "363563882f26454b0672d57bf42fb65981ba2b0f8abc6a300c36263267eb4bc7",
+      "bytes": 20976
+    },
+    {
+      "path": "website/diagrams.json",
+      "sha256": "9690e11b9e3d7c7adaf3fc47aaf9a878d1194bc740d3052687d964553e5848e6",
+      "bytes": 14071
+    },
+    {
+      "path": "website/publication-name.mjs",
+      "sha256": "0896763f0439e5d3df0a035c887339efb151cac4bc98cd6b61a1bfffeeb29fe7",
+      "bytes": 731
+    },
+    {
+      "path": "website/publication-credit.mjs",
+      "sha256": "c1cc3d58ae3802d694713acf1f45d18d3503d6e9a674d2872b616b9a258e60c1",
+      "bytes": 508
+    },
+    {
+      "path": "website/extra-pages.json",
+      "sha256": "de6a36c4a4dd94e0a7deb1df06ae56bfc014e883014801bbc37b661920ac6237",
+      "bytes": 65398
+    },
+    {
+      "path": "website/brutalist-client.js",
+      "sha256": "da7c9ba6c41a57bc40aa8350501807d5a90afd2b2796ac75f94853cbb30f1854",
+      "bytes": 2352
+    },
+    {
+      "path": "website/guide-edition.mjs",
+      "sha256": "17fd00f0465bdec2f149683abbb97f5fb3c3685db5c15cc9c92df52e87f1c64f",
+      "bytes": 239
+    },
+    {
+      "path": "website/brutalist.css",
+      "sha256": "49052abd8d8450ab7eaf363d1ac0caaa9a85bfb1b189b78f5d841d5c06cb4a68",
+      "bytes": 24232
+    },
+    {
+      "path": "website/layout.mjs",
+      "sha256": "7e1d0d143e05c7c0f70a4308aab4699c5ddfb2e899c474c6e157008b178ee789",
+      "bytes": 18428
+    },
+    {
+      "path": "website/model.js",
+      "sha256": "9a004b4bb937b5128b7856393b8e766c631f4fdfa68c9cbe64f63b54544da2c3",
+      "bytes": 8033
+    },
+    {
+      "path": "website/styles.css",
+      "sha256": "13cf00fe45607f18e8a8e9a509a5d016c45fed3fdf16cb3e6d66414d09def3c2",
+      "bytes": 30630
+    },
+    {
+      "path": "website/blog-posts.json",
+      "sha256": "674930d7c75ed30eecdd70baf4d608dbdfcc64213086742126926975ac4b659a",
+      "bytes": 5373
+    },
+    {
+      "path": "website/build.mjs",
+      "sha256": "e6ad1c9e42e3d1457654911069b546f0ea0656efb7dd4e5cffe5d78b1d9a6fcf",
+      "bytes": 33456
+    },
+    {
+      "path": "website/brutalist.mjs",
+      "sha256": "a7be20651a4a7471722a4d30951143f450eb49715d6b04b4639a93361a1709cf",
+      "bytes": 8358
+    },
+    {
+      "path": "website/proposition-register.mjs",
+      "sha256": "15ff0a916ea0e3ac6b64e1ad8e8a9c7ef6b2b59f4b6d1c559b7e463d5b8df307",
+      "bytes": 2292
+    },
+    {
+      "path": "website/check.mjs",
+      "sha256": "8af4849957522262c01b7ada62e959520a131d9527ae3cf45637f328a9070b8a",
+      "bytes": 41219
+    },
+    {
+      "path": "website/guide-chapters.mjs",
+      "sha256": "fe49fe780043c24fa98f6c1078ff00769ca2e48185b687645ae0f3a3bfd9e171",
+      "bytes": 4330
+    },
+    {
+      "path": "website/model.css",
+      "sha256": "ddd2295b77f7a53bcf0cb1c16ad155a506694eb702b554ada8aae60ad377a44d",
+      "bytes": 5619
+    },
+    {
+      "path": "website/imported-pages.json",
+      "sha256": "1430c5891a674183fe876eb7b2bf16e4c8432f0972b4e1a6c705fefbde82ba4c",
+      "bytes": 11153
+    },
+    {
+      "path": "website/config.json",
+      "sha256": "129d65f4bc42ee5218ef10bd9a419812a93a438d0cba8135ef9cf5a514871486",
+      "bytes": 396
+    },
+    {
+      "path": "website/citation.mjs",
+      "sha256": "8537e124fdeb5b7d02bac81a773e5217e1a58d68728225a4600c4e5c7ef7831c",
+      "bytes": 1401
+    },
+    {
+      "path": "website/policy-pages.json",
+      "sha256": "65e3abcf166f5eec5dc9bb43a5a4171c315bfe3ae6ee88330880ff8b31a13a49",
+      "bytes": 1493
+    },
+    {
+      "path": "scripts/build_brand_assets.py",
+      "sha256": "91440ba52f7087400b4fe8703d0c0d2cd85ad2ef7a02b1ce93b49f5429a0aae7",
+      "bytes": 3831
+    },
+    {
+      "path": "assets/favicon-32.png",
+      "sha256": "f8137c9011c5963abc11b7964ecd61fe770caa1eae88a7cfd3d0cf2af856cd68",
+      "bytes": 1615
+    },
+    {
+      "path": "assets/cc-by-sa.svg",
+      "sha256": "563ad4d85acbbe874a6e18c09f5ade965a38f19940d4a8245effcd915138b7eb",
+      "bytes": 16462
+    },
+    {
+      "path": "assets/favicon.svg",
+      "sha256": "5fabac0a1370d40eae9f5850a076f402fbd14efc8d377dcbe05bc34260324010",
+      "bytes": 339
+    },
+    {
+      "path": "assets/social-preview.svg",
+      "sha256": "a633123cd78177675d11bc5d18ed37873f934f729e89d645b8b3dec82f9f6c24",
+      "bytes": 2220
+    },
+    {
+      "path": "assets/octicons-LICENSE.txt",
+      "sha256": "da259c8bd0de62713ccdcf88910aebca810644f98c2c912bad814fc79ea778df",
+      "bytes": 1068
+    },
+    {
+      "path": "assets/README.md",
+      "sha256": "e3fb18374985f3fed43bc2161c99bc5143bdb4ce9ce6c3c4beedcd81bbcd7262",
+      "bytes": 917
+    },
+    {
+      "path": "assets/apple-touch-icon.png",
+      "sha256": "33ee13d92526c3e852149eaa53ad52805d00b0ab0ef19868c8007b08ea782806",
+      "bytes": 8489
+    },
+    {
+      "path": "assets/intent-effect-mark.svg",
+      "sha256": "baa2e8b8868f4e6050aa0c45d9c44b5a1b9fa322a9e59453371f8460ef3007a4",
+      "bytes": 2435
+    },
+    {
+      "path": "assets/social-preview.png",
+      "sha256": "b72cac4755944032b08ffb666a6daaa40aaf80f7ffa57518f46be0bd7e39af3c",
+      "bytes": 98171
+    },
+    {
+      "path": "LICENSES/CC0-1.0.txt",
+      "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309",
+      "bytes": 7049
+    },
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "5dad7ae0e336db4192adbc46392e8d2f38fdb56c4acd7177f77d3228f42e6fb3",
+      "bytes": 450
+    },
+    {
+      "path": "content/about.md",
+      "sha256": "0dee52a2269c0f5620c2fb1fb3e5853db1ffbbb58d045833810845d61d240542",
+      "bytes": 5009
+    },
+    {
+      "path": "content/licensing.md",
+      "sha256": "f373c47251968e4e3e5204dbabfc427756ee65ab5d09d9e092817530d8937a63",
+      "bytes": 5951
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "f5d6f660f456f52efeca51e9c306e9699526fc6879ab53fa6a1e5538d166381f",
+      "bytes": 960
+    },
+    {
+      "path": "sources/import-checksums.json",
+      "sha256": "73b6455711ab408e585306e67f2cdaad2d96bce63d0721e4386c7140c02c7195",
+      "bytes": 15426
+    },
+    {
+      "path": "sources/README.md",
+      "sha256": "1628de9ae50ff49dcc57aee510aae931d48a2196e5774f9189826d128eab3d16",
+      "bytes": 1740
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.3.csv",
+      "sha256": "5fe31b57b66f1fdcbcecebaf28176cf71181fd088ff727dfdb29ce4a4f2a97f6",
+      "bytes": 61121
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Core-Reader-Pack-v1.0.zip",
+      "sha256": "41f859cfb9d9e43b657b1a930f04c61febcdffa26080da48bd065ac6b5028792",
+      "bytes": 338973
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "sha256": "2a7502373303d917afeb48abda832c06de1dc56191442dd7c884b4e870f0b2d1",
+      "bytes": 118618
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.5.csv",
+      "sha256": "67c0f0273de12ea427b3179713168fdb14470c00881dce922343b74d86e74aa2",
+      "bytes": 2604
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "sha256": "bb2a510fbc9ef8dcb5975cd5f93ab3984610302cb796c3c9d85df8977ea7c27d",
+      "bytes": 155467
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.4.csv",
+      "sha256": "df6e2bfd75f335e23d2373ba47a4ac39faba47114598b06308c6cf9e11d8d819",
+      "bytes": 26740
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "sha256": "95b2ea11c5f48f18f1e45a597fcf8382e70a10abbeefaec77b4abaef0ede4a98",
+      "bytes": 155430
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.8.csv",
+      "sha256": "647c35e6592214fe83f8b803da317dc09736c0e90314b20ee0cc9de032e030cc",
+      "bytes": 97767
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.5.csv",
+      "sha256": "9e16f0ff2f3ad5edb75a0cd93e3ca36bc2c024ca1f4b5bba6ffe709f11e0eb2d",
+      "bytes": 28150
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.5.json",
+      "sha256": "f8dd9955cc038696a8be38693a3e61c125589e9b12b19231d84425c2a1126d7c",
+      "bytes": 237971
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "sha256": "02e2d180ed0a764148dc96d445d343f2573b0eb0394abd230a3c5df822645c20",
+      "bytes": 8904
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.6.csv",
+      "sha256": "199e47f4ebf8165a52a566c07ae64ed57dfe02c1685d8bfb290447e921ab920c",
+      "bytes": 404769
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.7.csv",
+      "sha256": "9e16f0ff2f3ad5edb75a0cd93e3ca36bc2c024ca1f4b5bba6ffe709f11e0eb2d",
+      "bytes": 28150
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.7.csv",
+      "sha256": "67c0f0273de12ea427b3179713168fdb14470c00881dce922343b74d86e74aa2",
+      "bytes": 2604
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.3.csv",
+      "sha256": "a2b6471127f731fef928ae22d60668811f6616f3e6a249255ebbbe8329be1838",
+      "bytes": 140472
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.4.csv",
+      "sha256": "06e50f7f82dd3790241771e610faaa32f64fa6afc912628ab4e71dfee6f3c843",
+      "bytes": 210797
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.6.csv",
+      "sha256": "e3e11cf9c5256172f2fa961496f5aea842fadcea15c891b0503a64ecd819efb7",
+      "bytes": 14937
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "sha256": "243f155d22fd44a58a91b8dfbcd92ba2ca294fd31213bba30c2ecc7097073a0d",
+      "bytes": 25834
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.6.csv",
+      "sha256": "56dddba78a3ce4beba732fd53b09f564fc6df8ae4d1aa052e1637c0e58494650",
+      "bytes": 43873
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.3.csv",
+      "sha256": "84b7fdb30da417651294b9df0e7ae6aca1f26dc4a6fe797ccb1daba6b73c7603",
+      "bytes": 131363
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.8.csv",
+      "sha256": "54041d637fca665465df87a41b57126998a0d2de5af658d5f3e5ee452b8fdf85",
+      "bytes": 55010
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.7.csv",
+      "sha256": "f61d5aaaccaf1c3e9f5f0cc0b9917f9dcad30d553d9fd048ab725f363a959d80",
+      "bytes": 48387
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.3.csv",
+      "sha256": "df6e2bfd75f335e23d2373ba47a4ac39faba47114598b06308c6cf9e11d8d819",
+      "bytes": 26740
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.5.csv",
+      "sha256": "f2043c641d6c2d8ceb1a0dec68353ba93dd90781942622ff389374ff12d28c67",
+      "bytes": 26788
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.7.json",
+      "sha256": "5d9fe323f68e03fe20dc328537e4ad5ccfadfbca7bb6d3791e11cf95d6024303",
+      "bytes": 273390
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.7.json",
+      "sha256": "b4ec5bd43342574ea4f26fe4e942fbd9fb050105609200b31a95d9ae34fb1805",
+      "bytes": 1024336
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "sha256": "a55e9e23ca21d900aa3ed410d698e93e1bd4f5cf6c8354f457be514d573f181f",
+      "bytes": 94375
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.5.csv",
+      "sha256": "0363aa0cbe5b975a37c5defadbea6a68b3cb08d2360d20610cba1fd384732f99",
+      "bytes": 31706
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.4.csv",
+      "sha256": "2a4ad62d6a7487441d0005bcf05d4e13f529371fb326dd8f30a1b29d0394d048",
+      "bytes": 424984
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.6.json",
+      "sha256": "824174ba663f1e26a048c8644c611f3d26b5b1ae595d8e97c7a0b1e294bb1e34",
+      "bytes": 952763
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.4.csv",
+      "sha256": "aab1100f55e976aaccb57aef370f1cb723149dfde940d1e2139e663760242667",
+      "bytes": 2592
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.3.json",
+      "sha256": "15c3bad45b398c40c4a4d5dcae7b0fe07ffd320d1addf56088bf6f23dc8f0648",
+      "bytes": 755229
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "sha256": "ff6076ee1a11cbb0db7c41e0d4d0bf544b3a3f12796cfa6d4ba7a0c312714375",
+      "bytes": 12543
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.8.json",
+      "sha256": "b3fd5fccc6b7a1d4a8217383dad0358bb17fbcc154a63028854b08fb24d7c92c",
+      "bytes": 288893
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.5.csv",
+      "sha256": "b9fd8880531806df8fa21556184c9591661dc83d53fa8f51756dc8d31166ec12",
+      "bytes": 305943
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.4.json",
+      "sha256": "30125e2956e0f6c729f6e53de1f833a6ee8ef5dcba24c5af8c0a4ac3eb68077e",
+      "bytes": 797294
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.4.csv",
+      "sha256": "715de503cc8953ec7e23566241d15cbc08d2689da5e4070ddcd6b833f85f8eb4",
+      "bytes": 28046
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.3.csv",
+      "sha256": "b91841eb8dc341957c1182aac08b263f9733795f3d5be424421064f520dcb50d",
+      "bytes": 23431
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.7.csv",
+      "sha256": "f2043c641d6c2d8ceb1a0dec68353ba93dd90781942622ff389374ff12d28c67",
+      "bytes": 26788
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.7.csv",
+      "sha256": "647c35e6592214fe83f8b803da317dc09736c0e90314b20ee0cc9de032e030cc",
+      "bytes": 97767
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.6.csv",
+      "sha256": "187ddfe3f50ebd0ef90107a1ab6e0a0cf224a762318244cfe74c27153459c75d",
+      "bytes": 455999
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.4.csv",
+      "sha256": "2604beb6e57acc5bdb2eaaac54c5477af245bc872abaafb885bb525471947372",
+      "bytes": 29302
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.5.csv",
+      "sha256": "dd797ea21674210fc99fb066deae45b052d39ac19ae84e46da527ff7e6aacf1b",
+      "bytes": 438620
+    },
+    {
+      "path": "downloads/research/proposition-source-appraisals-2026-11-28.json",
+      "sha256": "e344371ea3b8ee00d4084578cfa093ab764094f8c8ef0b0ab2f617c97432018a",
+      "bytes": 11279
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-SHA256SUMS-v1.0.txt",
+      "sha256": "0c617e01aa3db602f6c39497c1fd8ae829575d0cbeba3ca494f0e9b7f5767ec6",
+      "bytes": 7513
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.6.csv",
+      "sha256": "340bf5fa2047f2b98a499a021a9c4f928a4510103860bf60fcc95362fbe6f43e",
+      "bytes": 10749
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.5.csv",
+      "sha256": "183476abb5079dec145ef089f92d118ab247e42fb623c840dd09532dd6acc5e3",
+      "bytes": 140910
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.6.csv",
+      "sha256": "8c75b091ff2a69befcc0dbbfae6d215751773373fc82111ba868a0397ebf6d39",
+      "bytes": 23529
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.4.json",
+      "sha256": "ad09497bfd3c77d6c851cedef79461a70acce3a517878fc5232cad6d65531631",
+      "bytes": 228990
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.7.csv",
+      "sha256": "69b4e5ed298a211ab67a81ef937d6ece4b2d25c499eca7315e513c947e1215b5",
+      "bytes": 472595
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.5.csv",
+      "sha256": "e3e11cf9c5256172f2fa961496f5aea842fadcea15c891b0503a64ecd819efb7",
+      "bytes": 14937
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "sha256": "5ffd17583305cc40304ab1537930323bc5c1b433aa7788d08caf718e12f5507d",
+      "bytes": 5046
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.4.csv",
+      "sha256": "75d115e78a6b9c9c4d500884c56aa4bbe147ed83fc3e7a920aefa80559fde094",
+      "bytes": 14922
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.7.csv",
+      "sha256": "340bf5fa2047f2b98a499a021a9c4f928a4510103860bf60fcc95362fbe6f43e",
+      "bytes": 10749
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.6.csv",
+      "sha256": "67c0f0273de12ea427b3179713168fdb14470c00881dce922343b74d86e74aa2",
+      "bytes": 2604
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.4.csv",
+      "sha256": "4a518fecf0489f9cb525454c2db00e5361f4205d5aa6243ef498cd79f1c4e068",
+      "bytes": 97593
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "sha256": "12fe880254bc0d6d990e4e45a3eb776de485341207c7bd979de4be84a730b41f",
+      "bytes": 339894
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.6.json",
+      "sha256": "5e8cfdfae65c4190a41fc88f676caefa515aa469f2e0109688d599203db6aa57",
+      "bytes": 1171497
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.4.csv",
+      "sha256": "0a65ed0d682c1ffaa1253541cae91574689eb71ed10ca556b1630b75393248ae",
+      "bytes": 10739
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "sha256": "75d115e78a6b9c9c4d500884c56aa4bbe147ed83fc3e7a920aefa80559fde094",
+      "bytes": 14922
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.3.csv",
+      "sha256": "0a65ed0d682c1ffaa1253541cae91574689eb71ed10ca556b1630b75393248ae",
+      "bytes": 10739
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.6.csv",
+      "sha256": "f2043c641d6c2d8ceb1a0dec68353ba93dd90781942622ff389374ff12d28c67",
+      "bytes": 26788
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-RI04-Observation-Annotation-Template-v0.4.json",
+      "sha256": "4a3d49532db089a95c0ebd63afc6eb7c174c6727351c1c7eb71fdf3cd488ab49",
+      "bytes": 3257
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.5.csv",
+      "sha256": "4a518fecf0489f9cb525454c2db00e5361f4205d5aa6243ef498cd79f1c4e068",
+      "bytes": 97593
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.4.json",
+      "sha256": "0ef954bf8c43c7560ab259cb729633c4e0d3bffcdd9915b1d77bd4dd77c6c6c6",
+      "bytes": 881010
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.5.csv",
+      "sha256": "8c75b091ff2a69befcc0dbbfae6d215751773373fc82111ba868a0397ebf6d39",
+      "bytes": 23529
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.4.csv",
+      "sha256": "53296e49a98e15af866de59906db6f43b39baf1ea7f7dca75054057dcfecb973",
+      "bytes": 61327
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "sha256": "ef0e6a638cd06d8cdbf466b2741524f5569bcd6be7218ced02b29c4152d4ff17",
+      "bytes": 11326
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.4.csv",
+      "sha256": "8c75b091ff2a69befcc0dbbfae6d215751773373fc82111ba868a0397ebf6d39",
+      "bytes": 23529
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.5.csv",
+      "sha256": "340bf5fa2047f2b98a499a021a9c4f928a4510103860bf60fcc95362fbe6f43e",
+      "bytes": 10749
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Release-Manifest-v1.0.csv",
+      "sha256": "2238c5c2df9f8af3163808729743e7152c100f7865aadadb26272b622b2c4b39",
+      "bytes": 11575
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.6.csv",
+      "sha256": "183476abb5079dec145ef089f92d118ab247e42fb623c840dd09532dd6acc5e3",
+      "bytes": 140910
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.5.csv",
+      "sha256": "53296e49a98e15af866de59906db6f43b39baf1ea7f7dca75054057dcfecb973",
+      "bytes": 61327
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.6.csv",
+      "sha256": "9e16f0ff2f3ad5edb75a0cd93e3ca36bc2c024ca1f4b5bba6ffe709f11e0eb2d",
+      "bytes": 28150
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.3.csv",
+      "sha256": "653f72426520203ce8526999b93f07f620a67339e6d30657d72556113c4d2207",
+      "bytes": 421564
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.3.csv",
+      "sha256": "715de503cc8953ec7e23566241d15cbc08d2689da5e4070ddcd6b833f85f8eb4",
+      "bytes": 28046
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.5.json",
+      "sha256": "e62b5de88004be32f3717ddc56680f6da342e2635f6a8b0adcb2d8598b042b3f",
+      "bytes": 1024973
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.7.csv",
+      "sha256": "e3e11cf9c5256172f2fa961496f5aea842fadcea15c891b0503a64ecd819efb7",
+      "bytes": 14937
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.6.csv",
+      "sha256": "647c35e6592214fe83f8b803da317dc09736c0e90314b20ee0cc9de032e030cc",
+      "bytes": 97767
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Complete-Research-Release-v1.0.zip",
+      "sha256": "503ea0a59109123827813864c3682d5166286578171b655a4e872119f6167560",
+      "bytes": 1030188
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.3.csv",
+      "sha256": "75d115e78a6b9c9c4d500884c56aa4bbe147ed83fc3e7a920aefa80559fde094",
+      "bytes": 14922
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.4.csv",
+      "sha256": "183476abb5079dec145ef089f92d118ab247e42fb623c840dd09532dd6acc5e3",
+      "bytes": 140910
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.3.json",
+      "sha256": "c08e532fe79085a28138dec436597ae939c7054326dcb1b6de9c1a10f45d5796",
+      "bytes": 749954
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Chapter-Set-v1.0.zip",
+      "sha256": "b75f8a4a3a5f22e16396a2448ec4eb4f8161ed492247b6d71c78b74faa42c8b9",
+      "bytes": 253007
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.3.csv",
+      "sha256": "aab1100f55e976aaccb57aef370f1cb723149dfde940d1e2139e663760242667",
+      "bytes": 2592
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "sha256": "9a1803e7d5db6df8879adcaae18cb650692491e86265c89ba7c173d886f3e0f1",
+      "bytes": 6629
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.6.json",
+      "sha256": "f6561428938d5f8cb3d027b2932db1b381d2d2b1938f739d9499956604a02234",
+      "bytes": 259988
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.5.json",
+      "sha256": "132706623142e8bbc5ce53ab87866ce52f48b16f0f9d6aaf2c8e4f924695108c",
+      "bytes": 873179
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.6.csv",
+      "sha256": "53296e49a98e15af866de59906db6f43b39baf1ea7f7dca75054057dcfecb973",
+      "bytes": 61327
+    },
+    {
+      "path": "downloads/research/context-expertise-source-appraisals-2026-12-02.json",
+      "sha256": "2a688e7ad9a28822f9100255f18076a24b63f9fa741398ae0666bd60e8809adc",
+      "bytes": 5754
+    },
+    {
+      "path": "downloads/review/Chapter-6-review.docx",
+      "sha256": "a108e66a061bc14c8e82279ab4261ca1aca7937d1549d14408b5d7320e2c4c59",
+      "bytes": 19923
+    },
+    {
+      "path": "downloads/review/Chapter-6-review.pdf",
+      "sha256": "b404106d401a65255cc7f5fa55d92563cbb9a978638e531466742e569905c380",
+      "bytes": 110503
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.2.docx",
+      "sha256": "7c1d41bf0f8b25fbd3cf819363ff3eb7c44638f4690fd5f6b2437842f6c85f02",
+      "bytes": 78081
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.docx",
+      "sha256": "1606105b4e7287579567489ceae7ea4df32d76ee5767d7f6225910535991fe5c",
+      "bytes": 2752762
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.1.pdf",
+      "sha256": "0dc76429b859763e6de37b837093a7a3846c983e2d444a02978987254b33c154",
+      "bytes": 206950
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.md",
+      "sha256": "204475efdf3d4f1979b876527ed602fe75667a4d443684142d3453a86a015d41",
+      "bytes": 15594
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.2.md",
+      "sha256": "8f958fffcdffd808d31f02a000ea4a7ad4b8c7216da6d3d1830b5389360e96f5",
+      "bytes": 11087
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.md",
+      "sha256": "4a251c536fa600274201bf0eb8c6301895c65a67592a52a745422e59055328b1",
+      "bytes": 13301
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.1.pdf",
+      "sha256": "9a87ea8187c5ad80a971eb8e4c3bc3bac7aa28f1632f73fd9ef48ef8f44dbd88",
+      "bytes": 138430
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.2.pdf",
+      "sha256": "01f54f349e4d02f5f2bb3506c2951c3ff6b145accf04b908bdd6a62018a61a04",
+      "bytes": 213708
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.docx",
+      "sha256": "341ddcff54ae7511f7ae51e4779896d41945674e4fd22e14dea43457f27dd4fd",
+      "bytes": 75635
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.1.md",
+      "sha256": "14e38df29b64cd50a89a2a6918e93ec5a7e23d42ba7fbf322f731c1931d4d29c",
+      "bytes": 9486
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Records-0.1.docx",
+      "sha256": "f2b931b3a202f5bae1c59a5c68e408a2fc33398501cf07c2a88e41dc0e739138",
+      "bytes": 2755185
+    },
+    {
+      "path": "downloads/pilots/OIBOK-Workforce-Development-Pilot-0.2.pdf",
+      "sha256": "d21e67cf334a726cb6f34261b6f0d6d652e48c1389a365b274015faa1b39d8c4",
+      "bytes": 143085
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.4.docx",
+      "sha256": "d226da7d3298994917b055f7663fd7dc0615f78bafe8a35fac2e0dc9bc35327c",
+      "bytes": 1060445
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.6.pdf",
+      "sha256": "f6c80e27adde2f847d2f5a9417554f7d75c01455f0d6d3a51e72058b7b8f3de2",
+      "bytes": 3346745
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.docx",
+      "sha256": "bac4c4fe12e92d3557e11a45ec3e78331c658e354bd515b1f67bd2bdb4826b47",
+      "bytes": 2875152
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.docx",
+      "sha256": "c513ae9f0367507cbee1c57d18beef3036bf344b7084710d9f8127f60e333d78",
+      "bytes": 1051714
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.2.pdf",
+      "sha256": "9b5520e88aaa55bf3210caaf3336f6ecf99db191dafe3e34b98605ec92097b7e",
+      "bytes": 3192487
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.docx",
+      "sha256": "eddfd85e3208b5e4aebcdbad350cdf04ef875cf944da4a9bd8ee8e31bb9aa4fd",
+      "bytes": 1044040
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.pdf",
+      "sha256": "8adf6fa4be3ff02b40e661462154d5506abf47e146fa1295acbc851f72116188",
+      "bytes": 1118695
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.4.docx",
+      "sha256": "8c53b0cd40c064ca7a7e432ebc24f7df23f0dfff5ff036d09a131fa284f5033e",
+      "bytes": 1040983
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.md",
+      "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d",
+      "bytes": 54028
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.2.pdf",
+      "sha256": "6d2e6f562841fa921e4553cc3581098ea7293ec5612d241c9f693fc479050d50",
+      "bytes": 228350
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.5.pdf",
+      "sha256": "d8e511c056f8e598ed97610b917461c4def773b9208f09c33171ee61c7a2d145",
+      "bytes": 266747
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.6.docx",
+      "sha256": "baf610499c4cb84b50233694471520481238c8af85b8d8034c145a2a21ffcc87",
+      "bytes": 2896415
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.1.docx",
+      "sha256": "53c622017e899226b627408fa2eab215e8902da38d519dae571b13ad639babf1",
+      "bytes": 1033971
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.4.md",
+      "sha256": "990db5b8614aeeb0fa913c1640f1e300ae1ab017b80d844b3a0e1214cd45fc18",
+      "bytes": 42984
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.4.md",
+      "sha256": "b7274a52f0984cc8fa9cdef2da82104f2f2b39f3c88c3ccc1ff1a34ab224988a",
+      "bytes": 22823
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.1.pdf",
+      "sha256": "15a25621fa3c3a175279380eb7f48d611c82b2a29eafea6d1725bfd00daffc6e",
+      "bytes": 3172458
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.2.pdf",
+      "sha256": "6d4e0793209af12562bd53a9dc49939d4a842b965b48a6f6f3b8ffc854900f03",
+      "bytes": 3274114
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.docx",
+      "sha256": "a97ed1c37e1a8563b829fbd655a7cf3a686d21da663814716a780f2098531bd9",
+      "bytes": 1042762
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.2.md",
+      "sha256": "68167bcba2479edb40c87374060c733a6d213c73bcdd5d6814aab0523ea60ad0",
+      "bytes": 169099
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.6.docx",
+      "sha256": "1dec6fb778cdc8835268a47de3dfdd6ae2e74d538958bef75ee9d7d8f7e815c9",
+      "bytes": 1064010
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.pdf",
+      "sha256": "76a9dd6239cd1f463ad65f063986b50a0b7c300127694436823961d8ba3d8730",
+      "bytes": 219592
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.7.pdf",
+      "sha256": "94b88f572e3b6735ec1657b0b9907cc36dc70ecfebaf1ab78c5cae8c75f1e394",
+      "bytes": 3355764
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.6.md",
+      "sha256": "77e48c6f5c6f3902bdc660977f924920125c1f9d22f7c80000ca18e53a316094",
+      "bytes": 46823
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.pdf",
+      "sha256": "b103aeb46d86257e2729b6d5548c7ae9ed1405525837093f730e82bee3e68696",
+      "bytes": 3140222
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.3.md",
+      "sha256": "6e33159dae95926b4800cb50e6d46c9a68749789cd306275c3fb3328c28c320d",
+      "bytes": 39520
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.4.docx",
+      "sha256": "c8eaa40a70e93ba04b01350870a9a0b6264f882803b08ed7e60da53e8de5b98a",
+      "bytes": 2837220
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.2.docx",
+      "sha256": "484882d8a181b309d20c828a6ead64f2d952fef8e4cf0147bbfc4d52d87c0d8a",
+      "bytes": 2871429
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.docx",
+      "sha256": "b7b7258f0e5f055cff76e3bec2a607f16831ad9eb3cb4461ccd3455b74e59054",
+      "bytes": 2858146
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.1.pdf",
+      "sha256": "a8e2ffae5a565a0c32485ddf534ca5b059aadd71288c8c3bf8127e925d0ef4a7",
+      "bytes": 219986
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.docx",
+      "sha256": "e86fc7a4a1794e2d2f7934b33132165a177177c50a1c5bda9570ec17460dde8f",
+      "bytes": 1033280
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.5.docx",
+      "sha256": "e7d90ab1295e52a752c05c276b8f2085eca5745244399316686147890e2225e9",
+      "bytes": 2844527
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.2.docx",
+      "sha256": "13ecd95111eca4de1e34898fb3a7a1f2e27b544dbadb7ad54fbfa80cc410e184",
+      "bytes": 1047744
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.pdf",
+      "sha256": "30643644b38197ddd3793ccbb00f88d8df74331b7f30e62d86b70630e4ef764c",
+      "bytes": 1290268
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.5.pdf",
+      "sha256": "1119bf42e93ef221a6c7ef2bbb447576a504d23a4c6b77c9e98334855d8aab86",
+      "bytes": 3090203
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.3.docx",
+      "sha256": "51a82f56618fa3061ce83ae02ec4da47c2b262039475474e2dade576177c9286",
+      "bytes": 2878412
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.3.md",
+      "sha256": "a4ff367ffc9ca02ea441e1722ae7cb7fa969df69c392ec4be189e9af14977c2d",
+      "bytes": 37560
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.5.md",
+      "sha256": "60849b9d4141ebb2a20a0263a265740e13ee1fd80cf5a992ddbca693ab7d7088",
+      "bytes": 207745
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.6.docx",
+      "sha256": "e94806e04c307ed9c3d75b56e7345cce72fd106a5d5153c4ea714ba64f022652",
+      "bytes": 1041143
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.3.md",
+      "sha256": "6a7715f7fe3d5d8e89db0c0e4df601dc881b65070182011f726b56a63a5240dd",
+      "bytes": 18601
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.pdf",
+      "sha256": "cb1b07dc9af4fe2e6632276ea8b1481a828debd5871bf429e422cd357ccec65d",
+      "bytes": 290076
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.md",
+      "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8",
+      "bytes": 58276
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.4.pdf",
+      "sha256": "3ad47c46d691721090b72745a58b10bbf3ff187db9ed34ade885e4f72b961690",
+      "bytes": 3312931
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.1.docx",
+      "sha256": "202ebc328d67d2e10c350a6ab0b2a0165d6200dffe3785a478a018233586536c",
+      "bytes": 2876252
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.1.md",
+      "sha256": "b16ec3995b4ca57f075eb879f060b2b82159280d411a9ba18678e23dec4ba925",
+      "bytes": 25736
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.pdf",
+      "sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+      "bytes": 3391114
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.pdf",
+      "sha256": "6f5da46d59e7f55972493fea1d1b51e1ddab51d36a92f2dffef4782a61f526bc",
+      "bytes": 290594
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.2.pdf",
+      "sha256": "bb764d726bb66a47eb031a3d673fa6e63e982d43d9e80026009f84f61dea88cd",
+      "bytes": 224969
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.pdf",
+      "sha256": "80c2efbc2e7119df50e878a5f3cc1b9e0840f53e6ec0537706541d431c48f9c3",
+      "bytes": 1313053
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.3.docx",
+      "sha256": "926aca628d32fe1873696335ab4a69e7279545c7ffe5381eb279981119a6cd7f",
+      "bytes": 1050894
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.5.pdf",
+      "sha256": "0181588359c43e13cd6ac0c0778a939df4cb2546ae47ed284dc5685bed678cb0",
+      "bytes": 219548
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.5.pdf",
+      "sha256": "88ed8cdd9c81aac11c14f21d587a62e929ed13fae77f61c73bef6ba786b71ea3",
+      "bytes": 1118855
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.3.md",
+      "sha256": "4962ac7491c61a216fd94d4be8cefc539cdfb9ef8a187331d95a282096983950",
+      "bytes": 176676
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.7.md",
+      "sha256": "f631e13c8b88f5bb2dd5b3c056e53d51a83e02511d201d92baae40789e7bba6f",
+      "bytes": 41377
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.8.pdf",
+      "sha256": "27b7f55e3bc6edd5f2b2397e4ef1284fd362d02c691ab30b796f9b7f9455c6bb",
+      "bytes": 288842
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.2.docx",
+      "sha256": "cc2340e1dd5fa7573d14102fd80b067bfba7b2e2638b93f6107b0f5e7341aaf7",
+      "bytes": 1035766
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.3.md",
+      "sha256": "9b070cef6c6b3b34af42bde5c2acb50860c7e75d8650dcda9c70ebd1f31dbaab",
+      "bytes": 192592
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.docx",
+      "sha256": "5c57823022b50c4130ffefa3dfbab2cd6a8dc02d3d79b3145304dfc4b3206825",
+      "bytes": 2905433
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.5.md",
+      "sha256": "4730ef528dfea6ca23e5ef38ff9a272d388a340e0f93747d8cb17477b43fad63",
+      "bytes": 153193
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.7.md",
+      "sha256": "6cc210a0bab05f35f86a02d27b59cf58dc4b503ebfc18d1340847f41b8ea4cf0",
+      "bytes": 212656
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.2.md",
+      "sha256": "7af4261819babfbbc18e0a9bd20d826d1685054bf69a2ad2d17cd074ca4df8ba",
+      "bytes": 16726
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.1.pdf",
+      "sha256": "0a0b1d673d8909aea66da0d83fd933ad48ec903282f10b7df414403da361a7fd",
+      "bytes": 1127604
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.pdf",
+      "sha256": "89cc5abb2ce3f5efe20f3b16be780d6a567bb476db6c1c284f337717e2e32191",
+      "bytes": 3250595
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.8.md",
+      "sha256": "a69eea0730fb3994dc343636ba2c7e143bb1f90cfa96304fd1f3315ae72b510a",
+      "bytes": 50509
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.pdf",
+      "sha256": "6ef534d3d65aebcd4bf3d32b1f287e9f7df0496419ec4f8d8c9845d82c3150bb",
+      "bytes": 291177
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.md",
+      "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87",
+      "bytes": 221811
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.3.pdf",
+      "sha256": "f5cc607fa9c50ed0c6223134fd98ee9f68a2648471f72bb6e99acc38a08e0da0",
+      "bytes": 260576
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.3.pdf",
+      "sha256": "2e9012a942faa7aa74c6616726bfff9950d43d1681f0d8eb589f843829f80fc5",
+      "bytes": 3291751
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.4.pdf",
+      "sha256": "57b57a92a00b89f0e807746bf3d436b8437ebeceaf2fd8a5613790321d40e31e",
+      "bytes": 1114555
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.2.md",
+      "sha256": "adc74d4753b41473f81d52d9a2144c1d32490303a759ddf8e690c4345edf2547",
+      "bytes": 185608
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.docx",
+      "sha256": "1092e7e241e52d3c0a951b8ad5a4593aa8fca29067391e724359b69d14c20ee1",
+      "bytes": 1034267
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.3.docx",
+      "sha256": "1225f566d6b8d4e9bba18604bff90c9fce0d1d3d2e8438c32816ea9d990259f9",
+      "bytes": 1039068
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.pdf",
+      "sha256": "fba0093cfcdb9e5e363fa1d1e5d7c80fc8e7ba5671cfed028645e08f37690aa1",
+      "bytes": 3404697
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.7.pdf",
+      "sha256": "09020a2da8acdc411d209fe06afe5f5ad0bc4e6bba7b71775d5a546eedefa6bf",
+      "bytes": 270614
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.2.pdf",
+      "sha256": "a0310466bb6d3b56f9683b72507b1e99505b846ab3bef564e02dcff8506944a0",
+      "bytes": 1139841
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.1.md",
+      "sha256": "c5cf30915c83ce61acef28eede7917a326bd7064a578281e01ca2c046ba609bb",
+      "bytes": 179406
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.2.docx",
+      "sha256": "394c63b87553811aabc017d5c0f14e910e0239b1c78449e3be53f7d09a1b04f2",
+      "bytes": 2880032
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.docx",
+      "sha256": "f3113a0678e199bfc5c9d0f4ebe1207cbefb16ac7daf8ea2c2f86bf19846defe",
+      "bytes": 1034157
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.docx",
+      "sha256": "ae43496e8599933adace2fddfe4c174b65e97572aaaf052fc3a23fa426cb1b48",
+      "bytes": 1071985
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.6.md",
+      "sha256": "c5559da804716e8a6daada4bae2d3d91cd2a092a5e7d5522bad42d3688225ec8",
+      "bytes": 209682
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.md",
+      "sha256": "31e27d374702871f5454d82637f8d914c505f82f83f679c7c01b316776f4ccae",
+      "bytes": 32555
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.5.md",
+      "sha256": "107fa673a125039131428b548c2a4ff5130cab04d1c41c33d01d496528a18623",
+      "bytes": 23900
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.7.pdf",
+      "sha256": "d83f5cfd0df131ab4e714d8ffcca68d169e2d41d2f24ff9c85254c1569b4fc59",
+      "bytes": 1253979
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.docx",
+      "sha256": "e005168a42758bb5336237e84eed5840d85fc7413840672f79edece614371edc",
+      "bytes": 2903480
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.5.md",
+      "sha256": "e1794a2c89d6bf42bc6aded0faa1ca682be2edbb199b723f64f3b2c1ab209f4d",
+      "bytes": 45759
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.11.docx",
+      "sha256": "617ca29cce5221840306e5c7dad7753dcd953b1d60890ecf85591a126b724f4e",
+      "bytes": 1073407
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.4.pdf",
+      "sha256": "dd7ef8d1e00c1fe600d2469e8d48344b9899f698ed67aa8d16495d32e6e4c55f",
+      "bytes": 261267
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.1.docx",
+      "sha256": "eed49709c2e5229dddbfe2c2e2588eaf2b59373d50a7a46cb8b30367446f9d12",
+      "bytes": 1045450
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.3.docx",
+      "sha256": "1446c0fb188df43c2bd3169d64ff9caee3d11d40d5ab8bc8ba9cf07db9f5e651",
+      "bytes": 1057466
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.2.md",
+      "sha256": "20b5260f37359a07e8d5b8c2b30e93a8921c8d04797a2d5c401ca8ecc6ae99d2",
+      "bytes": 32523
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.md",
+      "sha256": "88dfb10477f600146ddebde78705f9775d34b938d0ef7b901473a6e916ce5137",
+      "bytes": 30066
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.5.pdf",
+      "sha256": "8320f115b7dbe4c835191bb131966a81dbe3ab33a4d00d81fa3fb80cddeebf2e",
+      "bytes": 1247537
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.docx",
+      "sha256": "4a21e5ed0d13d892be478219b7a90f3d7015be0ab7941f0089e33f9c98629368",
+      "bytes": 2907153
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.11.md",
+      "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9",
+      "bytes": 228967
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.6.pdf",
+      "sha256": "7fcc7b7abdd28b5728e9a32f2da97a225a2436e62ebf1b5fd22ce3c4ac4545ed",
+      "bytes": 268283
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.3.pdf",
+      "sha256": "960f67916fd463473d9c8b2db268f9b70e84140438ab4a51aed0e3f03b6a579d",
+      "bytes": 1073487
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.3.md",
+      "sha256": "1b19de9e41c91e63ef54342dee47020719a4728f9e950bba5a9c4563a3f7fd39",
+      "bytes": 118153
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.8.docx",
+      "sha256": "d563d1cd81de56e19b80236f356eacd0edcff69d8cc4094fd45e2359ed12a97d",
+      "bytes": 2900789
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.5.docx",
+      "sha256": "c23a307887676630075203b2077dc03def28623c839a71310d62aac1c87316c1",
+      "bytes": 1032266
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.4.md",
+      "sha256": "d79057edbbc5d7f038a1e0a5ee3e2cc6eb89e4fced0eaca5e078586ae7957e57",
+      "bytes": 37976
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.md",
+      "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130",
+      "bytes": 44587
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.pdf",
+      "sha256": "60fa1c9d33e4658f109c59d2818c1821cfc6245938e478daab53a755579fca1f",
+      "bytes": 1171617
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.3.md",
+      "sha256": "0b93458f00c02b48fad7e8ed7900be158c3681b23602ebb1ad2db421dcd4fea6",
+      "bytes": 31220
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.4.pdf",
+      "sha256": "7a663545f00a60389ad0f577f33974774af1504c789073f368bc82a17afe6573",
+      "bytes": 3030823
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.8.pdf",
+      "sha256": "088f874c2c773e2ada5e636231537e6eecc71ae0bc01660b0b6c681a81b8152a",
+      "bytes": 1273618
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.1.pdf",
+      "sha256": "2a870206a2ab4319a6e691f3b6024a083d5572004bdd385b86d9e4385682f12c",
+      "bytes": 3256713
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.8.md",
+      "sha256": "ae2efa8eb0a2fbb32c048c0d25d48bc04cae5be57fd16eef30b031045cc7e1e7",
+      "bytes": 216982
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.3.pdf",
+      "sha256": "32b98238bd2911cd2bb999372fe6e8bb33cba6ddc74f2e511849c00275f1da91",
+      "bytes": 220454
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.3.pdf",
+      "sha256": "2608a526c9e3a576fa1b1ed1ac316bbd218570e4affa9f43a9f137445c287e49",
+      "bytes": 1208479
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.md",
+      "sha256": "ab03b297082d03222576b8ca3f824c6d74745964731bb2efb8d15715d50b94da",
+      "bytes": 29318
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.8.pdf",
+      "sha256": "e915d9d81b8c8f7bee1605e5cd0881a3a848871a7c4bfa4aa7141a01eeb45372",
+      "bytes": 3369742
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.3.docx",
+      "sha256": "cec558e023185cc0f546821a59cc4fc8087c14339eaa58d34cc69de084c4e681",
+      "bytes": 2827662
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.7.docx",
+      "sha256": "5fc3cd98f5087b725d5882d2db57b0cc76463525825dde623ffecfe603a6b17e",
+      "bytes": 1041644
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.5.pdf",
+      "sha256": "e62a8c2d0801135201702d1a65012dd9b706cc25047d187843e58ec49987a8bb",
+      "bytes": 3341869
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.3.docx",
+      "sha256": "51b55d30cb89de9a5d0525e138f99f260b4cb9647dbe3f82ca466bfca2d42f1a",
+      "bytes": 1034088
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.4.md",
+      "sha256": "5611c14d25cc48bec70eb6df6394d060e354e154490d08799b09e50abad89ccd",
+      "bytes": 199342
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.8.md",
+      "sha256": "bb1389d83a713f8702018d99f77c715859969a984266feee25bd0cb04d805348",
+      "bytes": 43312
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.md",
+      "sha256": "e2c6999c1dd730fdc771d639f4e5f70865df0b8a1ea4f12f4eb7ed960d54c2f6",
+      "bytes": 177769
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.8.docx",
+      "sha256": "c79056fbc261879556dae8a25a2dba65fb1665d642923b2a94274abb55819314",
+      "bytes": 1043815
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.pdf",
+      "sha256": "6b8d8b11842fb8e9c59114fe257fbfa6610403f673798cb943745bcc3d256896",
+      "bytes": 1184341
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.5.docx",
+      "sha256": "0fc3644091bac27cbba44e8f5516a3e452f3e5d450a4ab9e1e6941c3f9aa6c0a",
+      "bytes": 1040886
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.5.docx",
+      "sha256": "619be898c24883542561a9b089c3e8ac5d5ba8e8d497318aa675a319da250b3f",
+      "bytes": 2895239
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.2.docx",
+      "sha256": "73c56b4ee8cb094d0efc7338d72921ba34b6a1f1611ec28e86f062dc29b49bcf",
+      "bytes": 54688
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.2.pdf",
+      "sha256": "cab176b0ef06604630ef68bfb312f83f2606d8a70ada96761d9149869c0af0ef",
+      "bytes": 220360
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.3.pdf",
+      "sha256": "8e505a6cd6983b92a8050942e40bae540c7da7bd678060b4f82c9adace022e7b",
+      "bytes": 1169062
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.2.md",
+      "sha256": "70bdb2dd23044ae3dc107c3e3c01a4442d95c9a75e8ac600bf4556786c0a4e23",
+      "bytes": 28875
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.5.md",
+      "sha256": "273206cd95d36eec1799b5188cef6098e2cb48fbb2cf503060574a1784b4482a",
+      "bytes": 39872
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.md",
+      "sha256": "3f6a8d731a9f7a95077db0807ec48b94783deef5f2e6d0053d773654a0372e7c",
+      "bytes": 35515
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.4.docx",
+      "sha256": "6fd44c490353585bf712e1c8c8e727eedede7f86ff70fd906a05c7989677b158",
+      "bytes": 2889113
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.1.md",
+      "sha256": "4f9c18eda2344de92a39b2eaee4c45d7e3975e320c47c44bee864d51b89b5c4c",
+      "bytes": 29497
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.3.docx",
+      "sha256": "82d3eb9540ecdfbff55d4ff083bfbb8a4590ad06402beb78db08cbc3a3bbdd67",
+      "bytes": 1039575
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.md",
+      "sha256": "92780a670e249e92f6204b86aa6c3e42eb3a49f7800dc5cedbae0f07aa0af297",
+      "bytes": 30358
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.1.pdf",
+      "sha256": "23fc9966bcea51b1fd70c2653923c0a8dc752873c2941aaf8f61759fa3205d1b",
+      "bytes": 221235
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.7.docx",
+      "sha256": "bf29102b74503ca12817b67e67dbc10e063d166d77e9d44a5915d1b106aad7a7",
+      "bytes": 2898206
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.3.docx",
+      "sha256": "4329463aca9d6260ecfc49ced60b17656026f269ca5782a3e0ab99800a245308",
+      "bytes": 2884007
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.1.docx",
+      "sha256": "275f2e89cbb942e7cf32e3cac7394611ffd7bb58f7ff039b046f8632f70b97a4",
+      "bytes": 2866188
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.pdf",
+      "sha256": "ef1b03cc760d876efa88f7dbd0b3e602e19cc84dc9d51d8a610506c10b818823",
+      "bytes": 3379538
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.pdf",
+      "sha256": "bc0c35bfb6ec27c1389219b349f90bab4a4dfac607db39a337dd0ae3353d669b",
+      "bytes": 1173783
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.5.docx",
+      "sha256": "eac44b4ac7ee142ba0043a3634554927fa6d6ae2ffeb2ef147278325e905de58",
+      "bytes": 1063280
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.2.md",
+      "sha256": "3b8ba98b70e44298a7423940b022185eacef37d67cde2dd57d33c22b19a8a4f3",
+      "bytes": 112299
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.md",
+      "sha256": "4d9a19af53b270f47c0a7e9893e7ec1ff8cc560e112369d159484f28b2f7e04b",
+      "bytes": 154269
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.5.docx",
+      "sha256": "f8883ab029b6d871b91de5004a550708eaf26a50c51cee77e56a7595cab6affe",
+      "bytes": 1041744
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.11.docx",
+      "sha256": "346f7b3cf4ad290ba13dfa18094b625bb4cd68373de994423da2e3f522952a7b",
+      "bytes": 1044326
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.1.md",
+      "sha256": "c2893eec21f9061252090f02df15246111aeeffc2cd4e07b336b504119f8f808",
+      "bytes": 162396
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.5.md",
+      "sha256": "3f7970f51178cf11fcccef98a77aa1c38f2fd2bbd3160eb18c53bbcbaa9a0be0",
+      "bytes": 29318
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.6.pdf",
+      "sha256": "975639557914a1d68ff53b5fa8597a742d1f4f926ddcecb872dc5bc681310d9b",
+      "bytes": 1251718
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.8.docx",
+      "sha256": "7ea4ef0b762343c4cc149649ba9470525ca23d3a5b554547390242780e0f79f1",
+      "bytes": 1066908
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.md",
+      "sha256": "8e8cfe469b5f148057fad90b0886064fd09934d5a12f3b459ff8780fe3abec7c",
+      "bytes": 33353
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.pdf",
+      "sha256": "64d137d70352be7d502f5b0064a862aed143c68321c912514e31b610a30f8ecd",
+      "bytes": 1301905
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.md",
+      "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034",
+      "bytes": 43740
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.6.md",
+      "sha256": "701e272a480dedd78236e23b5242e4a2e2d45f8d85dea0a185b9823951b3c7b6",
+      "bytes": 23900
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.2.docx",
+      "sha256": "77b6f80f24c747e0a81b622f1ee937180698b2f3adccc10cad18ce639d70771a",
+      "bytes": 1053951
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.4.pdf",
+      "sha256": "f20fd6d6e76571b13ae2f2eec1f5fa7387131dfeaf4ee3c6638ae662977cf105",
+      "bytes": 1223348
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.2.md",
+      "sha256": "c0ec29acfe8099c32a8203b03ad04e9ebf7b38ee6319cbed5487199afbcf02f4",
+      "bytes": 29805
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.6.3.pdf",
+      "sha256": "a746b789a9e9ed11c3525bc0593518c94958aebf053222939529c12145af18e4",
+      "bytes": 3236622
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.2.pdf",
+      "sha256": "1548aa3a71d5e85be710372cd35a64cc65d074891cd569aa6d5fee4532a85b10",
+      "bytes": 577856
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.7.md",
+      "sha256": "876cd173943b79b68a777d407b50d7052d38c7a47e15cad464595f530b570ed7",
+      "bytes": 47780
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.3.pdf",
+      "sha256": "2992b0e3a6fe0872ce8cebfcce87134b77a35bd3ad730db78cc760b87170e6c0",
+      "bytes": 2947465
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.1.docx",
+      "sha256": "3a85dcf379838c8e10cce2c5c78ca36edb4360957500785cd1ca049e04d52e65",
+      "bytes": 1052249
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.2.docx",
+      "sha256": "9748e390dc83c3a842c936f2ec238c11ebb0947d3cf026422af0a91732d63432",
+      "bytes": 125231
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.3.md",
+      "sha256": "d8572173ab5eb6880e0f64fb0d3d8b6bd46623a0eea4d3557735cc8140509075",
+      "bytes": 29805
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.docx",
+      "sha256": "28f257e81ac7bba5e5a4baf55d195a8f769147069f68a554240a09977450179c",
+      "bytes": 1044207
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.7.docx",
+      "sha256": "08adf73948cb3c548f41d8060baf9f2ce80d2a361bef7f7414ff11f6fa415017",
+      "bytes": 1064566
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.6.2.docx",
+      "sha256": "0240254a60a0b3de5fbf42d68b27a6f66dbcce751d25b43d819cf25d4cca2ba2",
+      "bytes": 1034052
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.4.docx",
+      "sha256": "ca2d76fcd3c87afcd8ecfdbe5a70b60cc6e56308a446f17ef80f374a566126cd",
+      "bytes": 1039751
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.pdf",
+      "sha256": "a0ddd2fb2cee7ba22e30b277d12644c3b36cdee3f5de92c52b70136ccc2772bc",
+      "bytes": 220706
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.docx",
+      "sha256": "22d84592293c7c0edd7e2afbdf4a626a25ecbf7e0256f9cdccb1eacc7942c716",
+      "bytes": 1069915
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.6.md",
+      "sha256": "1fa9e50e7eaf11d87012475266bd5d8fa5af76c1eefdcf58fb1fb3d5f8de5408",
+      "bytes": 40467
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.4.md",
+      "sha256": "e50451618e961d93d0c14a20de1f880d3b2f6d66570c677c6aa63fa83e457794",
+      "bytes": 137991
+    },
+    {
+      "path": "downloads/diagrams/lasting-capability.pdf",
+      "sha256": "04bf72a6909d16a3a617db1c25b913302e282e12323aab0cb14ddf4b58ae4d89",
+      "bytes": 63926
+    },
+    {
+      "path": "downloads/diagrams/OIBOK-Diagrams-Draft-0.1-A3.pdf",
+      "sha256": "7dbb44079e6efeb4e4ed2cafb12627ab80f95cfb4e898d76b3530b3bb6962cea",
+      "bytes": 567455
+    },
+    {
+      "path": "downloads/diagrams/README.md",
+      "sha256": "5f9ec98a6ec71f21ee5467a7f8cf09e250b13e5724f9e38e070cec568dc328a9",
+      "bytes": 2453
+    },
+    {
+      "path": "downloads/diagrams/evaluating-change.pdf",
+      "sha256": "246b322bce91f7cf5a68846a3d08cec4ae6e07f635e6febe3bf826589dc2f9c5",
+      "bytes": 63743
+    },
+    {
+      "path": "downloads/diagrams/connected-records.pdf",
+      "sha256": "2efc24450b548092066462d184b1d88c11a999985145ea18531cc52faf329814",
+      "bytes": 63927
+    },
+    {
+      "path": "downloads/diagrams/applying-oibok.pdf",
+      "sha256": "9d059182b4408c2a6e6f0b1c4be7e52329d106cc7cec2e491ecb02e3f046c950",
+      "bytes": 64289
+    },
+    {
+      "path": "downloads/diagrams/people-and-ai.pdf",
+      "sha256": "17a3ab901e1925c267e0abbe62263efc28627be14b6129765076001c2459680b",
+      "bytes": 64220
+    },
+    {
+      "path": "downloads/diagrams/accepted-handoff.pdf",
+      "sha256": "95cac87f67398068a3c2cdf12bcde91ecc1b51ed8388a53c0188971998ca1bf6",
+      "bytes": 64104
+    },
+    {
+      "path": "downloads/diagrams/overview.pdf",
+      "sha256": "ecf8ccc51cbac0c1069566c602feb91ec53cce66b1cf63b9ecee7da702f07a41",
+      "bytes": 63954
+    },
+    {
+      "path": "downloads/diagrams/shared-vocabulary.pdf",
+      "sha256": "570dc037500c5eb9bfce95ef4697d9f751b60469b7289630d53494f3ac5ab7b8",
+      "bytes": 63915
+    },
+    {
+      "path": "downloads/diagrams/resource-comparison.pdf",
+      "sha256": "a7ecd4c2433e479eb2ef43b613c18314e5e4fb8bca1ce3829677df811b682b54",
+      "bytes": 64046
+    },
+    {
+      "path": "downloads/toolkit/01-OIBOK-Practice-Review-A3.pdf",
+      "sha256": "fa302fae2b8b2d100356d74dbd46d09cc635cd589ecba38aef23f3c63035d1bd",
+      "bytes": 76892
+    },
+    {
+      "path": "downloads/toolkit/OIBOK-A3-Canvases-v0.1.pdf",
+      "sha256": "69c3d826f4277168f3bed39246cb7e323a675ecc4220bc8765ffee4cebb91434",
+      "bytes": 399181
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.docx",
+      "sha256": "df74b3eeb0ab1ae743afbf32550317115fce1e465f64e1757729d05bc9fff208",
+      "bytes": 71783
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Decision-and-Coordination-Canvas-A3.pdf",
+      "sha256": "984db41c41dec210c22b35bac06c500783ccee691fa72640bb5942d3f9d5b35a",
+      "bytes": 85029
+    },
+    {
+      "path": "downloads/toolkit/01-OIBOK-Practice-Review-v0.1.docx",
+      "sha256": "2a6f2b27e58949fa95f599303c86fb90f957c4472fc3a25751013845ba00bda6",
+      "bytes": 67612
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.2.docx",
+      "sha256": "119d42c580575f9f2c117091e8a03afdd3a9e0e8d0b7dc72e97cfc95daa866fd",
+      "bytes": 69379
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.3.docx",
+      "sha256": "de68e1c3e53eedbb269f1eb90fb3ef28472f96f62e99e23b56bf897a8316eb6e",
+      "bytes": 70729
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.1.docx",
+      "sha256": "34b42336a1b71f20163ed18b68d1f515dcf5fb2f0b742b0cae7089da31a9d136",
+      "bytes": 67167
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.pdf",
+      "sha256": "6e2c454ee0e66e85d9b3be1e1da030af2b37df12a6bd1d02b80e431ecd6dae84",
+      "bytes": 248595
+    },
+    {
+      "path": "downloads/toolkit/OIBOK-Practical-Toolkit-v0.1.zip",
+      "sha256": "6fe0e4206bb44a73c29b241d1948d6219863f96088b5a6a528a6a3e7adf1e058",
+      "bytes": 282371
+    },
+    {
+      "path": "downloads/toolkit/05-OIBOK-Outcome-and-Learning-Record-A3.pdf",
+      "sha256": "6d8da3239da60c6d3dbe26a37f8b8a9e8688906fca4f7e22129aadf7baffa4bb",
+      "bytes": 78606
+    },
+    {
+      "path": "downloads/toolkit/02-OIBOK-Context-and-Knowledge-Map-A3.pdf",
+      "sha256": "0a362b33cead3b837542a87375d1241f0fb2602096bb8a13c42cd8e221cf7d56",
+      "bytes": 82786
+    },
+    {
+      "path": "downloads/toolkit/00-OIBOK-Practical-Toolkit-Guide-v0.1.docx",
+      "sha256": "e33a4011cee29d75d47c29ed5b9312ec1336632007b3ab5c3bff125ac0f6f5cf",
+      "bytes": 65302
+    },
+    {
+      "path": "downloads/toolkit/A3-canvas-instructions.txt",
+      "sha256": "126bc24b9cffc465e5b10f6fa1a5b591c808223c9553e61d9762a770f2f0cb89",
+      "bytes": 2848
+    },
+    {
+      "path": "downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.docx",
+      "sha256": "6db44b403d16a66159ab6addc030af2d519c9e50226bb3cd72ffa06f88113a33",
+      "bytes": 66480
+    },
+    {
+      "path": "downloads/toolkit/OIBOK-Two-Case-Review-Draft-0.1-A4.pdf",
+      "sha256": "e3314c031f2474d5098b0b7bbf69efb8e9e332099da06806f0ca9be0b49aa435",
+      "bytes": 12444
+    },
+    {
+      "path": "downloads/toolkit/OIBOK-A3-Canvases-v0.1.zip",
+      "sha256": "d2824a428df853fe0f22b7836be300351aab33f077888782c87b8c9999c5c9b4",
+      "bytes": 602533
+    },
+    {
+      "path": "downloads/toolkit/04-OIBOK-AI-Opportunity-and-Work-Design-Canvas-A3.pdf",
+      "sha256": "5f8ece777a21ff2291391e0ffaed939b7a7a29d0a01c5af0770e6e1f5754f441",
+      "bytes": 78307
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "downloads/agents/booking-trial/prompt.md",
+      "sha256": "e8dd6a598e6a04e0b2f75e2171bc22f0a5b1eaeddda5d85a6df8eb45b4e67dd5",
+      "bytes": 1747
+    },
+    {
+      "path": "downloads/agents/booking-trial/checks.md",
+      "sha256": "15417aaeb7e2dc558192f04c102ce44cac002cd3de335cae99f1e16ec3d49760",
+      "bytes": 1036
+    },
+    {
+      "path": "downloads/agents/booking-trial/responses.md",
+      "sha256": "1fcbfcf8f32c8b2cbe7f64d97a2bca6b37a9f3b5bdbe0a44a83527e423bedffd",
+      "bytes": 5479
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/response-c.md",
+      "sha256": "404cda391330e714e3852b3eeebfad0a9e8acb772dfe30ab2f49256285fa4e96",
+      "bytes": 2027
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/response-a.md",
+      "sha256": "692888efa383ee72ebb456deb1532d59fb55a451694620e12776b1a67bd6480a",
+      "bytes": 1957
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/prompt.md",
+      "sha256": "9a4aa79c2470d494b4770598ed6f36dbfdfb3494ad7fb08e7d416a2cad3e5803",
+      "bytes": 1797
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/source-manifest.json",
+      "sha256": "2daa6a57c414bad77908c5496394fd11d4f561c9c77f650da28b24cdc89e1cf3",
+      "bytes": 759
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/checks.md",
+      "sha256": "33206d37ff271a65c4428b07c046b3d8e5e9a39fd6c92a5132a810d93e86a8ba",
+      "bytes": 1728
+    },
+    {
+      "path": "downloads/agents/booking-retest-2026-11-28/response-b.md",
+      "sha256": "86cc5f8d5bbb06298b5bdbc4f2711abe80d73b7c28541bcf80ff596db54f7003",
+      "bytes": 1946
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Source-Appraisal-Register-v0.1-2026-12-28.json",
+      "sha256": "ef13ecf2a38ec37253e1c1d8d8bcc38369504c81cc489a7118e027a07781fdad",
+      "bytes": 89985
+    },
+    {
+      "path": "downloads/research/ri05/MANIFEST-SHA256.json",
+      "sha256": "7a8749d22fcbf3bbbb063b2537c0ed57cb4c73579c60900f74afcfbde6a7cf86",
+      "bytes": 7890
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.pdf",
+      "sha256": "edf6d2aaa3ee6748037acb497369f9e2ea31617ac3be3fdf7153032d5c8ca077",
+      "bytes": 52906
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Publication-Validation-v0.1-2026-12-28.json",
+      "sha256": "b024bb66e850946dd7c00a9f7db5e4a99d6dec752635953c5b05cd5bfdb9b46d",
+      "bytes": 6354
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "668eecd6d1bd51b2442efe8f2dc5972790238b3f36f06690a22d02fd05d4416c",
+      "bytes": 13493
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.pdf",
+      "sha256": "2e89cdc8d2d9b20e97bb17c46043fcb16f2874ff425005570a708b106292e4a3",
+      "bytes": 70228
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "1612cf3a4a843bacdbb8985d64f1a6d612a4e57a8cd0988e53858eb3c8176c6c",
+      "bytes": 23798
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Review-Package-v0.1-2026-12-28.zip",
+      "sha256": "7ac0a0edbac273af4bc261c890ef7db7678845334326e2a29ef1837404a8206c",
+      "bytes": 447783
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Claim-Ledger-v0.1-2026-12-28.csv",
+      "sha256": "7958887bc4f0053724ad24dd6a7e3bd579f5fae3fbe4de4df7adb13c475db115",
+      "bytes": 8160
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md",
+      "sha256": "999f7083f9f235f782e02d77d7991e8422b99ec345cdc3855d91039f12bccfb9",
+      "bytes": 10304
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Human-AI-Comparison-Record-Template-v0.1-2026-12-28.json",
+      "sha256": "19f3091510407fc2a8b4e5682e614a94dffc3d6ae58341b67d4af0b8b7689852",
+      "bytes": 2938
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Publication-Record-v0.1-2026-12-28.md",
+      "sha256": "4b0bc64cbf46a2f9d79e9b64600758881944187c148586633c5c508d72a6c91a",
+      "bytes": 8018
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.pdf",
+      "sha256": "e915bdf5a6ee9b24a95a760ff8dd569f586dd66aa9145df173f30fcf0bf6c1f1",
+      "bytes": 56903
+    },
+    {
+      "path": "downloads/research/ri05/README.md",
+      "sha256": "024a8124e25642398531ad872fcaa928f11099a10270dc3f9e40f52922eed68e",
+      "bytes": 2097
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "7d057d4fe3d1c62500c76de9c2e70baf8c7538e7ae38fff710f1a533afe7eac2",
+      "bytes": 11251
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Executed-Audit-v0.1-2026-12-28.md",
+      "sha256": "456abc1e84cdd5c585b079c58f2d4d57531ddece86a23b8856412ddb3024cedc",
+      "bytes": 7091
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Source-Appraisal-Register-v0.1-2026-12-28.csv",
+      "sha256": "cf6547fbc72fd8757e2226aec3ef1bbdbb2c2021fb58e445c71fe24321ced2be",
+      "bytes": 63920
+    },
+    {
+      "path": "downloads/research/ri05/OIBOK-RI05-Source-Appraisals-v0.1-2026-12-28.md",
+      "sha256": "eb8b4975f682c20b40d7f4231a93d2044737d2c09f17c8c6dcf7e01231f9df00",
+      "bytes": 37508
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Claim-Evidence-Matrix-2026-12-28.csv",
+      "sha256": "b996116a1d3a2c752017e5583e380759d172c64d42707141da6e2ede611299cc",
+      "bytes": 3392
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Manuscript-2026-12-28.pdf",
+      "sha256": "eb5617d4147d65ce186f4404d8d73b28b2db1a90b2278a7b336a42151340ba96",
+      "bytes": 145767
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Claim-Evidence-Matrix-2026-12-28.md",
+      "sha256": "f1d8265ae1dc322f1e1cc8689d11375e0dde7419a65ee74725c840c04094e503",
+      "bytes": 3832
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Baseline-Manifest-2026-12-28.json",
+      "sha256": "231752398ba3abf171fe55579d3c6458e6f56e6850474c525f1d3457cd91748c",
+      "bytes": 18936
+    },
+    {
+      "path": "downloads/research/ri01/README.md",
+      "sha256": "5337735d731eb0a0d130ba237868a95b3a8a7090fcc731ccea8065cca7060f43",
+      "bytes": 4994
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Review-Package-2026-12-28.zip",
+      "sha256": "dab28075b02c9adb690f02f7aa2e9571f2e85236af3e9312062396225ff3e489",
+      "bytes": 231725
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Search-and-Retrieval-Log-2026-12-28.json",
+      "sha256": "7ecb599c5da4593b90124badc19344abde02548a8d0b1a9c03a22ce046e74ed2",
+      "bytes": 23252
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Manuscript-2026-12-28.md",
+      "sha256": "fdc3f88158aaf4999b1142443897990b42b066ba9e44536b2f5d2ccad877dd1e",
+      "bytes": 86996
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Hypotheses-and-Study-Design-2026-12-28.md",
+      "sha256": "3d1cd171f50c10b5ec9e4ae555cbafd5ee747065acb6f4842da250905c58f620",
+      "bytes": 18528
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Corrections-and-Version-Audit-2026-12-28.md",
+      "sha256": "2ebe5597111ed2502d5976def57b8280fd2c2644711fc2413f316b7910c0c2f4",
+      "bytes": 7706
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Evidence-Register-2026-12-28.json",
+      "sha256": "b0c47f34c4cfaa5318afeea59b688fd4caa3c45c826c475c7aaa5f952947c2a5",
+      "bytes": 102325
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Evidence-Register-2026-12-28.csv",
+      "sha256": "74b56f85979a4b5720d4a157ea0ec50a81a27dae2d6e4247e762025f774672a0",
+      "bytes": 76657
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Blog-Draft-2026-12-28.md",
+      "sha256": "20b9aa2a92da9f724b0a08d0fe23a91906fce2ab9759ed63ffee43c2e9b8c1fb",
+      "bytes": 8613
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Review-and-Validation-2026-12-28.md",
+      "sha256": "2509821c818c67f6f5657a01ae6faa3e43c3c5625de71dfc8828de53cc7e5ca9",
+      "bytes": 7052
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Proposed-Amendments-2026-12-28.md",
+      "sha256": "9db0d871301588c5329b30f7655bf56b5665a6ca7a193adae3232cd415df1354",
+      "bytes": 20182
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Proposed-Amendments-v0.2-2026-12-28.md",
+      "sha256": "03e57abcdeef46a88f15351263d947b1b6ae0a385d6a28ca933ff20a9956b8e3",
+      "bytes": 22226
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Executed-Method-and-Review-Record-2026-12-28.md",
+      "sha256": "e3a30813c47271ed4a7e4bfe45163c15d2b22d4af6a927346318612506d01cfe",
+      "bytes": 8997
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.pdf",
+      "sha256": "4c35704ad9f715c35bca4f75cd63e9611a7e7d1361c44fda0598fc1572900596",
+      "bytes": 131898
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Evidence-Register-2026-12-28.json",
+      "sha256": "0655a6a8189056ab4362954ac969b527285d56505b0f8727406e0ab755a46d73",
+      "bytes": 83549
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Baseline-Audit-2026-12-28.md",
+      "sha256": "a6a2c7ca5604cccbaed9899dd100a1dd74d3408a8e3c70ba2cc80f29736b1b19",
+      "bytes": 18880
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "c158bcf805a5cb8913f763adb196df56f1a9591bc07dcb696a329964745e316a",
+      "bytes": 21278
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Review-Package-v0.2-2026-12-28.zip",
+      "sha256": "3164a4c07178a495c5785cbae97a0075cac69e14061a7940f77d5659601a762a",
+      "bytes": 363211
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Executed-Queries-2026-12-28.csv",
+      "sha256": "b1dab4788de33779f68e576384a47cb5a5c5b49e988c62b5250b6fae30b050dc",
+      "bytes": 9523
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Claim-to-Evidence-Matrix-2026-12-28.csv",
+      "sha256": "389f5539354dc7d4e198dd7b92cba9f544bcf4f7279a515222e98cdba7253938",
+      "bytes": 2479
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Evidence-Register-2026-12-28.csv",
+      "sha256": "bc24eaa43c4b8a9843f7c637fb02c9dde212adbfe0c3497a7a358a97e8540cc1",
+      "bytes": 50459
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Search-and-Retrieval-Log-2026-12-28.json",
+      "sha256": "125ca5c2e4aaf8190289dac3a761aeae930cfec20bc7860a0eb27df09e02080f",
+      "bytes": 200477
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Review-v0.2-2026-12-28.md",
+      "sha256": "0b7c27fdbf3b4bab2727564e46822300a6ffdd65639daaf673538a940bb26890",
+      "bytes": 43421
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-README-2026-12-28.md",
+      "sha256": "e1af31148d5f38fc3985e410280c916810426c84c0a2695e286c4bb711d627a9",
+      "bytes": 7516
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Review-v0.2-2026-12-28.pdf",
+      "sha256": "b546e25ce94abc90e010fe36104cf82e732a61edca831324757b09d5bf00119d",
+      "bytes": 126426
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+      "sha256": "0695c5cba5d0e044b62c7efbdb3cd664e9a579367520afd7ec0961ff0a978342",
+      "bytes": 35786
+    },
+    {
+      "path": "downloads/research/ri02/MANIFEST.json",
+      "sha256": "bfc4a835c7cfd241dd3b849d38ec6c4e3f6b6bfefe24f98715af78f7bfc90bbd",
+      "bytes": 3415
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Baseline-Manifest-2026-12-28.json",
+      "sha256": "86f8b5777d578e72c7924bc85bf2bea2d3d6bd6ab4ec7d56a1c24a7248124ec2",
+      "bytes": 85276
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Observation-Template-2026-12-28.csv",
+      "sha256": "b8266d851fd119c96ba9034c5e9b94d2a90301f1361f23e4e50b8a7613b639fb",
+      "bytes": 402
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md",
+      "sha256": "833c94923db4921b3adb4080c3e9620aaa418a231f41f4c45f7d6a854234db29",
+      "bytes": 23657
+    },
+    {
+      "path": "downloads/research/ri06/MANIFEST-SHA256.json",
+      "sha256": "ebed9e968eb544932fe0759870d7e61c45f308675fd0311d588bc789575e3be6",
+      "bytes": 5275
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Publication-Record-v0.1-2026-12-28.md",
+      "sha256": "da8c481860ad81c309bab59e0ead2a893a1a7f60b458ab5a47da820f75c2ea15",
+      "bytes": 8322
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Publication-Validation-v0.1-2026-12-28.json",
+      "sha256": "09660a8e592af62d498ed2116fe3df4ee2d2b39c0a55fd7ef6f7a17d69e7ad7d",
+      "bytes": 3148
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Baseline-and-Protocol-Manifest-v0.1-2026-12-28.json",
+      "sha256": "3c5c63f334b533f61c3310a83fe4985e1d9d7b51b8633875e9b54cc5a8f8af7e",
+      "bytes": 7035
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.md",
+      "sha256": "87fb641326f8720109e8da84649197a3d14d684be1b0ea0de4b790413651cbfe",
+      "bytes": 28662
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "ec92c15ed911f6d63c94698ddab91ce1d06ba868b20b25a4cca9b9160f97c530",
+      "bytes": 28912
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465",
+      "bytes": 10941
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.csv",
+      "sha256": "f7893037feabece794f1e26ec2c70a9db944716f755559a2d4f4edc06068aae4",
+      "bytes": 26406
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Representation-Evaluation-Template-v0.1-2026-12-28.json",
+      "sha256": "a05ef988d11367ec3a2ad6cfbe4cae1135e5fc104e13c3d167211c312c10dd88",
+      "bytes": 4325
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.md",
+      "sha256": "3cb9e07a9fcc741b100f6dc094743b02649638a09256048d92d3ab70326d3c1f",
+      "bytes": 17343
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Review-Package-v0.1-2026-12-28.zip",
+      "sha256": "afb7270707bdad60a7804083f93b957bb08108a9565d49bcda51476684c2a82f",
+      "bytes": 279025
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Critical-Review-v0.1-2026-12-28.pdf",
+      "sha256": "d203cd7605e4c11d57bdcb50ff2eb6a875dfbc9c69099cc1948b1779299a4ef0",
+      "bytes": 80178
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Executed-Audit-v0.1-2026-12-28.md",
+      "sha256": "5c52ba7a9326146c9896d600ed8ad88f6dcd8146798aee5848f4178261550577",
+      "bytes": 6760
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "154b7d16cca75c4a6ba86d1af17fb14bca9971f39fdbabbae197aebc3c21cbe8",
+      "bytes": 14435
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Source-Appraisals-v0.1-2026-12-28.json",
+      "sha256": "268ad0487a75837b2bf94d7b854f707cdbcb375464b7e36ad9336da7f82b8962",
+      "bytes": 36693
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.pdf",
+      "sha256": "01cbaeaf32e8d02b5a46599b49717653865f5711b6859dd6811f711735fa9b40",
+      "bytes": 58662
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Claim-Ledger-v0.1-2026-12-28.csv",
+      "sha256": "d581405618e74f36b8a4fe8b43dd94a5a7fe98b153494170649bfbc4827301e5",
+      "bytes": 5212
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Competency-Question-Worksheet-v0.1-2026-12-28.csv",
+      "sha256": "747e28c68c68abc07c1770f03036a59da8bce50745dd84f2088b31005254e9c9",
+      "bytes": 276
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.pdf",
+      "sha256": "2502614d0711c69806da9cfd76262f0e3550ec1ca8f4ae5d0c3e327a1918985f",
+      "bytes": 61382
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "dbe9cae12964bc3d4d25d5fe4a935c5297501d43621a96eec9e635d5b3a9a028",
+      "bytes": 7943
+    },
+    {
+      "path": "downloads/research/ri06/OIBOK-RI06-Illustrative-Test-Scenarios-v0.1-2026-12-28.csv",
+      "sha256": "0319a570eae6e6de1e7009ead97a8c2a015366055f261625e498d5ead26c7b3e",
+      "bytes": 2205
+    },
+    {
+      "path": "downloads/research/ri04/MANIFEST-SHA256.json",
+      "sha256": "5bb266e787caa98aac6c3ea7fe3fbdb8f63845bfa51261635d25dab7e12880b3",
+      "bytes": 22223
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Performance-Card-Template-v0.2-2026-12-28.json",
+      "sha256": "9610b3b61c4b16504c79c5385a5d23fe01a408cf77bbeb518f70701cd55e8a3e",
+      "bytes": 3980
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Performance-Card-Template-v0.1-2026-12-28.json",
+      "sha256": "3f202c934a153f1486b0428c9da11ad65f8d1ee6ec5329c2b46c746b24af13a1",
+      "bytes": 3862
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Claim-Ledger-v0.1-2026-12-28.csv",
+      "sha256": "a52e87bb32fc5264d5a941941a273be574c315e36bcaf30b860381b469b4426e",
+      "bytes": 7168
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Publication-Record-v0.2-2026-12-28.pdf",
+      "sha256": "8921cfe6ff24f20ddfa1639de3a026f0ea81d7b36eee75e2649721525988d363",
+      "bytes": 60293
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Publication-Record-v0.2-2026-12-28.md",
+      "sha256": "9d9eb8b96f4b27ec394a1bd605450492370cb80cbccbaf581173ca82322aac04",
+      "bytes": 9424
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Critical-Review-v0.2-2026-12-28.md",
+      "sha256": "ed7b9607f340dca115dff6755bbd885a23807442a9abc162ed901401356bf6a3",
+      "bytes": 31348
+    },
+    {
+      "path": "downloads/research/ri04/README.md",
+      "sha256": "7766c68cfce587674abde46fb88bc630b46b892ccf58233bb3d47bcfc28d82b6",
+      "bytes": 4139
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Performance-Specification-v0.2-2026-12-28.md",
+      "sha256": "213b52bb76458cb46c81ebad6f383ec0220d5d38269a838c260c25057a9b7b0b",
+      "bytes": 18299
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Review-Package-v0.2-2026-12-28.zip",
+      "sha256": "1fca09c1cd787e35e4fdbd7144ea4561862fe88a7ade8dc1f2bbc106b0701409",
+      "bytes": 4009606
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Claim-Ledger-v0.2-2026-12-28.json",
+      "sha256": "e7daf1ebcefad22f6b81d5046c4b13c1147daf73b683cf17544dbba6dcf6628a",
+      "bytes": 10486
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "140c74ea5f918fd8ad150a8db82c9611e1318011294350a7bdb717de7c909667",
+      "bytes": 10192
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Publication-Validation-v0.2-2026-12-28.json",
+      "sha256": "1cf4e4c1b6a01c66afb98a1494f3e8d3cd5c110e217629b1593ac498a25e5023",
+      "bytes": 8954
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Performance-Specification-v0.2-2026-12-28.pdf",
+      "sha256": "bec0e346ae92e6fba7604728445001ff76f2886abc6d9b1e19eaafd17f823a5d",
+      "bytes": 62689
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Study-and-Integration-Plan-v0.2-2026-12-28.md",
+      "sha256": "7081ae32b50b0cf098e9f90d2a98b24c9a41df26ab1d8b74e6c265fa66a76168",
+      "bytes": 15744
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Claim-Ledger-v0.2-2026-12-28.csv",
+      "sha256": "9dd4d37eb8f6f502587a327b7b575083a580c92d97dffc473001c48803262170",
+      "bytes": 7437
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Critical-Review-v0.2-2026-12-28.pdf",
+      "sha256": "1bd8ddb45c704694499b6be68783c2a5ae454c8fea27e824bffbb39b0856505d",
+      "bytes": 104890
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Study-and-Integration-Plan-v0.2-2026-12-28.pdf",
+      "sha256": "9c41bf2ad71ffbd1ea71b7b45474a396c11710259066eb7fe5906cb519b2314f",
+      "bytes": 60545
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-README-v0.2-2026-12-28.md",
+      "sha256": "6a019218ae40c84c57a02c3b0a173c6711ef818e1d3992d4b01384b4476fe41b",
+      "bytes": 7230
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Publication-Validation-v0.2-2026-12-28.json",
+      "sha256": "32da73a4ca10e83ef973913cfe8535ed84e326786c0901537bdac2eb3755bd22",
+      "bytes": 1963
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Decision-Effectiveness-Specification-v0.2-2026-12-28.pdf",
+      "sha256": "b276e8c54038f09d5a7109484868addcd3ada0639dca7ed8805d351822fbc6ef",
+      "bytes": 71792
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Evidence-Register-v0.1-2026-12-28.csv",
+      "sha256": "71cc18ec91f0427d532a06fd915a72f872e20156e0f1c29acd16b2e0429e6b3d",
+      "bytes": 159691
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Screening-Log-v0.1-2026-12-28.json",
+      "sha256": "72faa3061b0fcc72eea967d60395130dd20e5045f801c9e4b830aaeba1fe5c10",
+      "bytes": 718831
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Proposed-Study-Design-v0.2-2026-12-28.md",
+      "sha256": "34cb648879f493aad3f2369f4e52bd821d860d3172b0bd91f04768f472e8d993",
+      "bytes": 15004
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Study-Extraction-v0.1-2026-12-28.json",
+      "sha256": "6fb6cb65fb56602aac3782322b15d4a9cd82640754a73a96ebeda6d8a56dca89",
+      "bytes": 237784
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Amendment-Log-v0.1-2026-12-28.json",
+      "sha256": "0425c8ace0063338bcf7dd40a42f42add585263d66455f8741f326a21c51eed7",
+      "bytes": 3692
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Evidence-Register-v0.1-2026-12-28.json",
+      "sha256": "39d0f396b05aa6eb50c9ad98feb1b24f335ad376f4cf4e2892b1951c65d8c575",
+      "bytes": 468746
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Access-and-Deferred-Register-v0.1-2026-12-28.csv",
+      "sha256": "a701da82a63bbba78414b33a96caba6c211fb9f6025a6c2804e93155968b89f0",
+      "bytes": 54136
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Decision-Effectiveness-Specification-v0.2-2026-12-28.md",
+      "sha256": "b52429f7a5ab5588c1a8a229af1c18ff3c01a03a0f1c605b657d19c97542ea59",
+      "bytes": 20555
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Citation-Tracking-v0.1-2026-12-28.json",
+      "sha256": "92eb4e3b8107c188e0ba97e2391e45bb287a740983a082728137bc84b3bd5489",
+      "bytes": 42156
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Form-Calibration-v0.1-2026-12-28.json",
+      "sha256": "d6ea360ec0cf3c25434205461b506fa7cc080997fb9e308f6780a94533d72dcb",
+      "bytes": 3467
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Sample-Lineage-v0.1-2026-12-28.csv",
+      "sha256": "ae503e26a5e284cef61ba5ba33cc13c4f522f8eefec7dc5da63f9d12ec890dd8",
+      "bytes": 10751
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Explicit-Record-Reconciliation-v0.1-2026-12-28.json",
+      "sha256": "fad915a38e0952a8acf6a745deef7749e714f51dcdfa992296f1f45175767772",
+      "bytes": 540
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Search-Execution-v0.1-2026-12-28.json",
+      "sha256": "2c92adcebb5d23b2218709e95e1347e895278fb43e1cc984ceb8565ab301cd25",
+      "bytes": 664875
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Integration-Decisions-v0.2-2026-12-28.md",
+      "sha256": "a7942fcc1c871bc239263bb65879b567a31af4414d3ab5eb5bbc43aada17138f",
+      "bytes": 10947
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Quality-Check-v0.1-2026-12-28.json",
+      "sha256": "0934df764b2b3bb368bbd80301ed4fdc32801b909adf85827b4ac3ba0991ba68",
+      "bytes": 1933
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Core-Search-Execution-v0.1-2026-12-28.csv",
+      "sha256": "39a7312504180aa28091c68f693a0069d3ad377cf65c5f7fe9ce8dbca491f1b6",
+      "bytes": 8896
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Integration-Decisions-v0.2-2026-12-28.pdf",
+      "sha256": "1ebe5fa9f3334bec7b0c2230a6c1368969aa88ad194375cfec4b749ce5b9ac78",
+      "bytes": 79393
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Metadata-Normalisation-v0.1-2026-12-28.json",
+      "sha256": "f0dcd4bb26316a751cc7fc54e5cdf34cedc242d0750eafa1ea1cf517946e01d9",
+      "bytes": 3105
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Evidence-Review-v0.2-2026-12-28.pdf",
+      "sha256": "701f1b4e8a209514b26c6e5d74fd228d4025cb5f9f3bd2453eb87c93d0637351",
+      "bytes": 89972
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Screening-Log-v0.1-2026-12-28.csv",
+      "sha256": "7e42f931498a1dc3abc2088cbab823a13dad468146cac6248f5c3e6f87f48768",
+      "bytes": 174158
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Review-Package-v0.2-2026-12-28.zip",
+      "sha256": "918d5631d5716d64885548fa0e9a49fce022e7cd61af312bccef2145b0692dc6",
+      "bytes": 933048
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Source-Access-Log-v0.1-2026-12-28.json",
+      "sha256": "b21406f426a82ca61fae3fadbec442cfc5e6af5d297323571f4f33933ba25b1a",
+      "bytes": 528578
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Evidence-Review-v0.2-2026-12-28.md",
+      "sha256": "f48c252903d1f8587c9e3d23a4cc9ff104f7338094ecbe4de88e1b7e3204b880",
+      "bytes": 33783
+    },
+    {
+      "path": "downloads/research/ri03/MANIFEST.json",
+      "sha256": "0cb5d2a7d9303f68007f99339e11042e4597821cb4bf066e12e32a60fccda041",
+      "bytes": 7256
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Review-Counts-v0.1-2026-12-28.json",
+      "sha256": "ab3a94698c86ae4f849c4ef2297446dce6f737f5d8eab8c6a0d5233141a61991",
+      "bytes": 923
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Proposed-Study-Design-v0.2-2026-12-28.pdf",
+      "sha256": "10a25245c93001f871afdf420448a4ac6918f282d0c458d369d695b7f46a55fc",
+      "bytes": 89262
+    },
+    {
+      "path": "downloads/research/ri05/protocol-baseline/OIBOK-RI05-Search-Matrix-v0.1-2026-12-28.csv",
+      "sha256": "40c38aac46cfa9b6e5504386f40903827cd566c1ee19f7187b3ca9370f2f526e",
+      "bytes": 1702
+    },
+    {
+      "path": "downloads/research/ri05/protocol-baseline/OIBOK-RI05-Baseline-and-Protocol-Manifest-v0.1-2026-12-28.json",
+      "sha256": "54f1986906855362e1f104f2cc8a5f1c44138a4b5f05cae3f75cafaa37f83c2e",
+      "bytes": 6454
+    },
+    {
+      "path": "downloads/research/ri05/protocol-baseline/OIBOK-RI05-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "e6a816a26c93cc719845553062fa683d885df929a97a41cb4d0d0ab092e6247e",
+      "bytes": 15690
+    },
+    {
+      "path": "downloads/research/ri05/protocol-baseline/OIBOK-RI05-Search-Matrix-v0.1-2026-12-28.json",
+      "sha256": "1ce2a507975ba772fd423019c9a279c3ab74cea74020ec8d63b422ca12692942",
+      "bytes": 3661
+    },
+    {
+      "path": "downloads/research/ri05/audit/practitioner-publication-qa.json",
+      "sha256": "7db468672fbbfae8c26bd60d6a6ed6b5932744024e290d0b683ce8675c4fde8d",
+      "bytes": 33085
+    },
+    {
+      "path": "downloads/research/ri05/audit/guide-visual-review-pages-51-94.json",
+      "sha256": "55d69bc9539aa0605e0e6491872e3de80859f6a6baabea407da2e093b06ed2ac",
+      "bytes": 27554
+    },
+    {
+      "path": "downloads/research/ri05/audit/unresolved-and-deferred.json",
+      "sha256": "784124940542848960a117fa63b2e2ec4c0dea63f37727c8fa1a8bf04eb5046b",
+      "bytes": 67561
+    },
+    {
+      "path": "downloads/research/ri05/audit/report-and-sample-lineage.json",
+      "sha256": "eed1b3a1b231cd42284e2d40b3ec9cfec0d9dd513211e9be58a049dc3b8a5f66",
+      "bytes": 18038
+    },
+    {
+      "path": "downloads/research/ri05/audit/screening-log.csv",
+      "sha256": "a77ebfe1df1ecd8d3abcec39bf6d56bae4e2ecca9030f5a08d438a6776f4fd8f",
+      "bytes": 148854
+    },
+    {
+      "path": "downloads/research/ri05/audit/execution-summary.json",
+      "sha256": "100da9f9e35d2f59406788364c3a80683a34bc37a90439114b63a4705e71f8bb",
+      "bytes": 25027
+    },
+    {
+      "path": "downloads/research/ri05/audit/report-and-sample-lineage.csv",
+      "sha256": "526e72a29ae02001533ce44b8652d2019a6fd135a183c5f7e0bc104255d2f8b3",
+      "bytes": 12267
+    },
+    {
+      "path": "downloads/research/ri05/audit/guide-header-footer-check.json",
+      "sha256": "67eea0d8dda675a648bfee6d56d2945831f55c70bd4259861c41db792dc25a09",
+      "bytes": 55060
+    },
+    {
+      "path": "downloads/research/ri05/audit/screening-log.json",
+      "sha256": "b649c15248e253a78df06c61f2f406ae532cd99c540685e2d577943877840c97",
+      "bytes": 240056
+    },
+    {
+      "path": "downloads/research/ri05/audit/practitioner-markdown-preservation-review.json",
+      "sha256": "1aa1d0471178d53dc98b39fb1738284c9663cc20517e7ac962ed06e329722796",
+      "bytes": 1112
+    },
+    {
+      "path": "downloads/research/ri05/audit/citation-log.json",
+      "sha256": "bf31808ba5e238a455f8b69c06829dc62a7c660a58c4d24a2b6ce4432dd08132",
+      "bytes": 8130
+    },
+    {
+      "path": "downloads/research/ri05/audit/evidence-lifecycle-supplement.json",
+      "sha256": "7034db44aa85a27c233bd332db1e3ab9fe2a38b8fdee5edf3bad885ac60df5a5",
+      "bytes": 23964
+    },
+    {
+      "path": "downloads/research/ri05/audit/research-pdf-visual-review.json",
+      "sha256": "ccfc59ce45ff78552e2756aac2f9514c148467885ea80777a78c23962e0dbca2",
+      "bytes": 1407
+    },
+    {
+      "path": "downloads/research/ri05/audit/practitioner-structural-audit.json",
+      "sha256": "9618fea6e26ce5a70edada920a0c08bea3ac565ce3d02ededb1b21097603d074",
+      "bytes": 28445
+    },
+    {
+      "path": "downloads/research/ri05/audit/ai-consistency-review.json",
+      "sha256": "de80ca95a906b91f45304d235f0ffdf708586913ad4c93e32eb2d985d08448b9",
+      "bytes": 14038
+    },
+    {
+      "path": "downloads/research/ri05/audit/guide-visual-review-pages-1-50.json",
+      "sha256": "b5a690e6b9e80f90cc1650adb7e6341d71f7bbc1c304d38e162a0561ed53b851",
+      "bytes": 2100
+    },
+    {
+      "path": "downloads/research/ri05/audit/amendments-and-deviations.json",
+      "sha256": "b17a4fe939d068c6ad6be50e5fa8433d74acedbb63c7df1584cfb45127e2448d",
+      "bytes": 3081
+    },
+    {
+      "path": "downloads/research/ri05/audit/search-and-access-log.json",
+      "sha256": "b53f8a730e16607e8835624a2305715e738b29811e56072bec185c429a8dc9d7",
+      "bytes": 188858
+    },
+    {
+      "path": "downloads/research/ri05/audit/chapter-preservation-check.json",
+      "sha256": "8833be6564dd6424d9b0033d09dccc495cea6b516d338e23d7c5dc8ac556d1c6",
+      "bytes": 2366
+    },
+    {
+      "path": "downloads/research/ri05/audit/freeze-receipt.json",
+      "sha256": "e6511892386c223d7469fbe2cef31cf5c9c3295b5e5f6bb5b08ae3d94eef1452",
+      "bytes": 559
+    },
+    {
+      "path": "downloads/research/ri05/audit/evidence-lifecycle-supplement.csv",
+      "sha256": "58870fc54d64c0776975971f345491ac424acec31d65794ac6916eaec577eb0c",
+      "bytes": 17080
+    },
+    {
+      "path": "downloads/research/ri05/audit/lead-reviewer-primary-checks.json",
+      "sha256": "03dbeffdd212b613399f442cb685aa85778bf41091377ade766cac390b41679e",
+      "bytes": 3000
+    },
+    {
+      "path": "downloads/research/ri05/audit/register-preservation-validation.json",
+      "sha256": "c2040b9dd41845daa313b7092350e60ca50eaa887d29d965bdcea02dc7473f80",
+      "bytes": 477
+    },
+    {
+      "path": "downloads/research/ri06/audit/practitioner-publication-qa.json",
+      "sha256": "e5b0270b6e54889b946d1a2bbcdc7fccaa65fdf72bb702e48b7ee2504a52b29b",
+      "bytes": 18457
+    },
+    {
+      "path": "downloads/research/ri06/audit/final-consistency-review.json",
+      "sha256": "b71a540fa262edbd66104af409489d98537208eb97824acfc174dc0241bc3913",
+      "bytes": 25318
+    },
+    {
+      "path": "downloads/research/ri06/audit/root-search-and-access.json",
+      "sha256": "e45cbc0a07cfc7d308674b47740a8b8ef2b940df3200a6f83d921b7811c6c13d",
+      "bytes": 2808
+    },
+    {
+      "path": "downloads/research/ri06/audit/specification-review.json",
+      "sha256": "192990a516b1d003a4237ac0a79c137c16f6d2f79245200b367f6f338e826d21",
+      "bytes": 9486
+    },
+    {
+      "path": "downloads/research/ri06/audit/research-pdf-visual-review.json",
+      "sha256": "9ccfac351829a0643879b1825ca31f10cde2d70d939ee8680b4592ec4ffbfc07",
+      "bytes": 3028
+    },
+    {
+      "path": "downloads/research/ri06/audit/empirical-search-and-access.json",
+      "sha256": "ea7bd675511714529be1d229c07ab8397fc82eaf041e250471a5320b688775a5",
+      "bytes": 10626
+    },
+    {
+      "path": "downloads/research/ri06/audit/foundations-search-and-access.json",
+      "sha256": "990d4596f943d0d6dea1112f07d35b5216feae581b97de84a66c1258971f42b2",
+      "bytes": 7406
+    },
+    {
+      "path": "downloads/research/ri06/audit/search-counts.json",
+      "sha256": "eae2657d1c3b11b665795a8d702845bcb848867bce3ed47c4a95da3efdb62c7d",
+      "bytes": 338
+    },
+    {
+      "path": "downloads/research/ri06/audit/ri06-integration-preservation.json",
+      "sha256": "44493ae70351d4c333239690f1c492a4f10b3bcd1a8e4ca4e1494f25934c08ad",
+      "bytes": 1415
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Package-Validation-v0.1-2026-12-28.json",
+      "sha256": "6e647b9233e7db4175bcdcad1a19fb81de2a5d41739d603a311254bb61f19958",
+      "bytes": 8894
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "sha256": "355fea084440a6da0be792730da8046c3cd3ef09e5e415c5a1dd27a9e96922e9",
+      "bytes": 16227
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+      "sha256": "19884ce539ba88ac0ee8e8c487d379626f25d22ecd92262ec9846e5cd9286ca8",
+      "bytes": 628
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Amendment-Template-v0.1-2026-12-28.csv",
+      "sha256": "5a3a065c9ceec6a585f4342a2ebcdf7939ca3fd618b7cee1af13ba290bfef0a9",
+      "bytes": 363
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Performance-Card-Template-v0.1-2026-12-28.json",
+      "sha256": "22e681a0100284e259cae77c68f4fad1dde774e983692dec7dac0abf9215539e",
+      "bytes": 1559
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Claim-Ledger-Template-v0.1-2026-12-28.csv",
+      "sha256": "2e770612e3dca08cf22ce95f7c07d38a0a997bdc3e55ef22b1bdbba94455dd6f",
+      "bytes": 795
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+      "sha256": "33769949d13f8883ea3b0be24cc820d5a400108dfb678b299e7b42aaee070d80",
+      "bytes": 6864
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+      "sha256": "e86ff6c08bd6015b39a6032b7956743559f7f8a223fa2af3b10d2c3bb3d0fed7",
+      "bytes": 75700
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/README.md",
+      "sha256": "85bbee8f0bdfb2be531ba22448d05c3421653e2885fd9ebe884c6bd4c02bb6fb",
+      "bytes": 8561
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Protocol-and-Search-Plan-v0.1-2026-12-28.pdf",
+      "sha256": "eaac3088563d6e40bcd1ae0c4b25f061636ba0f9718a980a75478e3d57b1e6c2",
+      "bytes": 188099
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+      "sha256": "e336ed1da8c69f842bff76e21e226ef043f15a4a54830fd617327d90cf90d634",
+      "bytes": 622
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+      "sha256": "d9f3035df3b3dfb67ac0371beeb4d8ea285eb5ce8581dc647cb4a170ab78a887",
+      "bytes": 21157
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/FILE-MANIFEST-SHA256.json",
+      "sha256": "00eec03613d7b597e16f2192515ce3299a0fea4e057d9085bd3e08574d6ee11f",
+      "bytes": 3876
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+      "sha256": "453466f7937b21eeee8d0d5a049ca2806e00315a8ab80497b937a2fa7fe6d78f",
+      "bytes": 626
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+      "sha256": "05679a34e96bcb34e5ae65a7f72df768c495d416394b84722d4c1e9a6bde6e36",
+      "bytes": 761
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+      "sha256": "d7b3f720ebb4924ee3806463ac18c1bf8e99e0890463f6ad534cf823637c53f2",
+      "bytes": 34897
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+      "sha256": "71f0d036c931ecae8eb2131539a88e567606dcd90f6c71a4e7bf53f517970fde",
+      "bytes": 2335
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Preparation-Search-and-Access-Log-v0.1-2026-12-28.json",
+      "sha256": "773e34754b822f109a0e1b45b31f90639aac1455511df34768580ceedc319bd1",
+      "bytes": 40766
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "sha256": "ce97f5635bddbc9205201dc046586501acd9d8adb87c5dc37c65ca1d60cd004d",
+      "bytes": 22088
+    },
+    {
+      "path": "downloads/research/ri04/protocol-baseline/OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "75b6385fcf94bf74d0e7c426efc267f661d14e4ad3486b8d1fcf5bd15c65fc68",
+      "bytes": 30704
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-seed-counts.json",
+      "sha256": "c4a0374d4609a6f27a3e00254e3fc13a17bb9c4fd56fe85de93a7cab672f6a81",
+      "bytes": 3651
+    },
+    {
+      "path": "downloads/research/ri04/audit/MANIFEST-SHA256.json",
+      "sha256": "63d6291a65f82341a974b1119bdc70a42d5cea62e983abf4a63bb6e816a0b4af",
+      "bytes": 14108
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-provider-coverage.json",
+      "sha256": "86316e3c049ce99840b814b154647ba39b91164ef6d6d34c68145c46c3d24c5b",
+      "bytes": 5575
+    },
+    {
+      "path": "downloads/research/ri04/audit/search-execution.json",
+      "sha256": "6dc766341c7bc4a2f43079fa29fe2c8d98516b4f93d5d5f513acdeb5dd06e2f3",
+      "bytes": 680291
+    },
+    {
+      "path": "downloads/research/ri04/audit/cross-lane-retrieval-duplicates.csv",
+      "sha256": "1a228c58139e768dd077ef8089d416fe9a5296826a706d86334c622bb3c2d9e7",
+      "bytes": 12253
+    },
+    {
+      "path": "downloads/research/ri04/audit/fixed-query-checks.csv",
+      "sha256": "1890a3a1c8724707fe0cb6398be8926b67784a5eae658faa35b7efa13a20be16",
+      "bytes": 9555
+    },
+    {
+      "path": "downloads/research/ri04/audit/source-reference-index.json",
+      "sha256": "1162d5279563087d0a2d04212156d7017e87a15e430c7a4561e37e8507eee596",
+      "bytes": 257599
+    },
+    {
+      "path": "downloads/research/ri04/audit/report-occurrence-links.csv",
+      "sha256": "2e414612b4b4bf9597facc18aa44dafdea36143cbefa9cf15eb3c2d1f4c17eb0",
+      "bytes": 44675
+    },
+    {
+      "path": "downloads/research/ri04/audit/source-reference-index.csv",
+      "sha256": "08a120b245e286abc08bf3448df5a84a6afce9689347f363207dde5ee9f0594a",
+      "bytes": 104644
+    },
+    {
+      "path": "downloads/research/ri04/audit/known-items.csv",
+      "sha256": "758022ac56918746ecce2333a832d80827a619f3199c6b80cfd857fb05407d4f",
+      "bytes": 728
+    },
+    {
+      "path": "downloads/research/ri04/audit/report-groups.json",
+      "sha256": "b4b0f77876ac666e070f615e7052df7a8343aa466e4f8f04c80e0f7ffb00e4fe",
+      "bytes": 38799
+    },
+    {
+      "path": "downloads/research/ri04/audit/issue-correction-audit.json",
+      "sha256": "89c0662fd7d81f4fd07bedc2bf7fa94216aed3b8d1094113163cbdc8624cebf8",
+      "bytes": 11267
+    },
+    {
+      "path": "downloads/research/ri04/audit/related-report-candidates.csv",
+      "sha256": "17d8d643bd2f7a08e818572ac5c06fac732ef7ae4163011d331e6da07271635a",
+      "bytes": 805
+    },
+    {
+      "path": "downloads/research/ri04/audit/cross-lane-retrieval-duplicates.json",
+      "sha256": "f39010a592b1db23c5c28fe8c1b215a37d866c5e7098856bea0ac88b9226ec85",
+      "bytes": 16395
+    },
+    {
+      "path": "downloads/research/ri04/audit/report-occurrence-links.json",
+      "sha256": "d9abcc45216c2e6c84a63172a0ca94f9d907112a1955c6aadadb87797b24e63d",
+      "bytes": 96840
+    },
+    {
+      "path": "downloads/research/ri04/audit/notice-checks.csv",
+      "sha256": "910964f728a4dfca51c5a21233e0c7588c288fcac3cd91ef7b093c3cafb2d966",
+      "bytes": 21540
+    },
+    {
+      "path": "downloads/research/ri04/audit/audit-validation.json",
+      "sha256": "f9a5fe5541f6b7c246cc7d8cfa0948261fc3c29262dbcd26b0746022fbf95767",
+      "bytes": 6030
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-provider-coverage.csv",
+      "sha256": "e60a79d34f9e4aa13f3d36f53d2d19c5c8f426624220ce0327ccad4dbfd675bd",
+      "bytes": 4026
+    },
+    {
+      "path": "downloads/research/ri04/audit/screening-occurrences.json",
+      "sha256": "3abed5cd65f460789b1866246ed90c8a36cf2017d9a9beac10b23721fdb7acd6",
+      "bytes": 5996732
+    },
+    {
+      "path": "downloads/research/ri04/audit/README.md",
+      "sha256": "9f7ec5275142b2727695a5db8c16486186d80eb665d92ad70d309529a4341e17",
+      "bytes": 3971
+    },
+    {
+      "path": "downloads/research/ri04/audit/sample-dependencies.csv",
+      "sha256": "ae37ce58722c848540a76a47e7ef85f78e0632ff23748ab83f190f31ba649ad4",
+      "bytes": 23083
+    },
+    {
+      "path": "downloads/research/ri04/audit/notice-checks.json",
+      "sha256": "5bfbd905f4cfbf34039b3465a51df3777ca251198e536943fb8155583b2d9b5c",
+      "bytes": 32494
+    },
+    {
+      "path": "downloads/research/ri04/audit/sample-dependencies.json",
+      "sha256": "fdf73024f0b9752727ba8355d9d3e092190692516a0903e7ea8c869c4ebf93e2",
+      "bytes": 36697
+    },
+    {
+      "path": "downloads/research/ri04/audit/appraisal-records.json",
+      "sha256": "fc2910ebd32b7e512f776b4576df678db531f3a726552ed60559c3295842d886",
+      "bytes": 354108
+    },
+    {
+      "path": "downloads/research/ri04/audit/report-groups.csv",
+      "sha256": "a176080fb74b9c5f48dd4df65e85300ebd65fd25cc7e8ce703ca4cbc0a85aeb7",
+      "bytes": 19858
+    },
+    {
+      "path": "downloads/research/ri04/audit/amendments.json",
+      "sha256": "89b346777aa5c1e436ce215d3696a656ca2cba83527d28746d9d381e6adcf4de",
+      "bytes": 2409
+    },
+    {
+      "path": "downloads/research/ri04/audit/appraisal-records.csv",
+      "sha256": "27a4dc8b23f8810e01d8271812fdbdf6cb60b6dfdbd0074316d85af64604768f",
+      "bytes": 122843
+    },
+    {
+      "path": "downloads/research/ri04/audit/unresolved-queue.csv",
+      "sha256": "221b7f500e84ccafe76398857318fd6a3ffc4870bc3d591d40bf1f53af22415d",
+      "bytes": 289711
+    },
+    {
+      "path": "downloads/research/ri04/audit/aggregate_audit.py",
+      "sha256": "faf3488677019f18f1d975aadb95c3663d9c72f6fc0df4689b4fbb565553ff4d",
+      "bytes": 66236
+    },
+    {
+      "path": "downloads/research/ri04/audit/input-manifest.json",
+      "sha256": "06c429821b08390515bcd7b36a994ced043fb42c5a3cd7744d9ef7f6e33a4833",
+      "bytes": 15648
+    },
+    {
+      "path": "downloads/research/ri04/audit/screening-occurrences.csv",
+      "sha256": "90edbe3aa4f344e5bd498f645100cd8e4a8676ef378d40a9e523ead8934e8258",
+      "bytes": 1427233
+    },
+    {
+      "path": "downloads/research/ri04/audit/audit-summary.json",
+      "sha256": "1503c832fb48c05aa3b9dc4d9213ab383cf21fc14698717855058ebb8f840fe8",
+      "bytes": 9522
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-seed-counts.csv",
+      "sha256": "d766b1d0ccb6e9d33eb8d65ef56d8239dbf2cb08f874f41d7384373baa1812f5",
+      "bytes": 1245
+    },
+    {
+      "path": "downloads/research/ri04/audit/fixed-query-checks.json",
+      "sha256": "167a68468fc4966a9e6254ba2f5e2c4dec9dccd9522033200836060f33ec0035",
+      "bytes": 21413
+    },
+    {
+      "path": "downloads/research/ri04/audit/search-execution.csv",
+      "sha256": "b80b70abbb21b81b10df30f1e45a28f7cd092c25e6d358ad8523aa0bd943553d",
+      "bytes": 132128
+    },
+    {
+      "path": "downloads/research/ri04/audit/unresolved-queue.json",
+      "sha256": "21252add6ca8a8eafb4950bd3e92e22b2d27f39796c95077411dd8bf384b4481",
+      "bytes": 563048
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-occurrences.json",
+      "sha256": "b41f73088e2c8a73e0b4dcbb71d417c953ecf704169a19cdb6b371903ccdbac8",
+      "bytes": 3128662
+    },
+    {
+      "path": "downloads/research/ri04/audit/known-items.json",
+      "sha256": "510f56d125f45653aa3f010bce1a528d0d9859b7e9b3034cfe5845519be70e3d",
+      "bytes": 7497
+    },
+    {
+      "path": "downloads/research/ri04/audit/citation-occurrences.csv",
+      "sha256": "85cf462d2fc5cd697d287610fd6dc01c101bfec76243f99a3204473db96c602a",
+      "bytes": 638887
+    },
+    {
+      "path": "downloads/research/ri04/audit/source-id-integrity.json",
+      "sha256": "44330de866b755e78291f67498751e6c2cc1a9927fcc1318133743962e0c4448",
+      "bytes": 9324
+    },
+    {
+      "path": "downloads/research/ri04/audit/issue-correction-audit.csv",
+      "sha256": "fd0f6ac1f39b3a24fda05e139a29c0d82cd7ca91654d8e8c1dc34d1f4170a9de",
+      "bytes": 7731
+    },
+    {
+      "path": "downloads/research/ri04/audit/related-report-candidates.json",
+      "sha256": "f1740dd8ccb28dbfb6000dad36fe2fa4f891d7d3a434f5c2dd7c39c2e4fba879",
+      "bytes": 1028
+    },
+    {
+      "path": "downloads/research/ri04/audit/data-dictionary.json",
+      "sha256": "c1e538e7f8473123aade719326dd2e738844cd3f586abd20f1aeefe7e83d87ec",
+      "bytes": 1148
+    },
+    {
+      "path": "downloads/research/ri04/preparation/0-1/OIBOK-RI04-Review-Package-v0.1-2026-12-28.zip",
+      "sha256": "ed8494555b9bd7fec2291c5a1c63df60dd23623ed32c43c6aea2b974405e98c0",
+      "bytes": 1826604
+    },
+    {
+      "path": "downloads/research/ri04/preparation/0-1/OIBOK-RI04-Initiation-Package-v0.1-2026-12-28.zip",
+      "sha256": "5ca8be1f7d9bd21193b3b2b0668f974c29d11ecfc7f5d52975f294af73ae3794",
+      "bytes": 211811
+    },
+    {
+      "path": "downloads/research/ri04/audit/review_inputs/OIBOK-RI04-Performance-Specification-v0.1-2026-12-28.md",
+      "sha256": "cc8ac25a1ae8447de45c3d7652551835f90b1aa3c65cd50958effc0684e7b94b",
+      "bytes": 17741
+    },
+    {
+      "path": "downloads/research/ri04/audit/review_inputs/OIBOK-RI04-Claim-Ledger-v0.1-2026-12-28.json",
+      "sha256": "140c74ea5f918fd8ad150a8db82c9611e1318011294350a7bdb717de7c909667",
+      "bytes": 10192
+    },
+    {
+      "path": "downloads/research/ri04/audit/review_inputs/OIBOK-RI04-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "f329c12a3b75e38175a9db4623a76ea764d4b7af8ed929ba66478993852c8bea",
+      "bytes": 16442
+    },
+    {
+      "path": "downloads/research/ri04/audit/review_inputs/OIBOK-RI04-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "b1d8a1c064cd30312254bef77518f925276e030410f5fe476a69b2ad01279d57",
+      "bytes": 31123
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "sha256": "355fea084440a6da0be792730da8046c3cd3ef09e5e415c5a1dd27a9e96922e9",
+      "bytes": 16227
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+      "sha256": "19884ce539ba88ac0ee8e8c487d379626f25d22ecd92262ec9846e5cd9286ca8",
+      "bytes": 628
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+      "sha256": "33769949d13f8883ea3b0be24cc820d5a400108dfb678b299e7b42aaee070d80",
+      "bytes": 6864
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+      "sha256": "e86ff6c08bd6015b39a6032b7956743559f7f8a223fa2af3b10d2c3bb3d0fed7",
+      "bytes": 75700
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+      "sha256": "e336ed1da8c69f842bff76e21e226ef043f15a4a54830fd617327d90cf90d634",
+      "bytes": 622
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+      "sha256": "d9f3035df3b3dfb67ac0371beeb4d8ea285eb5ce8581dc647cb4a170ab78a887",
+      "bytes": 21157
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+      "sha256": "453466f7937b21eeee8d0d5a049ca2806e00315a8ab80497b937a2fa7fe6d78f",
+      "bytes": 626
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+      "sha256": "05679a34e96bcb34e5ae65a7f72df768c495d416394b84722d4c1e9a6bde6e36",
+      "bytes": 761
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+      "sha256": "d7b3f720ebb4924ee3806463ac18c1bf8e99e0890463f6ad534cf823637c53f2",
+      "bytes": 34897
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+      "sha256": "71f0d036c931ecae8eb2131539a88e567606dcd90f6c71a4e7bf53f517970fde",
+      "bytes": 2335
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "sha256": "ce97f5635bddbc9205201dc046586501acd9d8adb87c5dc37c65ca1d60cd004d",
+      "bytes": 22088
+    },
+    {
+      "path": "downloads/research/ri04/audit/frozen_inputs/OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "75b6385fcf94bf74d0e7c426efc267f661d14e4ad3486b8d1fcf5bd15c65fc68",
+      "bytes": 30704
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/amendments.json",
+      "sha256": "89b346777aa5c1e436ce215d3696a656ca2cba83527d28746d9d381e6adcf4de",
+      "bytes": 2409
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/queries.json",
+      "sha256": "ef041f7faf953e501fd2f21e431a3863d35f451c6edf51b5ecfe503ddc6a1000",
+      "bytes": 15323
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/screening.json",
+      "sha256": "2fcae0302d3f60988715bec779222aa30fcd4c6c90092dd7d197c80428970c83",
+      "bytes": 235270
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/summary.json",
+      "sha256": "ad6d52ff86ba7d31b4b373062f1ef56a7367ef3d9aaf79f7ca7347a9e453eaeb",
+      "bytes": 294
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/execution.json",
+      "sha256": "294a579105f00dc46adfaa057040073906b70279e724628379c5d9ed6520fb52",
+      "bytes": 104945
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/known-items.json",
+      "sha256": "fabe9f128e03253f972a7652c2e090332e5a010f131328b6ceddfd85eae390b1",
+      "bytes": 1337
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/citations.json",
+      "sha256": "1d7c773af9d77378aabc8e4657de4257290c1db8104d72fb0158a24e03476a7c",
+      "bytes": 314542
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/methods/studies.json",
+      "sha256": "7c03122787bf65d841e83634d564be3e7327daf8cb8f3dc19a28b137b55a373b",
+      "bytes": 38501
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/interventions/screening.json",
+      "sha256": "11ff8137e8ad38d73e1c85009aae34e2fc8cd5f618bce1d6bab50603afbf0f42",
+      "bytes": 129426
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/interventions/execution.json",
+      "sha256": "23ee32ed711b09543e3a81c46e754b4c252631ad500dcb3a28593437350921c0",
+      "bytes": 41580
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/interventions/known-items.json",
+      "sha256": "4d259885cd6bcc807e90547bf6352121eccec74e9a596aa7105bf747decac3fe",
+      "bytes": 1034
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/interventions/citations.json",
+      "sha256": "28beeb61992f31df6edd0a609f9cbbb8a7537dae04e7b23efcee1b5683ab7a43",
+      "bytes": 145462
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/interventions/studies.json",
+      "sha256": "67b70591a125490afd5ae35dde709dea7b14db7fce417110ff6bd21240a73c87",
+      "bytes": 39351
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/screening.json",
+      "sha256": "c9cdc530b5c0b247c298c952dbf74e66400b4523dc5eebd5ebe4854f9e10c4df",
+      "bytes": 274743
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/summary.json",
+      "sha256": "8561dcb862820b713f34740e8f9deceac5591948fb66a0201f4f5567555a0e5a",
+      "bytes": 1656
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/execution.json",
+      "sha256": "98b66a0342093bf5ee869f2e9756e98ff36adca9c3326c3aba7221d52acf8ca9",
+      "bytes": 131674
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/known-items.json",
+      "sha256": "99a4ef1317f0163f89da43eea62e7de6165b4fd27b651f1db5feaaa4dc8dd1c7",
+      "bytes": 581
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/citations.json",
+      "sha256": "149dafeafdc137a601cc819d0b60608f07b3ef144cb140be45bf35168cf82ac8",
+      "bytes": 39251
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/direct/studies.json",
+      "sha256": "152aca089f561104cace2708b6c121aa2f1d4f988013ec2b7fe7ef492e221893",
+      "bytes": 42080
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/screening.json",
+      "sha256": "32aeee22d7a6bdf72e446ae79ffffa665ebc936408da16fdf8ebdc542b18fbcf",
+      "bytes": 481207
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/deferred.json",
+      "sha256": "952b633e6168366908b960ba585505002bfd2248d5992b861513f04748034448",
+      "bytes": 274989
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/execution.json",
+      "sha256": "321d446ca9f35728c567a2f93639bb8d5e9a4b26f2d139033790a6f3b0b779d2",
+      "bytes": 127755
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/known-items.json",
+      "sha256": "30cb617e054dd9d6cfab53385deac3026f47251e374799205f10fdd93852d9ed",
+      "bytes": 1530
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/citations.json",
+      "sha256": "36fdfdc56aa5f141355bccd5b3276ac1c7506d2ba00aebfecea1a790223addd1",
+      "bytes": 324110
+    },
+    {
+      "path": "downloads/research/ri04/audit/inputs/mechanisms/studies.json",
+      "sha256": "a0ad369a4d8c00843c646579f850a13ef3eaae075a7b0eba2dbfeab1caad24d0",
+      "bytes": 49450
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Preparation-Source-Register-v0.1-2026-12-28.csv",
+      "sha256": "f59a93254da9c6663ec26af3a44cbaa0be24441237e1909147177091e03beddb",
+      "bytes": 11029
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Search-Matrix-v0.1-2026-12-28.csv",
+      "sha256": "72445969e05fe40148917a65e170451f7b8f83f6893f62fa79688fe35999dd80",
+      "bytes": 5109
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "7faf689c0fcaa47fbaab4a2fbcbe0698cf13412cb96ed5ecbda13f709c8d7ec2",
+      "bytes": 35554
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Preparation-Log-2026-12-28.json",
+      "sha256": "93e8a56b1c8ad88db17a37cdff72fd94db7471faf5c317331dfca84bea4c40d6",
+      "bytes": 29353
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Baseline-Manifest-2026-12-28.json",
+      "sha256": "90924914a5c250fa5aabf0600c5ebd4711a0e7de6543310da12e19c2dbd80c21",
+      "bytes": 3564
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Protocol-and-Search-Plan-v0.1-2026-12-28.pdf",
+      "sha256": "fd3e859c72cc0079588ce6d259c0758b3a9b85e97dd50447ea7baa28748c3e7f",
+      "bytes": 181186
+    },
+    {
+      "path": "downloads/research/ri03/protocol-baseline/OIBOK-RI03-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "sha256": "ee1443a3e0af4bac859624b0388d7ddccc99636192715160c89f12f32ad720e4",
+      "bytes": 14109
+    },
+    {
+      "path": "downloads/research/ri03/historical-preparation/OIBOK-RI03-README-v0.1-2026-12-28.md",
+      "sha256": "c55da600e160232134d3dbd60e810b3b3ac29dbbd5b5cec19e880db1ff1f46e9",
+      "bytes": 5949
+    },
+    {
+      "path": "downloads/research/ri03/historical-preparation/MANIFEST.json",
+      "sha256": "6bc14233961992ead4eec101390015b15a880296540d08906a1eb6c4286cce99",
+      "bytes": 6593
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Decision-Effectiveness-Specification-v0.1-2026-12-28.md",
+      "sha256": "74e79a50d8a8701eed17264276a14c463e0ba962cb9d992c0fb79751d0d52ce8",
+      "bytes": 20068
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Evidence-Review-v0.1-2026-12-28.md",
+      "sha256": "5415fc53fd75d2bda8ce62abfe9414e52fcd5ad0259df2df553a174b948d4a06",
+      "bytes": 33157
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Integration-Proposal-v0.1-2026-12-28.md",
+      "sha256": "0caa4ae5b4ff181f4504f954eb601a06bddaf49d46a209f846e7c79cb4497e47",
+      "bytes": 9866
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-README-v0.1-2026-12-28.md",
+      "sha256": "c55da600e160232134d3dbd60e810b3b3ac29dbbd5b5cec19e880db1ff1f46e9",
+      "bytes": 5949
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Review-Package-v0.1-2026-12-28.zip",
+      "sha256": "64843c3b62702cfd5459ef48f6a8d425cb670bbf392ff4b0f0ed309d3eb82317",
+      "bytes": 923927
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Proposed-Study-Design-v0.1-2026-12-28.md",
+      "sha256": "5cefc793583f7f4c78ba895d75077187b0d8dd0a42798f6002ef69f318faa255",
+      "bytes": 14518
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Decision-Effectiveness-Specification-v0.1-2026-12-28.pdf",
+      "sha256": "ac767609fc3abb230cdc67399fa0505586fa06575ce53f83053183a346fc2e8f",
+      "bytes": 71350
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Integration-Proposal-v0.1-2026-12-28.pdf",
+      "sha256": "80e923e486d597863ff45ab67e5ddeec0bac39566f47e142017e7b24f2e015f8",
+      "bytes": 78166
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Proposed-Study-Design-v0.1-2026-12-28.pdf",
+      "sha256": "412388a9d2140cdefded2cd4489d4dfb078b793902cbe7947cc5acd8a4a60c74",
+      "bytes": 88838
+    },
+    {
+      "path": "downloads/research/ri03/preparation/0-1/OIBOK-RI03-Evidence-Review-v0.1-2026-12-28.pdf",
+      "sha256": "bd54ba66a83460df4510feb62b5dc979d7f1614794d04e127d54d26c02de9efe",
+      "bytes": 89235
+    },
+    {
+      "path": "website/brutalist-assets/credits.json",
+      "sha256": "77fee7bc8985618fd056dbc29794427b07ee6ee9dee0daac04aa275ed92a8321",
+      "bytes": 1636
+    },
+    {
+      "path": "website/brutalist-assets/national-theatre-stair.jpg",
+      "sha256": "f5126ef6b9cb2ba748c29000ca0d19e57fbb1b8943742b7a2fe00f8788e2b07f",
+      "bytes": 294062
+    },
+    {
+      "path": "website/brutalist-assets/hirshhorn-oculus.jpg",
+      "sha256": "4fba357b05a65b3f209162de55c5ee3dff14e1a0c9feedea76c139373023eae1",
+      "bytes": 272384
+    },
+    {
+      "path": "website/archives/homepage-previous.css",
+      "sha256": "417100b7e0df3025da3b47b22f4cf8c2a3d2ea7fd4249011fc3a84cd17e374ab",
+      "bytes": 23561
+    },
+    {
+      "path": "website/archives/homepage-previous.mjs",
+      "sha256": "e3b9a04f0fd8531320f8ccb040919634fcccd40e8cf2d8057681667271245485",
+      "bytes": 16069
+    },
+    {
+      "path": "scripts/research/build_ri05_register_update.py",
+      "sha256": "cd8f838f28587eb4b6e992c73105be282af11257ae8af7aaaffb90b4c8cfc256",
+      "bytes": 42306
+    },
+    {
+      "path": "scripts/research/render_ri05_reports.py",
+      "sha256": "2257b2dc028a2e04fbdb2ccbe63704079a8fa759ac205cf5b52b1e5cbda16317",
+      "bytes": 8173
+    },
+    {
+      "path": "scripts/research/verify_ri05_publication.py",
+      "sha256": "800c914eff60668630706f770a1922c0eaef06b05d0ee09cd0a4b723bdf6c82b",
+      "bytes": 5611
+    },
+    {
+      "path": "scripts/research/package_ri05_publication.py",
+      "sha256": "394b5d576e71e0760def0467766649cd77577e8a38e9b1d7e5040e6df1f50755",
+      "bytes": 2206
+    },
+    {
+      "path": "scripts/research/verify_ri06_publication.py",
+      "sha256": "f7de6c2a3fd5caa5795cf14663906bbf6d9ff48bdda832c406812d9ddd1c56a3",
+      "bytes": 14530
+    },
+    {
+      "path": "scripts/research/build_ri06_register_update.py",
+      "sha256": "198b4e83128a60ab405ffe3f3e8021b0d76bd5dc8334e276bfbe0f094ce8c309",
+      "bytes": 64440
+    },
+    {
+      "path": "scripts/research/build_ri04_register_update.py",
+      "sha256": "5280010c7484eee25079779bfb50c5d0de0c1ed3d017910ebe686e83e154c239",
+      "bytes": 47916
+    },
+    {
+      "path": "scripts/research/build_ri04_publication.py",
+      "sha256": "ef6b2cdbd2616bf574a61253387bb01aafcb5f82d6702a20b10a97155568d665",
+      "bytes": 22778
+    },
+    {
+      "path": "scripts/research/render_ri06_reports.py",
+      "sha256": "09d3df85f372ba0caa2adb8e239bea62d7ec372fd5fdbec49a46bf8e80e5acf6",
+      "bytes": 8173
+    },
+    {
+      "path": "scripts/research/package_ri06_publication.py",
+      "sha256": "fa72e85be39d0202966d86c5e93b9061d078d742a2144adff21537055a847ac7",
+      "bytes": 2206
+    },
+    {
+      "path": "scripts/guide/build_ri03_update.py",
+      "sha256": "207fe757689ca3ddb8a8e4e24c9280600bef00a545e6b3356bb59e0ff4509bbc",
+      "bytes": 12281
+    },
+    {
+      "path": "scripts/guide/build_ri05_update.py",
+      "sha256": "3e3bec81d8365d2892f11ad72c21bee8ddbae4a04ed1dc1d1a5a84a5ad3c38f1",
+      "bytes": 7790
+    },
+    {
+      "path": "scripts/guide/build_readability_update.py",
+      "sha256": "6cf2b905bb2fe21f805207ec24b3b67a90c44d7bb950923d0b3173dfaf1cd5c6",
+      "bytes": 9975
+    },
+    {
+      "path": "scripts/guide/build_ri06_update.py",
+      "sha256": "6ddbaba14417ff89370a2f66327b147320408faf8bd6c0f9d22f5ab5f6d2f38d",
+      "bytes": 14935
+    },
+    {
+      "path": "scripts/guide/build_adaptation_update.py",
+      "sha256": "e8bbab9f8dbf0d89412cd4f6c7b22d25446d1b29088ac0cec3477235b0796ffa",
+      "bytes": 6683
+    },
+    {
+      "path": "scripts/guide/build_editorial_update.py",
+      "sha256": "ec72a089239296ee864b58b59675340f0f166df2a32c65c1ba5116b4d7bf31f2",
+      "bytes": 14017
+    },
+    {
+      "path": "scripts/guide/build_evidence_watch_update.py",
+      "sha256": "3826ef4e26790dc177d6ac3a03c5cd867d5a225555a3eac7c5a3d9bac1625dfe",
+      "bytes": 5992
+    },
+    {
+      "path": "scripts/guide/build_ri02_update.py",
+      "sha256": "9ec23b074982ab9af7c00ed8d0985436602f3830b486fc68abd0efa4cb4ea60b",
+      "bytes": 10944
+    },
+    {
+      "path": "scripts/guide/build_origin_update.py",
+      "sha256": "7bfa88044bf387138fc3193a325f5982a3ee5162a014a16472d6eb17d8e9ef9d",
+      "bytes": 9885
+    },
+    {
+      "path": "scripts/guide/build_ri01_update.py",
+      "sha256": "5ea0fba5eca8b9a10f03d920b73fdbd27bac8c26a62d1b30d6a93d4eca65092a",
+      "bytes": 10943
+    },
+    {
+      "path": "scripts/guide/build_outcomes_update.py",
+      "sha256": "3dfc5fe241e644d9d51b16fa760a7fb9fd6dd8ab35e0e6a801f93c76a7cfcf72",
+      "bytes": 4374
+    },
+    {
+      "path": "scripts/guide/build_ri04_update.py",
+      "sha256": "ccd7339de85921e00fd627c3a2050bb9bccb2bba6734617d2d3692aa51a8b260",
+      "bytes": 16913
+    },
+    {
+      "path": "scripts/guide/build_workforce_update.py",
+      "sha256": "0e5d8f188b5b5b2113ef78d1c04d7cf756adcf4e230eaacf8d87c0496b672418",
+      "bytes": 12017
+    },
+    {
+      "path": "scripts/guide/build_delegation_update.py",
+      "sha256": "bcfb0bdf992b12eb07a4ea6008e69c36f11e6c5e5ee495d3025ee53371ded139",
+      "bytes": 19507
+    },
+    {
+      "path": "scripts/guide/build_learning_update.py",
+      "sha256": "03a330f965c5adadbbcce6c278a3a367ae99e6840d321cdacb64d877919e33b6",
+      "bytes": 5243
+    },
+    {
+      "path": "scripts/diagrams/supporting_figures.py",
+      "sha256": "4e9adc9dd37ab9fcf4d869f83212090185753ce3f04b85617fde07925e5f2d8e",
+      "bytes": 6638
+    },
+    {
+      "path": "scripts/diagrams/build.py",
+      "sha256": "930e5b71a8338683c565ec15737ebff7186e3fd1e624e8b4832f3534c63a0704",
+      "bytes": 1713
+    },
+    {
+      "path": "scripts/diagrams/README.md",
+      "sha256": "28e1e46135547539b27b945eba0f080cc921014c8d31b42269c51b189b88ee5a",
+      "bytes": 1287
+    },
+    {
+      "path": "scripts/diagrams/drawing.py",
+      "sha256": "cd30a33a0e7ca569e481a7ddeb9ae02c8ae55b404ca4b65992130059331b244d",
+      "bytes": 7514
+    },
+    {
+      "path": "scripts/diagrams/evidence_figures.py",
+      "sha256": "6bcf1f31ff5074cf28d96ed5b66b93588865f8c8d66d4b201ecfaeeead253411",
+      "bytes": 7473
+    },
+    {
+      "path": "scripts/diagrams/practice_figures.py",
+      "sha256": "ce314832bfdacb947a99d3f7f07281a58c7e5e27b83b82077aaaa0b30cdbf2a2",
+      "bytes": 9231
+    },
+    {
+      "path": "scripts/toolkit/two_case_review.py",
+      "sha256": "5cfebda526cbd14983511b3836c7def16fe3963032184b42c54edd9168b5246e",
+      "bytes": 3621
+    },
+    {
+      "path": "scripts/toolkit/build_outcome_03.py",
+      "sha256": "f96e63b81df9281c78fa714c67e2ba156b385b3241f231fe0fff14bc039545c4",
+      "bytes": 8056
+    },
+    {
+      "path": "scripts/toolkit/build_outcome_02.py",
+      "sha256": "b1a106cc7ce91095e79587f4d4c6eb7fdb1a042e4663757ef056cc1708b7f471",
+      "bytes": 10536
+    },
+    {
+      "path": "scripts/toolkit/build_outcome_04.py",
+      "sha256": "4f8b531b50f569b3e2f0123141bab8f5ebb06a840f70abe7df6e261d276fa431",
+      "bytes": 5944
+    },
+    {
+      "path": "assets/diagrams/accepted-handoff.svg",
+      "sha256": "6e56842bba269112ffd8a4497e802e96a88499dc7fae930029ab8054cd06da60",
+      "bytes": 10409
+    },
+    {
+      "path": "assets/diagrams/lasting-capability.svg",
+      "sha256": "d735b102335bc87e496fcf56276f9e946b3289c82b14e5118f6abc12a65cac6d",
+      "bytes": 9375
+    },
+    {
+      "path": "assets/diagrams/applying-oibok.svg",
+      "sha256": "6707876e35900a21336c4bf581978b04c3413e2bea448def649ded708189b7df",
+      "bytes": 11560
+    },
+    {
+      "path": "assets/diagrams/people-and-ai.svg",
+      "sha256": "73edfaf84f1caf292556e35f1fc15faebb788aec534c2cf111169045c9f46f66",
+      "bytes": 11108
+    },
+    {
+      "path": "assets/diagrams/overview.svg",
+      "sha256": "7a3306f8744d147b4760aa2488da8ce46c9986e5d8935b9e8175f61462e9ed6c",
+      "bytes": 9356
+    },
+    {
+      "path": "assets/diagrams/shared-vocabulary.svg",
+      "sha256": "eb7b870d9432289dfaad93fa8b006a503c0298691beb0a8bf7f7d7bc567d143c",
+      "bytes": 9519
+    },
+    {
+      "path": "assets/diagrams/evaluating-change.svg",
+      "sha256": "2d383f4253a44e534eb2fb9fcb15612385028f2b52e247d7dd8709ea04d766df",
+      "bytes": 7248
+    },
+    {
+      "path": "assets/diagrams/resource-comparison.svg",
+      "sha256": "52fb4511c627e83c76d9397d006a44db7375b2e48f9e9787f1ce9c67ef0a8339",
+      "bytes": 12592
+    },
+    {
+      "path": "assets/diagrams/connected-records.svg",
+      "sha256": "e8dfee9cefedc2756a7983e5b037045ac9cfebd06a207d11ccc530682740054e",
+      "bytes": 8494
+    },
+    {
+      "path": "content/agents/instructions-ri06.md",
+      "sha256": "242edfb4292f6cbfbf0b09e846cd7dddbeec16d13a79e38a52e1f4ff3f8cca02",
+      "bytes": 17138
+    },
+    {
+      "path": "content/agents/booking-retest-2026-11-28.md",
+      "sha256": "095a381554a81bcd6bbfd23b9bd28f32c03c5162d489b6964c53244cb20b7ac6",
+      "bytes": 5163
+    },
+    {
+      "path": "content/agents/booking-trial.md",
+      "sha256": "87730d661ccd1b0bd2ccb9ea8a24fde75fe8228058edf6e1a1967d99a4b0c73f",
+      "bytes": 4764
+    },
+    {
+      "path": "content/agents/instructions.md",
+      "sha256": "94fbc23b6df1d7b0f7974d09e4423a2b164f8dbc36e7a9b87bde55233cf4f054",
+      "bytes": 17138
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.5.md",
+      "sha256": "233a093cd463e7cbbeb42f4fd239992a36fb66f48f91373ebf9ceb53126e8839",
+      "bytes": 68054
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.7.md",
+      "sha256": "a517f80d72c06838978a957723c5ee4bccec52bcacae679114382df2365b69e4",
+      "bytes": 88389
+    },
+    {
+      "path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.3.md",
+      "sha256": "3a04bf49372fb3c06c5f3a70e6c9ee4202d041331277e4757c3be606bba65456",
+      "bytes": 182440
+    },
+    {
+      "path": "content/research/ri05-sources.md",
+      "sha256": "eb8b4975f682c20b40d7f4231a93d2044737d2c09f17c8c6dcf7e01231f9df00",
+      "bytes": 37508
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.8.md",
+      "sha256": "2e7380811a3f9d5e333422682424860ffb6a50798e3e3bb4493a8ec6db8ac43f",
+      "bytes": 96408
+    },
+    {
+      "path": "content/research/evidence-watch-2026-12-10.md",
+      "sha256": "cdaa15595d4a1b187cf16e6ea11e516c007e0439e13acfd1e4aa9de5aeea05ea",
+      "bytes": 17107
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.6.md",
+      "sha256": "891e7a6265780c590cad2b5df915b73bb4e15ba3109609f612774af2c2811678",
+      "bytes": 82746
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.4.md",
+      "sha256": "03b2c21e1b7f77c80d154ec187ffc5d18ac744b52ddd6fe0ecbc52245657d809",
+      "bytes": 118334
+    },
+    {
+      "path": "content/research/ri04-audit.md",
+      "sha256": "a9b7432111de0fe2eee12186fa2b86ea59ebb7e915123af585e5b851d369c3cc",
+      "bytes": 6256
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "sha256": "545d91a3b0057407eb1f655cca3cdfbf125e852829c340f5a881fd9d671685de",
+      "bytes": 54611
+    },
+    {
+      "path": "content/research/organisational-intelligence-measurement-assessment.md",
+      "sha256": "be9d9aa2e754b283cb21dddd0c1a752d1b3a2d1cd4bd5fed063e3cc751f03842",
+      "bytes": 8837
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.7.md",
+      "sha256": "14b9fb77d3f18555dbcfee918c5052941b5a5abea365de32589e96e1cd4c340e",
+      "bytes": 72484
+    },
+    {
+      "path": "content/research/integrated-evidence-notes.md",
+      "sha256": "e5c21cacf9b778e4e279f5444cd4679667892be32ff963a6716068b5f3a746bc",
+      "bytes": 65373
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.6.md",
+      "sha256": "a62fb480decba8f4e4734713d22500ac0c5ce3bbc690ccc8a419dc31047b2a6b",
+      "bytes": 58964
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "sha256": "a79cf005feddbefea7ce80f73f847049ada3727ccdab83411152e977f42341bd",
+      "bytes": 23024
+    },
+    {
+      "path": "content/research/ri03-publication-record.md",
+      "sha256": "9eaebf33e38f92a20da1fabf5a6c24271c5f84ada17817eaab710b856e42fa6b",
+      "bytes": 8374
+    },
+    {
+      "path": "content/research/ri06-audit.md",
+      "sha256": "5c52ba7a9326146c9896d600ed8ad88f6dcd8146798aee5848f4178261550577",
+      "bytes": 6760
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.6.md",
+      "sha256": "58086f07a231e98825a826bf517bedaea4ef3794a92979011d1daddf5203e5d4",
+      "bytes": 157966
+    },
+    {
+      "path": "content/research/Project-OI-BOK-VALIDATION-001-Final-Source-to-Derived-Consistency-Proof-v1.0.md",
+      "sha256": "22e7ec7d8390f43717378521e0a81ffca1b5de325ee6287d083fbb1cf44b593e",
+      "bytes": 9455
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.3.md",
+      "sha256": "eca28cb81d69068912555369d10f76ea310d4fe4eb6331abe4b1243607dc7884",
+      "bytes": 27650
+    },
+    {
+      "path": "content/research/evidence-watch-2026-11-27.md",
+      "sha256": "d7efdfd556b8839ecdf072e00ceb937fd0b052b55df4de51063a515f5f768d3d",
+      "bytes": 12726
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.3.md",
+      "sha256": "fe20febb41207223a32f6f481556174232d059247da8cdf31f1f0bafd5052229",
+      "bytes": 127315
+    },
+    {
+      "path": "content/research/capacity-and-outcomes-evidence-update-2026-12-18.md",
+      "sha256": "59e8c7aa9818f48f1fec3ba2b52a2855b3f62aa724014b37d60889e86162e436",
+      "bytes": 11975
+    },
+    {
+      "path": "content/research/chapter-one-pilot.md",
+      "sha256": "744963aca56d655de5845b61fe0716ed48d47dd8efdeaca9dca7b171a084734a",
+      "bytes": 5805
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.3.md",
+      "sha256": "a0a4e817f650f55eada28bd6e51286e925812840ba4554b431dfa1e9966f4ced",
+      "bytes": 113028
+    },
+    {
+      "path": "content/research/ri02-publication-record.md",
+      "sha256": "c580910ad8d11bbeeda21e056fc4390547a91f8d59590a5d607ee72c8081ae91",
+      "bytes": 9314
+    },
+    {
+      "path": "content/research/ri06-sources.md",
+      "sha256": "87fb641326f8720109e8da84649197a3d14d684be1b0ea0de4b790413651cbfe",
+      "bytes": 28662
+    },
+    {
+      "path": "content/research/ri05-publication-record.md",
+      "sha256": "4b0bc64cbf46a2f9d79e9b64600758881944187c148586633c5c508d72a6c91a",
+      "bytes": 8018
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.5.md",
+      "sha256": "5c6f521a9a0e04068598b8f643f933aef5a1e755ee6c2b7f4dbfbae0844d4143",
+      "bytes": 142603
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.5.md",
+      "sha256": "fac0cd88b397240435d8ca11f51cf8f65c9a16ffef452bab1da0016ee3ed8a09",
+      "bytes": 43629
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.6.md",
+      "sha256": "07c51d78bd0235f0f2cf71a578dfa6b1a11f51a6a03de9b3644ba820b9ddd488",
+      "bytes": 127945
+    },
+    {
+      "path": "content/research/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "sha256": "d265b7b035bd9213b77866e846bf7b2f35d988a4c9890513d0cee93ebdc6d9ab",
+      "bytes": 7549
+    },
+    {
+      "path": "content/research/working-with-ai-evidence-update.md",
+      "sha256": "3245e4afe7227d134fda991be9ce4dd259ca39407f12c18f90c2d21731590652",
+      "bytes": 13240
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "sha256": "12dade106216ea085f8b355442796f671e4c3758aea3c1cf74c4c3f83016faac",
+      "bytes": 108437
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "sha256": "c7f0ec9fb2172f13ae46771071e1bd9d2d4320b947ee9e7be19b0517978241b8",
+      "bytes": 121995
+    },
+    {
+      "path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha256": "ec314eddf94287be46b41feeaed4f4935238aed16dfd79f9adfd24494ac70c18",
+      "bytes": 175147
+    },
+    {
+      "path": "content/research/organisational-intelligence-decision-effectiveness.md",
+      "sha256": "7217c511bdda449f4d3630c9b354315aa46d72f98267799b5d68b9998ed1489d",
+      "bytes": 9090
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.4.md",
+      "sha256": "4435c508751bd9b7e4db63e7e6c55cca26a5d0fd88461875dba1238cc83712ed",
+      "bytes": 63918
+    },
+    {
+      "path": "content/research/ri01-publication-record.md",
+      "sha256": "1ec624ecf298d5acec210ed8d8ca46d6f439aa5fb280dddf1ad124da1c152c4d",
+      "bytes": 9186
+    },
+    {
+      "path": "content/research/ri04-publication-record.md",
+      "sha256": "b016a60978e6c5fa8cfe22640d20d41a55aa55e47a4bbe74d514929b3df6842e",
+      "bytes": 9496
+    },
+    {
+      "path": "content/research/ri05-human-ai-systems.md",
+      "sha256": "effd3e0af5e508a97409b05ddf35941b7368d205ce66bb5c1c0c0f93f5047a78",
+      "bytes": 4166
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.7.md",
+      "sha256": "59d26d00fd27319e76d8c7bfd3634453afb320c4dd208689ac3e734582ea15f8",
+      "bytes": 171321
+    },
+    {
+      "path": "content/research/evidence-watch-2026-12-04.md",
+      "sha256": "04c0a976d8faf1daf6693db5f4a6a3aee0b3e14a6e96ef3e8bdfd2272461273e",
+      "bytes": 31275
+    },
+    {
+      "path": "content/research/ri05-audit.md",
+      "sha256": "456abc1e84cdd5c585b079c58f2d4d57531ddece86a23b8856412ddb3024cedc",
+      "bytes": 7091
+    },
+    {
+      "path": "content/research/ri04-organisational-performance.md",
+      "sha256": "c753550ed3902cfa11d9c0d724954b5a9aa965a7cc5c12da19b636820711b3ab",
+      "bytes": 6076
+    },
+    {
+      "path": "content/research/ri06-organisational-ontologies.md",
+      "sha256": "e03daec76357d5d116f8fb93b2772348ad0e3c7e557d3a67f9f48c69e0d1d1ac",
+      "bytes": 6930
+    },
+    {
+      "path": "content/research/context-expertise-source-checks.md",
+      "sha256": "fe4b5960a5c2baabdcebe6233d8e470705dfa505955de3fda1b86fe25b178d93",
+      "bytes": 8541
+    },
+    {
+      "path": "content/research/index.md",
+      "sha256": "4f40d53e0ec5e24e5d2f1b60dbdf43134ab78ef198ea51761bd0aad9cd377852",
+      "bytes": 12705
+    },
+    {
+      "path": "content/research/evidence-watch-2026-12-25.md",
+      "sha256": "29744ec21e07ac5d1e9d77443d21010692a0acb52dc356e03ce59b3826ee8361",
+      "bytes": 10894
+    },
+    {
+      "path": "content/research/organisational-intelligence-ai-transformation.md",
+      "sha256": "8957297cac04e99e2adf9c6e63f31e291ea3d3cef61228daf61a6fe14f03cbb0",
+      "bytes": 9137
+    },
+    {
+      "path": "content/research/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "sha256": "dd8fe8e908d5b05375587b5e8a9e43684ab94ff616f651aafd63529b48c92366",
+      "bytes": 12965
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.4.md",
+      "sha256": "d95bdb9e2f73c44d2ab3fd30f15103d20b953b1b0020c7e9df01e7a46c135673",
+      "bytes": 130544
+    },
+    {
+      "path": "content/research/workforce-development-pilot.md",
+      "sha256": "d2ac3d35398b584a16674e616b91de14f705abe390338eb3aa2a43123e90eda6",
+      "bytes": 15596
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.5.md",
+      "sha256": "574f0b173354368d842a1008f9dcd254782e97bc28bce3e36b4b0b6e6792ef99",
+      "bytes": 123447
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.4.md",
+      "sha256": "ac76e2f4adfd4f30f317fdec99075b3e8f4a48eb7748b5b211a0d14b80c4f92a",
+      "bytes": 31272
+    },
+    {
+      "path": "content/research/ri06-publication-record.md",
+      "sha256": "da8c481860ad81c309bab59e0ead2a893a1a7f60b458ab5a47da820f75c2ea15",
+      "bytes": 8322
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.3.md",
+      "sha256": "c3bb1a39582c2e312eb6ebae70a90d3d0ca66c19d8b8aa41231dd7636cbd68d8",
+      "bytes": 57670
+    },
+    {
+      "path": "content/blog/from-ai-tools-to-organisational-capability.md",
+      "sha256": "b4f68a040b6d8b926f0a1787ee35a57b36368b34426165eedf946e8af2fe59e8",
+      "bytes": 10015
+    },
+    {
+      "path": "content/blog/intelligent-organisations-know-when-to-reorganise.md",
+      "sha256": "9fb1331fef0d761092ab8621fc752b84893fa523d5964bf418524ed58ad974ab",
+      "bytes": 8482
+    },
+    {
+      "path": "content/blog/why-oibok-exists.md",
+      "sha256": "3d76e2c3c35efa571da48c9ed593c9c5d02d24313936e3c7453413b62ce59bea",
+      "bytes": 10210
+    },
+    {
+      "path": "content/blog/taking-work-back-from-ai.md",
+      "sha256": "d4bc2ee096f77a32735de8e3229e3019d817ac8ac648919176e000d873bc8b70",
+      "bytes": 7838
+    },
+    {
+      "path": "content/blog/when-an-organisational-ontology-helps.md",
+      "sha256": "c2613c57584d23f4f6df8c96bb61fd3cfaf106846a3a0986645d15183f9b5102",
+      "bytes": 6564
+    },
+    {
+      "path": "content/blog/ai-value-in-the-workflow.md",
+      "sha256": "452cb605f630f7529d52260248cf8fa4d37a099a408d93ea6f54fd993b8c81db",
+      "bytes": 7283
+    },
+    {
+      "path": "content/blog/organisational-intelligence-and-ai-transformation.md",
+      "sha256": "32d77c4d5c39346bc943f1c26d25ca48ae14c73d23bc5239035df23a811dc6e6",
+      "bytes": 11417
+    },
+    {
+      "path": "content/blog/ai-agents-and-organisational-competence.md",
+      "sha256": "1344ff63c3e3bbfd4cd721b0a80211c8c2870d0fbdcc7f7c37fce99e0c362466",
+      "bytes": 23627
+    },
+    {
+      "path": "content/blog/your-ai-needs-to-know-what-done-means.md",
+      "sha256": "ea686da581428c20ce8ea6ca0d09f34202944de271aa40bb8d334dfce2a6f706",
+      "bytes": 10137
+    },
+    {
+      "path": "content/blog/index.md",
+      "sha256": "75fc9dd8e2ef5b0a79e5840b6b640b824141ab325c4b72131d9c918b34ac6fc2",
+      "bytes": 589
+    },
+    {
+      "path": "content/blog/start-with-one-workflow.md",
+      "sha256": "9a2d7604f095f8f8c60fee69b60be5a5fbce6e6871b456028b697d62fdf19eb2",
+      "bytes": 9453
+    },
+    {
+      "path": "content/tools/workforce-development-review.md",
+      "sha256": "39af7e47d17028d3444e8e3add493b274f0454d5a0b54ee0e883e1625c62724b",
+      "bytes": 11089
+    },
+    {
+      "path": "content/tools/00-OIBOK-Practical-Toolkit-Guide-v0.1.md",
+      "sha256": "b39b4539c83ef67d87c7302dbd488974a3d08ece8037b393b466089d24fe36d2",
+      "bytes": 6811
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+      "sha256": "5146a8e79c4615407e1ddfeb0fd71f3867f4a69bb6dfe3ae4cfd44912ac6d156",
+      "bytes": 18144
+    },
+    {
+      "path": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.md",
+      "sha256": "00c7491736524e3354cda33f2429a7ff73b6d468d061685cc1537f002d1a2754",
+      "bytes": 10202
+    },
+    {
+      "path": "content/tools/01-OIBOK-Practice-Review-v0.1.md",
+      "sha256": "389c992f5445c0d00096bdcddd8711618df93ac602418aea0c281845cb1e093e",
+      "bytes": 11147
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.1.md",
+      "sha256": "77b7ecf23464061e00ba58f91e647ce07d0574101afb8a9ef58ab4f46be52642",
+      "bytes": 11402
+    },
+    {
+      "path": "content/tools/two-case-review.md",
+      "sha256": "34efca2e1f7a5b99075709fa9f8bae5e499cd83ee4906f446eff3bbd806f7e12",
+      "bytes": 2473
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "content/tools/index.md",
+      "sha256": "7ed867f860191c13a118184326e9573e3fb2c847f953d9601c76d45e7e8e2486",
+      "bytes": 7132
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.2.md",
+      "sha256": "400e1277846942b782c093c2c299ef8ffb65da01d5b642fe6ee3a77c437cd6e3",
+      "bytes": 14706
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.1.md",
+      "sha256": "c5cf30915c83ce61acef28eede7917a326bd7064a578281e01ca2c046ba609bb",
+      "bytes": 179406
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.6.1.md",
+      "sha256": "b16ec3995b4ca57f075eb879f060b2b82159280d411a9ba18678e23dec4ba925",
+      "bytes": 25736
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.9.md",
+      "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d",
+      "bytes": 54028
+    },
+    {
+      "path": "content/guide/guide-draft-0.2.md",
+      "sha256": "c1221ae2da0bd23da651f5a7d3325db41c0d4e4f88095bebe7583d91a31c60ca",
+      "bytes": 112387
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.9.md",
+      "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87",
+      "bytes": 221811
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.6.md",
+      "sha256": "1fa9e50e7eaf11d87012475266bd5d8fa5af76c1eefdcf58fb1fb3d5f8de5408",
+      "bytes": 40467
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.6.md",
+      "sha256": "c5559da804716e8a6daada4bae2d3d91cd2a092a5e7d5522bad42d3688225ec8",
+      "bytes": 209682
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.2.md",
+      "sha256": "adc74d4753b41473f81d52d9a2144c1d32490303a759ddf8e690c4345edf2547",
+      "bytes": 185608
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.6.md",
+      "sha256": "701e272a480dedd78236e23b5242e4a2e2d45f8d85dea0a185b9823951b3c7b6",
+      "bytes": 23900
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.6.2.md",
+      "sha256": "70bdb2dd23044ae3dc107c3e3c01a4442d95c9a75e8ac600bf4556786c0a4e23",
+      "bytes": 28875
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.11.md",
+      "sha256": "5e30a4fc46021a21909713f32f43112f5922331054b0401cb369cbe88ac540a9",
+      "bytes": 228967
+    },
+    {
+      "path": "content/guide/guide-draft-0.4.md",
+      "sha256": "a34fe3fc6dfe1a043be04948f713513bffad23a5143f1083b6a7828eb6034d8d",
+      "bytes": 137838
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.6.md",
+      "sha256": "ab03b297082d03222576b8ca3f824c6d74745964731bb2efb8d15715d50b94da",
+      "bytes": 29318
+    },
+    {
+      "path": "content/guide/chapter-six-review.md",
+      "sha256": "b08d42ba29baa8d91f1acdb569cbbba05bbfd1f7dbc5ea42bdefc25e8165443d",
+      "bytes": 16110
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.7.md",
+      "sha256": "f631e13c8b88f5bb2dd5b3c056e53d51a83e02511d201d92baae40789e7bba6f",
+      "bytes": 41377
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.4.md",
+      "sha256": "5611c14d25cc48bec70eb6df6394d060e354e154490d08799b09e50abad89ccd",
+      "bytes": 199342
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.5.md",
+      "sha256": "3f7970f51178cf11fcccef98a77aa1c38f2fd2bbd3160eb18c53bbcbaa9a0be0",
+      "bytes": 29318
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.3.md",
+      "sha256": "a4ff367ffc9ca02ea441e1722ae7cb7fa969df69c392ec4be189e9af14977c2d",
+      "bytes": 37560
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.11.md",
+      "sha256": "23197ca2cce1f254e53d5ebaf96010bd3d14f31c325915ce883e8708a99a5130",
+      "bytes": 44587
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.6.md",
+      "sha256": "77e48c6f5c6f3902bdc660977f924920125c1f9d22f7c80000ca18e53a316094",
+      "bytes": 46823
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.3.md",
+      "sha256": "1cec9ba1bd717f2f2b368983532ec90815cbecda8b10468e82f6478eac2f0117",
+      "bytes": 18575
+    },
+    {
+      "path": "content/guide/guide-draft-0.6.md",
+      "sha256": "4d9a19af53b270f47c0a7e9893e7ec1ff8cc560e112369d159484f28b2f7e04b",
+      "bytes": 154269
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.5.md",
+      "sha256": "273206cd95d36eec1799b5188cef6098e2cb48fbb2cf503060574a1784b4482a",
+      "bytes": 39872
+    },
+    {
+      "path": "content/guide/guide-draft-0.5.md",
+      "sha256": "4730ef528dfea6ca23e5ef38ff9a272d388a340e0f93747d8cb17477b43fad63",
+      "bytes": 153193
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.md",
+      "sha256": "88dfb10477f600146ddebde78705f9775d34b938d0ef7b901473a6e916ce5137",
+      "bytes": 30066
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.1.md",
+      "sha256": "92780a670e249e92f6204b86aa6c3e42eb3a49f7800dc5cedbae0f07aa0af297",
+      "bytes": 30358
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.4.md",
+      "sha256": "990db5b8614aeeb0fa913c1640f1e300ae1ab017b80d844b3a0e1214cd45fc18",
+      "bytes": 42984
+    },
+    {
+      "path": "content/guide/guide-draft-0.6.3.md",
+      "sha256": "4962ac7491c61a216fd94d4be8cefc539cdfb9ef8a187331d95a282096983950",
+      "bytes": 176676
+    },
+    {
+      "path": "content/guide/guide-draft-0.6.2.md",
+      "sha256": "68167bcba2479edb40c87374060c733a6d213c73bcdd5d6814aab0523ea60ad0",
+      "bytes": 169099
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.4.md",
+      "sha256": "a2994bd0db06ceded2e021bf032b3a204124b0ae216741c124b6d58ea98b4759",
+      "bytes": 22772
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.6.3.md",
+      "sha256": "d8572173ab5eb6880e0f64fb0d3d8b6bd46623a0eea4d3557735cc8140509075",
+      "bytes": 29805
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.6.3.md",
+      "sha256": "0b93458f00c02b48fad7e8ed7900be158c3681b23602ebb1ad2db421dcd4fea6",
+      "bytes": 31220
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.4.md",
+      "sha256": "d79057edbbc5d7f038a1e0a5ee3e2cc6eb89e4fced0eaca5e078586ae7957e57",
+      "bytes": 37976
+    },
+    {
+      "path": "content/guide/guide-draft-0.3.md",
+      "sha256": "db94de7981fedfa7b1be79e50ec718a8e9da924f691084ea59b45da7bd248e43",
+      "bytes": 118088
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.8.md",
+      "sha256": "bb1389d83a713f8702018d99f77c715859969a984266feee25bd0cb04d805348",
+      "bytes": 43312
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.2.md",
+      "sha256": "3f6a8d731a9f7a95077db0807ec48b94783deef5f2e6d0053d773654a0372e7c",
+      "bytes": 35515
+    },
+    {
+      "path": "content/guide/guide-draft-0.6.1.md",
+      "sha256": "c2893eec21f9061252090f02df15246111aeeffc2cd4e07b336b504119f8f808",
+      "bytes": 162396
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.1.md",
+      "sha256": "8e8cfe469b5f148057fad90b0886064fd09934d5a12f3b459ff8780fe3abec7c",
+      "bytes": 33353
+    },
+    {
+      "path": "content/guide/booking-decision-supplement.md",
+      "sha256": "a5b21ebe5ed6127a3027dccb938d339c66a34dc3b3f3d8420ecec73ef0f93ed3",
+      "bytes": 2377
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.7.md",
+      "sha256": "876cd173943b79b68a777d407b50d7052d38c7a47e15cad464595f530b570ed7",
+      "bytes": 47780
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.3.md",
+      "sha256": "9b070cef6c6b3b34af42bde5c2acb50860c7e75d8650dcda9c70ebd1f31dbaab",
+      "bytes": 192592
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.5.md",
+      "sha256": "e1794a2c89d6bf42bc6aded0faa1ca682be2edbb199b723f64f3b2c1ab209f4d",
+      "bytes": 45759
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.7.md",
+      "sha256": "6cc210a0bab05f35f86a02d27b59cf58dc4b503ebfc18d1340847f41b8ea4cf0",
+      "bytes": 212656
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.2.md",
+      "sha256": "9cb3f86a55d92d0786fe85fbc2abcd14c31d2a37faa4e066b54fbed5a84b6f20",
+      "bytes": 16751
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.2.md",
+      "sha256": "20b5260f37359a07e8d5b8c2b30e93a8921c8d04797a2d5c401ca8ecc6ae99d2",
+      "bytes": 32523
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.8.md",
+      "sha256": "a69eea0730fb3994dc343636ba2c7e143bb1f90cfa96304fd1f3315ae72b510a",
+      "bytes": 50509
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.6.2.md",
+      "sha256": "c0ec29acfe8099c32a8203b03ad04e9ebf7b38ee6319cbed5487199afbcf02f4",
+      "bytes": 29805
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.8.md",
+      "sha256": "ae2efa8eb0a2fbb32c048c0d25d48bc04cae5be57fd16eef30b031045cc7e1e7",
+      "bytes": 216982
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.5.md",
+      "sha256": "107fa673a125039131428b548c2a4ff5130cab04d1c41c33d01d496528a18623",
+      "bytes": 23900
+    },
+    {
+      "path": "content/guide/index.md",
+      "sha256": "1a5188942d810e43d292e86050baed84557b5d60649a6a5749b3f0e21231b62e",
+      "bytes": 17863
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.9.md",
+      "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034",
+      "bytes": 43740
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.md",
+      "sha256": "e2c6999c1dd730fdc771d639f4e5f70865df0b8a1ea4f12f4eb7ed960d54c2f6",
+      "bytes": 177769
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.md",
+      "sha256": "31e27d374702871f5454d82637f8d914c505f82f83f679c7c01b316776f4ccae",
+      "bytes": 32555
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.11.md",
+      "sha256": "685c7112ab28371b8d95cc83d3d780f8c8bdcf4c1cd84c33d5970aa0ff475ab8",
+      "bytes": 58276
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.5.md",
+      "sha256": "60849b9d4141ebb2a20a0263a265740e13ee1fd80cf5a992ddbca693ab7d7088",
+      "bytes": 207745
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.3.md",
+      "sha256": "6e33159dae95926b4800cb50e6d46c9a68749789cd306275c3fb3328c28c320d",
+      "bytes": 39520
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.6.1.md",
+      "sha256": "4f9c18eda2344de92a39b2eaee4c45d7e3975e320c47c44bee864d51b89b5c4c",
+      "bytes": 29497
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.5.md",
+      "sha256": "918fec6a34fcb4cb2dd01bea48a0c69fe6dca2e1a63491c03f651f82f3051eef",
+      "bytes": 64558
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.5.md",
+      "sha256": "190b4a447ce5aa7317ea7245bf9bce45f03e35774bd2cc19963768fd5990a2d9",
+      "bytes": 120404
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.5.md",
+      "sha256": "3609b27c9106476da6badeb7c8a3314e5f91b44bf6868d462a9915b08ac87e25",
+      "bytes": 81037
+    },
+    {
+      "path": "content/knowledge/knowledge-and-expertise-reader.md",
+      "sha256": "027643c02c7603105fbacc7da354894811d0581f62957611dc0f9e667cdb758f",
+      "bytes": 12439
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "sha256": "3cd7b22ce1c0b2fdeb0e531cdf6315066cfe33ffb44f10995c17aca10fbad3bd",
+      "bytes": 107419
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "sha256": "971c75d074017a21dcfcce938404489c67204ec5df8143784feda70fd2cbd243",
+      "bytes": 27832
+    },
+    {
+      "path": "content/knowledge/organisational-context-reader.md",
+      "sha256": "7f09940451ed631933dd6a9983afb2f57da2fbc153ab2336a60bbf332d57a392",
+      "bytes": 11876
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.6.md",
+      "sha256": "d99f8699a5b20d00607566e954016e58797ae693c7e6c0f1330a0b36f880e824",
+      "bytes": 125014
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.4.md",
+      "sha256": "c9f76880e160eb42cb3d8f2f618a927be32dc0230bcdfe0fac7040347c381172",
+      "bytes": 94346
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "sha256": "c8e7d70b4fb063f4928efd1984a2f068bd7e65532669a2baa0726e8e09db82af",
+      "bytes": 110963
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.5.md",
+      "sha256": "3f57c918418b4aeec95f6f29b95797de11fe954868e608d41adbd0138610a0b2",
+      "bytes": 95144
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.4.md",
+      "sha256": "635500396fea4146442a48d4dcd7535aed1b5da14e3a060ad96439e542bcab34",
+      "bytes": 104663
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.4.md",
+      "sha256": "1275d639c383646352a08da05e926275d14a0672713d5a46e6cd64aa6cdbad5a",
+      "bytes": 62766
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "sha256": "1453dc423f2b5a45b0101ac8dc53b47d72505957242002185576ad213ae53238",
+      "bytes": 72183
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "sha256": "2041b22ecc050e776d38791bdd349439f1277162db20f79156ab2fe3434e0d6d",
+      "bytes": 101052
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.4.md",
+      "sha256": "b4bd28b93d3f70037c2c3522856902be048f3d01867bd5ca0f7124bdb159e55e",
+      "bytes": 88516
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "sha256": "75bcc5576217b01f13b20c1a6359783625c1a5cb151f879cb337da65cb9e517c",
+      "bytes": 90671
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "sha256": "2d2d57159a423780fdb184a7cafb593f8edf8fa59cd5e84c6b0e2e999c721c70",
+      "bytes": 99259
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.4.md",
+      "sha256": "1e0b98a17665257420a5429ed60b4b8bd0d484dc609d904f28772995ef0c2d7f",
+      "bytes": 55694
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.4.md",
+      "sha256": "789b75c6b04bdc073d4525ed189e8a728ddd9d43a87a7abbf13d982af7ec1c3c",
+      "bytes": 77107
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "sha256": "11c42cac7b2b15349825a2320f04792ff2bbf3605e23b5080bbdfb762d8e1cad",
+      "bytes": 60233
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "sha256": "d665679292f54e25416551b4ca583767e3deb9a4808dd2407943a53aa83fea18",
+      "bytes": 84160
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+      "sha256": "fef93ae2c3a56778094264ba99e45d62c0de3012ce08a969d6fc4d7a0ef3f64d",
+      "bytes": 140269
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.8.md",
+      "sha256": "9db95cbd2dd06647700b2ab9e7f81bafd6ecba8f23329e0ab2c4b537cfff9b85",
+      "bytes": 135609
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.6.md",
+      "sha256": "a2c9538d42762ed77d318dc85bccbb372b6954940e5d6afb3fcd9c232dee2be3",
+      "bytes": 69133
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.7.md",
+      "sha256": "db545756ddfc1a751164799886e4f7fa635d652c2be5e1b4aa130c9cdd38f36f",
+      "bytes": 130961
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha256": "5d9898b35bbcf24c65345b0336edaa7173920b13fdb7e0cd7c8b3bc464d33d91",
+      "bytes": 74912
+    },
+    {
+      "path": "content/knowledge/signals-and-attention-reader.md",
+      "sha256": "315706462c506b8ce91b5e0b6ce00acc5bc1f30415acdc1cf832e74103617075",
+      "bytes": 7003
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha256": "d8148eaebfbde0172b98a1fbb568fdc1724381aff252682b3e823db7b6509cb1",
+      "bytes": 49877
+    },
+    {
+      "path": "content/knowledge/index.md",
+      "sha256": "2ec8c078a6d0194b8e6eaca176cfdbf9f672dbf510bc989439b1250179c09062",
+      "bytes": 18838
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+      "sha256": "56bd67cf5f18f833e2978bb1ac93c7a0eaba14cb41cc9fbf4f3c21c1f55ea723",
+      "bytes": 110188
+    },
+    {
+      "path": "content/diagrams/resource-comparison.md",
+      "sha256": "db29d89d6a7b9c087235579f2e54bd0bfb4152c618e0de7d5d0ff0c2154f2530",
+      "bytes": 3777
+    },
+    {
+      "path": "content/diagrams/lasting-capability.md",
+      "sha256": "ffa6f392b19745a1e44d2a1d14fd4911e571431f46eda9a9364d13efe06319c1",
+      "bytes": 3223
+    },
+    {
+      "path": "content/diagrams/shared-vocabulary.md",
+      "sha256": "88ce06db17a51bb76b99e8ce0e13a4fb290b7dc2301b393acd2d96085d91d26d",
+      "bytes": 3008
+    },
+    {
+      "path": "content/diagrams/people-and-ai.md",
+      "sha256": "2ee3fc241e9174d271e873a1417b610feb6501976f9e3dee6bce4dbe6cee80b6",
+      "bytes": 3497
+    },
+    {
+      "path": "content/diagrams/connected-records.md",
+      "sha256": "a69cdf3d69ef86fb2b4e825afd998de89b32be3d9c3b2cac5e713b2b4d16e7db",
+      "bytes": 3526
+    },
+    {
+      "path": "content/diagrams/applying-oibok.md",
+      "sha256": "9a769b468a54391069133d1db513e2629d7ce2775dceaf86a0a301bcfd0dfd23",
+      "bytes": 3251
+    },
+    {
+      "path": "content/diagrams/accepted-handoff.md",
+      "sha256": "c35c4b0abac7eeee77296e858c22a1e571cd382cd08d83d17aeb681ab457da54",
+      "bytes": 3240
+    },
+    {
+      "path": "content/diagrams/evaluating-change.md",
+      "sha256": "2dfd45b38e3b7c24a33fefdeaddc793e17351b629870924c906bdd1a16056559",
+      "bytes": 3032
+    },
+    {
+      "path": "content/diagrams/index.md",
+      "sha256": "f2ef7278efaad7f198de586fe2699017767e096d00bd248c51d5b209f7bbf944",
+      "bytes": 2976
+    },
+    {
+      "path": "content/diagrams/overview.md",
+      "sha256": "e6475ba39c64fe5e1c7359cf189592a277308dc380348f1dc26bf8272e5ab871",
+      "bytes": 2795
+    },
+    {
+      "path": "content/model/reference-ri06.md",
+      "sha256": "8dd97e04a0c3751e2c8126380fdfdf95363807a6eab466a199b7a0f690ac1564",
+      "bytes": 24476
+    },
+    {
+      "path": "content/model/reference.md",
+      "sha256": "b40c46f9b6b4cb7cd8e0b57a9ed621142ab9e1a315032f7127f4fc371cb9a426",
+      "bytes": 24475
+    },
+    {
+      "path": "content/model/reference-ri05.md",
+      "sha256": "29f7e29042e053e03c48d9d1b82571f57e1e9b9d63f4b597e511fd971e4c06d1",
+      "bytes": 24476
+    },
+    {
+      "path": "content/model/index.md",
+      "sha256": "4e0eaf7a2133315cfa62348a47204a4b56a737ae76e5cb6b1390358c9c69238c",
+      "bytes": 1828
+    },
+    {
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Proposed-Amendments-v0.2-2026-12-28.md",
+      "sha256": "03e57abcdeef46a88f15351263d947b1b6ae0a385d6a28ca933ff20a9956b8e3",
+      "bytes": 22226
+    },
+    {
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Review-v0.2-2026-12-28.md",
+      "sha256": "0b7c27fdbf3b4bab2727564e46822300a6ffdd65639daaf673538a940bb26890",
+      "bytes": 43421
+    },
+    {
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+      "sha256": "0695c5cba5d0e044b62c7efbdb3cd664e9a579367520afd7ec0961ff0a978342",
+      "bytes": 35786
+    },
+    {
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md",
+      "sha256": "833c94923db4921b3adb4080c3e9620aaa418a231f41f4c45f7d6a854234db29",
+      "bytes": 23657
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "ec92c15ed911f6d63c94698ddab91ce1d06ba868b20b25a4cca9b9160f97c530",
+      "bytes": 28912
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465",
+      "bytes": 10941
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.md",
+      "sha256": "3cb9e07a9fcc741b100f6dc094743b02649638a09256048d92d3ab70326d3c1f",
+      "bytes": 17343
+    },
+    {
+      "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "154b7d16cca75c4a6ba86d1af17fb14bca9971f39fdbabbae197aebc3c21cbe8",
+      "bytes": 14435
+    },
+    {
+      "path": "content/research/ri04-review-2026-12-28/OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "sha256": "ca6e172cc0bcc879e8c7c004d1f36eaebfa11840f807c72091641830a94b6b4e",
+      "bytes": 16550
+    },
+    {
+      "path": "content/research/ri04-review-2026-12-28/OIBOK-RI04-Critical-Review-v0.2-2026-12-28.md",
+      "sha256": "ed7b9607f340dca115dff6755bbd885a23807442a9abc162ed901401356bf6a3",
+      "bytes": 31348
+    },
+    {
+      "path": "content/research/ri04-review-2026-12-28/OIBOK-RI04-Performance-Specification-v0.2-2026-12-28.md",
+      "sha256": "213b52bb76458cb46c81ebad6f383ec0220d5d38269a838c260c25057a9b7b0b",
+      "bytes": 18299
+    },
+    {
+      "path": "content/research/ri04-review-2026-12-28/OIBOK-RI04-Study-and-Integration-Plan-v0.2-2026-12-28.md",
+      "sha256": "7081ae32b50b0cf098e9f90d2a98b24c9a41df26ab1d8b74e6c265fa66a76168",
+      "bytes": 15744
+    },
+    {
+      "path": "content/research/ri04-review-2026-12-28/OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "805f76e760684ef3a386b47966b0671f6cad38e7121d513567848fe9469e138b",
+      "bytes": 31027
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Proposed-Study-Design-v0.2-2026-12-28.md",
+      "sha256": "34cb648879f493aad3f2369f4e52bd821d860d3172b0bd91f04768f472e8d993",
+      "bytes": 15004
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Decision-Effectiveness-Specification-v0.2-2026-12-28.md",
+      "sha256": "b52429f7a5ab5588c1a8a229af1c18ff3c01a03a0f1c605b657d19c97542ea59",
+      "bytes": 20555
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Integration-Decisions-v0.2-2026-12-28.md",
+      "sha256": "a7942fcc1c871bc239263bb65879b567a31af4414d3ab5eb5bbc43aada17138f",
+      "bytes": 10947
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "5d610413c35cb01dc8e415a869e92ca485a07cd25d874d2e989b25af543bd18f",
+      "bytes": 35955
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Evidence-Review-v0.2-2026-12-28.md",
+      "sha256": "f48c252903d1f8587c9e3d23a4cc9ff104f7338094ecbe4de88e1b7e3204b880",
+      "bytes": 33783
+    },
+    {
+      "path": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Evidence-Search-Plan-v0.1-2026-12-28.md",
+      "sha256": "77a15f581c88bbf71f143665efd7905d5ac151bbbff4ce89edb53d5a80aaf45e",
+      "bytes": 14510
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Claim-Evidence-Matrix-2026-12-28.csv",
+      "sha256": "b996116a1d3a2c752017e5583e380759d172c64d42707141da6e2ede611299cc",
+      "bytes": 3392
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Claim-Evidence-Matrix-2026-12-28.md",
+      "sha256": "f1d8265ae1dc322f1e1cc8689d11375e0dde7419a65ee74725c840c04094e503",
+      "bytes": 3832
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Baseline-Manifest-2026-12-28.json",
+      "sha256": "231752398ba3abf171fe55579d3c6458e6f56e6850474c525f1d3457cd91748c",
+      "bytes": 18936
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/README.md",
+      "sha256": "5337735d731eb0a0d130ba237868a95b3a8a7090fcc731ccea8065cca7060f43",
+      "bytes": 4994
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Search-and-Retrieval-Log-2026-12-28.json",
+      "sha256": "7ecb599c5da4593b90124badc19344abde02548a8d0b1a9c03a22ce046e74ed2",
+      "bytes": 23252
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Manuscript-2026-12-28.md",
+      "sha256": "fdc3f88158aaf4999b1142443897990b42b066ba9e44536b2f5d2ccad877dd1e",
+      "bytes": 86996
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Hypotheses-and-Study-Design-2026-12-28.md",
+      "sha256": "3d1cd171f50c10b5ec9e4ae555cbafd5ee747065acb6f4842da250905c58f620",
+      "bytes": 18528
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Corrections-and-Version-Audit-2026-12-28.md",
+      "sha256": "2ebe5597111ed2502d5976def57b8280fd2c2644711fc2413f316b7910c0c2f4",
+      "bytes": 7706
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Evidence-Register-2026-12-28.json",
+      "sha256": "b0c47f34c4cfaa5318afeea59b688fd4caa3c45c826c475c7aaa5f952947c2a5",
+      "bytes": 102325
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Evidence-Register-2026-12-28.csv",
+      "sha256": "74b56f85979a4b5720d4a157ea0ec50a81a27dae2d6e4247e762025f774672a0",
+      "bytes": 76657
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Blog-Draft-2026-12-28.md",
+      "sha256": "20b9aa2a92da9f724b0a08d0fe23a91906fce2ab9759ed63ffee43c2e9b8c1fb",
+      "bytes": 8613
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Review-and-Validation-2026-12-28.md",
+      "sha256": "2509821c818c67f6f5657a01ae6faa3e43c3c5625de71dfc8828de53cc7e5ca9",
+      "bytes": 7052
+    },
+    {
+      "path": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Proposed-Amendments-2026-12-28.md",
+      "sha256": "9db0d871301588c5329b30f7655bf56b5665a6ca7a193adae3232cd415df1354",
+      "bytes": 20182
+    },
+    {
+      "path": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "sha256": "668eecd6d1bd51b2442efe8f2dc5972790238b3f36f06690a22d02fd05d4416c",
+      "bytes": 13493
+    },
+    {
+      "path": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Critical-Review-v0.1-2026-12-28.md",
+      "sha256": "1612cf3a4a843bacdbb8985d64f1a6d612a4e57a8cd0988e53858eb3c8176c6c",
+      "bytes": 23798
+    },
+    {
+      "path": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Research-Protocol-v0.1-2026-12-28.md",
+      "sha256": "6a9aac9e3489f84a99628ca4154903cbf3723ca16f269c032ae4cb51fdc4fc4c",
+      "bytes": 15980
+    },
+    {
+      "path": "content/research/ri05-review-2026-12-28/OIBOK-RI05-Human-AI-Comparison-Specification-v0.1-2026-12-28.md",
+      "sha256": "999f7083f9f235f782e02d77d7991e8422b99ec345cdc3855d91039f12bccfb9",
+      "bytes": 10304
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/correction.yml",
+      "sha256": "75fc0396f664cc3247925baa3e32ed9f27114454bd6c3c04b30f404689e4d3bb",
+      "bytes": 1144
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/research.yml",
+      "sha256": "0d68101054f16e37ac0cffc13ceae16ce721b45b9680d760fab222e18c12aeb7",
+      "bytes": 1452
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "14c6f5eb31c97f3b8e7319104252f03017656a1f7db7fc24ee0e7479326a3195",
+      "bytes": 1889
+    }
+  ]
+}

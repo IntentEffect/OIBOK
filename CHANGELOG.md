@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## 31 December 2026 · RI-07 sensemaking research and working integration
+
+Publish [RI-07 working edition 0.1](/research/ri-07/): 34 source records, 14 qualified claims, five PDF reports/records, a blank optional log and a proposed active-comparison study. The method is bounded and purposive, with 51 logged query strings and explicit access limits. The protocol was recorded after preliminary discovery.
+
+Consolidate existing sensemaking guidance in Chapters 1 **0.4**, 2 **0.5**, 5 **0.4** and 10 **0.10**. Correct the comparison with established theories, retain all original propositions and evidence grades, add 12 supplementary qualifications and 10 open-question dispositions. Publish PROP/TRACE **0.8**, OPEN **0.9**, DIAG **0.7**, Guide/Companion/Silvergum **0.7.12** and the narrative blog [Everyone agrees on the explanation](/blog/when-everyone-agrees-on-the-explanation/). Independent human review and empirical work remain open.
+
 ## 29 December 2026 · RI-06 blog editorial revision
 
 Publish [Your AI needs to know what ‘done’ means](/blog/when-an-organisational-ontology-helps/), Article **1.1**, at the existing RI-06 blog URL. Apply the supplied writing guidance through a sharper opening, a sustained hypothetical invoicing example, substantial paragraphs and six practical evaluation questions. Update the article title and summary in the blog index, feed and source catalogue.

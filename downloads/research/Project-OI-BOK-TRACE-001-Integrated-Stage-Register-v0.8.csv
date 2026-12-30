@@ -1,0 +1,12 @@
+integrated_id,transformation,operational_capability,stage_type,stage,owner,input,output,primary_transition
+OI-INT-001,Orient,Sense,Operational capability,Signal recognition and attention,OI-BOK-001,"Events, conditions and experience",Attended and routed signal,Event → signal → attention
+OI-INT-002,Orient,Contextualise,Connective mechanism,Organisational contextualisation,OI-BOK-002,Attended signal and source material,Evidence-bearing and purpose-bound context,Attention → context
+OI-INT-003,Orient,Know,Operational capability,Knowledge and expertise availability,OI-BOK-003,Context and knowledge need,Integrated and qualified knowledge and expertise,Context → knowledge
+OI-INT-004,Orient,Organisational orientation,Integrative state,Organisational orientation,OI-BOK-002 + OI-BOK-003; final owner OI-BOK-010,"Attended signals, context, knowledge and expertise",Sufficiently shared or aligned account of what is happening and what should shape response,Knowledge → orientation
+OI-INT-005,Coordinate,Choose,Operational capability,Decision and authority,OI-BOK-004,Organisational orientation,Attributable and authorised commitment,Orientation → decision
+OI-INT-006,Coordinate,Mobilise,Operational capability — coordination,Coordination and collective action,OI-BOK-005,Authorised commitment,Interdependent and integrated collective work,Decision → shared commitment → coordination
+OI-INT-007,Coordinate,Mobilise,Operational capability — execution,Execution and operational reliability,OI-BOK-006,Coordinated commitment,"Operational output, changed state and execution trace",Coordination → execution
+OI-INT-008,Improve,Outcome–feedback bridge,Connective mechanism,"Outcomes, feedback and evaluation",OI-BOK-007,Operational output and trace,Reasoned and contestable evaluative feedback,Execution → outcome → feedback
+OI-INT-009,Improve,Learn,Operational capability,"Organisational memory, reflection and learning",OI-BOK-008,Evaluative feedback and experience,"Scoped, retained and retrievable organisational learning",Feedback → learning
+OI-INT-010,Improve,Adapt,Operational capability,Capability development and adaptation,OI-BOK-009,Validated learning and changed-context evidence,Changed future organisational capability configuration,Learning → capability change → adaptation
+OI-INT-011,Integrated loop,Connection Quality,Project OI working integrative construct,Closure and integrity of the OI loop,Reserved for OI-BOK-010,Outputs and handoffs from every stage,"Changed future capacity to Orient, Coordinate and Improve",Adaptation → future OI cycle
