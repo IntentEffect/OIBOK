@@ -1,0 +1,374 @@
+{
+  "title": "RI-07 practitioner integration publication QA",
+  "edition": "Organisational Sensemaking and Defensible Orientation",
+  "version": "0.7.12",
+  "date": "31 December 2026",
+  "timezone": "Australia/Sydney",
+  "baseline_commit": "aedf3b1ac8458f365d5ff22324f3913825b8ee21",
+  "status": "Candidate practitioner draft, generated and checked locally; not published by this agent",
+  "builder": "scripts/guide/build_ri07_update.py",
+  "build_command": "\"$CODEX_PRIMARY_RUNTIME_PYTHON\" scripts/guide/build_ri07_update.py --render",
+  "workflow": "Additive Markdown and DOCX edition from 0.7.11, followed by two-pass rendering and static table-of-contents refresh.",
+  "checks": {
+    "final_pages_total": 158,
+    "toc_heading_page_targets_checked": 35,
+    "earlier_edition_files_byte_identical_to_baseline": 12,
+    "original_tables_preserved_total": 57,
+    "original_figures_preserved_total": 12,
+    "companion_optional_response_cells_blank": 7,
+    "no_new_em_dashes": true,
+    "new_repository_files": 13
+  },
+  "review_corrections": [
+    "Shortened Guide preparation note after first render created a sparse front-matter spill page. Final Guide has 96 pages.",
+    "Shortened Silvergum illustration and source note after first render created a two-line final spill page. Final Silvergum has 23 pages.",
+    "Kept bounded Silvergum actions prospective so the illustration does not imply completed checks or improved results."
+  ],
+  "content_boundaries": [
+    "Consolidates the existing treatment of orientation and compatible understandings. No new capability is introduced.",
+    "Separates evidence adequacy, compatible understandings, coordination and outcomes.",
+    "Optional prompts use the current case identifier and Outcome and Learning Record 0.4.",
+    "Routine and embodied sensemaking cannot be established through worksheet completion.",
+    "Silvergum addition is a separate fictional illustration with unchecked evidence, bounded prospective action and unknown outcome.",
+    "No score, validation, observed effect, completed field evaluation or independent reviewer verdict is introduced."
+  ],
+  "research_routes": [
+    "/research/ri-07/",
+    "/research/ri-07/sources/",
+    "/research/ri-07/review/",
+    "/research/ri-07/specification/"
+  ],
+  "scope": "Only the new builder, three source files and nine downloads were written within the repository. No routing, README, changelog, chapter, register, publication or Library operation was performed by this agent.",
+  "limitations": [
+    "Automated geometry checks are screens for bounding-box defects, complemented by all-page contact review and selected full-size page inspection; they are not accessibility certification.",
+    "Practical usefulness, burden and field outcomes remain to be evaluated."
+  ],
+  "books": [
+    {
+      "book": "Guide",
+      "version": "0.7.12",
+      "pages": 96,
+      "original_tables": 24,
+      "final_tables": 24,
+      "sections": 19,
+      "figures": 9,
+      "original_tables_and_designated_case_XML_preserved": true,
+      "original_media_styles_theme_preserved": true,
+      "section_geometry_preserved": true,
+      "source_text_in_DOCX": true,
+      "download_markdown_exact": true,
+      "added_text_contains_no_em_dash": true,
+      "optional_response_cells_blank": null,
+      "toc_entries": [
+        {
+          "heading": "Quick start",
+          "page": 5
+        },
+        {
+          "heading": "How to use this guide",
+          "page": 9
+        },
+        {
+          "heading": "Choose the depth of the review",
+          "page": 10
+        },
+        {
+          "heading": "1 Understand organisational intelligence",
+          "page": 12
+        },
+        {
+          "heading": "2 Start with a worthwhile problem",
+          "page": 16
+        },
+        {
+          "heading": "2A Diagnose what is breaking down",
+          "page": 20
+        },
+        {
+          "heading": "3 Understand the work and its knowledge",
+          "page": 23
+        },
+        {
+          "heading": "4 Clarify decisions coordination and execution",
+          "page": 32
+        },
+        {
+          "heading": "5 Design how people and AI work together",
+          "page": 39
+        },
+        {
+          "heading": "6 Evaluate the change",
+          "page": 45
+        },
+        {
+          "heading": "7 Turn experience into lasting capability",
+          "page": 57
+        },
+        {
+          "heading": "8 Tailor and extend the approach",
+          "page": 63
+        },
+        {
+          "heading": "Appendix A Worked examples",
+          "page": 67
+        },
+        {
+          "heading": "Appendix B Facilitating the work",
+          "page": 79
+        },
+        {
+          "heading": "Appendix C Research chapters and practical tools",
+          "page": 85
+        },
+        {
+          "heading": "Appendix D Sources and version record",
+          "page": 87
+        }
+      ],
+      "outputs": [
+        {
+          "path": "content/guide/guide-draft-0.7.12.md",
+          "bytes": 232228,
+          "sha256": "f496fae990c04ee9c959c5f9716c39329ecf10ed70a26543aef7b90acb6a9432"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.12.md",
+          "bytes": 232228,
+          "sha256": "f496fae990c04ee9c959c5f9716c39329ecf10ed70a26543aef7b90acb6a9432"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.12.docx",
+          "bytes": 2908948,
+          "sha256": "cc465610639f63354c115710245ad3cec8741cfc6a7295bcaf69707297512e58"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.12.pdf",
+          "bytes": 3415236,
+          "sha256": "549b3931fc1b5353675de12ca89dbe44f7411b8ad528941ba6e70e9a99597199"
+        }
+      ],
+      "geometry_summary": {
+        "pages_checked": 96,
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "overlap_rule": "Span intersections wider than 2 points and higher than 2 points flagged for review."
+      },
+      "visual_review": {
+        "all_pages_contact_sheet_reviewed": true,
+        "full_size_final_pages_reviewed": [
+          1,
+          2,
+          4,
+          9,
+          27,
+          28,
+          89,
+          91,
+          92
+        ],
+        "finding": "No clipping or overlapping text observed in final reviewed renders. Existing chapter and figure pagination retained."
+      },
+      "detail_file": "/workspace/scratch/58f63056cdf2/ri07/practitioner/guide-structural-geometry.json"
+    },
+    {
+      "book": "Working-Companion",
+      "version": "0.7.12",
+      "pages": 39,
+      "original_tables": 23,
+      "final_tables": 24,
+      "sections": 7,
+      "figures": 3,
+      "original_tables_and_designated_case_XML_preserved": true,
+      "original_media_styles_theme_preserved": true,
+      "section_geometry_preserved": true,
+      "source_text_in_DOCX": true,
+      "download_markdown_exact": true,
+      "added_text_contains_no_em_dash": true,
+      "optional_response_cells_blank": true,
+      "toc_entries": [
+        {
+          "heading": "1 Choose the depth of the review",
+          "page": 4
+        },
+        {
+          "heading": "2 Prepare one connected inquiry",
+          "page": 7
+        },
+        {
+          "heading": "3 Carry the records forward",
+          "page": 10
+        },
+        {
+          "heading": "4 Read the worked examples",
+          "page": 23
+        },
+        {
+          "heading": "5 Review the guide in practice",
+          "page": 31
+        },
+        {
+          "heading": "6 Blank practitioner feedback record",
+          "page": 33
+        },
+        {
+          "heading": "7 Sources and rights",
+          "page": 37
+        }
+      ],
+      "outputs": [
+        {
+          "path": "content/guide/working-companion-draft-0.7.12.md",
+          "bytes": 61002,
+          "sha256": "d7512ab9372519554ab4861de46277c09c9bfb3b5c95cac0e4c423fb9affdd3a"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.12.md",
+          "bytes": 61002,
+          "sha256": "d7512ab9372519554ab4861de46277c09c9bfb3b5c95cac0e4c423fb9affdd3a"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.12.docx",
+          "bytes": 1075812,
+          "sha256": "60071ecc1e21755bcbc0da1873cbc4e5e57496301ac3b8555d9154b7fb3f8ea5"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.12.pdf",
+          "bytes": 1326072,
+          "sha256": "22d6d32ed37fbe70063e4c6f6f8ce201e5f805d8d16675d71f5b689f4db5958b"
+        }
+      ],
+      "geometry_summary": {
+        "pages_checked": 39,
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "overlap_rule": "Span intersections wider than 2 points and higher than 2 points flagged for review."
+      },
+      "visual_review": {
+        "all_pages_contact_sheet_reviewed": true,
+        "full_size_final_pages_reviewed": [
+          1,
+          2,
+          3,
+          9,
+          10,
+          11,
+          37,
+          39
+        ],
+        "finding": "No clipping or overlapping text observed in final reviewed renders. Existing chapter and figure pagination retained."
+      },
+      "detail_file": "/workspace/scratch/58f63056cdf2/ri07/practitioner/working-companion-structural-geometry.json"
+    },
+    {
+      "book": "Silvergum-Case-Pack",
+      "version": "0.7.12",
+      "pages": 23,
+      "original_tables": 10,
+      "final_tables": 10,
+      "sections": 1,
+      "figures": 0,
+      "original_tables_and_designated_case_XML_preserved": true,
+      "original_media_styles_theme_preserved": true,
+      "section_geometry_preserved": true,
+      "source_text_in_DOCX": true,
+      "download_markdown_exact": true,
+      "added_text_contains_no_em_dash": true,
+      "optional_response_cells_blank": null,
+      "toc_entries": [
+        {
+          "heading": "How to use this case pack",
+          "page": 2
+        },
+        {
+          "heading": "1 Case index and sequence",
+          "page": 4
+        },
+        {
+          "heading": "2 Completed Practice Review SG-01",
+          "page": 6
+        },
+        {
+          "heading": "3 Completed diagnostic record DG-SG-01",
+          "page": 9
+        },
+        {
+          "heading": "4 Completed Outcome and Learning Record OL-SG-01",
+          "page": 10
+        },
+        {
+          "heading": "5 Completed exception and ownership records",
+          "page": 14
+        },
+        {
+          "heading": "6 Completed cross-team decision CT-SG-01",
+          "page": 15
+        },
+        {
+          "heading": "7 What to transfer into your own review",
+          "page": 16
+        },
+        {
+          "heading": "8 Proposed follow-up exercise: return work and check its representation",
+          "page": 17
+        },
+        {
+          "heading": "9 Proposed follow-up exercise: change the working arrangement",
+          "page": 20
+        },
+        {
+          "heading": "10 Illustrative review: an ambiguous booking signal",
+          "page": 21
+        },
+        {
+          "heading": "Sources version and rights",
+          "page": 22
+        }
+      ],
+      "outputs": [
+        {
+          "path": "content/guide/silvergum-case-pack-draft-0.7.12.md",
+          "bytes": 47998,
+          "sha256": "dd096f57a6c6d7fccd85ac9416014485b7033d3ae90e3b5745d2b2043d63642f"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.12.md",
+          "bytes": 47998,
+          "sha256": "dd096f57a6c6d7fccd85ac9416014485b7033d3ae90e3b5745d2b2043d63642f"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.12.docx",
+          "bytes": 1046359,
+          "sha256": "eea622c1d5bd5d368d2f3aeab62b36c3bdad14452d6dc532eba8c5a4cadd11f2"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.12.pdf",
+          "bytes": 300271,
+          "sha256": "dc80edf3e5433730ad701ff62b8de5568f3ff72e9523e33b8e74bd4a054a6125"
+        }
+      ],
+      "geometry_summary": {
+        "pages_checked": 23,
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "overlap_rule": "Span intersections wider than 2 points and higher than 2 points flagged for review."
+      },
+      "visual_review": {
+        "all_pages_contact_sheet_reviewed": true,
+        "full_size_final_pages_reviewed": [
+          1,
+          2,
+          3,
+          21,
+          22,
+          23
+        ],
+        "finding": "No clipping or overlapping text observed in final reviewed renders. Existing chapter and figure pagination retained."
+      },
+      "detail_file": "/workspace/scratch/58f63056cdf2/ri07/practitioner/silvergum-case-pack-structural-geometry.json"
+    }
+  ],
+  "earlier_edition_detail_file": "/workspace/scratch/58f63056cdf2/ri07/practitioner/earlier-edition-preservation.json"
+}

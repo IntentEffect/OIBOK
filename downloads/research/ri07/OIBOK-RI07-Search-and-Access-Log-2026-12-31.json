@@ -1,0 +1,317 @@
+{
+  "foundations": {
+    "project": "OIBOK RI-07 foundations",
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "method": "Targeted source retrieval. Batches below record exact discovery queries, including searches with weak or duplicate results. This is not a PRISMA denominator and no deduplicated global hit count is claimed.",
+    "batches": [
+      {
+        "id": "F-S01",
+        "engine": "system2",
+        "queries": [
+          "Weick Sutcliffe Obstfeld 2005 Organizing and the Process of Sensemaking full text pdf",
+          "Maitlis Christianson 2014 Sensemaking in Organizations Taking Stock Moving Forward pdf",
+          "Sandberg Tsoukas Sensemaking Reconsidered Towards a broader understanding 2020 pdf",
+          "Brown Colville Pye 2015 Making Sense of Sensemaking Organization Studies pdf"
+        ],
+        "refs": [
+          "turn694797639search0",
+          "turn694797639search60",
+          "turn694797639search12"
+        ]
+      },
+      {
+        "id": "F-S02",
+        "engine": "system2",
+        "queries": [
+          "Cristofaro 2022 Organizational sensemaking systematic review co-evolutionary model 402 pdf",
+          "Maitlis 2005 social processes organizational sensemaking three orchestras full text pdf",
+          "Maitlis Lawrence 2007 Triggers Enablers Sensegiving Organizations pdf",
+          "Weick 1993 Collapse Sensemaking Organizations Mann Gulch Disaster pdf university"
+        ],
+        "refs": [
+          "turn496536585search1",
+          "turn496536585search2",
+          "turn496536585search62",
+          "turn496536585search57"
+        ]
+      },
+      {
+        "id": "F-S03",
+        "engine": "system1",
+        "queries": [
+          "\"Organizing and the Process of Sensemaking\" filetype:pdf site:edu",
+          "\"Sensemaking in Organizations\" \"Maitlis\" \"Christianson\" filetype:pdf -researchgate -scispace",
+          "\"The Social Processes of Organizational Sensemaking\" filetype:pdf -scispace"
+        ],
+        "refs": [
+          "turn734460235search5",
+          "turn734460235search0",
+          "turn734460235search3"
+        ]
+      },
+      {
+        "id": "F-S04",
+        "engine": "system2",
+        "queries": [
+          "Sandberg Tsoukas 2015 \"Making sense of the sensemaking perspective\" pdf",
+          "Cornelissen Mantere Vaara 2014 \"Contraction of Meaning\" pdf",
+          "Maitlis Vogus Lawrence 2013 \"Sensemaking and emotion\" pdf",
+          "Glynn Watkiss 2020 \"Of Organizing and Sensemaking\" 12613"
+        ],
+        "refs": [
+          "turn511061901search11",
+          "turn511061901search6",
+          "turn511061901search59",
+          "turn511061901search0"
+        ]
+      },
+      {
+        "id": "F-S05",
+        "engine": "system2",
+        "queries": [
+          "\"Contraction of Meaning\" Cornelissen Mantere Vaara \"pdf\" 2014",
+          "\"Of Organizing and Sensemaking\" Glynn Watkiss pdf 2020",
+          "\"Making sense of sensemaking\" Brown Colville Pye \"pdf\" Bath",
+          "\"Organizational sensemaking\" \"Cristofaro\" \"co-evolutionary\" pdf"
+        ],
+        "refs": [
+          "turn573574435search10",
+          "turn573574435search13",
+          "turn573574435search3",
+          "turn573574435search2"
+        ]
+      },
+      {
+        "id": "F-S06",
+        "engine": "system1",
+        "queries": [
+          "\"joms.12073\" pdf Cornelissen",
+          "\"job.1937\" filetype:pdf Sandberg"
+        ],
+        "refs": [
+          "turn522460284search0",
+          "turn522460284search7"
+        ]
+      }
+    ],
+    "access_failures": [
+      "Several publisher full-text opens returned tool accessibility errors. Abstract/preview status retained unless an accessible paper body was inspected elsewhere.",
+      "Brown et al. accepted PDF linked by Bath did not render; record F05 remains abstract-only.",
+      "Sandberg/Tsoukas 2015 Warwick record explicitly lacks full text; F03 remains abstract-only.",
+      "Cornelissen et al. emlyon full file is restricted; no access was attempted beyond metadata/abstract.",
+      "Cristofaro institutional PDF is restricted; F09 remains preview-level.",
+      "Mann Gulch PDF text layer uninformative; three actual page screenshots were inspected."
+    ],
+    "deduplication_notes": [
+      "Maitlis/Christianson 2014 10.5465 and 10.1080 DOI representations treated as one work.",
+      "Online-first and issue dates normalised to journal issue year; no separate records for 2013/2014 Stockwell or 2014/2015 Brown.",
+      "F07/F08 explicitly linked to ORCH-01; same study context is not an independent replication.",
+      "Review citations are not counted as additional appraised primary sources."
+    ]
+  },
+  "collective": {
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "method": "Targeted known-item and conceptual searches using web system2, then system1 to verify sources/resolve access gaps. Search strings below are exact. Numbered groups preserve order, not clock timestamps. Retrieval was English-language and convenience-access bounded.",
+    "queries": [
+      {
+        "batch": 1,
+        "engine": "system2",
+        "q": "DeChurch Mesmer Magnus 2010 cognitive underpinnings effective teamwork meta analysis shared mental models doi"
+      },
+      {
+        "batch": 1,
+        "engine": "system2",
+        "q": "Mesmer Magnus DeChurch 2009 information sharing team performance meta analysis doi"
+      },
+      {
+        "batch": 1,
+        "engine": "system2",
+        "q": "Ocasio 1997 towards an attention based view of the firm 18 special issue doi"
+      },
+      {
+        "batch": 1,
+        "engine": "system2",
+        "q": "Edmondson 1999 psychological safety learning behavior work teams 51 teams full text"
+      },
+      {
+        "batch": 2,
+        "engine": "system2",
+        "q": "Lewis 2003 Measuring transactive memory systems field scale development validation 10.1037 88 4 587 pdf"
+      },
+      {
+        "batch": 2,
+        "engine": "system2",
+        "q": "Stasser Titus 1985 pooling unshared information group decision making biased information sampling full text"
+      },
+      {
+        "batch": 2,
+        "engine": "system2",
+        "q": "Lim Klein 2006 team mental models performance similarity accuracy field doi pdf"
+      },
+      {
+        "batch": 2,
+        "engine": "system2",
+        "q": "Bechky 2003 Sharing Meaning Across Occupational Communities transformation understanding production floor pdf"
+      },
+      {
+        "batch": 3,
+        "engine": "system1",
+        "q": "\"Collective Mind in Organizations\" \"Heedful\" Weick Roberts 1993 pdf"
+      },
+      {
+        "batch": 3,
+        "engine": "system1",
+        "q": "\"The Cognitive Underpinnings\" \"Meta-Analysis\" pdf DeChurch"
+      },
+      {
+        "batch": 3,
+        "engine": "system1",
+        "q": "\"Measuring transactive memory systems\" Lewis pdf site:edu"
+      },
+      {
+        "batch": 4,
+        "engine": "system1",
+        "q": "\"Collective Mind\" \"Flight Decks\" site:edu filetype:pdf"
+      },
+      {
+        "batch": 4,
+        "engine": "system1",
+        "q": "\"Lewis\" \"Measuring transactive memory\" \"pdf\" -site:academia.edu -site:researchgate.net -site:studylib.net"
+      },
+      {
+        "batch": 5,
+        "engine": "system2",
+        "q": "\"Pooling of unshared information\" \"10.1037/0022-3514.48.6.1467\""
+      }
+    ],
+    "retrieval_decisions": [
+      "Excluded secondary summaries from substantive evidence; used primary papers hosted by universities, publisher pages or author manuscript/transcription pages.",
+      "C01 atlas.soc.northwestern.edu open failed; separately discovered atlas.northwestern.edu version opened successfully.",
+      "C04 Harvard repository open failed; MIT-hosted primary PDF opened and selected sections inspected.",
+      "C05 university-hosted PDF had unusable extracted text. Retained publisher abstract-only status; did not treat file existence as full-text inspection.",
+      "C06 PubMed open encountered browser-check page; indexed PubMed abstract and authored-paper HTML transcription supplied metadata and selected text.",
+      "C08 publisher open failed. Primary paper HTML transcription was inspected, including methods footnote and discussion; not represented as a controlled empirical test.",
+      "No bibliographic database completeness claim, formal dual screening, re-analysis, or independent human appraisal is asserted."
+    ]
+  },
+  "ai": {
+    "stream": "RI-07 AI-mediated sensemaking",
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "coverage": "Purposive discovery and source/version checks, not exhaustive database searching. No PRISMA denominator or independent screening claimed.",
+    "queries": [
+      {
+        "id": "AI-Q01",
+        "engine": "system2",
+        "query": "Lee 2025 impact generative AI critical thinking self reported confidence Microsoft CHI 2025 paper",
+        "purpose": "Knowledge-worker critical-thinking evidence"
+      },
+      {
+        "id": "AI-Q02",
+        "engine": "system2",
+        "query": "Bucinca Malaya Gajos 2021 To Trust or to Think cognitive forcing functions AI overreliance paper",
+        "purpose": "Reliance intervention and counterevidence"
+      },
+      {
+        "id": "AI-Q03",
+        "engine": "system2",
+        "query": "Bansal 2021 Does the Whole Exceed its Parts effect AI explanations complementary team performance paper",
+        "purpose": "Explanation versus performance distinction"
+      },
+      {
+        "id": "AI-Q04",
+        "engine": "system2",
+        "query": "The Cybernetic Teammate field experiment generative AI teamwork 2025 776 P G",
+        "purpose": "Organisational field evidence and version check"
+      },
+      {
+        "id": "AI-Q05",
+        "engine": "system2",
+        "query": "Doshi Hauser 2024 Generative AI enhances individual creativity but reduces collective diversity Science Advances full paper",
+        "purpose": "Output-quality/diversity trade-off"
+      },
+      {
+        "id": "AI-Q06",
+        "engine": "system2",
+        "query": "human AI sensemaking experiment large language models evidence synthesis sensecape sensemaking CHI 2024",
+        "purpose": "Direct sensemaking interface studies"
+      },
+      {
+        "id": "AI-Q07",
+        "engine": "system2",
+        "query": "human AI combinations meta analysis 2024 Vaccaro Almaatouq Malone Nature Human Behaviour",
+        "purpose": "Comparative performance synthesis"
+      },
+      {
+        "id": "AI-Q08",
+        "engine": "system1",
+        "query": "\"The Impact of Generative AI on Critical Thinking\" pdf Lee Sarkar 2025",
+        "purpose": "Author full text and high-confidence bibliographic check"
+      },
+      {
+        "id": "AI-Q09",
+        "engine": "system1",
+        "query": "Sensecape 2023 2024 multilevel exploration sensemaking DOI study 12 participants",
+        "purpose": "Publication year, DOI and study sample verification"
+      },
+      {
+        "id": "AI-Q10",
+        "engine": "system1",
+        "query": "\"AI\" \"sensemaking\" \"organization\" \"2026\" study",
+        "purpose": "Bounded recent-evidence sweep; no extra eligible record added from returned batch"
+      },
+      {
+        "id": "AI-Q11",
+        "engine": "system2",
+        "query": "AI can help people find common ground in democratic deliberation Science 2024 Tessler full text",
+        "purpose": "Group mediation as adjacent benefit evidence"
+      },
+      {
+        "id": "AI-Q12",
+        "engine": "system2",
+        "query": "Generative AI information seeking confirmation bias 2024 experiment Sharma echo chamber CHI",
+        "purpose": "Selective exposure and null mitigation evidence"
+      }
+    ],
+    "retrieval_notes": [
+      "Primary publisher, institutional, author and arXiv pages were preferred. Third-party commentary was not used to substantiate findings.",
+      "Lee ACM landing page failed; accessible Microsoft author PDF used. Author-hosted secondary brief located but source claims checked against the paper.",
+      "Vaccaro Nature full text and PDF returned access errors; PMC returned browser check. arXiv v2 dated 29 October 2024 supplied relevant sections; journal metadata independently verified.",
+      "Sensecape requested v4 HTML was inaccessible; arXiv record shows current v2 dated 30 August 2023 and its PDF was inspected.",
+      "Tessler publisher main text required login. Public structured abstract retained with access limitation; no uninspected effect sizes or detailed method imported.",
+      "Cybernetic Teammate publisher journal version dated 12 June 2026 verified; 2025 NBER version treated as same study family.",
+      "Search snippets and full-text summaries initially suggested differing sample totals in Sharma; author PDF introduction reports N=213 for study 2, while methods/table report 223 and reuse of 75 controls. Discrepancy retained rather than silently resolved.",
+      "Vaccaro cites Bansal and Buçinca studies; review-level synthesis and constituent records are not independent replications. No new pooled effect is calculated."
+    ]
+  },
+  "comparators": [
+    {
+      "engine": "system2",
+      "query": "Choo 1996 knowing organization organizations use information construct meaning create knowledge make decisions DOI",
+      "purpose": "Check established integrated comparator"
+    },
+    {
+      "engine": "system2",
+      "query": "Daft Weick 1984 Toward a Model of Organizations as Interpretation Systems 10.5465 amr",
+      "purpose": "Check interpretation-system comparator"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Toward a Model of Organizations as Interpretation Systems\" Daft Weick 1984",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "purpose": "Verify publisher metadata and abstract after PDF access failure"
+    },
+    {
+      "engine": "system1",
+      "query": "\"The knowing organization\" \"329\" \"340\" Choo 1996",
+      "domains": [
+        "sciencedirect.com"
+      ],
+      "purpose": "Verify original article metadata, distinct from later book editions"
+    }
+  ]
+}
