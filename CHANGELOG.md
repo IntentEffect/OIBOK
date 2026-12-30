@@ -1,5 +1,14 @@
 # Versions and corrections
 
+## 31 December 2026: RI-08 capability awareness and gap classification
+
+- Added a bounded 27-source review, 14 qualified claims, source/access audit, optional capability records and prospective study plan.
+- Integrated eighteen exact amendments in Chapters 3 (0.7), 6 (0.5), 9 (0.5) and 10 (0.11), including a correction to the categorical treatment of manual/expert support as non-capability.
+- Added sixteen proposition qualifications and ten open-question dispositions in PROP/TRACE 0.9, OPEN 0.10 and DIAG 0.8 while retaining original rows, wording and evidence grades.
+- Updated Guide, Companion and Silvergum to 0.7.13 and agent guidance to 0.3; retained earlier case observations and research release 1.0.
+- Added the article [The work hiding behind your AI inventory](https://oibok.org/blog/the-work-hiding-behind-your-ai-inventory/).
+- Publication receipt separately records merge, hosted build and live-site verification. Independent human review and field validation remain open.
+
 ## 31 December 2026 · RI-07 sensemaking research and working integration
 
 Publish [RI-07 working edition 0.1](/research/ri-07/): 34 source records, 14 qualified claims, five PDF reports/records, a blank optional log and a proposed active-comparison study. The method is bounded and purposive, with 51 logged query strings and explicit access limits. The protocol was recorded after preliminary discovery.

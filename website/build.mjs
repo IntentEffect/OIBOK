@@ -213,7 +213,7 @@ for (const page of pages) {
   let content = renderMarkdown(readingSource);
   if (workingResearchRoutes.has(page.path)) {
     const working = workingResearchRoutes.get(page.path);
-    content = `<aside class="publication-note" aria-label="Later working edition"><strong>${escape(working.research_initiative)} update, 28 December 2026.</strong> <a href="${basePath}${working.path}">Read the updated working edition</a> and its <a href="${basePath}${working.publication_record}">editorial decision record</a>. The historical release 1.0 text remains below.</aside>` + content;
+    content = `<aside class="publication-note" aria-label="Later working edition"><strong>${escape(working.research_initiative)} update, ${escape(working.version.match(/\d{1,2} [A-Za-z]+ \d{4}/)?.[0] || 'date recorded in the publication record')}.</strong> <a href="${basePath}${working.path}">Read the updated working edition</a> and its <a href="${basePath}${working.publication_record}">editorial decision record</a>. The historical release 1.0 text remains below.</aside>` + content;
   }
   if (['working-research-chapter', 'working-research-register'].includes(page.kind)) {
     content = `<aside class="publication-note" aria-label="Working research edition"><strong>${escape(page.version)}</strong><p>This dated working edition incorporates the accepted ${escape(page.research_initiative)} amendments. The <a href="${basePath}${page.publication_record}">publication record</a> identifies its scope and preserved history. Independent specialist review and field validation remain pending; this is not a complete OIBOK 1.1 research release.</p></aside>` + content;
