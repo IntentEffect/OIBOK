@@ -1,0 +1,224 @@
+{
+  "initiative": "RI-08",
+  "date": "2026-12-31",
+  "status": "Accepted editorial proposals; internal AI checks and preservation verification follow",
+  "amendments": [
+    {
+      "amendment_id": "RI08-ED01",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "3.7",
+      "reason": "Keep definition explicit without presenting a contested threshold as consensus.",
+      "claim_ids": [
+        "RI08-CL01",
+        "RI08-CL02"
+      ],
+      "original": "### 3.7 Organisational Capability\n\nProject OI defines an **organisational capability** as:\n\n> **A sufficiently repeatable and coordinated organisational capacity to perform a class of activity or produce a class of effect through an identifiable configuration of people, knowledge, practice, routines, authority, relationships, technology and resources.**\n\n",
+      "replacement": "### 3.7 Organisational Capability\n\nProject OI defines an **organisational capability** as:\n\n> **A sufficiently repeatable and coordinated organisational capacity to perform a class of activity or produce a class of effect through an identifiable configuration of people, knowledge, practice, routines, authority, relationships, technology and resources.**\n\nThis is OIBOK's working definition. State the activity, organisational unit, operating conditions and criterion for the particular claim. The retained literature uses different performance thresholds; ability does not by itself establish superiority, economic viability, legitimate use or acceptable burden. Those judgements require their own evidence. See RI08-CL01 and RI08-CL02 in the [qualified claim ledger](/research/ri-08/claims/).\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED02",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "5.1",
+      "reason": "Avoid automatically treating expert-supported work or absent repetition as incapacity.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL03",
+        "RI08-CL11"
+      ],
+      "original": "### 5.1 Capability and Performance\n\nStrong performance may result from:\n\n- favourable demand;\n- luck;\n- one expert;\n- temporary effort;\n- or external support.\n\nCapability should be inferred from repeated and appropriately bounded evidence, not one outcome.\n\n",
+      "replacement": "### 5.1 Capability and Performance\n\nStrong outcomes may reflect a configuration of expertise and support, favourable conditions, temporary effort or luck. Identify the actual contribution rather than infer enduring ability from the outcome alone.\n\nChoose evidence that fits the claimed activity and opportunities to observe it. Repeated work can inform reliability; rare, reserve or novel work may need a bounded exercise, representative case test or inspection of retained dependencies. State what was tested and what remains unknown. A lack of observed use differs from a failure under specified conditions. RI08-CL02 and RI08-CL11 qualify this evidentiary distinction.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED03",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "5.4",
+      "reason": "Recognise routine dynamics without presuming every variation is beneficial.",
+      "claim_ids": [
+        "RI08-CL03",
+        "RI08-CL10"
+      ],
+      "original": "### 5.4 Capability and Routine\n\nA routine may be one capability element.\n\nA routine can also be obsolete, performed mechanically or disconnected from outcome.\n\n",
+      "replacement": "### 5.4 Capability and Routine\n\nA routine may be one capability element.\n\nA routine can also be obsolete, performed mechanically or disconnected from outcome.\n\nRoutines can also change through their situated performance. Compare the documented account with relevant work episodes and participant accounts, recording how each observation was obtained. Variation may sustain work, expose a problem or introduce one; its presence alone does not decide which. RI08-CL03 and RI08-CL10.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED04",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "9.6",
+      "reason": "Replace an inevitable-decay assertion with a bounded responsibility and maintenance claim.",
+      "claim_ids": [
+        "RI08-CL09"
+      ],
+      "original": "### 9.6 Establish Ownership\n\nA capability without ownership will:\n\n- drift;\n- decay;\n- or remain project-dependent.\n\n",
+      "replacement": "### 9.6 Establish Ownership\n\nUnclear responsibility can leave support, maintenance and review unattended. Identify who can act on a material problem and what they can actually do. A named owner is a record of responsibility; evidence of continued support and response is still needed. RI08-CL09.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED05",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "10.5",
+      "reason": "Allow interacting shortfalls and keep observation distinct from causal diagnosis.",
+      "claim_ids": [
+        "RI08-CL06"
+      ],
+      "original": "### 10.5 Identify Critical Complements\n\nWhich element will limit the capability if absent?\n\n",
+      "replacement": "### 10.5 Identify Critical Complements\n\nWhich conditions constrain the claimed work, and what evidence would distinguish the explanations? Several constraints may coexist across knowledge, data, tools, capacity, coordination, authority and support. Record the observed shortfall separately from suspected causes and missing evidence. These are investigation prompts, not an exhaustive or validated gap taxonomy. RI08-CL06.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED06",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "11.6",
+      "reason": "Replace categorical training failure with a constraint-specific comparison.",
+      "claim_ids": [
+        "RI08-CL06",
+        "RI08-CL07"
+      ],
+      "original": "### 11.6 Training Detached From Work\n\nTraining fails where the participant returns to:\n\n- incompatible authority;\n- no tool access;\n- old incentives;\n- or no opportunity to practise.\n\n",
+      "replacement": "### 11.6 Training Detached From Work\n\nTraining alone may have limited effect where the person returns to incompatible authority, unavailable tools, conflicting incentives or little opportunity to practise. Investigate which constraint matters for this work before selecting the remedy.\n\nCompare feasible changes to the work, support, resources or technology, including a non-AI option where relevant. State the proposed mechanism, expected consequence and test that would justify keeping the change. RI08-CL06 and RI08-CL07 do not establish that any one remedy will work in advance.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED07",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "12.8",
+      "reason": "Make inventory purpose, counting unit and evidential status explicit.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL04",
+        "RI08-CL13"
+      ],
+      "original": "### 12.8 Capability Map\n\nA capability map may show:\n\n- purpose;\n- owner;\n- maturity;\n- dependencies;\n- fragility;\n- and evidence.\n\nIt should not become one unsupported score.\n\n---\n\n",
+      "replacement": "### 12.8 Capability Map\n\nA capability map records a view of what the organisation can do, the conditions attached to that claim and where supporting evidence can be found. Useful entries may include purpose, unit, ownership, dependencies, fragility and evidence. Map completion does not demonstrate performance.\n\nFor an inventory, specify the decision it serves, entity type, inclusion boundary, counting rule and as-of date or version. Models, tools, deployments, workflows, people and capability claims can have many-to-many relationships. Keep those relations explicit when the decision needs them; do not add unlike counts into one capability total. A transparency inventory may have a different boundary from a procurement or work assessment.\n\nDistinguish a declared ability, an observed episode, untested conditions, inaccessible evidence and a failure under specified conditions. A blank field remains unrecorded. RI08-CL02 and RI08-CL04 support these qualifications; the optional relation record is original candidate design rather than a universal inventory standard.\n\n---\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED08",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "18.2",
+      "reason": "Make evidence categories claim dependent rather than universal pass criteria.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL11"
+      ],
+      "original": "### 18.2 Evidence Categories\n\n- repeated performance;\n- quality;\n- transfer;\n- resilience;\n- independence from one person;\n- and outcome connection.\n\n",
+      "replacement": "### 18.2 Evidence Categories\n\nSelect evidence relevant to the claim: performance under specified conditions, quality, response to ordinary variation, dependencies, recovery, transfer or later persistence. Authority, burden and outcome connection require separate judgements.\n\nIndependence from one person, transfer to another setting and survival after provider change are stronger claims than performing the present work. Test them when they matter to the decision. No fixed number of repetitions or universal independence test follows from RI08-CL02 and RI08-CL11.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED09",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "18.4",
+      "reason": "Tie readiness and any aggregation to the intended change and measurement unit.",
+      "claim_ids": [
+        "RI08-CL05"
+      ],
+      "original": "### 18.4 Readiness\n\nA capability may exist but not be ready for:\n\n- new scale;\n- population;\n- or risk.\n\n",
+      "replacement": "### 18.4 Readiness\n\nA capability may exist while the organisation is unready for a particular change in scale, population, conditions or consequences. Name the change, organisational unit, time and assessment basis.\n\nReported confidence, available resources and observed work provide different evidence. Readiness measures developed in one setting require appraisal before transfer or aggregation. Do not average individual answers into an organisational claim without checking the construct and agreement/reliability at the intended level. RI08-CL05.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED10",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "18.7",
+      "reason": "Separate actual capacity from broader resilience/transfer claims and avoid compulsory substitutes.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL11",
+        "RI08-CL12"
+      ],
+      "original": "### 18.7 Capability Test\n\nPossible questions:\n\n```text\nCan the organisation perform it repeatedly?\nCan more than one person or path sustain it?\nAre authority and outcome clear?\nCan it handle ordinary variation?\nCan failure be detected and recovered?\nCan it be transferred?\nDoes it survive turnover or provider change?\nCan it be retired safely?\n```\n\n",
+      "replacement": "### 18.7 Questions for the Capability Claim\n\nChoose questions that fit the stated scope and consequences:\n\n- Under which conditions can the organisation perform the work, and what supports that judgement?\n- What ordinary variation and exceptions have been tested?\n- Which people, manual work, tools and suppliers make the configuration function?\n- Which authority, recipient and quality criteria apply?\n- How can a material failure be detected and addressed?\n- If transfer, turnover, provider change or retirement matters, what additional evidence is needed?\n\nThese are review questions, not universal capability-existence tests. A specialist-dependent arrangement may be capable and fragile at the same time. For rare, reserve or novel work, identify a proportionate evidence strategy and retain the limits of any exercise. Additional resilience has costs and should answer a real requirement. RI08-CL02, RI08-CL11 and RI08-CL12.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED11",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "18.8",
+      "reason": "Correct the categorical evidence-of-non-capability passage while exposing unsupported claims.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL03"
+      ],
+      "original": "### 18.8 Evidence of Non-Capability\n\n- heroic effort;\n- hidden manual repair;\n- expert scaffolding;\n- unrepeatable demonstration;\n- or dependence on one unavailable vendor configuration.\n\n---\n\n",
+      "replacement": "### 18.8 Evidence that Qualifies a Capability Claim\n\nExceptional effort, concealed manual repair, temporary expert assistance, a demonstration that cannot yet be reproduced, or an unavailable provider configuration can limit what an observation establishes. Record the work performed, support used, availability and cost, conditions tested and remaining uncertainty.\n\nExpert or manual support can be a real component of the configuration. Assess sustainability, burden and authority separately. Undisclosed support weakens an autonomous or unsupported-performance claim; it does not by itself establish absence of organisational capability. Record a failure under specified conditions separately from a lack of observed use. RI08-CL02 and RI08-CL03.\n\n---\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED12",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "19.1",
+      "reason": "Replace automatic decay with a reviewable risk and explicit evidence limits.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL09"
+      ],
+      "original": "### 19.1 Disuse\n\nSkills and routines decay where not exercised.\n\n",
+      "replacement": "### 19.1 Disuse\n\nDisuse may weaken skills or routines and can reduce confidence that earlier evidence still applies. Check the relevant people, dependencies, conditions and retained practice before concluding that a capability has decayed or is absent. The required refresh or test should reflect the task and consequences. RI08-CL02 and RI08-CL09.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED13",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "20.9",
+      "reason": "Align retirement completion with scope, residual obligations and retained capacity.",
+      "claim_ids": [
+        "RI08-CL04",
+        "RI08-CL12"
+      ],
+      "original": "### 20.9 Retirement Completion\n\nThe capability is retired only where ordinary organisational behaviour no longer depends on it.\n\n",
+      "replacement": "### 20.9 Retirement Completion\n\nDefine what is being retired: an application, supplier relationship, method, component or class of organisational work. Record dependent work, residual obligations and any fallback that must remain available. Stopping one tool does not establish that the wider capability has disappeared or transferred safely.\n\nFor the declared retirement scope, establish whether ordinary work still depends on the withdrawn arrangement and what evidence supports the completion decision. Retained capability after supplier exit remains a separate claim to examine. RI08-CL12.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED14",
+      "baseline_filename": "Project-OI-BOK-003-Knowledge-and-Expertise-v0.6.md",
+      "section": "3.3",
+      "reason": "Connect enactment to the capacity distinction without treating non-use as inability.",
+      "claim_ids": [
+        "RI08-CL02",
+        "RI08-CL03"
+      ],
+      "original": "### 3.3 Knowing\n\n**Knowing** is knowledge enacted in practice.\n\nOrlikowski argues that knowing how to perform complex organisational work is not merely a static asset held by an actor. It is an ongoing social accomplishment reproduced through everyday practice.[^2]\n\nThis distinction matters because an organisation may possess records describing work while lacking the collective capability to perform it reliably.\n\n",
+      "replacement": "### 3.3 Knowing\n\n**Knowing** is knowledge enacted in practice.\n\nOrlikowski argues that knowing how to perform complex organisational work is not merely a static asset held by an actor. It is an ongoing social accomplishment reproduced through everyday practice.[^2]\n\nThis distinction matters because an organisation may possess records describing work while lacking the collective capability to perform it reliably.\n\nThis practice perspective concerns how knowing is accomplished. It does not make absence of recent use proof of absent ability. For a capability claim, distinguish available expertise, observed contribution and evidence adequacy, including the limits of accounts that have not been directly observed. RI08-CL02 and RI08-CL03.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED15",
+      "baseline_filename": "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.4.md",
+      "section": "9.2",
+      "reason": "Prevent a temporally valid survey from substituting for change-specific operational evidence.",
+      "claim_ids": [
+        "RI08-CL05"
+      ],
+      "original": "### 9.2 Readiness Is Temporal\n\nA readiness check can expire.\n\nA state validated at planning time may be stale at execution time.\n\n",
+      "replacement": "### 9.2 Readiness Is Temporal\n\nA readiness check can expire.\n\nA state validated at planning time may be stale at execution time.\n\nName the intended change or work episode, unit and relevant conditions. A self-report, resource inventory and operational check answer different questions; record the evidence type and any limits on aggregating it. RI08-CL05.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED16",
+      "baseline_filename": "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.4.md",
+      "section": "15.7",
+      "reason": "Use workarounds as evidence to investigate rather than as automatic failures or predetermined fixes.",
+      "claim_ids": [
+        "RI08-CL03",
+        "RI08-CL06",
+        "RI08-CL07"
+      ],
+      "original": "### 15.7 Workaround Register\n\nFor material recurring workarounds, capture:\n\n```text\nTrigger\nLocal repair\nImmediate benefit\nRisk\nSource condition\nFrequency\nOwner\nPermanent resolution\n```\n\n",
+      "replacement": "### 15.7 Workaround Register\n\nFor material recurring workarounds, capture:\n\n```text\nTrigger\nLocal repair\nImmediate benefit\nRisk\nSource condition\nFrequency\nOwner\nPermanent resolution\n```\n\nSeparate the observed repair from its presumed source condition. Record who performs it, the support and burden it requires, its authority and what remains uncertain. The remedy may be to change the process, provide support, formalise a useful adjustment or stop an unsafe action; a permanent technical fix is not assumed. RI08-CL03, RI08-CL06 and RI08-CL07.\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED17",
+      "baseline_filename": "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.4.md",
+      "section": "17.10",
+      "reason": "Preserve the claim boundary of recovery exercises.",
+      "claim_ids": [
+        "RI08-CL08",
+        "RI08-CL11"
+      ],
+      "original": "### 17.10 Recovery Exercise\n\nRecovery should be tested under controlled conditions.\n\nChaos engineering uses deliberate experiments to test resilience assumptions in distributed systems.[^20]\n\nEmpirical work on production exception-handling fault injection shows that such experiments can reveal weaknesses in resilience code that normal operation does not expose.[^21]\n\n---\n\n",
+      "replacement": "### 17.10 Recovery Exercise\n\nRecovery should be tested under controlled conditions.\n\nChaos engineering uses deliberate experiments to test resilience assumptions in distributed systems.[^20]\n\nEmpirical work on production exception-handling fault injection shows that such experiments can reveal weaknesses in resilience code that normal operation does not expose.[^21]\n\nState the tested configuration, conditions, recipients and recovery criterion. A bounded rehearsal informs that claim while leaving untested settings visible. Choose exercise scope according to consequences and feasibility; a successful exercise does not establish universal resilience. RI08-CL08 and RI08-CL11.\n\n---\n\n\n"
+    },
+    {
+      "amendment_id": "RI08-ED18",
+      "baseline_filename": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+      "section": "4.5",
+      "reason": "Resolve a residual contradiction between the earlier beyond-one-person requirement and the claim-dependent capability assessment.",
+      "claim_ids": [
+        "RI08-CL01",
+        "RI08-CL02",
+        "RI08-CL11"
+      ],
+      "original": "### 4.5 Capability\n\nThe organisation can perform the relevant class of work:\n\n- repeatedly;\n- under stated conditions;\n- beyond one person;\n- with acceptable quality;\n- and with sufficient governance and resilience.\n\n",
+      "replacement": "### 4.5 Capability\n\nThe organisation can perform the relevant class of work through an identifiable configuration, under stated conditions and against a declared performance criterion. Examine the evidence for that ability, including the contributions and dependencies that make the work possible.\n\nA specialist-dependent configuration can be capable and fragile at the same time. Independence from one person, continuity after turnover and transfer to another setting require additional evidence when those broader claims matter. Assess authority, responsible use, burden and resilience separately rather than treating each as an automatic test of whether ability exists. RI08-CL01, RI08-CL02 and RI08-CL11.\n\n\n"
+    }
+  ]
+}

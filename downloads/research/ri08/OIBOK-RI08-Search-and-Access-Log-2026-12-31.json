@@ -1,0 +1,997 @@
+{
+  "metadata": {
+    "initiative": "RI-08",
+    "title": "Capability awareness and gap classification",
+    "version": "0.1",
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "method": "AI-assisted bounded critical integrative review; targeted retrieval, no exhaustive database denominator or independent double screening",
+    "access_counts": {
+      "selected_full_text_sections": 25,
+      "abstract_or_preview_only": 2
+    },
+    "source_type_counts": {
+      "conceptual": 9,
+      "qualitative_field": 9,
+      "measurement_development": 3,
+      "normative_guidance": 5,
+      "experiment": 1
+    },
+    "status": "Working publication edition; independent human review and field validation remain outstanding"
+  },
+  "exact_query_counts": {
+    "foundation": 26,
+    "inventory": 12,
+    "lifecycle": 15,
+    "root": 3
+  },
+  "total_exact_queries": 56,
+  "counting_note": "Queries exclude opens, within-document searches and ordinary public downloads. No exhaustive search-hit or excluded-candidate denominator was captured. Stream timestamps are research dates, not per-request clocks.",
+  "streams": {
+    "foundation": {
+      "stream": "RI-08 F: capability foundations and enactment",
+      "executed_on": "2026-12-31",
+      "time_zone": "Australia/Sydney",
+      "method_note": "Exact targeted queries and material access decisions from this pass. Candidate familiarity informed selection. This is not exhaustive screening, a systematic-review flow count, or an independent preregistration. Search-engine hits were discovery aids; retained claims refer to original articles, publisher metadata or original-paper text.",
+      "query_batches": [
+        {
+          "sequence": 1,
+          "engine": "system2_search_query",
+          "queries": [
+            "Winter 2003 Understanding dynamic capabilities 10.1002 smj.318 pdf",
+            "Helfat Peteraf 2003 dynamic resource based view capability lifecycles pdf",
+            "Feldman Pentland 2003 Reconceptualizing organizational routines flexibility change pdf",
+            "Orlikowski 2002 Knowing in practice enacting collective capability distributed organizing pdf"
+          ],
+          "purpose": "Discover original foundational definitions, lifecycle and routine/practice sources.",
+          "decision": "Retain F01-F04 leads; open institutional copies and primary publisher records."
+        },
+        {
+          "sequence": 2,
+          "engine": "system1_search_query",
+          "queries": [
+            "Orlikowski \"Knowing in Practice\" pdf MIT",
+            "Helfat Winter 2011 Untangling dynamic operational capabilities pdf",
+            "Schreyogg Kliesch Eberl 2007 How dynamic organizational capabilities dual process model pdf",
+            "Salvato 2009 Capabilities unveiled ordinary activities evolution product development pdf"
+          ],
+          "purpose": "Improve primary-source coverage, retrieve practice body text and competing capability accounts.",
+          "decision": "Retain F05-F07 leads; F05 institutional PDF is accessible."
+        },
+        {
+          "sequence": 3,
+          "engine": "system2_search_query",
+          "queries": [
+            "\"Knowing in Practice\" \"Orlikowski\" filetype:pdf",
+            "\"The dynamic resource-based view\" \"Helfat\" filetype:pdf",
+            "\"Untangling Dynamic and Operational Capabilities\" filetype:pdf",
+            "\"Assessing the dynamic capabilities view\" \"Arend\" filetype:pdf"
+          ],
+          "purpose": "Seek inspectable original bodies and an explicit construct/measurement critique.",
+          "decision": "Retain F08; publisher PDF can be read through the search tool."
+        },
+        {
+          "sequence": 4,
+          "engine": "system1_search_query",
+          "queries": [
+            "\"Orlikowski\" \"Knowing in Practice\" filetype:pdf -site:francoangeli.it -site:acawiki.org",
+            "\"Helfat\" \"Peteraf\" \"capability lifecycles\" pdf Dartmouth",
+            "\"Salvato\" \"Capabilities Unveiled\" pdf",
+            "\"Helfat\" \"Winter\" \"Untangling\" pdf"
+          ],
+          "purpose": "Resolve body-access gaps using author/institutional versions.",
+          "decision": "F07 author-uploaded original article text located on ResearchGate. F02/F04/F06 access gaps remain at this stage."
+        },
+        {
+          "sequence": 5,
+          "engine": "system2_search_query",
+          "queries": [
+            "\"Orlikowski\" \"Knowing in practice\" \"pdf\" \"researchgate\"",
+            "\"Helfat\" \"Peteraf\" \"capability lifecycles\" \"retirement\"",
+            "\"Capabilities Unveiled\" \"Salvato\" \"researchgate\""
+          ],
+          "purpose": "Check alternative access and whether detailed lifecycle/retirement content can be directly verified.",
+          "decision": "Do not import detailed lifecycle branches from secondary references or abstracts. Later reprints/listings are not additional records."
+        },
+        {
+          "sequence": 6,
+          "engine": "system1_search_query",
+          "queries": [
+            "Orlikowski 2002 knowing practice pdf file -site:researchgate.net -site:francoangeli.it -site:econpapers.repec.org -site:ideas.repec.org",
+            "Salvato Capabilities Unveiled filetype:pdf -site:researchgate.net -site:ideas.repec.org",
+            "Helfat Peteraf 2003 capability lifecycles pdf -site:onlinelibrary.wiley.com -site:papers.ssrn.com -site:researchgate.net"
+          ],
+          "purpose": "Try primary-text access outside unproductive listings.",
+          "decision": "No accessible original body for F02 or F06 established. Keep them explicitly abstract-only."
+        },
+        {
+          "sequence": 7,
+          "engine": "system2_search_query",
+          "queries": [
+            "\"smj.332\" \"pdf\" \"Helfat\"",
+            "\"Knowing in Practice\" \"Wanda\" \"2002\" \"download\"",
+            "\"The Dynamic Resource-Based View: Capability Lifecycles\" ResearchGate",
+            "Feldman 2000 Organizational routines source continuous change pdf"
+          ],
+          "purpose": "Close material access questions and inspect the empirical routine study underlying F03.",
+          "decision": "F04 original-paper transcription located on Scribd, with host and extraction qualifications. F09 author-hosted PDF adds direct observational methods and limits. Stop broad retrieval after a complementary bounded set."
+        }
+      ],
+      "metadata_access_discovery": [
+        {
+          "service": "OpenAlex",
+          "urls": [
+            "https://api.openalex.org/works/https://doi.org/10.1287/orsc.13.3.249.2776",
+            "https://api.openalex.org/works/https://doi.org/10.1002/smj.332",
+            "https://api.openalex.org/works/https://doi.org/10.1287/orsc.1080.0408",
+            "https://api.openalex.org/works/https://doi.org/10.1002/smj.955"
+          ],
+          "use": "Location discovery only; not substituted for appraisal of primary text."
+        }
+      ],
+      "access_decisions": [
+        {
+          "source_id": "RI08-F01",
+          "inspected": "MIT-hosted original five-page PDF, including all substantive sections.",
+          "url": "https://web.mit.edu/rgibbons/www/nano2004/lecture2/Understanding_dynamic_capabilities_winter.pdf",
+          "decision": "Selected-full-text access; conceptual source."
+        },
+        {
+          "source_id": "RI08-F02",
+          "inspected": "Wiley metadata and abstract; ResearchGate abstract/version listings.",
+          "failed_urls": [
+            "https://citeseerx.ist.psu.edu/document?doi=864a899f37d76d2dcbed7e1eb159d716000e7b7e&repid=rep1&type=pdf",
+            "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID386620_code030312590.pdf?abstractid=386620",
+            "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.461.2519"
+          ],
+          "failure_detail": "CiteSeer web opening failed and local download returned HTTP 503. SSRN web opening failed and local download returned HTTP 403. ResearchGate did not supply a readable body.",
+          "decision": "Abstract-only. The 2002/2003 SSRN working paper (10.2139/ssrn.386620) is not an independent source. No detailed branch taxonomy claimed."
+        },
+        {
+          "source_id": "RI08-F03",
+          "inspected": "Author's UCI-hosted original article PDF; definition, routine aspects, interaction, power and research implications.",
+          "url": "https://socialecology.uci.edu/sites/socialecology.uci.edu/files/users/feldmanm/Feldman_and_Pentland_2003.pdf",
+          "decision": "Selected-full-text access. The 26-page file includes the 25-page article and an additional blank page; article pagination is 94-118."
+        },
+        {
+          "source_id": "RI08-F04",
+          "inspected": "INFORMS metadata/abstract and a publicly readable transcription of the original paper on Scribd.",
+          "access_url": "https://www.scribd.com/document/1062000791/Orlikowski-W-J-2002-Knowing-in-Practice-Enacting-a-Collective-Capability-in-Distributed-Organizing-Organization-Science-13-3-249-273",
+          "failed_urls": [
+            "http://ifipwg213.org/system/files/orlikowski.pdf",
+            "https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.13.1433"
+          ],
+          "failure_detail": "IFIP request was inaccessible/HTTP 403. CiteSeer location from discovery was inaccessible/HTTP 503. INFORMS PDF request exposed the abstract only.",
+          "decision": "Selected-full-text sections through a third-party transcription, not an author-hosted download. Original text was distinguished from the host's AI-enhanced description and related-item text. Two-column interleaving is an access limitation. Later reprint listings excluded as duplicate versions."
+        },
+        {
+          "source_id": "RI08-F05",
+          "inspected": "Author-institution PDF, selected definition, dual-process and monitoring sections.",
+          "url": "https://www.wiwiss.fu-berlin.de/forschung/pfadkolleg/_NEU_Downloads/schreyoegg_kliesch.pdf",
+          "decision": "Selected-full-text access; treat as a conceptual alternative, not an evaluated intervention."
+        },
+        {
+          "source_id": "RI08-F06",
+          "inspected": "INFORMS metadata/abstract and Bocconi institutional listing.",
+          "urls": [
+            "https://pubsonline.informs.org/doi/abs/10.1287/orsc.1080.0408?journalCode=orsc",
+            "https://iris.unibocconi.it/handle/11565/51937"
+          ],
+          "decision": "Abstract-only; no attached body on the institutional record and publisher PDF request returned abstract access. Retain as a bounded process-research lead, not support for a causal or permanent improvement claim."
+        },
+        {
+          "source_id": "RI08-F07",
+          "inspected": "Publisher bibliographic metadata and original article text publicly uploaded by co-author Sidney Winter to ResearchGate.",
+          "access_url": "https://www.researchgate.net/publication/261944373_Untangling_Dynamic_and_Operational_Capabilities_Strategy_for_the_NEver-Changing_World",
+          "failed_urls": [
+            "https://eprints.lse.ac.uk/44514/"
+          ],
+          "failure_detail": "LSE opening failed and local retrieval returned HTTP 403. Author-uploaded original-paper text was readable through the search tool.",
+          "decision": "Selected-full-text access. Use the original paper's Wiley DOI 10.1002/smj.955; platform metadata also shows a JSTOR identifier, not a separate study."
+        },
+        {
+          "source_id": "RI08-F08",
+          "inspected": "Sage publisher PDF through the web tool.",
+          "access_url": "https://journals.sagepub.com/doi/pdf/10.1177/1476127008100132",
+          "failure_detail": "Local PDF download returned HTTP 403, but the web tool exposed the original publisher PDF text.",
+          "decision": "Selected-full-text access. Critique retained; percentages in the essay's review table not reused or pooled."
+        },
+        {
+          "source_id": "RI08-F09",
+          "inspected": "Author's UCI-hosted original PDF; field methods, examples and explicit limitations.",
+          "url": "https://socialecology.uci.edu/sites/socialecology.uci.edu/files/users/feldmanm/Feldman_2000.pdf",
+          "failure_detail": "The eScholarship landing page produced a JavaScript verification wall. The UCI original PDF was available and downloaded successfully.",
+          "decision": "Selected-full-text access. Retain as the inspectable empirical antecedent of F03, not an independent replication of it."
+        }
+      ],
+      "within_document_checks": [
+        "F07: searched unused, utilized and temporarily; read definitions and observation-granularity/cost sections. The absence-of-observation distinction is also supported directly by F08's ability/frequency discussion.",
+        "F03: searched ostensive and inspected the associated body sections.",
+        "F08: searched empirical and read the critique, ability/frequency passage, measurement table and research criteria.",
+        "F04/F09: an overlarge batch of finds (Research Methods, interviews, months, knowing in practice suggests, Methods, four years) produced a truncated result and was not treated as inspection. Smaller follow-up finds and opens yielded the methods and limits actually recorded.",
+        "F04: Research Methods had no exact match; Empirical and interviews located the original paper's Research Setting and Methods. Inspected pp.254-255, including the explicit lack of direct project observation.",
+        "F09: four years located methods; inspected pp.614-615 and pp.626-627 limitations.",
+        "F01/F05: local PDF text searches for cost, conclusion, monitoring and ad hoc were followed by page extraction of the relevant original pages."
+      ],
+      "exclusions_and_overlap": [
+        "Search summaries, third-party commentary and subsequent papers were not substituted for original methods.",
+        "F02 working-paper/journal listings, F04 reprints, F06 institutional/publisher records and F07 platform/JSTOR metadata were not counted as additional studies.",
+        "F03 and F09 share empirical lineage; F01/F02/F07 share theoretical lineage; F05/F08 engage that same literature.",
+        "No AI capability survey, readiness instrument, NIST guidance, clinical effectiveness estimate or course/learner content was included in this stream. Adjacent sources are owned by other streams."
+      ]
+    },
+    "inventory": {
+      "review": "RI-08 inventory/readiness/measurement stream",
+      "date": "2026-12-31",
+      "timezone": "Australia/Sydney",
+      "log_type": "Executed search and retrieval log, recorded during work. Exact web requests and returned locator metadata retained; raw source text excluded.",
+      "timing_limit": "Sequence and research date are retained. Per-request wall-clock timestamps were not captured.",
+      "scope_limit": "Targeted explanatory retrieval, not an exhaustive database search or PRISMA screening log. Returned candidates are not all included sources.",
+      "totals": {
+        "retrieval_calls": 14,
+        "system1_queries": 8,
+        "system2_queries": 4,
+        "open_requests": 30,
+        "find_requests": 26,
+        "click_requests": 2
+      },
+      "material_selection_decisions": [
+        {
+          "candidate": "Behrens (2009), shadow IT",
+          "decision": "Not included",
+          "reason": "Discovery metadata alone was less informative than the accessible two-setting workaround paper for the required dual interpretation. No detailed finding is inferred from the unappraised candidate."
+        },
+        {
+          "candidate": "Related Sobreperez thesis/manuscript results",
+          "decision": "Not included as additional evidence",
+          "reason": "Selected journal-paper manuscript supplied inspectable case methods; related versions were not counted as independent samples."
+        },
+        {
+          "candidate": "NIST AI RMF Playbook and later draft notices",
+          "decision": "Not included as separate records",
+          "reason": "Scope pinned to AI RMF 1.0 (2023). Dynamic accompanying guidance and a later draft were not appraised."
+        },
+        {
+          "candidate": "Secondary summaries and generic readiness pages",
+          "decision": "Discovery only",
+          "reason": "Final evidentiary claims use primary papers and official guidance."
+        }
+      ],
+      "access_fallbacks": [
+        {
+          "source_id": "RI08-I01",
+          "issue": "Publisher article HTML retrieval failed",
+          "resolution": "Publisher full-text PDF body inspected."
+        },
+        {
+          "source_id": "RI08-I03",
+          "issue": "PMC access challenge",
+          "resolution": "Primary Springer article body inspected."
+        },
+        {
+          "source_id": "RI08-I05",
+          "issue": "Publication landing page supplied metadata, not complete paper text",
+          "resolution": "Official OECD.AI route supplied official PDF."
+        },
+        {
+          "source_id": "RI08-I06",
+          "issue": "Publication landing page supplied metadata, not complete paper text",
+          "resolution": "Official OECD.AI route supplied official PDF."
+        },
+        {
+          "source_id": "RI08-I07",
+          "issue": "Intermittent PDF find failures",
+          "resolution": "Official NIST §5 excerpt explicitly labelled 2023 AI RMF 1.0 supplied inspected body sections."
+        },
+        {
+          "source_id": "RI08-I09",
+          "issue": "Institutional repository open failed",
+          "resolution": "Author manuscript retrieved through CiteSeerX; author/title identity checked against primary publication metadata. Exact journal-version equivalence unverified."
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "date": "2026-12-31",
+          "purpose": "Initial scholarly measurement and official classification discovery",
+          "request": {
+            "system1_search_query": [
+              {
+                "q": "Mikalef Gupta 2021 Artificial intelligence capability Conceptualization measurement calibration empirical study organizational creativity firm performance full text"
+              },
+              {
+                "q": "Jöhnk Weißert Wyrtki 2021 Ready or Not AI Readiness Factors interviews full text"
+              },
+              {
+                "q": "Weiner 2009 theory organizational readiness change Shea 2014 ORIC psychometric assessment full text"
+              },
+              {
+                "q": "OECD framework classification AI systems 2022 updated AI system definition 2024 memorandum"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdfft?md5=4ec1ed1872bc969e282000e076ac6b75&pid=1-s2.0-S0378720621000082-main.pdf#page=1",
+            "http://creativecommons.org/licenses/by/4.0/",
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082",
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082?fr=pjs",
+            "https://link.springer.com/article/10.1007/s12599-020-00676-7",
+            "https://aisel.aisnet.org/bise/vol63/iss1/2/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/pmid/19840381/",
+            "http://creativecommons.org/licenses/by/2.0",
+            "https://link.springer.com/article/10.1186/1748-5908-9-7",
+            "https://www.oecd.org/en/publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_623da898-en.html",
+            "https://www.oecd.org/en/publications/oecd-framework-for-the-classification-of-ai-systems_cb6d9eca-en.html"
+          ],
+          "access_outcome": "Located primary publisher/institutional records for AI capability, AI readiness, readiness theory/ORIC and OECD definition/classification."
+        },
+        {
+          "step": 2,
+          "date": "2026-12-31",
+          "purpose": "Official inventory guidance and empirical workaround source discovery",
+          "request": {
+            "system1_search_query": [
+              {
+                "q": "site.nist.gov AI RMF 1.0 GOVERN 1.6 inventory AI systems MAP 1 context"
+              },
+              {
+                "q": "site.gov.uk Algorithmic Transparency Recording Standard scope guidance tool record inventory 2025"
+              },
+              {
+                "q": "Behrens 2009 Shadow IT A source of innovation full text university case"
+              },
+              {
+                "q": "Ferneley Sobreperez 2006 Resist comply workaround different facets user engagement information systems full text"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://airc.nist.gov/airmf-resources/playbook/govern/?trk=public_post_comment-text",
+            "https://airc.nist.gov/airmf-resources/playbook/map/",
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/?trk=article-ssr-frontend-pulse-little-text-block",
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+            "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies",
+            "https://www.gov.uk/guidance/publish-a-record-of-algorithmic-tools-using-the-atrs",
+            "https://knowledgehub.dev.ai.gov.uk/how-to/governance",
+            "https://dataingovernment.blog.gov.uk/2025/05/08/making-the-algorithmic-transparency-recording-standard-atrs-mandatory-across-government/",
+            "https://www.academia.edu/83232090/Shadow_systems",
+            "https://salford-repository.worktribe.com/output/1471974/resist-comply-or-workaround-an-examination-of-different-facets-of-user-engagement-with-information-systems",
+            "https://www.tandfonline.com/doi/abs/10.1057/palgrave.ejis.3000629",
+            "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard"
+          ],
+          "access_outcome": "Located NIST, UK ATRS and workaround/shadow-IT candidates. Search results were discovery only."
+        },
+        {
+          "step": 3,
+          "date": "2026-12-31",
+          "purpose": "Open primary scholarly texts for measurement/readiness appraisal",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://link.springer.com/article/10.1007/s12599-020-00676-7",
+            "https://pmc.ncbi.nlm.nih.gov/articles/pmid/19840381/",
+            "https://link.springer.com/article/10.1186/1748-5908-9-7"
+          ],
+          "access_outcome": "Jöhnk and Shea publisher body text accessible. Mikalef article HTML failed. Weiner PMC route returned an access challenge."
+        },
+        {
+          "step": 4,
+          "date": "2026-12-31",
+          "purpose": "Resolve primary full texts, official classification PDFs and workaround repository",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "https://link.springer.com/article/10.1186/1748-5908-4-67"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdfft?md5=4ec1ed1872bc969e282000e076ac6b75&pid=1-s2.0-S0378720621000082-main.pdf#page=1",
+            "http://creativecommons.org/licenses/by/4.0/",
+            "https://link.springer.com/article/10.1186/1748-5908-4-67",
+            "https://www.oecd.org/en/publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_623da898-en.html",
+            "https://www.oecd.org/en/publications/oecd-framework-for-the-classification-of-ai-systems_cb6d9eca-en.html"
+          ],
+          "access_outcome": "Mikalef publisher PDF and Weiner Springer body succeeded. OECD publication metadata verified. Salford workaround repository route failed."
+        },
+        {
+          "step": 5,
+          "date": "2026-12-31",
+          "purpose": "Locate empirical methods, measurement limitations and readiness construct boundaries",
+          "request": {
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "4.2."
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "limitations"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "3 Research"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Limitations"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Study four"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "situational"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdfft?md5=4ec1ed1872bc969e282000e076ac6b75&pid=1-s2.0-S0378720621000082-main.pdf#page=1",
+            "https://link.springer.com/article/10.1007/s12599-020-00676-7",
+            "https://link.springer.com/article/10.1186/1748-5908-9-7",
+            "https://link.springer.com/article/10.1186/1748-5908-4-67"
+          ],
+          "access_outcome": "Inspected measurement construction, limitations and readiness aggregation sections through primary body retrieval."
+        },
+        {
+          "step": 6,
+          "date": "2026-12-31",
+          "purpose": "Inspect sample construction and evidence underlying readiness/capability instruments",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 318
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 91
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 107
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdfft?md5=4ec1ed1872bc969e282000e076ac6b75&pid=1-s2.0-S0378720621000082-main.pdf#page=1",
+            "https://link.springer.com/article/10.1007/s12599-020-00676-7",
+            "https://link.springer.com/article/10.1186/1748-5908-9-7"
+          ],
+          "access_outcome": "Inspected research methods and sample descriptions for the two AI readiness/capability papers and ORIC."
+        },
+        {
+          "step": 7,
+          "date": "2026-12-31",
+          "purpose": "Check survey sample, cross-sectional limits and readiness dependence on context/purpose",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 458
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 850
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 58
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 197
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdfft?md5=4ec1ed1872bc969e282000e076ac6b75&pid=1-s2.0-S0378720621000082-main.pdf#page=1",
+            "https://link.springer.com/article/10.1186/1748-5908-4-67",
+            "https://link.springer.com/article/10.1007/s12599-020-00676-7"
+          ],
+          "access_outcome": "Inspected Mikalef discussion/limitations, Weiner theory and Jöhnk purpose/context discussion."
+        },
+        {
+          "step": 8,
+          "date": "2026-12-31",
+          "purpose": "Locate official OECD PDFs and accessible primary workaround manuscript; open NIST and ATRS",
+          "request": {
+            "system2_search_query": [
+              {
+                "q": "site.oecd.org \"623da898\" pdf knowledge-based systems"
+              },
+              {
+                "q": "site.oecd.org \"cb6d9eca-en.pdf\""
+              },
+              {
+                "q": "\"Ferneley\" \"Sobreperez\" \"2004.2.pdf\""
+              },
+              {
+                "q": "\"Resist, comply or workaround\" filetype:pdf"
+              }
+            ],
+            "open": [
+              {
+                "ref_id": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://www.oecd.org/en/publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_623da898-en.html",
+            "https://salford-repository.worktribe.com/output/1471974/resist-comply-or-workaround-an-examination-of-different-facets-of-user-engagement-with-information-systems",
+            "https://www.oecd.org/en/publications/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51.html",
+            "https://oecd.ai/en/dashboards/policy-initiatives/updated-oecd-definition-of-an-ai-system-4108",
+            "https://oecd.ai/en/dashboards/policy-initiatives/oecd-framework-or-the-classification-of-ai-systems-8328",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/ai-and-the-future-of-social-protection-in-oecd-countries_038f49ed/7b245f7e-en.pdf#page=12",
+            "https://www.tandfonline.com/doi/abs/10.1057/palgrave.ejis.3000629",
+            "https://salford-repository.worktribe.com/output/1433124/resist-comply-or-workaround-a-case-based-analysis-of-workarounds-and-resistance-to-information-systems",
+            "https://citeseerx.ist.psu.edu/document?doi=4a8bab803b42a0eac22446bab7bfc8e20354adca&repid=rep1&type=pdf#page=25",
+            "https://www.researchgate.net/publication/220393212_Resist_comply_or_workaround_An_examination_of_different_facets_of_user_engagement_with_information_systems",
+            "https://www.oecd.org/en/publications/sme-policy-index-for-western-balkans-and-turkiye-2026-economy-profile-for-north-macedonia_f8e57052-en/full-report/supporting-the-digital-transformation-of-smes-in-north-macedonia_a316d86e.html",
+            "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2025/06/introducing-the-oecd-ai-capability-indicators_7c0731f0/executive-summary-german.pdf#page=4",
+            "https://www.oecd.org/en/publications/2025/06/introducing-the-oecd-ai-capability-indicators_7c0731f0.html",
+            "https://research.manchester.ac.uk/en/publications/resist-comply-or-workaround-an-examination-of-different-facets-of/",
+            "https://surl.li/rlfzz",
+            "https://www.oecd.org/en/publications/introducing-the-oecd-ai-capability-indicators_be745f04-en/full-report/component-3.html",
+            "https://www.tandfonline.com/toc/tjis20/15/4",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+            "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+          ],
+          "access_outcome": "Searched for OECD PDFs and workaround full text. Located official PDF navigator routes and author manuscript. Opened NIST PDF and ATRS guidance."
+        },
+        {
+          "step": 9,
+          "date": "2026-12-31",
+          "purpose": "Find source PDF locators and NIST lifecycle/inventory passages",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              },
+              {
+                "ref_id": "retrieval locator omitted"
+              }
+            ],
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "GOVERN 1.6"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "decommission"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "not understood"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://oecd.ai/en/dashboards/policy-initiatives/updated-oecd-definition-of-an-ai-system-4108",
+            "https://oecd.ai/en/dashboards/policy-initiatives/oecd-framework-or-the-classification-of-ai-systems-8328",
+            "https://citeseerx.ist.psu.edu/document?doi=4a8bab803b42a0eac22446bab7bfc8e20354adca&repid=rep1&type=pdf#page=25"
+          ],
+          "access_outcome": "Opened official OECD PDF-link pages and Ferneley/Sobreperez manuscript. NIST PDF find requests intermittently failed."
+        },
+        {
+          "step": 10,
+          "date": "2026-12-31",
+          "purpose": "Retrieve OECD official PDFs, NIST primary core excerpt and workaround method sections",
+          "request": {
+            "click": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "id": 33
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "id": 34
+              }
+            ],
+            "open": [
+              {
+                "ref_id": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+              }
+            ],
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "METHOD"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "CASE STUDY"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_5cmhi7vawuipwaf.pdf",
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_w89y2chuqg2dibn.pdf",
+            "https://citeseerx.ist.psu.edu/document?doi=4a8bab803b42a0eac22446bab7bfc8e20354adca&repid=rep1&type=pdf#page=25"
+          ],
+          "access_outcome": "Retrieved OECD PDFs; used the official NIST core excerpt for body access; inspected workaround methods and case settings."
+        },
+        {
+          "step": 11,
+          "date": "2026-12-31",
+          "purpose": "Inspect definition boundaries, classification scope and core inventory/decommissioning wording",
+          "request": {
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "knowledge"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "scope"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "unit"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "not"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Govern 1.6"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "decommission"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_5cmhi7vawuipwaf.pdf",
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_w89y2chuqg2dibn.pdf",
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+          ],
+          "access_outcome": "Inspected OECD scope/knowledge-based AI and classification context; inspected NIST inventory/decommissioning provisions."
+        },
+        {
+          "step": 12,
+          "date": "2026-12-31",
+          "purpose": "Appraise OECD definition/classification limits, NIST core context/measurement and ATRS version",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 70
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 138
+              }
+            ],
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "not intended"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "exhaustive"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "risk assessment"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Updated"
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_5cmhi7vawuipwaf.pdf",
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_w89y2chuqg2dibn.pdf",
+            "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+          ],
+          "access_outcome": "Inspected OECD definition, classification limits and NIST context; checked ATRS update metadata."
+        },
+        {
+          "step": 13,
+          "date": "2026-12-31",
+          "purpose": "Inspect exact NIST subcategories and OECD purpose-specific multidimensional classification",
+          "request": {
+            "find": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Map 1.1"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Measure 1.1"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Measure 3.2"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Manage 3.1"
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "pattern": "Manage 4.1"
+              }
+            ],
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 444
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 86
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_w89y2chuqg2dibn.pdf",
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_5cmhi7vawuipwaf.pdf",
+            "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+          ],
+          "access_outcome": "Inspected NIST measurement, alternatives, monitoring and exit provisions and OECD scope. A later NIST draft notice was visible; the appraised source remains the 2023 core excerpt."
+        },
+        {
+          "step": 14,
+          "date": "2026-12-31",
+          "purpose": "Check classification development/future validation, manuscript identity and deployment-model separation",
+          "request": {
+            "open": [
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 59
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 2642
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 0
+              },
+              {
+                "ref_id": "retrieval locator omitted",
+                "lineno": 218
+              }
+            ],
+            "response_length": "long"
+          },
+          "returned_urls": [
+            "https://api.oecdai.org/storage/policy-initiatives/Jul2025/fu_w89y2chuqg2dibn.pdf",
+            "https://citeseerx.ist.psu.edu/document?doi=4a8bab803b42a0eac22446bab7bfc8e20354adca&repid=rep1&type=pdf#page=25",
+            "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+          ],
+          "access_outcome": "Checked OECD next steps, Ferneley/Sobreperez manuscript identity, and ATRS model/tool/operational-process distinctions."
+        }
+      ]
+    },
+    "lifecycle": {
+      "metadata": {
+        "initiative": "RI-08",
+        "stream": "L",
+        "date": "2026-12-31",
+        "timezone": "Australia/Sydney",
+        "method": "Actual targeted searches and source-access decisions; no exhaustive screening denominator."
+      },
+      "searches": [
+        {
+          "search_id": "L-S01",
+          "date": "2026-12-31",
+          "tool": "web search",
+          "engine": "system1",
+          "queries": [
+            {
+              "q": "Sculley Hidden Technical Debt in Machine Learning Systems 2015 paper pdf"
+            },
+            {
+              "q": "Breck ML Test Score production readiness 2017 paper pdf"
+            },
+            {
+              "q": "Amershi Software Engineering for Machine Learning case study 2019 paper pdf"
+            },
+            {
+              "q": "site.gov.uk \"AI playbook\" \"decommission\""
+            }
+          ]
+        },
+        {
+          "search_id": "L-S02",
+          "date": "2026-12-31",
+          "tool": "web search",
+          "engine": "system1",
+          "queries": [
+            {
+              "q": "site.microsoft.com/en-us/research \"Software Engineering for Machine Learning\" \"2019\""
+            },
+            {
+              "q": "site.gov.uk/government/publications \"AI playbook\""
+            },
+            {
+              "q": "\"Everyone wants to do the model work\" data cascades 2021 paper"
+            },
+            {
+              "q": "\"A Human-Centered Evaluation\" \"Deep Learning\" \"Clinics\" Beede 2020"
+            }
+          ]
+        },
+        {
+          "search_id": "L-S03",
+          "date": "2026-12-31",
+          "tool": "web search",
+          "engine": "system2",
+          "queries": [
+            {
+              "q": "site.jmlr.org \"Underspecification Presents Challenges\""
+            }
+          ]
+        },
+        {
+          "search_id": "L-S04",
+          "date": "2026-12-31",
+          "tool": "web search",
+          "engine": "system1",
+          "queries": [
+            {
+              "q": "\"Beede\" \"Human-Centered Evaluation\" pdf"
+            },
+            {
+              "q": "\"The ML Test Score\" \"10.1109\""
+            },
+            {
+              "q": "site.ieeexplore.ieee.org \"Software Engineering for Machine Learning: A Case Study\""
+            }
+          ]
+        },
+        {
+          "search_id": "L-S05",
+          "date": "2026-12-31",
+          "tool": "web search",
+          "engine": "system2",
+          "queries": [
+            {
+              "q": "\"A Human-Centered Evaluation\" \"Beede\" filetype:pdf"
+            },
+            {
+              "q": "\"A Human-Centered Evaluation\" site:arxiv.org"
+            },
+            {
+              "q": "\"A Human-Centered Evaluation\" \"pdf\" \"Wilcox\""
+            }
+          ]
+        }
+      ],
+      "access_decisions": [
+        {
+          "source_id": "RI08-L01",
+          "decision": "Included. Publisher-hosted NeurIPS PDF body inspected."
+        },
+        {
+          "source_id": "RI08-L02",
+          "decision": "Included. Google publication page linked author PDF; body inspected. IEEE document landing page returned a JavaScript challenge; Crossref API retrieval failed. DOI/page metadata also appears in official ITU bibliography; substantive appraisal uses the author paper."
+        },
+        {
+          "source_id": "RI08-L03",
+          "decision": "Included. Microsoft author publication page and hosted manuscript inspected. Primary author page confirms venue/year; DOI/page metadata cross-checked against Crossref-derived bibliographic result; Crossref API retrieval failed. No secondary interpretation used for findings."
+        },
+        {
+          "source_id": "RI08-L04",
+          "decision": "Included. Google publication record linked full author PDF; methods, limits and results inspected."
+        },
+        {
+          "source_id": "RI08-L05",
+          "decision": "Included. ACM abstract and PDF retrieval both failed. Google and SIGCHI metadata matched an accessible paper uploaded on lead author Emma Beede's ResearchGate page; body inspection is of that proceedings paper, not a secondary summary."
+        },
+        {
+          "source_id": "RI08-L06",
+          "decision": "Included. JMLR journal page/PDF govern August 2022 version; Google publication catalogue labels the work 2020, matching the earlier preprint family. Do not count two studies."
+        },
+        {
+          "source_id": "RI08-L07",
+          "decision": "Included. Official publication dated 10 February 2025 and HTML update log/body inspected; do not claim latest guidance for every jurisdiction."
+        },
+        {
+          "source_id": "RI08-I07",
+          "decision": "Cross-reference only. Inventory agent owns NIST AI RMF 1.0 appraisal. Lifecycle anchors supplied: GOVERN 1.5-1.7, MEASURE 1.1/2.3-2.5/3.1-3.2, MANAGE 2.1/2.4/3.1-3.2/4.1. No duplicate L record."
+        },
+        {
+          "source_id": "RI08-F01; RI08-F02; RI08-F05",
+          "decision": "Cross-reference foundations appraisals. F02 remains abstract-limited: no detailed retirement taxonomy imported."
+        }
+      ],
+      "selection_notes": [
+        "Seven sources retained because they contribute distinct relevant roles: engineering mechanism, exploratory readiness rubric, organisational developer accounts, cross-context data-practice accounts, observed deployment, computational validation limits and official lifecycle guidance.",
+        "Search results containing secondary summaries, unrelated surveys or unverified publication pages were not used as substitutes for original findings.",
+        "Clinical deployment is an explicitly bounded example, not general organisational causal evidence. No clinical practice recommendation is made.",
+        "Existing RI-05 register was searched locally for Generative AI at Work to check duplication; it was not freshly appraised or added to this stream.",
+        "No new research on cryptographic protections or security attacks was undertaken; no third-party paper was written to the repository or public package."
+      ]
+    },
+    "root": {
+      "initiative": "RI-08",
+      "stream": "R",
+      "queries": [
+        {
+          "query": "Repenning Sterman 2002 Capability Traps Self-Confirming Attribution Errors Dynamics Process Improvement MIT full text",
+          "engine": "system2",
+          "source_id": "RI08-R01"
+        },
+        {
+          "query": "Steven Alter 2013 Work System Theory Overview Core Concepts Extensions Challenges Future JAIS pdf",
+          "engine": "system2",
+          "source_id": "RI08-R02"
+        },
+        {
+          "query": "site:mit.edu \"Capability Traps\" \"2002\" filetype:pdf",
+          "engine": "system1",
+          "source_id": "RI08-R01"
+        }
+      ],
+      "access_decisions": [
+        {
+          "source_id": "RI08-R01",
+          "decision": "Use explicitly identified November2000 author draft body; final2002 abstract/metadata only. DSpace public download returned405 and web tool access failed. No access-control circumvention or author contact."
+        },
+        {
+          "source_id": "RI08-R02",
+          "decision": "Publisher landing page and institution metadata checked; publisher PDF downloaded with normal public GET; relevant sections read from extracted text. University-copy request returned403."
+        }
+      ],
+      "date_australia_sydney": "2026-12-31"
+    }
+  }
+}

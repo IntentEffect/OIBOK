@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "registers": {
+    "proposition_qualifications": 16,
+    "open_question_dispositions": 10,
+    "evidence_roles": 8
+  },
+  "chapters": [
+    {
+      "source": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.7.md",
+      "prior_version": "0.6",
+      "version": "0.7"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.5.md",
+      "prior_version": "0.4",
+      "version": "0.5"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.5.md",
+      "prior_version": "0.4",
+      "version": "0.5"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.11.md",
+      "prior_version": "0.10",
+      "version": "0.11"
+    }
+  ],
+  "accepted_exact_amendments": [
+    "RI08-ED01",
+    "RI08-ED02",
+    "RI08-ED03",
+    "RI08-ED04",
+    "RI08-ED05",
+    "RI08-ED06",
+    "RI08-ED07",
+    "RI08-ED08",
+    "RI08-ED09",
+    "RI08-ED10",
+    "RI08-ED11",
+    "RI08-ED12",
+    "RI08-ED13",
+    "RI08-ED14",
+    "RI08-ED15",
+    "RI08-ED16",
+    "RI08-ED17",
+    "RI08-ED18"
+  ]
+}
