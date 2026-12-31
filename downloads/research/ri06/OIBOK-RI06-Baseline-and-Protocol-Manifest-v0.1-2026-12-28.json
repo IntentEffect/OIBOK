@@ -1,0 +1,174 @@
+{
+  "initiative": "RI-06",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "baseline_commit": "41665f638ee7d1c8e0e7df97f3cfb0ada77d029d",
+  "prior_source_exposure_disclosed": true,
+  "preregistered": false,
+  "protocol": {
+    "path": "content/research/ri06-review-2026-12-28/OIBOK-RI06-Research-Protocol-v0.1-2026-12-28.md",
+    "sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465"
+  },
+  "baseline_files": [
+    {
+      "path": "METHODOLOGY.md",
+      "sha256": "6584d1417b34d6e76fd07dfc9b97977b6a12f303d072e8918bccef1d7bc9dcee",
+      "bytes": 9196
+    },
+    {
+      "path": "content/agents/instructions.md",
+      "sha256": "94fbc23b6df1d7b0f7974d09e4423a2b164f8dbc36e7a9b87bde55233cf4f054",
+      "bytes": 17138
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha256": "d8148eaebfbde0172b98a1fbb568fdc1724381aff252682b3e823db7b6509cb1",
+      "bytes": 49877
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.5.md",
+      "sha256": "918fec6a34fcb4cb2dd01bea48a0c69fe6dca2e1a63491c03f651f82f3051eef",
+      "bytes": 64558
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.5.md",
+      "sha256": "3609b27c9106476da6badeb7c8a3314e5f91b44bf6868d462a9915b08ac87e25",
+      "bytes": 81037
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha256": "5d9898b35bbcf24c65345b0336edaa7173920b13fdb7e0cd7c8b3bc464d33d91",
+      "bytes": 74912
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.8.md",
+      "sha256": "9db95cbd2dd06647700b2ab9e7f81bafd6ecba8f23329e0ab2c4b537cfff9b85",
+      "bytes": 135609
+    },
+    {
+      "path": "content/model/reference-ri05.md",
+      "sha256": "29f7e29042e053e03c48d9d1b82571f57e1e9b9d63f4b597e511fd971e4c06d1",
+      "bytes": 24476
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.5.md",
+      "sha256": "574f0b173354368d842a1008f9dcd254782e97bc28bce3e36b4b0b6e6792ef99",
+      "bytes": 123447
+    },
+    {
+      "path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha256": "ec314eddf94287be46b41feeaed4f4935238aed16dfd79f9adfd24494ac70c18",
+      "bytes": 175147
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.7.md",
+      "sha256": "a517f80d72c06838978a957723c5ee4bccec52bcacae679114382df2365b69e4",
+      "bytes": 88389
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.6.md",
+      "sha256": "58086f07a231e98825a826bf517bedaea4ef3794a92979011d1daddf5203e5d4",
+      "bytes": 157966
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.6.md",
+      "sha256": "a62fb480decba8f4e4734713d22500ac0c5ce3bbc690ccc8a419dc31047b2a6b",
+      "bytes": 58964
+    },
+    {
+      "path": "content/research/ri05-publication-record.md",
+      "sha256": "4b0bc64cbf46a2f9d79e9b64600758881944187c148586633c5c508d72a6c91a",
+      "bytes": 8018
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Complete-Register-v0.5.json",
+      "sha256": "e62b5de88004be32f3717ddc56680f6da342e2635f6a8b0adcb2d8598b042b3f",
+      "bytes": 1024973
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.5.csv",
+      "sha256": "183476abb5079dec145ef089f92d118ab247e42fb623c840dd09532dd6acc5e3",
+      "bytes": 140910
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.5.csv",
+      "sha256": "8c75b091ff2a69befcc0dbbfae6d215751773373fc82111ba868a0397ebf6d39",
+      "bytes": 23529
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Indicator-Register-v0.5.csv",
+      "sha256": "b9fd8880531806df8fa21556184c9591661dc83d53fa8f51756dc8d31166ec12",
+      "bytes": 305943
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.5.csv",
+      "sha256": "53296e49a98e15af866de59906db6f43b39baf1ea7f7dca75054057dcfecb973",
+      "bytes": 61327
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Complete-Register-v0.7.json",
+      "sha256": "5d9fe323f68e03fe20dc328537e4ad5ccfadfbca7bb6d3791e11cf95d6024303",
+      "bytes": 273390
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.7.csv",
+      "sha256": "f61d5aaaccaf1c3e9f5f0cc0b9917f9dcad30d553d9fd048ab725f363a959d80",
+      "bytes": 48387
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.7.csv",
+      "sha256": "647c35e6592214fe83f8b803da317dc09736c0e90314b20ee0cc9de032e030cc",
+      "bytes": 97767
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.6.csv",
+      "sha256": "340bf5fa2047f2b98a499a021a9c4f928a4510103860bf60fcc95362fbe6f43e",
+      "bytes": 10749
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Complete-Register-v0.6.json",
+      "sha256": "824174ba663f1e26a048c8644c611f3d26b5b1ae595d8e97c7a0b1e294bb1e34",
+      "bytes": 952763
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.6.csv",
+      "sha256": "f2043c641d6c2d8ceb1a0dec68353ba93dd90781942622ff389374ff12d28c67",
+      "bytes": 26788
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.6.csv",
+      "sha256": "67c0f0273de12ea427b3179713168fdb14470c00881dce922343b74d86e74aa2",
+      "bytes": 2604
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.6.csv",
+      "sha256": "9e16f0ff2f3ad5edb75a0cd93e3ca36bc2c024ca1f4b5bba6ffe709f11e0eb2d",
+      "bytes": 28150
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.6.csv",
+      "sha256": "187ddfe3f50ebd0ef90107a1ab6e0a0cf224a762318244cfe74c27153459c75d",
+      "bytes": 455999
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.6.csv",
+      "sha256": "e3e11cf9c5256172f2fa961496f5aea842fadcea15c891b0503a64ecd819efb7",
+      "bytes": 14937
+    }
+  ]
+}

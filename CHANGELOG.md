@@ -1,5 +1,13 @@
 # Versions and corrections
 
+## 28 December 2026 · Organisational intelligence and organisational ontologies
+
+Publish [RI-06 working publication edition 0.1](/research/ri-06/): a bounded critical review, candidate representation specification, proposed evaluation pathway, 18 source appraisals, 12 qualified claims, optional blank records and the executed search/access audit. Thirty-eight logged query strings span thirteen search calls, including ten preliminary title-disambiguation queries. Report counts are not independent-study counts; the protocol was not preregistered.
+
+Apply accepted qualifications in Chapter 2 **0.4**, Chapter 3 **0.6**, Chapter 10 **0.9**, glossary **0.3**, PROP/TRACE **0.7**, OPEN **0.8** and DIAG **0.6**. Publish Guide, Working Companion and Silvergum draft **0.7.11**, with matching Markdown, Word and PDF. Guide Chapter 3 and the Companion distinguish six evaluation questions without an aggregate score. The case pack is a preservation edition.
+
+Preserve 182 original proposition rows, evidence classifications, inventory identifiers, 432 inherited glossary entries, earlier sources and completed fictional observations. Add sixteen proposition/traceability qualifications, nine open-question dispositions and eight scoped glossary entries. All empirical questions remain open. AI assistance and review corrections are explicit. [Publication decisions and verification](/research/ri-06/publication-record/).
+
 ## 28 December 2026 · Organisational intelligence in human-AI systems
 
 Publish [RI-05 working publication edition 0.1](/research/ri-05/): a bounded critical review, candidate comparison specification, proposed empirical pathway, 28 source appraisals, 12 qualified claims, the frozen protocol and actual search audit. The review executed 18 fixed queries and discloses the provenance replay and citation-following deviations. Report counts are not independent-study counts.

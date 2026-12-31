@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "initiative": "RI-06",
+    "version": "0.1",
+    "date": "2026-12-28",
+    "count": 12,
+    "status": "Bounded source claims and explicitly labelled candidate design; not new permanent OIBOK proposition IDs"
+  },
+  "claims": [
+    {
+      "claim_id": "RI06-CL01",
+      "claim": "Purpose-bound concepts and competency questions make selected representational commitments explicit.",
+      "evidence_role": "Conceptual/methodological",
+      "source_ids": "RI06-F01;RI06-R01",
+      "inference_limit": "Formal adequacy is relative to questions and assumptions; no organisational effect or complete capture of context.",
+      "application": "Chapters 2,3,10; glossary; candidate specification",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL02",
+      "claim": "An organisational structure vocabulary can represent roles and memberships without establishing operational authority.",
+      "evidence_role": "Normative vocabulary plus OIBOK inference boundary",
+      "source_ids": "RI06-F03",
+      "inference_limit": "ORG scope is explicitly incomplete for accountability/empowerment; action permission requires separate actual policy and evidence.",
+      "application": "Chapter2; CTX009; IQ017; authority tests",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL03",
+      "claim": "Logical consistency, required-record conformance and real-world accuracy are different claims.",
+      "evidence_role": "Standards semantics plus OIBOK synthesis",
+      "source_ids": "RI06-F05;RI06-F07",
+      "inference_limit": "Named checks are limited to declared semantics, graph, shapes and targets; no OIBOK or field validation.",
+      "application": "Chapters2,3; glossary; technical-check guidance",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL04",
+      "claim": "Mapping and provenance vocabularies support specified meanings and exchanges, with bounded historical implementation evidence.",
+      "evidence_role": "Normative specifications and reported implementation evidence",
+      "source_ids": "RI06-F04;RI06-F06;RI06-F08",
+      "inference_limit": "Concept mappings do not prove identity; provenance does not prove truth or authority; historical reports do not certify current systems.",
+      "application": "Chapter3; provenance/mapping guidance; TRACE",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL05",
+      "claim": "Shared representations can assist work but their use depends on application fit, practice and consequential differences.",
+      "evidence_role": "Project experience and adjacent qualitative field evidence",
+      "source_ids": "RI06-F02;RI06-R02",
+      "inference_limit": "Enterprise and single-site ethnographic observations do not isolate formal ontology effects or general organisational outcomes.",
+      "application": "Chapters2,3; knowledge/coordination qualifications",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL06",
+      "claim": "Industrial semantic-access reports support bounded feasibility and usability of combined technical arrangements.",
+      "evidence_role": "Industrial systems and small user evaluations",
+      "source_ids": "RI06-E01;RI06-E02;RI06-E03",
+      "inference_limit": "One overlapping Optique programme; bundled ontologies/mappings/interfaces/support; no ontology-only causal comparison.",
+      "application": "Review; comparator and intervention description",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL07",
+      "claim": "Construction, mapping, user fit and maintenance effort belong in an evaluation of practical usefulness.",
+      "evidence_role": "Implementation observations plus proposed cost boundary",
+      "source_ids": "RI06-F02;RI06-E01;RI06-E03",
+      "inference_limit": "No universal cost estimate or independently validated cost model is inferred; ONTOCOM remains access-limited.",
+      "application": "Specification effort record; study total-effort comparison",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL08",
+      "claim": "Richer ontology structure did not establish overall superiority in the inspected manufacturing-log comparison.",
+      "evidence_role": "Small technical preprint experiment",
+      "source_ids": "RI06-E07",
+      "inference_limit": "Specific dataset/models/conditions; mixed individual and exploratory contrasts; failed superiority is not equivalence or universal uselessness.",
+      "application": "Review; simpler comparator design",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL09",
+      "claim": "Competency questions and technical artefacts need model-specific interpretation and clearly scoped test data.",
+      "evidence_role": "Methodology, corpus analysis and technical resource evaluation",
+      "source_ids": "RI06-F01;RI06-E04;RI06-E08",
+      "inference_limit": "Question coverage and constructed examples do not establish workplace or organisational outcomes.",
+      "application": "Specification questions; illustrative scenarios; study feasibility",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL10",
+      "claim": "Time, source, authority and disagreement should remain explicit in an operational representation.",
+      "evidence_role": "OIBOK candidate design informed by vocabulary scope",
+      "source_ids": "RI06-F03;RI06-F04;RI06-F06",
+      "inference_limit": "Candidate conventions, not a validated universal schema; recorded authority is distinct from permission and decision-time knowledge.",
+      "application": "Chapter2; OPEN019/020/021; blank template",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL11",
+      "claim": "LLMs can assist ontology drafting and elicitation while leaving modelling and evaluation errors.",
+      "evidence_role": "Bounded preprint generation and elicitation studies",
+      "source_ids": "RI06-E05;RI06-E06",
+      "inference_limit": "Version- and subset-specific tests; no unattended maintenance, net labour-saving or organisational-intelligence effect established.",
+      "application": "Review; AI-assisted candidate review requirements",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    },
+    {
+      "claim_id": "RI06-CL12",
+      "claim": "A proportionate comparison should test separate evidence claims against credible alternatives and include costs, change and persistence.",
+      "evidence_role": "OIBOK design synthesis",
+      "source_ids": "",
+      "inference_limit": "A proposed evaluation pathway, not a tested instrument, maturity scale or newly established causal effect.",
+      "application": "Study plan; Guide/Companion; optional recording aid",
+      "empirical_status": "No independent OIBOK field validation established",
+      "version": "0.1",
+      "date": "2026-12-28"
+    }
+  ]
+}

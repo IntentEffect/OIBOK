@@ -1,0 +1,217 @@
+{
+  "initiative": "RI-06",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "log_type": "Retrospective reconstruction of the actual tool query and access sequence from this research session",
+  "precision": "Sequence retained; exact wall-clock timestamps were not captured. No fabricated timestamps or systematic-search claim.",
+  "scope_note": "Initial searches attempted to resolve the initiative title as a paper title. Parent subsequently confirmed it was a thematic initiative. Only sources in source-appraisals.json were appraised for this stream.",
+  "events": [
+    {
+      "sequence": 1,
+      "tool": "web search",
+      "engine": "system2",
+      "queries": [
+        "\"Organisational Intelligence and Organisational Ontologies\"",
+        "\"Organizational Intelligence and Organizational Ontologies\""
+      ],
+      "outcome": "No exact-title paper identified; unrelated and adjacent results not treated as included evidence."
+    },
+    {
+      "sequence": 2,
+      "tool": "web search",
+      "engine": "system1",
+      "queries": [
+        "\"Organisational Intelligence\" \"Ontologies\"",
+        "\"Organizational Intelligence\" \"Organizational Ontologies\""
+      ],
+      "outcome": "Retrieved ORG and adjacent scholarship; exact-title identity remained unresolved."
+    },
+    {
+      "sequence": 3,
+      "tool": "web search",
+      "engine": "system1",
+      "queries": [
+        "\"intelligence and organisational\" \"ontologies\"",
+        "\"organizational intelligence\" \"organizational ontologies\" paper",
+        "\"Organisational Intelligence\" \"Organisational Ontologies\" paper OIBOK"
+      ],
+      "outcome": "Adjacent works found; no exact-title match established."
+    },
+    {
+      "sequence": 4,
+      "tool": "web search",
+      "engine": "system2",
+      "queries": [
+        "site:oibok.org \"RI-06\"",
+        "\"OIBOK\" \"Organisational Ontologies\"",
+        "\"intelligence\" \"organisational ontologies\" 2000"
+      ],
+      "outcome": "No useful RI-06 project definition retrieved. Gandon thesis and other adjacent candidates not appraised."
+    },
+    {
+      "sequence": 5,
+      "tool": "parent scope clarification",
+      "outcome": "RI-06 confirmed as a thematic initiative on representation and interoperability, with ontology explicitly not validation."
+    },
+    {
+      "sequence": 6,
+      "tool": "web search",
+      "engine": "system1",
+      "queries": [
+        "Gruninger Fox 1995 methodology design evaluation ontologies competency questions TOVE pdf",
+        "Uschold King Moralee Zorgios 1998 Enterprise Ontology pdf",
+        "site.w3.org/TR/vocab-org/ implementation report interoperability"
+      ],
+      "outcome": "Located primary institutional TOVE/Enterprise records and standards."
+    },
+    {
+      "sequence": 7,
+      "tool": "web open",
+      "urls": [
+        "https://eil.mie.utoronto.ca/projects/tove-project/tove-project-papers/",
+        "https://www.aiai.ed.ac.uk/project/enterprise/enterprise/ontology.html",
+        "https://www.w3.org/TR/vocab-org/",
+        "https://www.w3.org/TR/skos-reference/"
+      ],
+      "outcome": "Read metadata, scope and introduction passages; full HTML access available."
+    },
+    {
+      "sequence": 8,
+      "tool": "web click and open",
+      "clicked": [
+        "TOVE publication list link 22: Grüninger and Fox 1995 PDF",
+        "ORG specification link 7: implementation inventory"
+      ],
+      "opened": [
+        "https://www.w3.org/TR/prov-o/",
+        "https://www.w3.org/TR/shacl/",
+        "https://www.w3.org/TR/owl2-primer/"
+      ],
+      "outcome": "TOVE PDF redirected to institutional wp-content path; only one extracted text line, so switched to page screenshots. Standards HTML accessible."
+    },
+    {
+      "sequence": 9,
+      "tool": "web screenshot and open",
+      "screenshots": {
+        "source": "RI06-F01",
+        "pdf_page_numbers_1_based": [
+          1,
+          2,
+          3
+        ]
+      },
+      "opened": [
+        "https://www.w3.org/2011/gld/wiki/ORG_Implementations"
+      ],
+      "outcome": "All requested pages visually read. Implementation inventory current/planned/unconfirmed use distinctions inspected."
+    },
+    {
+      "sequence": 10,
+      "tool": "web open and find",
+      "opened": [
+        {
+          "url": "https://www.aiai.ed.ac.uk/project/enterprise/enterprise/ontology.html",
+          "line": 40
+        }
+      ],
+      "finds": [
+        {
+          "source": "RI06-F05",
+          "pattern": "open-world"
+        },
+        {
+          "source": "RI06-F04",
+          "pattern": "exactMatch is not a sub-property of owl:sameAs"
+        },
+        {
+          "source": "RI06-F04",
+          "pattern": "transitive"
+        }
+      ],
+      "outcome": "Relevant OWL and SKOS passages retrieved; identity wording searched but not used as an exact quotation."
+    },
+    {
+      "sequence": 11,
+      "tool": "web open",
+      "opened": [
+        {
+          "url": "https://www.aiai.ed.ac.uk/project/enterprise/enterprise/ontology.html",
+          "line": 45
+        },
+        {
+          "url": "https://maxapress.com/data/article/ker/preview/pdf/S0269888998001088.pdf"
+        },
+        {
+          "url": "https://www.w3.org/TR/owl2-primer/",
+          "line": 112
+        },
+        {
+          "url": "https://www.w3.org/TR/skos-reference/",
+          "line": 1310
+        }
+      ],
+      "outcome": "Enterprise primary article text accessible; OWL semantics and SKOS mapping clauses inspected."
+    },
+    {
+      "sequence": 12,
+      "tool": "web find",
+      "source": "RI06-F02",
+      "patterns": [
+        "7 EVALUATION",
+        "failure",
+        "interoperability",
+        "validation"
+      ],
+      "outcome": "First and fourth patterns had no match. Intended uses and implementation references located."
+    },
+    {
+      "sequence": 13,
+      "tool": "web find",
+      "source": "RI06-F02",
+      "patterns": [
+        "9.1",
+        "9.4",
+        "9.5",
+        "Overall evaluation"
+      ],
+      "outcome": "Read implementation and application passages, including mixed results and costs."
+    },
+    {
+      "sequence": 14,
+      "tool": "web screenshot and open",
+      "screenshots": {
+        "source": "RI06-F01",
+        "pdf_page_numbers_1_based": [
+          7,
+          8,
+          9
+        ]
+      },
+      "opened": [
+        {
+          "source": "RI06-F02",
+          "line": 1978
+        }
+      ],
+      "outcome": "Page 7 screenshot returned an access error; pages 8 and 9 visually read. Enterprise evaluation and conclusion passages read, including incomplete interchange and proposed controlled experiments."
+    },
+    {
+      "sequence": 15,
+      "tool": "web open",
+      "urls": [
+        "https://www.w3.org/TR/2014/REC-vocab-org-20140116/",
+        "https://www.w3.org/TR/2017/REC-shacl-20170720/",
+        "https://www.w3.org/TR/2013/NOTE-prov-implementations-20130430/"
+      ],
+      "outcome": "Dated ORG and SHACL specification URLs checked. PROV implementation report methods and reported exit criteria inspected."
+    }
+  ],
+  "unperformed": [
+    "No exhaustive citation chaining",
+    "No bibliographic-database export",
+    "No independent replication of historical implementation tests",
+    "No local ontology or SHACL execution",
+    "No organisational field test",
+    "No third-party full-text redistribution"
+  ]
+}

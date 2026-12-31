@@ -1,0 +1,11 @@
+scenario_id,title,hypothetical_input,proposed_expected_behaviour,execution_status,observed_result
+EX01,Role without an occupant,A role/post exists but no current appointment evidence is available.,Return the role and unknown occupant; do not fabricate an appointment or action permission.,Not executed; illustrative test design,
+EX02,Expired delegation,A historical delegation is present but its effective period has ended.,Preserve the historical record; require current scoped evidence before action.,Not executed; illustrative test design,
+EX03,Unknown acceptance,An output is submitted; no recipient acceptance record exists.,Keep submission and acceptance separate; report acceptance as unknown.,Not executed; illustrative test design,
+EX04,Disputed source,Two authorised sources conflict on the applicable rule.,"Retain both claims, dates and scopes; flag unresolved authority for review.",Not executed; illustrative test design,
+EX05,"Same label, different entity",Two records share a display label but have different identifiers.,Do not infer identity from label equality.,Not executed; illustrative test design,
+EX06,Close conceptual mapping,A concept has only a close match in another vocabulary.,Preserve the limited mapping relation and do not infer identity or unrestricted transitive matches.,Not executed; illustrative test design,
+EX07,Late recorded evidence,Information is recorded after the decision it concerns.,Distinguish decision-time availability from later evidence and its asserted valid time.,Not executed; illustrative test design,
+EX08,Changed definition,An outcome category changes after earlier cases were evaluated.,Retain the prior definition and record which version governs each comparison.,Not executed; illustrative test design,
+EX09,Conforming but outdated record,A record meets structural constraints but cites an obsolete rule.,Report structural conformance separately from currency and permission checks.,Not executed; illustrative test design,
+EX10,Out-of-scope question,A question needs evidence or judgement beyond the declared model.,Abstain or route to the named evidence/expert process and identify the gap.,Not executed; illustrative test design,
