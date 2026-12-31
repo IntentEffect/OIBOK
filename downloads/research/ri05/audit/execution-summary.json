@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-28",
+  "review_type": "Bounded AI-assisted critical review, not an exhaustive systematic review or independent human dual screening",
+  "lanes": [
+    {
+      "lane": "A",
+      "unique_core_queries": 6,
+      "core_exposed_url_occurrences": 61,
+      "core_within_bound": 58,
+      "core_beyond_bound": 3,
+      "appraisal_records": 10,
+      "screening_rows_all_routes": 119,
+      "unresolved_or_deferred_queue_rows": 38,
+      "search_or_access_log_rows": 22
+    },
+    {
+      "lane": "B",
+      "unique_core_queries": 6,
+      "core_exposed_url_occurrences": 61,
+      "core_within_bound": 56,
+      "core_beyond_bound": 5,
+      "appraisal_records": 9,
+      "screening_rows_all_routes": 120,
+      "unresolved_or_deferred_queue_rows": 26,
+      "search_or_access_log_rows": 14
+    },
+    {
+      "lane": "C",
+      "unique_core_queries": 6,
+      "core_exposed_url_occurrences": 60,
+      "core_within_bound": 56,
+      "core_beyond_bound": 4,
+      "appraisal_records": 9,
+      "screening_rows_all_routes": 158,
+      "unresolved_or_deferred_queue_rows": 45,
+      "search_or_access_log_rows": 64
+    }
+  ],
+  "unique_core_queries": 18,
+  "core_search_tool_calls": 20,
+  "core_query_submissions_including_replays": 24,
+  "core_query_attributable_url_occurrences": 182,
+  "core_within_bound_url_occurrences": 170,
+  "core_beyond_bound_url_occurrences": 12,
+  "initial_unattributed_batch_url_occurrences": 21,
+  "batch_note": "Two original A batches each contained three fixed queries. Six singleton A replays restored query-level provenance; B and C were singleton calls from the start.",
+  "core_unique_canonical_urls": 175,
+  "within_bound_unique_canonical_urls": 163,
+  "all_route_screening_rows": 397,
+  "all_route_unique_canonical_screening_urls": 331,
+  "source_appraisal_records": 28,
+  "unresolved_or_deferred_queue_rows": 109,
+  "counting_notes": [
+    "URL occurrences are exposures, not independent papers or studies.",
+    "Canonicalisation removes fragments and tracking parameters for descriptive URL counts, not for the frozen first-ten rule.",
+    "The original lane screening disposition is retained. Cross-lane annotations and source/report/sample IDs reconcile overlapping discovery.",
+    "Unresolved/deferred queues contain repeated routes, versions and cross-lane records; their row total is not a unique eligible-study count.",
+    "Search/access log row granularity differs by lane; rows must not be described as equivalent search calls.",
+    "One synthesis and three non-effect sources (position, guidance, announcement) are included; no independent-study total is claimed."
+  ],
+  "core_queries": [
+    {
+      "query_id": "A01",
+      "query": "\"human AI collaboration\" complementary performance field experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 11,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 1,
+      "result_urls": [
+        "https://www.nature.com/articles/s41562-024-02024-1",
+        "https://www.nber.org/papers/w33641",
+        "https://arxiv.org/abs/2604.08678",
+        "https://www.rmc.link/Slides/SARAC_2025_Discussion/Rudolf_Paper.pdf#page=1",
+        "https://microsoft.github.io/ai-mindset-experiment/?trk=public_post_comment-text",
+        "https://www.fernuni-hagen.de/bima/forschung/publikationen/121973.shtml",
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7830400&mirid=1",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/Delivery.cfm?abstractid=5187466&mirid=1&type=2",
+        "https://www.tandfonline.com/doi/full/10.1080/0960085X.2025.2475962",
+        "https://faculty.essec.edu/research/16664-the-cybernetic-teammate-a-field-experiment-on-generative-ai-and-teamwork/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/39468277/"
+      ]
+    },
+    {
+      "query_id": "A02",
+      "query": "\"generative AI\" productivity field experiment expertise heterogeneous effects",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 8,
+      "within_first_ten_bound": 8,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://ideas.repec.org/p/iza/izadps/dp18999.html",
+        "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf#page=1",
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5228176&mirid=1&type=2",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4745624",
+        "https://www.hbs.edu/ris/download.aspx?name=w33795.pdf#page=3",
+        "https://doi.org/10.1287/orsc.2025.21838?trk=public_post_comment-text",
+        "https://cepr.org/voxeu/columns/task-based-returns-generative-ai-evidence-central-bank",
+        "https://www.nber.org/papers/w33641?trk=public_post_comment-text"
+      ]
+    },
+    {
+      "query_id": "A03",
+      "query": "\"AI\" \"cybernetic teammate\" experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://www.nber.org/papers/w33641?trk=public_post_comment-text",
+        "https://www.baronedefensefirm.com/blog/wp-content/uploads/2025/06/cybernetic-teammate-Harvard-field-study.pdf#page=6",
+        "https://doi.org/10.1287/orsc.2025.20702?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.library.hbs.edu/working-knowledge/when-ai-joins-the-team-better-ideas-surface",
+        "https://aiinstitute.hbs.edu/the-cybernetic-teammate-how-ai-is-reshaping-collaboration-and-expertise-in-the-workplace/",
+        "https://michiganross.umich.edu/news/tool-teammate-how-human-ai-collaboration-drives-peak-performance-and-innovation",
+        "https://ideas.repec.org/a/inm/ororsc/v37y2026i4p1217-1242.html",
+        "https://www.baronedefensefirm.com/blog/wp-content/uploads/2025/06/cybernetic-teammate-Harvard-field-study.pdf#page=5",
+        "https://poid.lse.ac.uk/_new/publications/abstract/?index=11597",
+        "https://superintelligenz.eu/wp-content/uploads/2025/06/Praesentation_Winter_ecoplus_2025-06-4_16-9.pdf#page=34"
+      ]
+    },
+    {
+      "query_id": "A04",
+      "query": "\"AI coding tools\" randomized trial experienced developers 2025 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://arxiv.org/abs/2507.09089",
+        "https://www.nabu.science/paper/10.48550%2Farxiv.2507.09089",
+        "https://techcrunch.com/2025/07/11/ai-coding-tools-may-not-speed-up-every-developer-study-shows/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills?via=aiagc.com",
+        "https://blueprintcdn.com/wp-content/uploads/2026/12/Gen-AI-Salz.pdf#page=1",
+        "https://www.microsoft.com/en-us/research/publication/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace/",
+        "https://adevinta.com/techblog/a-pragmatic-evaluation-of-software-engineering-ai-tooling/",
+        "https://link.springer.com/article/10.1007/s10664-026-10889-1?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.infoq.com/news/2025/07/ai-productivity/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.businessinsider.com/ai-coding-tools-may-decrease-productivity-experienced-software-engineers-study-2025-7"
+      ]
+    },
+    {
+      "query_id": "A05",
+      "query": "\"generative AI\" workflow bottlenecks review quality firm 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7765398&mirid=1",
+        "https://www.g2.com/research/g2-2026-ai-agents-insight-report",
+        "https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=27",
+        "https://web.acaglobal.com/hubfs/ACA%20Enterprise/ACA%20Group_Report_2026_AI_Benchmarking.pdf?hsLang=en#page=13",
+        "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+        "https://www.sciencedirect.com/science/article/pii/S0164121226004279",
+        "https://sms.onlinelibrary.wiley.com/doi/10.1002/sej.70069",
+        "https://www.sciencedirect.com/science/article/abs/pii/S1098301526026422",
+        "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle?trk=public_post_comment-text",
+        "https://www.hsfkramer.com/en_US/insights/2026-12/2026-ai-legal-technology-year-in-review"
+      ]
+    },
+    {
+      "query_id": "A06",
+      "query": "\"human AI teams\" performance meta-analysis negative effects 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 12,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 2,
+      "result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/13504851.2025.2586160",
+        "https://mstrep.s3.amazonaws.com/publications/AffonsoSteyvers2026.pdf#page=1",
+        "https://www.nature.com/articles/s44387-026-00130-1",
+        "https://www.tandfonline.com/doi/full/10.1080/07421222.2026.2736939",
+        "https://pubmed.ncbi.nlm.nih.gov/39468277/",
+        "https://www.nature.com/articles/s41562-024-02024-1",
+        "https://auto-analysis.dev/",
+        "https://link.springer.com/article/10.1007/s44163-026-02901-w",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1637339/full?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/artificial-intelligence-and-work-organisation_9c5e298d/5a208f6b-en.pdf#page=32",
+        "https://www.tandfonline.com/doi/abs/10.1080/07421222.2026.2736939",
+        "https://arxiv.org/abs/2405.06087"
+      ]
+    },
+    {
+      "query_id": "B01",
+      "query": "\"generative AI\" learning skill retention randomized experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 12,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 2,
+      "result_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2590291125010186",
+        "https://www.mdpi.com/2073-431X/15/11/827",
+        "https://scale.stanford.edu/ai/repository/chatgpt-cognitive-crutch-evidence-randomized-controlled-trial-knowledge-retention",
+        "https://www.nature.com/articles/s41598-026-81859-2?error=cookies_not_supported",
+        "https://iza.org/en/publications/dp/18792/privacy-policy",
+        "https://www.ilr.cornell.edu/sites/default/files-d8/2026-10/cahrs-ai-talent-development-10.21.26.pdf#page=13",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1965551/full",
+        "https://www.researchgate.net/publication/387179442_Transforming_Learning_Assessing_the_Efficacy_of_a_Retrieval-Augmented_Generation_System_as_a_Tutor_for_Introductory_Psychology",
+        "https://www.tu-eisenfeld.de/en/library/publications/llm-tutor-de-scaffolding",
+        "https://edtechdev.github.io/aied/articles/connell-pensky-genai-learning-modules-experiment-2026/",
+        "https://learninganalytics.upenn.edu/ryanbaker/ICCE2025_paper_28.pdf#page=1",
+        "https://web.stanford.edu/~cpiech/bio/papers/gptsurprise.pdf#page=1"
+      ]
+    },
+    {
+      "query_id": "B02",
+      "query": "\"AI assistance\" \"expertise\" \"patent\" experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 11,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 1,
+      "result_urls": [
+        "https://www.nber.org/papers/w35720",
+        "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=2",
+        "https://blueprintlabs.mit.edu/research/12012/",
+        "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=37",
+        "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=1",
+        "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+        "https://research.google/blog/does-better-work-always-mean-better-workers/",
+        "https://www.sfi.ch/resources/public/dtc/media/20261029_roundup-ai_en.pdf#page=6",
+        "https://www.psypost.org/prior-expertise-may-determine-whether-ai-builds-skills-or-substitutes-for-them-field-experiment-suggests/",
+        "https://proxy.goincop1.workers.dev/https/research.google/blog/does-better-work-always-mean-better-workers/",
+        "https://www.patsnap.com/resources/blog/better-patent-drafting-through-augmented-intelligence/"
+      ]
+    },
+    {
+      "query_id": "B03",
+      "query": "\"AI assistance\" skill formation randomized 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 9,
+      "within_first_ten_bound": 9,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://www.anthropic.com/research/AI-assistance-coding-skills?s=prompt+injection",
+        "https://doi.org/10.48550/arXiv.2601.20245?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://digitaleconomy.stanford.edu/project/task-expansion-with-generative-ai-the-case-of-apprenticeships/",
+        "https://arxiv.org/abs/2604.04721",
+        "https://www.brookings.edu/articles/borrowed-expertise-why-ais-productivity-boom-may-not-survive-the-generation-that-built-it/",
+        "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=2",
+        "https://arxiv.org/abs/2608.23543",
+        "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1999606/full",
+        "https://openreview.net/pdf?id=WpL9rAd0K7#page=2"
+      ]
+    },
+    {
+      "query_id": "B04",
+      "query": "\"generative AI\" critical thinking longitudinal deskilling evidence",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1935001/full",
+        "https://onlinelibrary.wiley.com/doi/10.1002/aiv2.70018?AllField=integrated+marketing+communication&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0268401225001343",
+        "https://bryanhousepub.com/index.php/jerp/article/view/3113",
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0356183",
+        "https://www.nature.com/articles/s41746-026-03054-x",
+        "https://arxiv.org/abs/2609.20143",
+        "https://link.springer.com/article/10.1007/s44202-026-00993-0",
+        "https://pubmed.ncbi.nlm.nih.gov/43116046/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853359/"
+      ]
+    },
+    {
+      "query_id": "B05",
+      "query": "\"generative AI\" creativity diversity experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 7,
+      "within_first_ten_bound": 7,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://spj.science.org/doi/10.1126/sciadv.adn5290",
+        "https://www.sciencedirect.com/science/article/pii/S0167268126000028",
+        "https://www.tandfonline.com/doi/full/10.1080/0144929X.2026.2726451",
+        "https://www.sciencedirect.com/science/article/pii/S294988212600040X",
+        "https://arxiv.org/abs/2401.13481",
+        "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/198883/3715928.3737481.pdf?sequence=1#page=1",
+        "https://journals.sagepub.com/doi/abs/10.1177/10591478261474243"
+      ]
+    },
+    {
+      "query_id": "B06",
+      "query": "\"AI\" \"learning\" \"guardrails\" randomized 2025 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 12,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 2,
+      "result_urls": [
+        "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://arxiv.org/abs/2609.29995",
+        "https://www.gov.scot/publications/scottish-guidelines-guardrails-use-artificial-intelligence-ai-schools/pages/6/",
+        "https://www.unsw.edu.au/teaching/teaching-practice/ai-in-teaching-and-learning/responsible-ai-use",
+        "https://assets.schools.nsw.gov.au/content/dam/doe/sws/schools/r/rydesc-h/Assessment%20Handbooks/Year%2012%20Assessment%20Handbook%202025%20to%202026.pdf#page=9",
+        "https://nswdoe-prod65-04.adobecqms.net/teaching-and-learning/education-for-a-changing-world/artificial-intelligence-in-education",
+        "https://www.teqsa.gov.au/guides-resources/protecting-academic-integrity/academic-integrity-toolkit/risks-academic-integrity-ai/principles-criteria-and-standards-assessment-gen-ai-use?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.education.gov.au/schooling/resources/australian-framework-generative-artificial-intelligence-ai-schools",
+        "https://www.aitsl.edu.au/resources/australian-framework-for-ai",
+        "https://educational-innovation.sydney.edu.au/teaching%40sydney/rules-access-familiarity-and-trust-a-practical-approach-to-addressing-generative-ai-in-education/",
+        "https://ministers.education.gov.au/clare/digital-detox-schools-curriculum-reform-and-establishment-teaching-and-learning-commission",
+        "https://www.mdpi.com/2076-3417/16/23/11954"
+      ]
+    },
+    {
+      "query_id": "C01",
+      "query": "\"human AI\" appropriate reliance cognitive forcing explanations experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf#page=1",
+        "https://doi.org/10.48550/arXiv.2102.09692?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://hci.stanford.edu/publications/2023/xai-cscw-2023.pdf#page=2",
+        "https://www.tandfonline.com/doi/abs/10.1080/0144929X.2024.2431055",
+        "https://hcirxiv.org/2025.pacm-cscw1.45/",
+        "https://www.sciencedirect.com/science/article/pii/S000437022300098X",
+        "https://arxiv.org/abs/2501.16627",
+        "https://www.nature.com/articles/s41598-025-30506-3",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/435e0ce4-eb3f-4a61-b5a6-26a5d3e1139b-MECA.pdf?abstractid=7629369&mirid=1",
+        "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml"
+      ]
+    },
+    {
+      "query_id": "C02",
+      "query": "\"human AI\" delegation oversight randomised experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 12,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 2,
+      "result_urls": [
+        "https://www.emmawiles.com/publication/ai-org-chart",
+        "https://arxiv.org/abs/2303.09224",
+        "https://www.youtube.com/watch?v=4W2ed8C9LYM",
+        "https://www.youtube.com/watch?v=TcmeBhvev7c",
+        "https://medium.com/acm-cscw/human-delegation-behavior-in-human-ai-collaboration-e88958673b3d",
+        "https://digitalcommons.chapman.edu/esi_working_papers/442/",
+        "https://www.emmawiles.com/storage/ai_employee.pdf#page=1",
+        "https://www.sciencedirect.com/science/article/pii/S1364661326002408",
+        "https://ceur-ws.org/Vol-4308/paper6.pdf#page=1",
+        "https://www.nature.com/articles/s41586-025-09505-x?trk=public_post_comment-text",
+        "https://shcarton.github.io/assets/pdf/Lai%20et%20al.%20-%202022%20-%20Human-AI%20Collaboration%20via%20Conditional%20Delegation.pdf#page=3",
+        "https://www.sciencedirect.com/science/article/pii/S0040162526004579?dgcid=rss_sd_all"
+      ]
+    },
+    {
+      "query_id": "C03",
+      "query": "\"AI agents\" human oversight intervention reliability evaluation 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 12,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 2,
+      "result_urls": [
+        "https://www.ai.gov.au/sites/default/files/2026-12/Understanding%20and%20using%20agentic%20AI_November%202026.pdf#page=16",
+        "https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance",
+        "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf#page=16",
+        "https://arxiv.org/abs/2609.02095",
+        "https://arxiv.org/abs/2610.07003",
+        "https://www.sciencedirect.com/science/article/pii/S0001691826019487?dgcid=rss_sd_all",
+        "https://aisafetypriorities.org/?trk=organization_guest_main-feed-card-text",
+        "https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight",
+        "https://datasociety.net/research-library/the-oversight-fallacy-why-ai-agents-require-more-than-humans-in-the-loop/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.digital.gov.au/ai-reference-architecture/human-agency-oversight-and-control",
+        "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+        "https://www.sciencedirect.com/science/article/pii/S1566253526003246"
+      ]
+    },
+    {
+      "query_id": "C04",
+      "query": "\"multi agent\" coordination failure shared state empirical study",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 8,
+      "within_first_ten_bound": 8,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://proceedings.mlr.press/v306/yang26dy.html",
+        "https://www.researchgate.net/publication/401911304_Language_Model_Teams_as_Distributed_Systems",
+        "https://zga-arxiv.unionpdf.com/pdf/2610.00583#page=1",
+        "https://cageandmirror.com/assets/org-physics-multi-agent.pdf#page=1",
+        "https://arxiv.org/abs/2608.18092",
+        "https://www.cs.cmu.edu/~coral/old/publinks/mmv/02dars-monitoring.pdf#page=1",
+        "https://www.mdpi.com/2076-3417/16/21/11031",
+        "https://link.springer.com/article/10.1007/s10115-018-1292-9"
+      ]
+    },
+    {
+      "query_id": "C05",
+      "query": "\"AI\" \"accountability\" \"human oversight\" field study organisation",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 8,
+      "within_first_ten_bound": 8,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://www.edps.europa.eu/system/files/2025-09/25-09-15_techdispatch-human-oversight_en.pdf#page=23",
+        "https://www.tandfonline.com/doi/full/10.1080/08874417.2026.2768447",
+        "https://www.mdpi.com/2227-9032/14/24/4460",
+        "https://aisel.aisnet.org/amcis2026/sig_osra/sig_osra/13/",
+        "https://www.ai.gov.au/sites/default/files/2026-10/Guidance-for-AI-adoption-implementation-guidance.pdf#page=19",
+        "https://www.nsw.gov.au/nsw-government/digital-nsw/strategy-policy-assurance/artificial-intelligence/responsible-ai-guidance",
+        "https://download.asic.gov.au/media/mtllqjo0/rep-798-published-29-october-2024.pdf#page=23",
+        "https://doi.org/10.1111/isj.70025?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle"
+      ]
+    },
+    {
+      "query_id": "C06",
+      "query": "\"AI agents\" evaluation standards framework NIST 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "exposed_url_occurrences": 10,
+      "within_first_ten_bound": 10,
+      "beyond_bound": 0,
+      "result_urls": [
+        "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+        "https://www.nist.gov/publications/aria-evaluation-planning-manual-elements-aria-style-ai-evaluations",
+        "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+        "https://www.nist.gov/programs-projects/building-evaluation-probes-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf#page=6",
+        "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.nist.gov/itl/ai-risk-management-framework?hl=en-US",
+        "https://www.digital.gov.au/policy/ai/agentic-ai-addendum-statements-evaluate",
+        "https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services?adhoc_referrer=21601006017",
+        "https://www.nist.gov/itl/si-risk-management-framework"
+      ]
+    }
+  ]
+}

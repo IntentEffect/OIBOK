@@ -1,0 +1,159 @@
+{
+  "version": "0.1",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "local publication integrity passed",
+  "baseline_commit": "4c678cc3bc11da0bf32d07b6fd503b3129698abb",
+  "verification_scope": "Editorial/source integrity, document preservation and visual layout, local site build, package manifest. Scientific validity is not established.",
+  "site_check": {
+    "html_pages": 322,
+    "internal_links_and_anchors": 67754,
+    "unchanged_imported_sources": 52,
+    "searchable_sections": 11499,
+    "agent_source_records": 144,
+    "blog_posts": 8
+  },
+  "site_commands": [
+    "npm run build",
+    "npm run check"
+  ],
+  "source_checks": {
+    "pinned_baseline_documents_unchanged": 27,
+    "frozen_protocol_files_unchanged": 3,
+    "source_appraisal_records": 28,
+    "qualified_claims": 12,
+    "exact_core_queries": 18,
+    "core_exposed_url_occurrences": 182,
+    "core_within_bound_url_occurrences": 170,
+    "original_proposition_rows_preserved": 182,
+    "additive_proposition_qualifications": 13,
+    "open_question_dispositions": 4,
+    "all_empirical_questions_remain_open": true,
+    "blank_optional_comparison_field_groups": 25,
+    "matching_research_markdown_copies": 3,
+    "matching_practitioner_markdown_copies": 4
+  },
+  "visual_review": {
+    "research_pdf_pages": 13,
+    "research_documents": {
+      "Critical Review": 6,
+      "Comparison Specification": 3,
+      "Study and Integration Plan": 4
+    },
+    "practitioner_pdf_pages": 164,
+    "practitioner_documents": {
+      "Guide0.7.10": 94,
+      "Companion0.7.10": 38,
+      "Silvergum0.7.10": 22,
+      "OutcomeRecord0.4": 10
+    },
+    "result": "pass",
+    "scope": "Every final page visually covered. Reopened changed pages after repairs; retained previous full-page inspections only for verified unchanged images. Final PDF hashes are in the linked QA receipts.",
+    "header_footer_note": "Apparent repeated-header omissions in tool images were resolved by PDF text, bounding-box, colour and opacity checks. All93 non-cover Guide pages contain correct header and footer."
+  },
+  "practitioner_artifacts": [
+    {
+      "path": "content/guide/guide-draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.docx",
+      "sha256": "5c57823022b50c4130ffefa3dfbab2cd6a8dc02d3d79b3145304dfc4b3206825",
+      "bytes": 2905433
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.md",
+      "sha256": "799919141aaaf20b67469db267a962e5e4a2e40ef15fc4cb9de4663a9e4a7ab6",
+      "bytes": 225490
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.10.pdf",
+      "sha256": "fc7b080103bce1ea68416dacf4560890aa707b47ae69d53b648455927609a0f9",
+      "bytes": 3391114
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.docx",
+      "sha256": "ae43496e8599933adace2fddfe4c174b65e97572aaaf052fc3a23fa426cb1b48",
+      "bytes": 1071985
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.md",
+      "sha256": "fd7fa165173ff05b78ca826defe31edc045b500ec68d12390111691a53afb024",
+      "bytes": 56309
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.pdf",
+      "sha256": "64d137d70352be7d502f5b0064a862aed143c68321c912514e31b610a30f8ecd",
+      "bytes": 1301905
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.docx",
+      "sha256": "28f257e81ac7bba5e5a4baf55d195a8f769147069f68a554240a09977450179c",
+      "bytes": 1044207
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.md",
+      "sha256": "d604daffc2b05893c0c9e4fc635eca787798770495ac5951d3483cb5e9bc879c",
+      "bytes": 44161
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.pdf",
+      "sha256": "6f5da46d59e7f55972493fea1d1b51e1ddab51d36a92f2dffef4782a61f526bc",
+      "bytes": 290594
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.docx",
+      "sha256": "df74b3eeb0ab1ae743afbf32550317115fce1e465f64e1757729d05bc9fff208",
+      "bytes": 71783
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+      "sha256": "9dfc185c9c9058c194db5ca0e22a7ee71c8da7dcaf734a2d5c3e78625b65e33c",
+      "bytes": 20930
+    },
+    {
+      "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.pdf",
+      "sha256": "6e2c454ee0e66e85d9b3be1e1da030af2b37df12a6bd1d02b80e431ecd6dae84",
+      "bytes": 248595
+    },
+    {
+      "path": "scripts/guide/build_ri05_update.py",
+      "sha256": "3e3bec81d8365d2892f11ad72c21bee8ddbae4a04ed1dc1d1a5a84a5ad3c38f1",
+      "bytes": 7790
+    },
+    {
+      "path": "scripts/toolkit/build_outcome_04.py",
+      "sha256": "4f8b531b50f569b3e2f0123141bab8f5ebb06a840f70abe7df6e261d276fa431",
+      "bytes": 5944
+    }
+  ],
+  "integrity_command": "python scripts/research/verify_ri05_publication.py",
+  "archive_integrity": "Every current manifest entry and included ZIP byte is verified after final packaging. The manifest excludes itself and the ZIP to avoid circular hashes.",
+  "deployment_status": "This record covers local verification. The publishing workflow and live /agents/manifest.json provide the final deployed commit; these are checked after merge.",
+  "workflow_url": "https://github.com/IntentEffect/OIBOK/actions/workflows/pages.yml",
+  "empirical_limits": [
+    "Cross-agent AI criticism is not independent human peer review.",
+    "The comparison fields are proposals for pretesting, not a validated scale.",
+    "No recruitment, field observations or OIBOK causal effects are reported."
+  ],
+  "search_deviations": [
+    "RI05-A01",
+    "RI05-A02"
+  ]
+}

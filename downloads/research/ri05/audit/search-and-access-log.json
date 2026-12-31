@@ -1,0 +1,4418 @@
+{
+  "note": "Metadata and exposed URLs only. Internal receipts and third-party full texts are not distributed. Missing timestamps remain missing. Log rows differ in granularity across lanes.",
+  "records": [
+    {
+      "lane": "A",
+      "query_id": "A-BATCH01",
+      "query": null,
+      "queries": [
+        "\"human AI collaboration\" complementary performance field experiment",
+        "\"generative AI\" productivity field experiment expertise heterogeneous effects",
+        "\"AI\" \"cybernetic teammate\" experiment"
+      ],
+      "candidate_query_ids": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "original_merged_batch",
+      "status": "completed but per-query result attribution unavailable",
+      "amendment_id": "RI05-A01",
+      "early_exposure": "Batch title/version exposure, including Cybernetic 776 versus 791, preceded singleton amendment.",
+      "exposed_result_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+        },
+        {
+          "rank": 2,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://doi.org/10.1287/orsc.2025.20702?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "rank": 3,
+          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+          "url": "https://doi.org/10.1287/orsc.2025.21838?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "rank": 4,
+          "title": "Task-based returns to generative AI: Evidence from a central bank | CEPR",
+          "url": "https://cepr.org/voxeu/columns/task-based-returns-generative-ai-evidence-central-bank"
+        },
+        {
+          "rank": 5,
+          "title": "Scaffolding Human-AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing",
+          "url": "https://ideas.repec.org/p/arx/papers/2604.08678.html"
+        },
+        {
+          "rank": 6,
+          "title": "Scaffolding Human-AI Collaboration",
+          "url": "https://microsoft.github.io/ai-mindset-experiment/?trk=public_post_comment-text"
+        },
+        {
+          "rank": 7,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41562-024-02024-1"
+        },
+        {
+          "rank": 8,
+          "title": "Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers",
+          "url": "https://ideas.repec.org/p/iza/izadps/dp18999.html"
+        },
+        {
+          "rank": 9,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://arxiv.org/abs/2405.06087"
+        },
+        {
+          "rank": 10,
+          "title": "# The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*",
+          "url": "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf#page=1"
+        }
+      ],
+      "bounds_note": "Merged response cannot establish results per query. Screened separately; not substituted for singleton core query results.",
+      "internal_receipt_name": "raw/core-0.json",
+      "internal_receipt_sha256": "0f29ff86037c4c92d311ce4c791312c7d45027e167be6143eb3fb38d478a7a43"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-BATCH02",
+      "query": null,
+      "queries": [
+        "\"AI coding tools\" randomized trial experienced developers 2025 2026",
+        "\"generative AI\" workflow bottlenecks review quality firm 2026",
+        "\"human AI teams\" performance meta-analysis negative effects 2026"
+      ],
+      "candidate_query_ids": [
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "original_merged_batch",
+      "status": "completed but per-query result attribution unavailable",
+      "amendment_id": "RI05-A01",
+      "early_exposure": "Batch title/version exposure, including Cybernetic 776 versus 791, preceded singleton amendment.",
+      "exposed_result_count": 11,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Evaluation: Strong, with caveats — Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "url": "https://www.nabu.science/paper/10.48550%2Farxiv.2507.09089"
+        },
+        {
+          "rank": 2,
+          "title": "How AI assistance impacts the formation of coding skills \\ Anthropic",
+          "url": "https://www.anthropic.com/research/AI-assistance-coding-skills?via=aiagc.com"
+        },
+        {
+          "rank": 3,
+          "title": "Dear Diary: A Randomized Controlled Trial of Generative AI Coding Tools in the Workplace",
+          "url": "https://www.microsoft.com/en-us/research/publication/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace/"
+        },
+        {
+          "rank": 4,
+          "title": "Generative AI adoption in software engineering practice: An international survey",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004279"
+        },
+        {
+          "rank": 5,
+          "title": "Artificial Intelligence in the Firm: Bottlenecks in Software Production",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7765398&mirid=1"
+        },
+        {
+          "rank": 6,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41562-024-02024-1"
+        },
+        {
+          "rank": 7,
+          "title": "Human–AI collaboration in high-stakes decisions: a meta-analysis of healthcare and public sectors",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13504851.2025.2586160"
+        },
+        {
+          "rank": 8,
+          "title": "Interdependent conditions for successful human-AI delegation",
+          "url": "https://mstrep.s3.amazonaws.com/publications/AffonsoSteyvers2026.pdf#page=1"
+        },
+        {
+          "rank": 9,
+          "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1"
+        },
+        {
+          "rank": 10,
+          "title": "AI teammates and human performance: Evidence for commitment deficits - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S245195882500243X"
+        },
+        {
+          "rank": 11,
+          "title": "When misunderstanding meets artificial intelligence: the critical role of trust in human–AI and human–human team communication and performance",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1637339/full?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ],
+      "bounds_note": "Merged response cannot establish results per query. Screened separately; not substituted for singleton core query results.",
+      "internal_receipt_name": "raw/core-1.json",
+      "internal_receipt_sha256": "5e9055e2ff7c946793d684fad702a7a1777e0b823309dd770b807d46924a7593"
+    },
+    {
+      "lane": "A",
+      "query_id": "A01",
+      "query": "\"human AI collaboration\" complementary performance field experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 11,
+      "exposed_distinct_url_count": 11,
+      "core_screened_url_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41562-024-02024-1",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "Scaffolding Human-AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing",
+          "url": "https://arxiv.org/abs/2604.08678",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "# The Role of Performance Feedback in Enhancing Human-AI Collaboration: Evidence from A Randomized Classroom Experiment*",
+          "url": "https://www.rmc.link/Slides/SARAC_2025_Discussion/Rudolf_Paper.pdf#page=1",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "Scaffolding Human-AI Collaboration",
+          "url": "https://microsoft.github.io/ai-mindset-experiment/?trk=public_post_comment-text",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "Designing For Complementary Performance: A Conceptual Model Of Human-Ai Collaboration In Strategic Intelligence - FernUniversität in Hagen",
+          "url": "https://www.fernuni-hagen.de/bima/forschung/publikationen/121973.shtml",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "Performance Contribution of Human Augmentation with Better AI: Evidence from a Randomized Field Experiment with Early-Career Knowledge Workers",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7830400&mirid=1",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/Delivery.cfm?abstractid=5187466&mirid=1&type=2",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        },
+        {
+          "rank": 9,
+          "title": "Complementarity in human-AI collaboration: concept, sources, and evidence",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/0960085X.2025.2475962",
+          "distinct_url_rank": 9,
+          "within_core_bound": true
+        },
+        {
+          "rank": 10,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork - Essec faculty",
+          "url": "https://faculty.essec.edu/research/16664-the-cybernetic-teammate-a-field-experiment-on-generative-ai-and-teamwork/",
+          "distinct_url_rank": 10,
+          "within_core_bound": true
+        },
+        {
+          "rank": 11,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/39468277/",
+          "distinct_url_rank": 11,
+          "within_core_bound": false
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A01-singleton.json",
+      "internal_receipt_sha256": "35f83fe41697526fea5783e10b999c7a09ff484eb1d7d6d25d99c1efead00c96"
+    },
+    {
+      "lane": "A",
+      "query_id": "A02",
+      "query": "\"generative AI\" productivity field experiment expertise heterogeneous effects",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 8,
+      "exposed_distinct_url_count": 8,
+      "core_screened_url_count": 8,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers",
+          "url": "https://ideas.repec.org/p/iza/izadps/dp18999.html",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "# The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*",
+          "url": "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf#page=1",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "A Task-Based Approach to Generative AI: Evidence from a Field Experiment in Central Banking",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5228176&mirid=1&type=2",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "The Heterogeneous Productivity Effects of Generative AI *",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4745624",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "NBER WORKING PAPER SERIES",
+          "url": "https://www.hbs.edu/ris/download.aspx?name=w33795.pdf#page=3",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+          "url": "https://doi.org/10.1287/orsc.2025.21838?trk=public_post_comment-text",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "Task-based returns to generative AI: Evidence from a central bank | CEPR",
+          "url": "https://cepr.org/voxeu/columns/task-based-returns-generative-ai-evidence-central-bank",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641?trk=public_post_comment-text",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A02-singleton.json",
+      "internal_receipt_sha256": "5ff674bcdd9bd05c8dc1c1a002c2be41e072e6caf6f55d0383785ae00b835cab"
+    },
+    {
+      "lane": "A",
+      "query_id": "A03",
+      "query": "\"AI\" \"cybernetic teammate\" experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 10,
+      "exposed_distinct_url_count": 10,
+      "core_screened_url_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641?trk=public_post_comment-text",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "Our research addresses these questions through a unique field experiment and organizational upskilling program involving 776 experienced professionals at Procter & Gamble (P&G), a global consumer packaged goods company. Participants engaged in their company’s standardized new product development process, randomly assigned to one of four conditions, in a 2x2 experimental design: (1) an individual working without GenAI, (2) a team of two humans without GenAI, (3) individuals with GenAI, and (4) a team of two humans plus GenAI. All teams comprised one Commercial professional and one R&D professional, ensuring authentic cross-functional collaboration that reflects real-world organizational structures. Each individual or team was assigned to develop a new solution to address a real business need for their business unit, ensuring they could leverage their domain expertise on the business needs they regularly target in their work.",
+          "url": "https://www.baronedefensefirm.com/blog/wp-content/uploads/2025/06/cybernetic-teammate-Harvard-field-study.pdf#page=6",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://doi.org/10.1287/orsc.2025.20702?trk=article-ssr-frontend-pulse_little-text-block",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "When AI Joins the Team, Better Ideas Surface | Working Knowledge",
+          "url": "https://www.library.hbs.edu/working-knowledge/when-ai-joins-the-team-better-ideas-surface",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "The Cybernetic Teammate: How AI is Reshaping Collaboration and Expertise in the Workplace | Harvard Business School AI Institute",
+          "url": "https://aiinstitute.hbs.edu/the-cybernetic-teammate-how-ai-is-reshaping-collaboration-and-expertise-in-the-workplace/",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "From Tool to Teammate: How Human-AI Collaboration Drives Peak Performance and Innovation | Michigan Ross",
+          "url": "https://michiganross.umich.edu/news/tool-teammate-how-human-ai-collaboration-drives-peak-performance-and-innovation",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://ideas.repec.org/a/inm/ororsc/v37y2026i4p1217-1242.html",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "# 1 Introduction",
+          "url": "https://www.baronedefensefirm.com/blog/wp-content/uploads/2025/06/cybernetic-teammate-Harvard-field-study.pdf#page=5",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        },
+        {
+          "rank": 9,
+          "title": "The Cybernetic Teammate: a field experiment on generative AI reshaping teamwork and expertise",
+          "url": "https://poid.lse.ac.uk/_new/publications/abstract/?index=11597",
+          "distinct_url_rank": 9,
+          "within_core_bound": true
+        },
+        {
+          "rank": 10,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://superintelligenz.eu/wp-content/uploads/2025/06/Praesentation_Winter_ecoplus_2025-06-4_16-9.pdf#page=34",
+          "distinct_url_rank": 10,
+          "within_core_bound": true
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A03-singleton.json",
+      "internal_receipt_sha256": "d20d6b714287537ee8749ec0cc7523ce52929a539c033e5a9b52cb133629e789"
+    },
+    {
+      "lane": "A",
+      "query_id": "A04",
+      "query": "\"AI coding tools\" randomized trial experienced developers 2025 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 10,
+      "exposed_distinct_url_count": 10,
+      "core_screened_url_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "url": "https://arxiv.org/abs/2507.09089",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "Evaluation: Strong, with caveats — Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "url": "https://www.nabu.science/paper/10.48550%2Farxiv.2507.09089",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "AI coding tools may not speed up every developer, study shows | TechCrunch",
+          "url": "https://techcrunch.com/2025/07/11/ai-coding-tools-may-not-speed-up-every-developer-study-shows/?trk=article-ssr-frontend-pulse_little-text-block",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "How AI assistance impacts the formation of coding skills \\ Anthropic",
+          "url": "https://www.anthropic.com/research/AI-assistance-coding-skills?via=aiagc.com",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+          "url": "https://blueprintcdn.com/wp-content/uploads/2026/12/Gen-AI-Salz.pdf#page=1",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "Dear Diary: A Randomized Controlled Trial of Generative AI Coding Tools in the Workplace",
+          "url": "https://www.microsoft.com/en-us/research/publication/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace/",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "A pragmatic evaluation of software engineering AI tooling - Adevinta",
+          "url": "https://adevinta.com/techblog/a-pragmatic-evaluation-of-software-engineering-ai-tooling/",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability",
+          "url": "https://link.springer.com/article/10.1007/s10664-026-10889-1?trk=article-ssr-frontend-pulse_little-text-block",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        },
+        {
+          "rank": 9,
+          "title": "AI Coding Tools Underperform in Field Study with Experienced Developers - InfoQ",
+          "url": "https://www.infoq.com/news/2025/07/ai-productivity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "distinct_url_rank": 9,
+          "within_core_bound": true
+        },
+        {
+          "rank": 10,
+          "title": "AI coding tools made some experienced software engineers less productive in a recent study",
+          "url": "https://www.businessinsider.com/ai-coding-tools-may-decrease-productivity-experienced-software-engineers-study-2025-7",
+          "distinct_url_rank": 10,
+          "within_core_bound": true
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A04-singleton.json",
+      "internal_receipt_sha256": "f842c0a7a2a3daa7686f208ea4b006d30edbe514a6d00e6348702d5fa569814d"
+    },
+    {
+      "lane": "A",
+      "query_id": "A05",
+      "query": "\"generative AI\" workflow bottlenecks review quality firm 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 10,
+      "exposed_distinct_url_count": 10,
+      "core_screened_url_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Artificial Intelligence in the Firm: Bottlenecks in Software Production",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7765398&mirid=1",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "2026 AI Agents Insight Report | G2 Insights",
+          "url": "https://www.g2.com/research/g2-2026-ai-agents-insight-report",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "The State of AI Governance in Australia 2026",
+          "url": "https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=27",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "Key Findings from the 2026 AI Benchmarking Survey",
+          "url": "https://web.acaglobal.com/hubfs/ACA%20Enterprise/ACA%20Group_Report_2026_AI_Benchmarking.pdf?hsLang=en#page=13",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
+          "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "Generative AI adoption in software engineering practice: An international survey",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004279",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "Generative AI and the architecture of knowledge work: Expertise bypass, exchange governability, and shifting bottlenecks",
+          "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/sej.70069",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "Generative Artificial Intelligence for Systematic Literature Reviews: A Good Practices Report of an ISPOR Special Task Force",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1098301526026422",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        },
+        {
+          "rank": 9,
+          "title": "Beyond the copilot: Scaling the agentic product development life cycle",
+          "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle?trk=public_post_comment-text",
+          "distinct_url_rank": 9,
+          "within_core_bound": true
+        },
+        {
+          "rank": 10,
+          "title": "2026 AI & Legal technology: The year in review | Herbert Smith Freehills Kramer | Global law firm",
+          "url": "https://www.hsfkramer.com/en_US/insights/2026-12/2026-ai-legal-technology-year-in-review",
+          "distinct_url_rank": 10,
+          "within_core_bound": true
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A05-singleton.json",
+      "internal_receipt_sha256": "91fd5630ec0a43957b1114bbc1c3de3c699948c98c7e6f48ce1a5ad39b89d9af"
+    },
+    {
+      "lane": "A",
+      "query_id": "A06",
+      "query": "\"human AI teams\" performance meta-analysis negative effects 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core_singleton_replay",
+      "status": "completed",
+      "amendment_id": "RI05-A01",
+      "exposed_result_count": 12,
+      "exposed_distinct_url_count": 12,
+      "core_screened_url_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Human–AI collaboration in high-stakes decisions: a meta-analysis of healthcare and public sectors",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13504851.2025.2586160",
+          "distinct_url_rank": 1,
+          "within_core_bound": true
+        },
+        {
+          "rank": 2,
+          "title": "Interdependent conditions for successful human-AI delegation",
+          "url": "https://mstrep.s3.amazonaws.com/publications/AffonsoSteyvers2026.pdf#page=1",
+          "distinct_url_rank": 2,
+          "within_core_bound": true
+        },
+        {
+          "rank": 3,
+          "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1",
+          "distinct_url_rank": 3,
+          "within_core_bound": true
+        },
+        {
+          "rank": 4,
+          "title": "Too Much of a Good Thing? The Negative Impact of High-Performing Artificial Intelligence Teammates on Human Performance",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/07421222.2026.2736939",
+          "distinct_url_rank": 4,
+          "within_core_bound": true
+        },
+        {
+          "rank": 5,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39468277/",
+          "distinct_url_rank": 5,
+          "within_core_bound": true
+        },
+        {
+          "rank": 6,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41562-024-02024-1",
+          "distinct_url_rank": 6,
+          "within_core_bound": true
+        },
+        {
+          "rank": 7,
+          "title": "AutoAnalysis: When combinations of humans and genAI are useful",
+          "url": "https://auto-analysis.dev/",
+          "distinct_url_rank": 7,
+          "within_core_bound": true
+        },
+        {
+          "rank": 8,
+          "title": "A structured review of traditional team effectiveness frameworks in human-AI design collaboration",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02901-w",
+          "distinct_url_rank": 8,
+          "within_core_bound": true
+        },
+        {
+          "rank": 9,
+          "title": "When misunderstanding meets artificial intelligence: the critical role of trust in human–AI and human–human team communication and performance",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1637339/full?trk=article-ssr-frontend-pulse_little-text-block",
+          "distinct_url_rank": 9,
+          "within_core_bound": true
+        },
+        {
+          "rank": 10,
+          "title": "Artificial intelligence and work organisation (EN)",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/artificial-intelligence-and-work-organisation_9c5e298d/5a208f6b-en.pdf#page=32",
+          "distinct_url_rank": 10,
+          "within_core_bound": true
+        },
+        {
+          "rank": 11,
+          "title": "Too Much of a Good Thing? The Negative Impact of High-Performing Artificial Intelligence Teammates on Human Performance",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/07421222.2026.2736939",
+          "distinct_url_rank": 11,
+          "within_core_bound": false
+        },
+        {
+          "rank": 12,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://arxiv.org/abs/2405.06087",
+          "distinct_url_rank": 12,
+          "within_core_bound": false
+        }
+      ],
+      "bounds_note": "First ten distinct URLs in tool exposure order. Overflow retained as deferred, not counted as core-screened. Canonical/report deduplication is separate from this raw-URL bound.",
+      "internal_receipt_name": "raw/A06-singleton.json",
+      "internal_receipt_sha256": "09160f08eb1222faeecb11623cc4ea45fc49fb793ea24031ad09027bf4866ece"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-K01",
+      "query": "site:metr.org \"developer\" \"productivity\" \"2026\"",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known_item_version_access_check",
+      "status": "completed",
+      "exposed_result_count": 7,
+      "results": [
+        {
+          "rank": 1,
+          "title": "We are Changing our Developer Productivity Experiment Design",
+          "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+        },
+        {
+          "rank": 2,
+          "title": "Research - METR",
+          "url": "https://metr.org/research/?page=2"
+        },
+        {
+          "rank": 3,
+          "title": "Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity",
+          "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+        },
+        {
+          "rank": 4,
+          "title": "# Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "Analyzing coding agent transcripts to upper bound productivity gains from AI agents",
+          "url": "https://metr.org/notes/2026-02-17-exploratory-transcript-analysis-for-estimating-time-savings-from-coding-agents/"
+        },
+        {
+          "rank": 6,
+          "title": "[ext] Frontier Risk Report (February to March 2026)",
+          "url": "https://metr.org/risk-report-feb-mar-2026.pdf#page=16"
+        },
+        {
+          "rank": 7,
+          "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+        }
+      ],
+      "bounds_note": "Ancillary known-item/version lookup after all six core singletons; not added to fixed-query total.",
+      "internal_receipt_name": "raw/A-K01.json",
+      "internal_receipt_sha256": "ad43e3348409d3f6c2e8fbfcf90f7d40613425dc3acc4d677ac47eba3a224167"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-K02",
+      "query": "\"AI teammates and human performance\" \"Winter\"",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known_item_version_access_check",
+      "status": "completed",
+      "exposed_result_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "AI Teammates and Human Performance: Evidence for Commitment Deficits",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6958519"
+        },
+        {
+          "rank": 2,
+          "title": "AI teammates and human performance: Evidence for commitment deficits - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S245195882500243X"
+        },
+        {
+          "rank": 3,
+          "title": "ORCID",
+          "url": "https://orcid.org/0000-0002-2089-7148"
+        },
+        {
+          "rank": 4,
+          "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1"
+        },
+        {
+          "rank": 5,
+          "title": "Trust in an AI versus a Human teammate: The effects of teammate identity and performance on Human-AI cooperation - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563222003569"
+        },
+        {
+          "rank": 6,
+          "title": "Examining the impact of varying levels of AI teammate influence on human-AI teams",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1071581923000708"
+        },
+        {
+          "rank": 7,
+          "title": "Too Much of a Good Thing? The Negative Impact of High-Performing Artificial Intelligence Teammates on Human Performance",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/07421222.2026.2736939"
+        },
+        {
+          "rank": 8,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641"
+        },
+        {
+          "rank": 9,
+          "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41562-024-02024-1.pdf#page=3"
+        },
+        {
+          "rank": 10,
+          "title": "WANG, Chendi, ALTIPARMAKIS, Argyris",
+          "url": "https://www.eui.eu/Documents/Research/Library/PublishingAndOpenScience/AcademicPublications/EUI-AcademicPublications-and-Data-2025.pdf#page=194"
+        }
+      ],
+      "bounds_note": "Ancillary known-item/version lookup after all six core singletons; not added to fixed-query total.",
+      "internal_receipt_name": "raw/A-K02.json",
+      "internal_receipt_sha256": "e5b278f8b393bf6263def532ecb7791c129c2cc5c695e94fede7bdfa1f83fdd2"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-K03",
+      "query": "\"Covert perception of AI\" Qin Lee Sajda",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known_item_version_access_check",
+      "status": "completed",
+      "exposed_result_count": 10,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1"
+        },
+        {
+          "rank": 2,
+          "title": "# npj Artificial Intelligence",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1_reference.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "ARTICLE IN PRESS",
+          "url": "https://www.nature.com/articles/s44387-026-00130-1_reference.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "Embodied AI",
+          "url": "https://www.nature.com/collections/ibgfciaafb"
+        },
+        {
+          "rank": 5,
+          "title": "Team Coaching - Latest research and news | Nature",
+          "url": "https://www.nature.com/subjects/team-coaching"
+        },
+        {
+          "rank": 6,
+          "title": "ORCID",
+          "url": "https://orcid.org/0000-0003-3010-898X"
+        },
+        {
+          "rank": 7,
+          "title": "Perception of an AI Teammate in an Embodied Control Task Affects Team Performance, Reflected in Human Teammates' Behaviors and Physiological Responses",
+          "url": "https://www.researchgate.net/publication/388422275_Perception_of_an_AI_Teammate_in_an_Embodied_Control_Task_Affects_Team_Performance_Reflected_in_Human_Teammates%27_Behaviors_and_Physiological_Responses"
+        },
+        {
+          "rank": 8,
+          "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence - npj Artificial Intelligence | Ranjana Mehta",
+          "url": "https://www.linkedin.com/posts/ranjanamehta_covert-perception-of-ai-adversely-impacts-activity-7475373961699057664-SGlu"
+        },
+        {
+          "rank": 9,
+          "title": "Richard T. Lee's research works | Columbia University, New York City (CU) and other places",
+          "url": "https://www.researchgate.net/scientific-contributions/Richard-T-Lee-2303990004"
+        },
+        {
+          "rank": 10,
+          "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+          "url": "https://openurl.ebsco.com/results?bquery=AU+Lee%2C+Richard+T.&link_origin=&searchDescription=Lee%2C+Richard+T.&sid=ebsco%3Aocu%3Arecord&sortBy=date"
+        }
+      ],
+      "bounds_note": "Ancillary known-item/version lookup after all six core singletons; not added to fixed-query total.",
+      "internal_receipt_name": "raw/A-K03.json",
+      "internal_receipt_sha256": "ee66667c833064f158f726c56c79de54f15d4f2e942f4b5566b1f3f2b195cb4e"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-K04",
+      "query": "\"Cybernetic Teammate\" \"correction\" OR \"retraction\"",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known_item_version_access_check",
+      "status": "completed",
+      "exposed_result_count": 9,
+      "results": [
+        {
+          "rank": 1,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://app.cochat.ai/papers/10.1287/orsc.2025.20702"
+        },
+        {
+          "rank": 2,
+          "title": "Can AI Become a \"Teammate\"? An Experiment with 791 P&G Professionals｜AI×仕事の科学｜エビデンス編集部",
+          "url": "https://note.com/shigoto_kagaku/n/n1efee0ed43bb?hl=en"
+        },
+        {
+          "rank": 3,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://doi.org/10.1287/orsc.2025.20702?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "rank": 4,
+          "title": "Comment on \"The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork\"",
+          "url": "https://www.policywindow.org/critique/c/the-cybernetic-teammate-a-field-experiment-on-gene"
+        },
+        {
+          "rank": 5,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+          "url": "https://ideas.repec.org/a/inm/ororsc/v37y2026i4p1217-1242.html"
+        },
+        {
+          "rank": 6,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://www.nber.org/papers/w33641?trk=public_post_comment-text"
+        },
+        {
+          "rank": 7,
+          "title": "The Cybernetic Teammate: How AI is Reshaping Collaboration and Expertise in the Workplace | Harvard Business School AI Institute",
+          "url": "https://aiinstitute.hbs.edu/the-cybernetic-teammate-how-ai-is-reshaping-collaboration-and-expertise-in-the-workplace/"
+        },
+        {
+          "rank": 8,
+          "title": "The Cybernetic Teammate - by Ethan Mollick",
+          "url": "https://www.oneusefulthing.org/p/the-cybernetic-teammate?r=r9iw4&triedRedirect=true"
+        },
+        {
+          "rank": 9,
+          "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/5188231.pdf?abstractid=5188231&mirid=1"
+        }
+      ],
+      "bounds_note": "Ancillary known-item/version lookup after all six core singletons; not added to fixed-query total.",
+      "internal_receipt_name": "raw/A-K04.json",
+      "internal_receipt_sha256": "c646c510cf649c3276e4d6c51503d4dafbd65edd2cebfe9a8940f6d70851fec1"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R01",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://arxiv.org/html/2405.06087v2",
+          "title": "Prior RI-01 meta-analysis primary author version"
+        }
+      ],
+      "source_id": "RI05-A01"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R02",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.20702",
+          "title": "Cybernetic final publisher version"
+        }
+      ],
+      "source_id": "RI05-A02"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R03",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838",
+          "title": "Jagged final publisher version"
+        }
+      ],
+      "source_id": "RI05-A03"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R04",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://arxiv.org/html/2507.09089v2",
+          "title": "METR current arXiv v2"
+        }
+      ],
+      "source_id": "RI05-A04"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R05",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+          "title": "Prior RI-01 METR follow-up"
+        }
+      ],
+      "source_id": "RI05-A05"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R06",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+          "title": "Cui final publisher metadata/abstract"
+        }
+      ],
+      "source_id": "RI05-A06"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R07",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://fion.ac/jellyfish.pdf",
+          "title": "Chen current author PDF"
+        }
+      ],
+      "source_id": "RI05-A07"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R08",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+          "title": "Prior RI-01 QJE final report"
+        }
+      ],
+      "source_id": "RI05-A08"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R09",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://arxiv.org/html/2604.08678v2",
+          "title": "Scaffolding current arXiv v2"
+        }
+      ],
+      "source_id": "RI05-A09"
+    },
+    {
+      "lane": "A",
+      "query_id": "A-R10",
+      "query": null,
+      "engine": "web open/find",
+      "date": "2026-12-28",
+      "route": "primary_report_retrieval",
+      "status": "completed at access depth stated in source profile",
+      "results": [
+        {
+          "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/",
+          "title": "METR survey primary report"
+        }
+      ],
+      "source_id": "RI05-A10"
+    },
+    {
+      "lane": "B",
+      "query_id": "B01",
+      "query": "\"generative AI\" learning skill retention randomized experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 12,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2590291125010186",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Scaffold or Crutch? Immediate Benefits and an Unresolved Delayed Cost of LLM-Assisted Practice in Vocational Education",
+          "url": "https://www.mdpi.com/2073-431X/15/11/827",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Chatgpt As A Cognitive Crutch: Evidence From A Randomized Controlled Trial On Knowledge Retention | SCALE Initiative",
+          "url": "https://scale.stanford.edu/ai/repository/chatgpt-cognitive-crutch-evidence-randomized-controlled-trial-knowledge-retention",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Brief instruction durably improves students’ generative AI prompting skills but not academic performance",
+          "url": "https://www.nature.com/articles/s41598-026-81859-2?error=cookies_not_supported",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Experimental Evidence on the Learning Impact of Generative AI | IZA - Institute of Labor Economics",
+          "url": "https://iza.org/en/publications/dp/18792/privacy-policy",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "# Learning Impact of GenAI",
+          "url": "https://www.ilr.cornell.edu/sites/default/files-d8/2026-10/cahrs-ai-talent-development-10.21.26.pdf#page=13",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "From generative-AI feedback to sport skill learning: the roles of perceived competence and autonomous motivation in university physical education",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1965551/full",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "Transforming Learning: Assessing the Efficacy of a Retrieval-Augmented Generation System as a Tutor for Introductory Psychology",
+          "url": "https://www.researchgate.net/publication/387179442_Transforming_Learning_Assessing_the_Efficacy_of_a_Retrieval-Augmented_Generation_System_as_a_Tutor_for_Introductory_Psychology",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "Permanent Assistance, Eroding Competence: A Case for Programmed De-Scaffolding of LLM Tutors in Higher Education",
+          "url": "https://www.tu-eisenfeld.de/en/library/publications/llm-tutor-de-scaffolding",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 10,
+          "title": "Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI? — AI in Education Knowledge Base",
+          "url": "https://edtechdev.github.io/aied/articles/connell-pensky-genai-learning-modules-experiment-2026/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 11,
+          "title": "Jiang, B. et al. (Eds.) (2025). Proceedings of the 33rd International Conference on Computers in Education.",
+          "url": "https://learninganalytics.upenn.edu/ryanbaker/ICCE2025_paper_28.pdf#page=1",
+          "within_screening_bound": false
+        },
+        {
+          "rank_exposed": 12,
+          "title": "The GPT Surprise: Offering Large Language Model Chat in a",
+          "url": "https://web.stanford.edu/~cpiech/bio/papers/gptsurprise.pdf#page=1",
+          "within_screening_bound": false
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "B02",
+      "query": "\"AI assistance\" \"expertise\" \"patent\" experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 11,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://www.nber.org/papers/w35720",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "# Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=2",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting - Blueprint Labs",
+          "url": "https://blueprintlabs.mit.edu/research/12012/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "### 5.3 Qualitative interviews",
+          "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=37",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "# NBER WORKING PAPER SERIES",
+          "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=1",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting - MIT Stone Center on Inequality and Shaping the Future of Work",
+          "url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Does better work always mean better workers?",
+          "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "# SFI Roundups N°2 | October 2026",
+          "url": "https://www.sfi.ch/resources/public/dtc/media/20261029_roundup-ai_en.pdf#page=6",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "Prior expertise may determine whether AI builds skills or substitutes for them, field experiment suggests",
+          "url": "https://www.psypost.org/prior-expertise-may-determine-whether-ai-builds-skills-or-substitutes-for-them-field-experiment-suggests/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 10,
+          "title": "Does better work always mean better workers?",
+          "url": "https://proxy.goincop1.workers.dev/https/research.google/blog/does-better-work-always-mean-better-workers/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 11,
+          "title": "Better Patent Drafting Through Augmented Intelligence | Patsnap",
+          "url": "https://www.patsnap.com/resources/blog/better-patent-drafting-through-augmented-intelligence/",
+          "within_screening_bound": false
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "B03",
+      "query": "\"AI assistance\" skill formation randomized 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 9,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "How AI assistance impacts the formation of coding skills \\ Anthropic",
+          "url": "https://www.anthropic.com/research/AI-assistance-coding-skills?s=prompt+injection",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "How AI Impacts Skill Formation",
+          "url": "https://doi.org/10.48550/arXiv.2601.20245?trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Task Expansion with Generative AI: The Case of Apprenticeships - Stanford Digital Economy Lab",
+          "url": "https://digitaleconomy.stanford.edu/project/task-expansion-with-generative-ai-the-case-of-apprenticeships/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+          "url": "https://arxiv.org/abs/2604.04721",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Borrowed expertise: Why AI’s productivity boom may not survive the generation that built it",
+          "url": "https://www.brookings.edu/articles/borrowed-expertise-why-ais-productivity-boom-may-not-survive-the-generation-that-built-it/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "# Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=2",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+          "url": "https://arxiv.org/abs/2608.23543",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "Effects of artificial intelligence-assisted training on knowledge and clinical skills in medical education: a systematic review and meta-analysis of randomised and quasi-randomised controlled trials",
+          "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1999606/full",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "Under review as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=WpL9rAd0K7#page=2",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "B04",
+      "query": "\"generative AI\" critical thinking longitudinal deskilling evidence",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 10,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use",
+          "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1935001/full",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "AI Dependence as a Longitudinal Governance Problem",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/aiv2.70018?AllField=integrated+marketing+communication&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Deskilling, reskilling, or upskilling? Unpacking the pathways of student adaptation to generative artificial intelligence",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0268401225001343",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Critical Thinking Development in GenAI-Supported EFL Argumentative Writing: A Longitudinal Study",
+          "url": "https://bryanhousepub.com/index.php/jerp/article/view/3113",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "What students ask matters: Static and longitudinal questioning patterns in student–LLM dialogue and self-reported cognitive engagement",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0356183",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "A scoping review on the mental health harms of LLM-based chatbots",
+          "url": "https://www.nature.com/articles/s41746-026-03054-x",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants",
+          "url": "https://arxiv.org/abs/2609.20143",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "Survey of the impacts of generative artificial intelligence on critical thinking development in education",
+          "url": "https://link.springer.com/article/10.1007/s44202-026-00993-0",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "Survey of the impacts of generative artificial intelligence on critical thinking development in education.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43116046/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 10,
+          "title": "Competing cognitive pathways associated with generative AI tool use and self-reported critical thinking in higher education",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853359/",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "B05",
+      "query": "\"generative AI\" creativity diversity experiment",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 7,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+          "url": "https://spj.science.org/doi/10.1126/sciadv.adn5290",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Generative AI adoption in human creative tasks: Experimental evidence",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268126000028",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Does generative AI make us think alike? A systematic review and meta-analysis of homogenisation effects in human–AI co-creation",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/0144929X.2026.2726451",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Diverse AI personas can mitigate the homogenization effect in human-AI collaborative ideation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S294988212600040X",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas: Evidence From a Large, Dynamic Experiment",
+          "url": "https://arxiv.org/abs/2401.13481",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "How AI Ideas Affect the Creativity, Diversity, and Evolution of",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/198883/3715928.3737481.pdf?sequence=1#page=1",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Artificial intelligence and its impact on creativity and diversity: An empirical study of large language model-generated product ideas",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/10591478261474243",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "B06",
+      "query": "\"AI\" \"learning\" \"guardrails\" randomized 2025 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "core",
+      "status": "success",
+      "exposed_distinct_url_count": 12,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+          "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html?trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Guardrails or Roadblocks? Effects of Pedagogical Style and Context Awareness in AI Teaching Assistants for Programming",
+          "url": "https://arxiv.org/abs/2609.29995",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Section 1 - Core Principles of AI in Education (Guardrails)",
+          "url": "https://www.gov.scot/publications/scottish-guidelines-guardrails-use-artificial-intelligence-ai-schools/pages/6/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Responsible AI use | Teaching Gateway - UNSW Sydney",
+          "url": "https://www.unsw.edu.au/teaching/teaching-practice/ai-in-teaching-and-learning/responsible-ai-use",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "HSC Assessment Manual 2025 to 2026",
+          "url": "https://assets.schools.nsw.gov.au/content/dam/doe/sws/schools/r/rydesc-h/Assessment%20Handbooks/Year%2012%20Assessment%20Handbook%202025%20to%202026.pdf#page=9",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Artificial intelligence in education",
+          "url": "https://nswdoe-prod65-04.adobecqms.net/teaching-and-learning/education-for-a-changing-world/artificial-intelligence-in-education",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Principles for criteria and standards in assessment for gen AI use | Tertiary Education Quality and Standards Agency",
+          "url": "https://www.teqsa.gov.au/guides-resources/protecting-academic-integrity/academic-integrity-toolkit/risks-academic-integrity-ai/principles-criteria-and-standards-assessment-gen-ai-use?trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "Australian Framework for Generative Artificial Intelligence (AI) in Schools - Department of Education, Australian Government",
+          "url": "https://www.education.gov.au/schooling/resources/australian-framework-generative-artificial-intelligence-ai-schools",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "Australian Framework for AI | AITSL",
+          "url": "https://www.aitsl.edu.au/resources/australian-framework-for-ai",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 10,
+          "title": "Rules, access, familiarity, and trust - A practical approach to addressing generative AI in education - Teaching@Sydney",
+          "url": "https://educational-innovation.sydney.edu.au/teaching%40sydney/rules-access-familiarity-and-trust-a-practical-approach-to-addressing-generative-ai-in-education/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 11,
+          "title": "Digital detox in schools, curriculum reform and the establishment of a teaching and learning commission | Ministers' Media Centre",
+          "url": "https://ministers.education.gov.au/clare/digital-detox-schools-curriculum-reform-and-establishment-teaching-and-learning-commission",
+          "within_screening_bound": false
+        },
+        {
+          "rank_exposed": 12,
+          "title": "AI-PAL: A Knowledge-Tracing-Driven Adaptive Learning Framework with Guardrailed Generative Feedback—Design and Simulation-Based Evaluation",
+          "url": "https://www.mdpi.com/2076-3417/16/23/11954",
+          "within_screening_bound": false
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true
+    },
+    {
+      "lane": "B",
+      "query_id": "K01",
+      "query": "\"Generative AI without guardrails can harm learning\" Bastani PNAS 2025 correction",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known-item and correction",
+      "status": "success",
+      "exposed_distinct_url_count": 6,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Correction for Bastani et al., Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Correction for Bastani et al., Generative AI without guardrails can harm learning: Evidence from high school mathematics.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40833419/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40560616/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40560616/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Was the Bastani AI learning study corrected?",
+          "url": "https://thesuperskills.com/research/was-the-bastani-ai-learning-study-corrected",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics · The Living Atlas",
+          "url": "https://www.thelivingatlas.io/sources/skills-mathematics-2025",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/K01.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "K02",
+      "query": "\"The Impact of Generative AI on Critical Thinking\" 319 936 Lee 2025 CHI pdf",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known-item",
+      "status": "success",
+      "exposed_distinct_url_count": 8,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "url": "https://hcirxiv.org/2025.chi.692/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers | OpenAlex",
+          "url": "https://openalex.org/works/W4409885395",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "url": "https://seanrintel.com/publications/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers.html",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "url": "https://gwern.net/doc/economics/automation/2025-lee.pdf#page=2",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported",
+          "url": "https://patriciaaraque.com/wp-content/uploads/2025/02/lee_2025_ai_critical_thinking_survey.pdf#page=9",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "url": "https://collimateur.uqam.ca/wp-content/uploads/sites/11/2025/02/lee_2025_ai_critical_thinking_survey.pdf#page=6",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "dblp: The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers.",
+          "url": "https://dblp.uni-trier.de/rec/conf/chi/LeeSTDRBW25.html",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/K02.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "V01",
+      "query": "\"w35720\" \"revised\" \"2026\"",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "version/correction",
+      "status": "success",
+      "exposed_distinct_url_count": 10,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://www.nber.org/papers/w35720?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "# NBER WORKING PAPER SERIES",
+          "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf#page=1",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://www.nber.org/papers/w35720",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "# AI Assistance Effects",
+          "url": "https://www.ilr.cornell.edu/sites/default/files-d8/2026-10/cahrs-ai-talent-development-10.21.26.pdf#page=12",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "The Vanishing First Job? Artificial Intelligence, Entry-Level Work and the Future of Learning in Firms",
+          "url": "https://iiej.net/iiej/article/view/94",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+          "url": "https://t.co/R4PeyhrBER",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Working with AI | Thesis & Research Supervision",
+          "url": "https://scdenney.github.io/thesis-supervision/ai-policy/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "Better Patent Drafting Through Augmented Intelligence | Patsnap",
+          "url": "https://www.patsnap.com/resources/blog/better-patent-drafting-through-augmented-intelligence/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "# SFI Roundups N°2 | October 2026",
+          "url": "https://www.sfi.ch/resources/public/dtc/media/20261029_roundup-ai_en.pdf#page=6",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 10,
+          "title": "After three months with AI, senior lawyers edited better without it than peers who had not received it. Junior lawyers showed no clear difference.",
+          "url": "https://www.working-ref.com/en/reference/ai-patent-drafting-junior-senior-skill-experiment",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/V01.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "CIT-B03-01",
+      "query": "\"AI tutoring outperforms in-class active learning\" Kestin 2025 randomized controlled trial",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known-item; subsequently re-encountered in RI05-B08 references",
+      "status": "success",
+      "exposed_distinct_url_count": 6,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40537565/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+          "url": "https://www.nature.com/articles/s41598-025-97652-6",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Professor tailored AI tutor to physics course. Engagement doubled. — Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/story/2024/09/professor-tailored-ai-tutor-to-physics-course-engagement-doubled/?trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Lesson 4: AI for Learning and Study (HSCI 488)",
+          "url": "https://www.sfu-epi.ca/modules/HSCI_488_Lesson_4_AI_for_Learning_and_Study.html",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+          "url": "https://www.nature.com/articles/s41598-025-97652-6?code=1&error=cookies_not_supported",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/CIT-B03-01.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "CIT-B02-01",
+      "query": "\"GenAI as an Exoskeleton\" Wiles Krayer paper 4944588",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "selected backward citation lead",
+      "status": "success",
+      "exposed_distinct_url_count": 9,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "GenAI as an Exoskeleton: Experimental Evidence on Knowledge Workers Using GenAI on New Skills",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/4944588.pdf?abstractid=4944588&mirid=1&type=2",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "GenAI as an Exoskeleton: Experimental Evidence on Knowledge Workers Using GenAI on New Skills",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4944588&trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "# 1 Introduction",
+          "url": "https://www.emmawiles.com/storage/reskill.pdf#page=2",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Generative AI and the Temporary Upskilling of Knowledge Workers - Emma Wiles",
+          "url": "https://www.emmawiles.com/publication/temporary-upskilling",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Emma Wiles - Boston University Questrom",
+          "url": "https://www.bu.edu/questrom/profiles/emma-wiles/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Author Page for Lisa Krayer :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5760046",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "GenAI Increases Productivity & Expands Capabilities | BCG",
+          "url": "https://www.bcg.com/publications/2024/gen-ai-increases-productivity-and-expands-capabilities?linkId=640534598",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "GenAI Increases Productivity & Expands Capabilities | BCG",
+          "url": "https://www.bcg.com/publications/2024/gen-ai-increases-productivity-and-expands-capabilities",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 9,
+          "title": "FINAL_COPYEDITED GenAI Task Book Chapter",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10224521/7/Doshi_ssrn-5134721.pdf#page=26",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/CIT-B02-01.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "V02",
+      "query": "\"AI Assistance Reduces Persistence and Hurts Independent Performance\" COLM 2026",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "version/publication",
+      "status": "success",
+      "exposed_distinct_url_count": 8,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "AI assistance reduces persistence and hurts independent performance",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A52f0b738-d802-49f4-9976-21ce4deb6b66",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A52f0b738-d802-49f4-9976-21ce4deb6b66/files/s6h440w34b#page=1",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+          "url": "https://arxiv.org/abs/2604.04721",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "COLM (Conference on Language Modeling) Products - proceedings.com",
+          "url": "https://www.proceedings.com/colm-conference-on-language-modeling/?page=3",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "AI Assistance Reduces Persistence",
+          "url": "https://ai-project-website.github.io/AI-assistance-reduces-persistence/?cndid=64497254",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "AI Assistance Reduces Persistence and Hurts Independent Performance",
+          "url": "https://doi.org/10.48550/ARXIV.2604.04721?trk=article-ssr-frontend-pulse_little-text-block",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "content/publications/corrective-competence/papers/markdown/2604.04721-ai-assistance-persistence-independent-performance.md at main · petroslamb/content · GitHub",
+          "url": "https://github.com/petroslamb/content/blob/main/publications/corrective-competence/papers/markdown/2604.04721-ai-assistance-persistence-independent-performance.md",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 8,
+          "title": "AI assistance may weaken independent problem-solving and persistence, study finds",
+          "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-assistance-may-weaken-independent-problem-solving-and-persistence-study-finds/articleshow/135269979.cms",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/V02.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "K03",
+      "query": "\"Generative AI enhances individual creativity but reduces\" full text PMC Doshi Hauser",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "known-item primary-access recovery",
+      "status": "success",
+      "exposed_distinct_url_count": 5,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+          "url": "https://spj.science.org/doi/10.1126/sciadv.adn5290",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38996021/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "UCL School of Management Professor publishes leading research on Generative AI | UCL School of Management",
+          "url": "https://www.ucl.ac.uk/management/news/2024/jul/ucl-school-management-professor-publishes-leading-research-generative-ai",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/K03.json"
+    },
+    {
+      "lane": "B",
+      "query_id": "V03",
+      "query": "\"Generative AI and the Temporary Upskilling of Knowledge Workers\" \"Nature Human Behaviour\"",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "route": "version/publication",
+      "status": "success",
+      "exposed_distinct_url_count": 7,
+      "screening_bound": 10,
+      "results": [
+        {
+          "rank_exposed": 1,
+          "title": "Generative AI and the temporary upskilling of knowledge workers",
+          "url": "https://www.nature.com/articles/s41562-026-02566-6",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 2,
+          "title": "Generative AI and the temporary upskilling of knowledge workers.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42934398/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 3,
+          "title": "Research - Emma Wiles",
+          "url": "https://www.emmawiles.com/research/",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 4,
+          "title": "# Generative AI and the Temporary Upskilling of Knowledge Workers",
+          "url": "https://www.emmawiles.com/storage/reskill.pdf#page=1",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 5,
+          "title": "Generative AI and the Temporary Upskilling of Knowledge Workers - Emma Wiles",
+          "url": "https://www.emmawiles.com/publication/temporary-upskilling",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 6,
+          "title": "Browse Articles | Nature Human Behaviour",
+          "url": "https://www.nature.com/nathumbehav/articles?page=2&searchType=journalSearch&sort=PubDate",
+          "within_screening_bound": true
+        },
+        {
+          "rank_exposed": 7,
+          "title": "Articles in 2026 | Nature Human Behaviour",
+          "url": "https://www.nature.com/nathumbehav/articles?type=article&year=2026",
+          "within_screening_bound": true
+        }
+      ],
+      "result_count_is_service_exposed_not_database_total": true,
+      "receipt": "raw/V03.json"
+    },
+    {
+      "lane": "C",
+      "query_id": "C01",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"human AI\" appropriate reliance cognitive forcing explanations experiment",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:17 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf#page=1"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://doi.org/10.48550/arXiv.2102.09692?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://hci.stanford.edu/publications/2023/xai-cscw-2023.pdf#page=2"
+        },
+        {
+          "title": "Measuring the effect of mental workload and explanations on appropriate AI reliance using EEG",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/0144929X.2024.2431055"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://hcirxiv.org/2025.pacm-cscw1.45/"
+        },
+        {
+          "title": "The effects of explanations on automation bias - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S000437022300098X"
+        },
+        {
+          "title": "Engaging with AI: How Interface Design Shapes Human-AI Collaboration in High-Stakes Decision-Making",
+          "url": "https://arxiv.org/abs/2501.16627"
+        },
+        {
+          "title": "Impacts of cognitive forcing and need for cognition on biased AI-assisted decision making about mental health emergencies",
+          "url": "https://www.nature.com/articles/s41598-025-30506-3"
+        },
+        {
+          "title": "Calibrating Trust in Generative AI: How Explanation Transparency and Anthropomorphic Framing Shape Reliance in LLM-Assisted Decision-Making",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/435e0ce4-eb3f-4a61-b5a6-26a5d3e1139b-MECA.pdf?abstractid=7629369&mirid=1"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making",
+          "url": "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml"
+        }
+      ],
+      "screened_url_count": 10,
+      "beyond_bound_exposures": [],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C01.json",
+      "internal_receipt_sha256": "cf6b41bf58667e1dc832fb7d3c5668574e69990a8553575495e94f19de815c3f"
+    },
+    {
+      "lane": "C",
+      "query_id": "C02",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"human AI\" delegation oversight randomised experiment",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:17 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "Putting AI on the Org Chart: Evidence on Delegation and Oversight - Emma Wiles",
+          "url": "https://www.emmawiles.com/publication/ai-org-chart"
+        },
+        {
+          "title": "Human-AI Collaboration: The Effect of AI Delegation on Human Task Performance and Task Satisfaction",
+          "url": "https://arxiv.org/abs/2303.09224"
+        },
+        {
+          "title": "Human-AI Collaboration via Conditional Delegation: A Case Study of Content Moderation - YouTube",
+          "url": "https://www.youtube.com/watch?v=4W2ed8C9LYM"
+        },
+        {
+          "title": "AI Knowledge: Improving AI Delegation through Human Enablement - YouTube",
+          "url": "https://www.youtube.com/watch?v=TcmeBhvev7c"
+        },
+        {
+          "title": "Human Delegation Behavior in Human-AI Collaboration: | by Philipp Spitzer | ACM CSCW Blog | Medium",
+          "url": "https://medium.com/acm-cscw/human-delegation-behavior-in-human-ai-collaboration-e88958673b3d"
+        },
+        {
+          "title": "Trust, Delegation, and Alignment in Human-AI Decision Making",
+          "url": "https://digitalcommons.chapman.edu/esi_working_papers/442/"
+        },
+        {
+          "title": "# Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+          "url": "https://www.emmawiles.com/storage/ai_employee.pdf#page=1"
+        },
+        {
+          "title": "Interdependent conditions for successful human–AI delegation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1364661326002408"
+        },
+        {
+          "title": "Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI",
+          "url": "https://ceur-ws.org/Vol-4308/paper6.pdf#page=1"
+        },
+        {
+          "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+          "url": "https://www.nature.com/articles/s41586-025-09505-x?trk=public_post_comment-text"
+        },
+        {
+          "title": "Human-AI Collaboration via Conditional Delegation: A Case Study of Content Moderation",
+          "url": "https://shcarton.github.io/assets/pdf/Lai%20et%20al.%20-%202022%20-%20Human-AI%20Collaboration%20via%20Conditional%20Delegation.pdf#page=3"
+        },
+        {
+          "title": "Delegating judgment to AI: Algorithmic authority in high-stakes organizational decisions",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0040162526004579?dgcid=rss_sd_all"
+        }
+      ],
+      "screened_url_count": 10,
+      "beyond_bound_exposures": [
+        {
+          "title": "Human-AI Collaboration via Conditional Delegation: A Case Study of Content Moderation",
+          "url": "https://shcarton.github.io/assets/pdf/Lai%20et%20al.%20-%202022%20-%20Human-AI%20Collaboration%20via%20Conditional%20Delegation.pdf#page=3"
+        },
+        {
+          "title": "Delegating judgment to AI: Algorithmic authority in high-stakes organizational decisions",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0040162526004579?dgcid=rss_sd_all"
+        }
+      ],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C02.json",
+      "internal_receipt_sha256": "07bba52db05f7b9247b9ca24697f718f0cba1ea418f8c2cf88c8a0d79b0128cc"
+    },
+    {
+      "lane": "C",
+      "query_id": "C03",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"AI agents\" human oversight intervention reliability evaluation 2026",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:17 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "- **People**",
+          "url": "https://www.ai.gov.au/sites/default/files/2026-12/Understanding%20and%20using%20agentic%20AI_November%202026.pdf#page=16"
+        },
+        {
+          "title": "Guidance for AI adoption: implementation guidance | National AI Centre",
+          "url": "https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance"
+        },
+        {
+          "title": "Careful adoption of agentic AI services",
+          "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf#page=16"
+        },
+        {
+          "title": "READY or Not: Reliable Enterprise Agent Deployment",
+          "url": "https://arxiv.org/abs/2609.02095"
+        },
+        {
+          "title": "Reliability of AI Agents: Rater Effects, Drift, and the Return to an Evaluation Program",
+          "url": "https://arxiv.org/abs/2610.07003"
+        },
+        {
+          "title": "Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001691826019487?dgcid=rss_sd_all"
+        },
+        {
+          "title": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
+          "url": "https://aisafetypriorities.org/?trk=organization_guest_main-feed-card-text"
+        },
+        {
+          "title": "Epistemic safety in scalable oversight | Department of Industry Science and Resources",
+          "url": "https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight"
+        },
+        {
+          "title": "The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop - Data & Society",
+          "url": "https://datasociety.net/research-library/the-oversight-fallacy-why-ai-agents-require-more-than-humans-in-the-loop/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "AI Reference Architecture: Human agency, oversight and control | digital.gov.au",
+          "url": "https://www.digital.gov.au/ai-reference-architecture/human-agency-oversight-and-control"
+        },
+        {
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+        },
+        {
+          "title": "Evaluating and regulating agentic AI: A study of benchmarks, metrics, and regulation - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1566253526003246"
+        }
+      ],
+      "screened_url_count": 10,
+      "beyond_bound_exposures": [
+        {
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+        },
+        {
+          "title": "Evaluating and regulating agentic AI: A study of benchmarks, metrics, and regulation - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1566253526003246"
+        }
+      ],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C03.json",
+      "internal_receipt_sha256": "671e2c637f8864bb3bfbdfb184c311289c6a59a1ef3120b9569217c4ddd3314a"
+    },
+    {
+      "lane": "C",
+      "query_id": "C04",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"multi agent\" coordination failure shared state empirical study",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:33 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://proceedings.mlr.press/v306/yang26dy.html"
+        },
+        {
+          "title": "Language Model Teams as Distributed Systems",
+          "url": "https://www.researchgate.net/publication/401911304_Language_Model_Teams_as_Distributed_Systems"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://zga-arxiv.unionpdf.com/pdf/2610.00583#page=1"
+        },
+        {
+          "title": "The Organizational Physics of Multi-Agent AI:",
+          "url": "https://cageandmirror.com/assets/org-physics-multi-agent.pdf#page=1"
+        },
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/abs/2608.18092"
+        },
+        {
+          "title": "Principled Monitoring of Distributed Agents for",
+          "url": "https://www.cs.cmu.edu/~coral/old/publinks/mmv/02dars-monitoring.pdf#page=1"
+        },
+        {
+          "title": "Maintaining Coordination in Multi-Agent Reinforcement Learning Under Pairwise Asynchronous Link Failures Through Cached-Message Reuse",
+          "url": "https://www.mdpi.com/2076-3417/16/21/11031"
+        },
+        {
+          "title": "Coordination with erroneous communication: results of an agent-based simulation",
+          "url": "https://link.springer.com/article/10.1007/s10115-018-1292-9"
+        }
+      ],
+      "screened_url_count": 8,
+      "beyond_bound_exposures": [],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C04.json",
+      "internal_receipt_sha256": "18d057c24e7cd6fa63045401971f28a3c6c1e496d7fb011c6424a14cbdfa61ef"
+    },
+    {
+      "lane": "C",
+      "query_id": "C05",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"AI\" \"accountability\" \"human oversight\" field study organisation",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:33 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "TechDispatch - Human oversight of automated decision-making",
+          "url": "https://www.edps.europa.eu/system/files/2025-09/25-09-15_techdispatch-human-oversight_en.pdf#page=23"
+        },
+        {
+          "title": "When Human Oversight Works: Catching AI Errors in Organizational Decisions",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/08874417.2026.2768447"
+        },
+        {
+          "title": "Who Answers When the Model Is Wrong? Accountability in Cancer-Centre Staff Accounts of Clinical Artificial Intelligence: A Secondary Qualitative Analysis",
+          "url": "https://www.mdpi.com/2227-9032/14/24/4460"
+        },
+        {
+          "title": "",
+          "url": "https://aisel.aisnet.org/amcis2026/sig_osra/sig_osra/13/"
+        },
+        {
+          "title": "Guidance for AI adoption: Implementation practices",
+          "url": "https://www.ai.gov.au/sites/default/files/2026-10/Guidance-for-AI-adoption-implementation-guidance.pdf#page=19"
+        },
+        {
+          "title": "Understanding responsibilities in AI practices | NSW Government",
+          "url": "https://www.nsw.gov.au/nsw-government/digital-nsw/strategy-policy-assurance/artificial-intelligence/responsible-ai-guidance"
+        },
+        {
+          "title": "Report REP 798 Beware the gap: Governance arrangements in the face of AI innovation",
+          "url": "https://download.asic.gov.au/media/mtllqjo0/rep-798-published-29-october-2024.pdf#page=23"
+        },
+        {
+          "title": "How to Demonstrate Trustworthy Use of AI in Public Services: A Case Study",
+          "url": "https://doi.org/10.1111/isj.70025?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle"
+        }
+      ],
+      "screened_url_count": 8,
+      "beyond_bound_exposures": [],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C05.json",
+      "internal_receipt_sha256": "18e77b1ba741db63106447320c5efbdfc4bd8fecf38c00cc93972ddf646f4873"
+    },
+    {
+      "lane": "C",
+      "query_id": "C06",
+      "phase": "frozen_core",
+      "engine": "system1",
+      "query": "\"AI agents\" evaluation standards framework NIST 2026",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:22:33 UTC",
+      "completed_at_utc": null,
+      "completion_note": "Completed before adaptive searches; individual completion timestamp not captured.",
+      "query_attribution": "One exact query per tool call; all result URLs attributable to this query.",
+      "exposed_distinct_urls": [
+        {
+          "title": "Announcing the \"AI Agent Standards Initiative\" for Interoperable and Secure Innovation | NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+        },
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+          "url": "https://www.nist.gov/publications/aria-evaluation-planning-manual-elements-aria-style-ai-evaluations"
+        },
+        {
+          "title": "The TEVV-Athlon Framework for Evaluating AI Systems | NIST",
+          "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems"
+        },
+        {
+          "title": "Building Evaluation Probes into Agentic AI | NIST",
+          "url": "https://www.nist.gov/programs-projects/building-evaluation-probes-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Practices for Automated Benchmark Evaluations of Language Models",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf#page=6"
+        },
+        {
+          "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+          "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "AI Risk Management Framework | NIST",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework?hl=en-US"
+        },
+        {
+          "title": "Agentic AI Addendum statements: Evaluate | digital.gov.au",
+          "url": "https://www.digital.gov.au/policy/ai/agentic-ai-addendum-statements-evaluate"
+        },
+        {
+          "title": "Careful adoption of agentic AI services | cyber.gov.au",
+          "url": "https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services?adhoc_referrer=21601006017"
+        },
+        {
+          "title": "SI Risk Management Framework | NIST",
+          "url": "https://www.nist.gov/itl/si-risk-management-framework"
+        }
+      ],
+      "screened_url_count": 10,
+      "beyond_bound_exposures": [],
+      "claimed_total_engine_results": null,
+      "internal_receipt_name": "raw/core-C06.json",
+      "internal_receipt_sha256": "74637b3bbf6a24c177710216f5675705c417949547c6d39610cda07ceed8e099"
+    },
+    {
+      "lane": "C",
+      "event_id": "aria-locators",
+      "phase": "primary_open_or_within_source_find",
+      "route": "within-primary-methods-search",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:19 UTC",
+      "completed_at_utc": "2026-12-28 11:28:19 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn661451295view0",
+            "pattern": "Scope"
+          },
+          {
+            "ref_id": "turn661451295view0",
+            "pattern": "user testing"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+          "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584"
+        },
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+          "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/aria-locators.json",
+      "internal_receipt_sha256": "1627ae0f0bdab2fea898d529ce951570f3bcf2d36f48da485b3101553fd4ecf9"
+    },
+    {
+      "lane": "C",
+      "event_id": "aria-scope-design",
+      "phase": "primary_open_or_within_source_find",
+      "route": "official-guidance-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:41 UTC",
+      "completed_at_utc": "2026-12-28 11:30:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn661451295view0",
+            "lineno": 115
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+          "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/aria-scope-design.json",
+      "internal_receipt_sha256": "805cc5737a6f56eb43bf691d345029256f62c01c491e60ce76530322738d9c6d"
+    },
+    {
+      "lane": "C",
+      "event_id": "benchmark-locators",
+      "phase": "primary_open_or_within_source_find",
+      "route": "within-primary-methods-search",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:19 UTC",
+      "completed_at_utc": "2026-12-28 11:28:19 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn912472085view0",
+            "pattern": "Limitations"
+          },
+          {
+            "ref_id": "turn912472085view0",
+            "pattern": "budget"
+          },
+          {
+            "ref_id": "turn912472085view0",
+            "pattern": "repetitions"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/benchmark-locators.json",
+      "internal_receipt_sha256": "1203bd3da9c5b8296588a8ba049fc8f72850ff4af7e6d2de1a81b257e889c0c4"
+    },
+    {
+      "lane": "C",
+      "event_id": "citation-anchor-confirmation",
+      "phase": "primary_open_or_within_source_find",
+      "route": "bounded-backward-citation-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:41 UTC",
+      "completed_at_utc": "2026-12-28 11:30:43 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "Buçinca"
+          },
+          {
+            "ref_id": "turn912472085view0",
+            "pattern": "Cemri"
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf"
+          },
+          {
+            "ref_id": "https://arxiv.org/abs/2503.13657"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf"
+        },
+        {
+          "title": "[2503.13657] Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/citation-anchor-confirmation.json",
+      "internal_receipt_sha256": "6615cab3e57ec6c91d3fd59b50081501ed322733e0047f55920903bce304454d"
+    },
+    {
+      "lane": "C",
+      "event_id": "citation-links-verification",
+      "phase": "primary_open_or_within_source_find",
+      "route": "bounded-backward-citation-verification",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "3449287"
+          },
+          {
+            "ref_id": "turn912472085view0",
+            "pattern": "Cemri, M."
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/citation-links-verification.json",
+      "internal_receipt_sha256": "bb7e337200b51af7e99bd74648d410f8a11d3c255a53c93953601e22322ec21a"
+    },
+    {
+      "lane": "C",
+      "event_id": "concurrency-arxiv",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:40 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://arxiv.org/abs/2608.18092"
+          },
+          {
+            "ref_id": "https://arxiv.org/html/2608.18092v1"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "[2608.18092] Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/abs/2608.18092"
+        }
+      ],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/concurrency-arxiv.json",
+      "internal_receipt_sha256": "0e1e6dc49f7eb9cfe29b74d2be49db237db8cbb3ef6662f75a00b2411ae08b93"
+    },
+    {
+      "lane": "C",
+      "event_id": "concurrency-full",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "click": [
+          {
+            "ref_id": "turn876655172view0",
+            "id": 8
+          }
+        ]
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/concurrency-full.json",
+      "internal_receipt_sha256": "5fab3aee071305f121b0623fcae018fc85c357f557b47db57d3176c8c3a48811"
+    },
+    {
+      "lane": "C",
+      "event_id": "concurrency-methods",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-argument-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn107169843view0",
+            "pattern": "experiment"
+          },
+          {
+            "ref_id": "turn107169843view0",
+            "pattern": "Limitations"
+          },
+          {
+            "ref_id": "turn107169843view0",
+            "pattern": "2."
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        },
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        },
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/concurrency-methods.json",
+      "internal_receipt_sha256": "10659ce69e015b7e59aef90fe16a61b7e975bbfd30926977e7bb64f363ea27f8"
+    },
+    {
+      "lane": "C",
+      "event_id": "concurrency-pdf-arxiv",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-access-resolution",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://arxiv.org/pdf/2608.18092"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/concurrency-pdf-arxiv.json",
+      "internal_receipt_sha256": "af6ceec7736cd74f53895b05757d1538b9cb444585e62e4d85b36944c48cdeb2"
+    },
+    {
+      "lane": "C",
+      "event_id": "concurrency-position-context",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-argument-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:41 UTC",
+      "completed_at_utc": "2026-12-28 11:30:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn107169843view0",
+            "lineno": 88
+          },
+          {
+            "ref_id": "turn107169843view0",
+            "lineno": 1060
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        },
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://arxiv.org/pdf/2608.18092"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/concurrency-position-context.json",
+      "internal_receipt_sha256": "b916cd534cc910f57ef590e20a1a4c6eaaac99b5eee541ff8ca6a94addf09acc"
+    },
+    {
+      "lane": "C",
+      "event_id": "delegation-primary-clean",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://www.nature.com/articles/s41586-025-09505-x"
+          }
+        ]
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/delegation-primary-clean.json",
+      "internal_receipt_sha256": "76fe87aa66d590bc46b605856af629b7805e071f685236907be548bf881ce46c"
+    },
+    {
+      "lane": "C",
+      "event_id": "dishonesty-pmc-primary",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-full-text",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:19 UTC",
+      "completed_at_utc": "2026-12-28 11:28:19 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488497/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Checking your browser - reCAPTCHA",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488497/"
+        }
+      ],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/dishonesty-pmc-primary.json",
+      "internal_receipt_sha256": "6195607b6c68a43e823a849d645a72ec6f5c6df6d668d32f296cce52a5252f2a"
+    },
+    {
+      "lane": "C",
+      "event_id": "dishonesty-primary-retry",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-access-resolution",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn356206765search1"
+          },
+          {
+            "ref_id": "https://www.nature.com/articles/s41586-025-09505-x.pdf"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/dishonesty-primary-retry.json",
+      "internal_receipt_sha256": "135e30ca238696297f94942f3dea22c25c64acd16af533c9e94b51f8350947ee"
+    },
+    {
+      "lane": "C",
+      "event_id": "field-study-findings-limitations",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-results-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn778085509view0",
+            "lineno": 195
+          },
+          {
+            "ref_id": "turn778085509view0",
+            "lineno": 275
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        },
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/field-study-findings-limitations.json",
+      "internal_receipt_sha256": "0fb2f075fd80b9bfa32b19e069158ca43d681118213d834f4b8e82a0e0ba3080"
+    },
+    {
+      "lane": "C",
+      "event_id": "field-study-limitations-end",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-limitations-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:41 UTC",
+      "completed_at_utc": "2026-12-28 11:30:42 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn778085509view0",
+            "lineno": 307
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/field-study-limitations-end.json",
+      "internal_receipt_sha256": "e76df8cd88650b54d5e01a7bc3f9c60c3803942c3716b841b949834da0a2efed"
+    },
+    {
+      "lane": "C",
+      "event_id": "field-study-methods",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn778085509view0",
+            "lineno": 145
+          },
+          {
+            "ref_id": "turn778085509view0",
+            "lineno": 345
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        },
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/field-study-methods.json",
+      "internal_receipt_sha256": "d3aa4220a7a0ca2773925a497d26c87876ff3f8040429d6f815783fd383c740f"
+    },
+    {
+      "lane": "C",
+      "event_id": "field-study-primary",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-resolution",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:19 UTC",
+      "completed_at_utc": "2026-12-28 11:28:19 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://arxiv.org/html/2606.05391v1"
+          },
+          {
+            "ref_id": "https://arxiv.org/abs/2606.05391"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/html/2606.05391v1"
+        },
+        {
+          "title": "[2606.05391] Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/abs/2606.05391"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/field-study-primary.json",
+      "internal_receipt_sha256": "684970f38c9e6ba8bcdc05a9d940b1e8670fb0817218334b095da73ba18b3ecf"
+    },
+    {
+      "lane": "C",
+      "event_id": "fieldwork-primary-pdf",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://datasociety.net/wp-content/uploads/2026/07/the-oversight-fallacy-layout-final.pdf"
+          }
+        ]
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/fieldwork-primary-pdf.json",
+      "internal_receipt_sha256": "44716e8c51bb956b4ad6c0347485af35562c1f89c17cc19b0347401e78cf8713"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-bucinca",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:23:22 UTC",
+      "completed_at_utc": "2026-12-28 11:23:23 UTC",
+      "requests": {},
+      "exposed_locations": [
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-bucinca.json",
+      "internal_receipt_sha256": "968e55f54e79a587919016e6f84d4d0530aab47e5aa88a8d808d1fafbff810e2"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-concurrency",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:21 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn860284537search0"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+          "url": "https://proceedings.mlr.press/v306/yang26dy.html"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-concurrency.json",
+      "internal_receipt_sha256": "496e91fe9e90438105b06d4c2d94c578f97596e06907ce52c2b9552ed482d86c"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-delegation-dishonesty",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:21 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn565344769search4"
+          }
+        ]
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/inspect-delegation-dishonesty.json",
+      "internal_receipt_sha256": "0ab42024e38562b9b7aa503b3731a2bc1eff0a90f731625b93ea02ab01a463d8"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-nist-agent",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:21 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn290629106search0"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Announcing the \"AI Agent Standards Initiative\" for Interoperable and Secure Innovation | NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-nist-agent.json",
+      "internal_receipt_sha256": "3cdfe4defea79f3f83a179a7406bdc7c5d29ceac8cd3c9b3a27b59a1af7c4e59"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-nist-aria",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:21 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn290629106search1"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations | NIST",
+          "url": "https://www.nist.gov/publications/aria-evaluation-planning-manual-elements-aria-style-ai-evaluations"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-nist-aria.json",
+      "internal_receipt_sha256": "40a87a89f697ec0727411fff7b0bbf769e9d236dd31327eb27cf9e70c6388af6"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-oversight-fieldwork",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:23:22 UTC",
+      "completed_at_utc": "2026-12-28 11:23:22 UTC",
+      "requests": {},
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/inspect-oversight-fieldwork.json",
+      "internal_receipt_sha256": "e3bc48749f5d7332765b1d87a77a0f0b69b1d5471d634580d079d7f1390389ca"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-vasconcelos",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:23:22 UTC",
+      "completed_at_utc": "2026-12-28 11:23:23 UTC",
+      "requests": {},
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://hci.stanford.edu/publications/2023/xai-cscw-2023.pdf#page=2"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-vasconcelos.json",
+      "internal_receipt_sha256": "0f99c62be49f9e75a1c0c7b454169f50af116a8de1d3930536940d17d7aa95a3"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-wiles",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:23:22 UTC",
+      "completed_at_utc": "2026-12-28 11:23:23 UTC",
+      "requests": {},
+      "exposed_locations": [
+        {
+          "title": "# Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+          "url": "https://www.emmawiles.com/storage/ai_employee.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-wiles.json",
+      "internal_receipt_sha256": "8bae76434043d87637d5f99f5073a0f1c8752c40a230b71d6a601bd869e7f3cb"
+    },
+    {
+      "lane": "C",
+      "event_id": "inspect-worse-together",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:22 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://arxiv.org/abs/2610.00583"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "[2610.00583] Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/abs/2610.00583"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/inspect-worse-together.json",
+      "internal_receipt_sha256": "14bfac8cf95f9f9db694a10108abb10e77640041c7369808a9f25a6092eb487f"
+    },
+    {
+      "lane": "C",
+      "event_id": "mast-full-v3",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:39 UTC",
+      "requests": {
+        "click": [
+          {
+            "ref_id": "turn432972891view1",
+            "id": 20
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/html/2503.13657v3"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/mast-full-v3.json",
+      "internal_receipt_sha256": "f5f0a95d42a5c6bb6b810c61455a33525540566de866a747eec1b280286df1d5"
+    },
+    {
+      "lane": "C",
+      "event_id": "mast-methods",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "https://arxiv.org/html/2503.13657v3",
+            "pattern": "Limitations"
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://arxiv.org/html/2503.13657v3",
+            "lineno": 185
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/html/2503.13657v3"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/html/2503.13657v3"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/mast-methods.json",
+      "internal_receipt_sha256": "4f8672c45a3b68f01859662f637d73c0e92eda3fa364de36744a41da0c029a1c"
+    },
+    {
+      "lane": "C",
+      "event_id": "mast-publication",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn578182881search0"
+          },
+          {
+            "ref_id": "https://arxiv.org/abs/2503.13657"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "title": "[2503.13657] Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/mast-publication.json",
+      "internal_receipt_sha256": "9371d53079ae7c09a2e23613f0839fbf43ca17aac6afc9f6f3c39953dd761c8c"
+    },
+    {
+      "lane": "C",
+      "event_id": "methods-bucinca",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_methods_results",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:39 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn794457988view0",
+            "lineno": 140
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/methods-bucinca.json",
+      "internal_receipt_sha256": "c6ac6b6f34611cbbfeccad62592b520b47f2ddf3e054acf7d88a4ab79a0dab97"
+    },
+    {
+      "lane": "C",
+      "event_id": "methods-vasconcelos",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_methods_results",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:40 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn477573521view0",
+            "lineno": 305
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://hci.stanford.edu/publications/2023/xai-cscw-2023.pdf#page=2"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/methods-vasconcelos.json",
+      "internal_receipt_sha256": "e259b99dc946453c165546ece80d117eb9e0aae6daf7b2cdd4c92819c47ef15f"
+    },
+    {
+      "lane": "C",
+      "event_id": "methods-wiles",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_methods_results",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:39 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn486005601view0",
+            "lineno": 128
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "# Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+          "url": "https://www.emmawiles.com/storage/ai_employee.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/methods-wiles.json",
+      "internal_receipt_sha256": "3f833becc1165d5f4f2f43cc0787a4eeb6e2e6a8310ca40961a3da7c2ed01ee4"
+    },
+    {
+      "lane": "C",
+      "event_id": "nist-aria-full",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "click": [
+          {
+            "ref_id": "turn382615390view0",
+            "id": 92
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "ARIA Evaluation Planning Manual: Elements of ARIA-Style AI Evaluations",
+          "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=962584"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/nist-aria-full.json",
+      "internal_receipt_sha256": "12976aba12941b1f53136d563c56690d657ffb97cc53da421971b99e71bf0e10"
+    },
+    {
+      "lane": "C",
+      "event_id": "notice-bucinca",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"To Trust or to Think\" \"3449287\" correction retraction"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making",
+          "url": "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can",
+          "url": "https://kgajos.seas.harvard.edu/papers/bucinca21trust.pdf#page=1"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://hcirxiv.org/2021.pacm-cscw1.185/"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://cir.nii.ac.jp/crid/1360302871499619584"
+        },
+        {
+          "title": "To Trust or to Think — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1145/3449287"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making — Proceedings of the ACM on Human-Computer Interaction",
+          "url": "https://agpedia.org/cite/bucinca-et-al-2021-cognitive-forcing?lang=en"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://library.shubhaarti.com/content/21d6a46e-ef1d-49ac-a822-7d98b29c0d60"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://ouci.dntb.gov.ua/en/works/lRZQVzPl/"
+        },
+        {
+          "title": "To Trust or to Think | Scilit",
+          "url": "https://www.scilit.com/publications/5009db91d3ca166f6914e826ea5b290d"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/notice-bucinca.json",
+      "internal_receipt_sha256": "faac68e196a5a98fa33d7f21909b4555556d6cd4bb061f225b9c0e9812a9dbd5"
+    },
+    {
+      "lane": "C",
+      "event_id": "notice-field-study",
+      "phase": "adaptive_search",
+      "route": "bounded-version-notice-check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"3805689.3812402\" correction retraction"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Build, act, drift, rebuild: the hidden rhythm of human–AI teamwork · The New Future of Work Reader",
+          "url": "https://microsoft.github.io/nfw-reader/downloads/shared-understanding.pdf#page=15"
+        },
+        {
+          "title": "team-science: paper: 2,537 rows where ingested_ts = \"2026-09-02T02:37:09Z\", \"ingested_ts\" is on date 2026-09-02 and source = \"openalex\" sorted by oa_url",
+          "url": "https://team-science-explorer-production.up.railway.app/team-science/paper?_facet=oa_url&_facet=primary_field&_facet=source&_facet=title&_facet=venue&_facet=year&_facet_size=max&_next=https~3A~2F~2Fdoi~2Eorg~2F10~2E1145~2F3800645~2E3812956%2Cdoi~3A10~2E1145~2F3800645~2E3812956&_sort=oa_url&ingested_ts=2026-09-02T02%3A37%3A09Z&ingested_ts__date=2026-09-02&source=openalex"
+        },
+        {
+          "title": "team-science: paper: 1 row where ingested_ts = \"2026-09-02T02:37:09Z\", \"ingested_ts\" is on date 2026-09-02, source = \"openalex\", title = \"Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents\" and year = 2026 sorted by oa_url",
+          "url": "https://team-science-explorer-production.up.railway.app/team-science/paper?_facet=oa_url&_facet=primary_field&_facet=source&_facet=title&_facet=venue&_facet=year&_facet_size=max&_sort=oa_url&ingested_ts=2026-09-02T02%3A37%3A09Z&ingested_ts__date=2026-09-02&source=openalex&title=Human+oversight+of+agentic+systems+in+practice%3A+Examining+the+oversight+work%2C+challenges%2C+and+heuristics+of+developers+using+software+agents&year=2026"
+        },
+        {
+          "title": "team-science: paper: 1 row where ingested_ts = \"2026-09-02T02:37:09Z\", \"ingested_ts\" is on date 2026-09-02 and oa_url = \"https://doi.org/10.1145/3805689.3812402\" sorted by pmcid",
+          "url": "https://team-science-explorer-production.up.railway.app/team-science/paper?_facet=oa_url&_facet=source&_facet=title&_facet_size=max&_next=%24null%2Cdoi~3A10~2E1073~2Fpnas~2E2023070118&_sort=pmcid&ingested_ts=2026-09-02T02%3A37%3A09Z&ingested_ts__date=2026-09-02&oa_url=https%3A%2F%2Fdoi.org%2F10.1145%2F3805689.3812402"
+        },
+        {
+          "title": "AI Agents Push Humans Out of the Loop",
+          "url": "https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt3e4b16286db4ed4d/6abe9d30a120e247372d8f39/FVTV_Article_re_AI.pdf#page=12"
+        },
+        {
+          "title": "Deliberate Pacing for Human Oversight in Agentic Software Development",
+          "url": "https://borowiecki.dev/pdf/2611.09550#page=5"
+        },
+        {
+          "title": "Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey",
+          "url": "https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fpdf%2F2611.23260%23nLw79nwZb1b3uPkZUsgpm5M%3D#page=69"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/notice-field-study.json",
+      "internal_receipt_sha256": "2522e5537fd4d25fc65b219abd200eb8c75e7544c5afa000700e539c66c68146"
+    },
+    {
+      "lane": "C",
+      "event_id": "notice-mast",
+      "phase": "adaptive_search",
+      "route": "bounded-version-notice-check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Why Do Multi-Agent LLM Systems Fail\" correction retraction version"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "MAST",
+          "url": "https://sites.google.com/berkeley.edu/mast/home"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail? - proceedings.com",
+          "url": "https://www.proceedings.com/085713-4082.html"
+        },
+        {
+          "title": "Why Multi-Agent LLM Systems Fail: The Failure Modes, Mapped | Tacnode Blog",
+          "url": "https://tacnode.io/post/why-multi-agent-systems-fail"
+        },
+        {
+          "title": "Why multi-agent LLM systems fail: what the failure studies show: full report | Rillor",
+          "url": "https://rillor.com/insights/why-multi-agent-llm-systems-fail/report"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://openreview.net/pdf/48bb6e2d821ebe8d36540f7d8eca125ba9638cdb.pdf#page=1"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://mlanthology.org/neurips/2025/cemri2025neurips-multiagent/"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://cs.xuyili.com/originals/week05a_multi_agent/Cemri2025_Why_Multi_Agent_LLM_Systems_Fail.pdf#page=2"
+        },
+        {
+          "title": "Why Multi-Agent LLM Systems Fail: The Failure Modes, Mapped | Tacnode Blog",
+          "url": "https://www.tacnode.io/post/why-multi-agent-systems-fail"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/notice-mast.json",
+      "internal_receipt_sha256": "6c0f8a886602186866e79f78b8ddacfda1f51c0c9ba821acaa1c562c88a1c7f1"
+    },
+    {
+      "lane": "C",
+      "event_id": "notice-vasconcelos",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Explanations Can Reduce Overreliance on AI Systems During Decision-Making\" DOI correction"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cir.nii.ac.jp/crid/1360869864180544512"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations can reduce overreliance on AI systems during decision-making | Causality in Cognition Lab",
+          "url": "https://cicl.stanford.edu/publication/vasconcelos2023explanations/"
+        },
+        {
+          "title": "dblp: Explanations Can Reduce Overreliance on AI Systems During Decision-Making.",
+          "url": "https://dblp.org/rec/journals/corr/abs-2212-06823.html"
+        },
+        {
+          "title": "Publications · Stanford HCI Group",
+          "url": "https://hci.stanford.edu/publications/paper.php?id=472"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fabs%2F2212.06823%23nLw79nwZb1b3uPkZUsgpm5M%3D"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://www.researchgate.net/publication/370065935_Explanations_Can_Reduce_Overreliance_on_AI_Systems_During_Decision-Making"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1145/3579605"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making · AI-Assisted Decision-Making",
+          "url": "https://reginabduarte.github.io/framework/study/s-vasconcelos-2023/"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/notice-vasconcelos.json",
+      "internal_receipt_sha256": "7441df1c649c67b2cf9e3b999201044e300c92d95e8a7191645ac9d94221d26a"
+    },
+    {
+      "lane": "C",
+      "event_id": "notice-worse-together",
+      "phase": "adaptive_search",
+      "route": "bounded-version-notice-check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Worse Together: How Performance Breaks Down\" correction revision"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Worse together: How performance breaks down in multi-user multi-agent teams | Anthropic Alignment Blog",
+          "url": "https://alignment.anthropic.com/2026/worse-together/?trk=public_post_comment-text"
+        },
+        {
+          "title": "Worse together: How performance breaks down in multi-user multi-agent teams | Anthropic Alignment Blog",
+          "url": "https://alignment.anthropic.com/2026/worse-together/"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://www.alphaxiv.org/abs/2610.00583"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Mu… - arXiv",
+          "url": "https://arxiv-troller.com/paper/3324924/"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://www.alphaxiv.org/abs/2610.00583v1"
+        },
+        {
+          "title": "anthropic-worse-together-multi-user-agents · ainews radar",
+          "url": "https://ainews.leverageai.com.au/case/anthropic-worse-together-multi-user-agents"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/notice-worse-together.json",
+      "internal_receipt_sha256": "5a9edd8db3c8363ffd94921d661080bf8db54851ba8064a9fbcf8a3b43496af9"
+    },
+    {
+      "lane": "C",
+      "event_id": "partial-forcing-author-copy",
+      "phase": "adaptive_search",
+      "route": "selected-forward-lead-access-resolution",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:41 UTC",
+      "completed_at_utc": "2026-12-28 11:30:43 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Cognitive Forcing for Better Decision-Making\" pdf de Jong Paananen"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://hcirxiv.org/2025.pacm-cscw1.45/"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://research.monash.edu/en/publications/cognitive-forcing-for-better-decision-making-reducing-overrelianc/"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://www.researchgate.net/publication/391907859_Cognitive_Forcing_for_Better_Decision-Making_Reducing_Overreliance_on_AI_Systems_Through_Partial_Explanations"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://www.mendeley.com/catalogue/c6a65a8e-aa60-3216-9e5d-445ff035680a/"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://vbn.aau.dk/en/publications/cognitive-forcing-for-better-decision-making-reducing-overrelianc/"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://app.cochat.ai/papers/10.1145/3710946"
+        },
+        {
+          "title": "HIX Lab - Research Articles",
+          "url": "https://sites.google.com/view/gnu-hix/study-notes/research-articles"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/partial-forcing-author-copy.json",
+      "internal_receipt_sha256": "d937048bd9912149480c5e57d9abb8120843ef23cff1aaddef984db93a17489c"
+    },
+    {
+      "lane": "C",
+      "event_id": "partial-forcing-forward",
+      "phase": "adaptive_search",
+      "route": "bounded-forward-citation-search",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"3449287\" \"Cognitive Forcing\" \"Partial\""
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "To Trust or to Think",
+          "url": "https://hcirxiv.org/2021.pacm-cscw1.185/"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can",
+          "url": "https://scholar.harvard.edu/files/zbucinca/files/bucinca2021trust.pdf#page=1"
+        },
+        {
+          "title": "The Blank Page is Doing the Work - Fung Institute for Engineering Leadership",
+          "url": "https://funginstitute.berkeley.edu/news/the-blank-page-is-doing-the-work/"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://www.researchgate.net/publication/391907859_Cognitive_Forcing_for_Better_Decision-Making_Reducing_Overreliance_on_AI_Systems_Through_Partial_Explanations"
+        },
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+          "url": "https://app.cochat.ai/papers/10.1145/3710946"
+        },
+        {
+          "title": "Interactive AI Lit – CCL Projects",
+          "url": "https://tegorman13.github.io/ccl/ai_interaction.html"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://cir.nii.ac.jp/crid/1360302871499619584"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/partial-forcing-forward.json",
+      "internal_receipt_sha256": "61de0878c65a64cd363ab9538cf48283a245f707af28ae5965dde47ca7c49ba5"
+    },
+    {
+      "lane": "C",
+      "event_id": "partial-forcing-full",
+      "phase": "primary_open_or_within_source_find",
+      "route": "bounded-forward-citation-primary-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:30:19 UTC",
+      "completed_at_utc": "2026-12-28 11:30:20 UTC",
+      "requests": {
+        "click": [
+          {
+            "ref_id": "turn635846909view0",
+            "id": 3
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/partial-forcing-full.json",
+      "internal_receipt_sha256": "d55f0dfa11ff6e80db9d9f792576bd10b95a6c89f43c93e50bb38bbfa09866da"
+    },
+    {
+      "lane": "C",
+      "event_id": "partial-forcing-institutional",
+      "phase": "primary_open_or_within_source_find",
+      "route": "selected-forward-lead-access-resolution",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:31:06 UTC",
+      "completed_at_utc": "2026-12-28 11:31:07 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://vbn.aau.dk/en/publications/cognitive-forcing-for-better-decision-making-reducing-overrelianc/"
+          },
+          {
+            "ref_id": "https://research.monash.edu/en/publications/cognitive-forcing-for-better-decision-making-reducing-overrelianc/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/partial-forcing-institutional.json",
+      "internal_receipt_sha256": "7d2c511c34895d7c9283cc7cb5e24da5678d1a8ff064121a3a68d4d512356355"
+    },
+    {
+      "lane": "C",
+      "event_id": "partial-forcing-primary",
+      "phase": "primary_open_or_within_source_find",
+      "route": "known-item-primary-resolution",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:42 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://hcirxiv.org/2025.pacm-cscw1.45/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations · HCIrXiv",
+          "url": "https://hcirxiv.org/2025.pacm-cscw1.45/"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/partial-forcing-primary.json",
+      "internal_receipt_sha256": "e0b8976f86d75de6d3e42f3da41560bd3d66c3be89e7792e9c4d42a73d2f073a"
+    },
+    {
+      "lane": "C",
+      "event_id": "reliance-locators",
+      "phase": "primary_open_or_within_source_find",
+      "route": "within-primary-methods-search",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:19 UTC",
+      "completed_at_utc": "2026-12-28 11:28:19 UTC",
+      "requests": {
+        "find": [
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "Participants"
+          },
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "731"
+          },
+          {
+            "ref_id": "turn441272810view0",
+            "pattern": "Table 1"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+          "url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/reliance-locators.json",
+      "internal_receipt_sha256": "20e007441128c91f19449a8b7ccd72fb49aa553a2c7636e7bc90488e26d72e54"
+    },
+    {
+      "lane": "C",
+      "event_id": "resolve-agent-field-study",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Human Oversight of Agentic Systems in Practice\" Dhanorkar Passi Vorvoreanu"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Fostering appropriate reliance on AI - Microsoft Research: Publications",
+          "url": "https://www.microsoft.com/en-us/research/project/fostering-appropriate-reliance-on-ai/publications/"
+        },
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://arxiv.org/abs/2606.05391"
+        },
+        {
+          "title": "Publications – Samir Passi",
+          "url": "https://www.samirpassi.com/publications/"
+        },
+        {
+          "title": "The Limits of Human Oversight in the Age of AI Agents",
+          "url": "https://datasociety.net/research-library/the-limits-of-human-oversight-in-the-age-of-ai-agents/"
+        },
+        {
+          "title": "Samir Passi",
+          "url": "https://www.samirpassi.com/"
+        },
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents - researchr publication bibtex",
+          "url": "https://researchr.org/publication/DhanorkarPV26/bibtex"
+        },
+        {
+          "title": "Samir Passi from Microsoft (United States) | Scilit",
+          "url": "https://www.scilit.com/scholars/019f2784650873d3a7052c6728e2e8f7"
+        },
+        {
+          "title": "Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",
+          "url": "https://www.researchgate.net/publication/406040184_Human_oversight_of_agentic_systems_in_practice_Examining_the_oversight_work_challenges_and_heuristics_of_developers_using_software_agents"
+        },
+        {
+          "title": "[2606.05391] Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents - Academus scientific article reader",
+          "url": "https://academ.us/article/2606.05391/"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/resolve-agent-field-study.json",
+      "internal_receipt_sha256": "8f17fdd05f6ecb6491425518c72ddd42083b9715ef33feaeaa8fdb3f488d5eb5"
+    },
+    {
+      "lane": "C",
+      "event_id": "resolve-dishonesty-fulltext",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Delegation to artificial intelligence can increase dishonest behaviour\" full text methods"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488497/"
+        },
+        {
+          "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+          "url": "https://www.nature.com/articles/s41586-025-09505-x"
+        },
+        {
+          "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488497/pdf/#page=10"
+        },
+        {
+          "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+          "url": "https://www.nature.com/articles/s41586-025-09505-x.pdf#page=12"
+        },
+        {
+          "title": "Delegation to Artificial Intelligence can increase dishonest behavior | Max Planck Institute for Human Development",
+          "url": "https://www.mpib-berlin.mpg.de/press-releases/delegation"
+        },
+        {
+          "title": "Delegation to Artificial Intelligence can increase dishonest behaviour",
+          "url": "https://ideas.repec.org/p/tse/wpaper/130935.html"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/resolve-dishonesty-fulltext.json",
+      "internal_receipt_sha256": "1453c19969d60b597cbe5bbbf83f39cc3f131d54b48f08e528bcead1df01e5cf"
+    },
+    {
+      "lane": "C",
+      "event_id": "resolve-fieldwork-pdf",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "site:datasociety.net \"Oversight Fallacy\" pdf"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop - Data & Society",
+          "url": "https://datasociety.net/research-library/the-oversight-fallacy-why-ai-agents-require-more-than-humans-in-the-loop/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Memos for a Tech Transition (2026), all memos",
+          "url": "https://statetransitions.techtalentproject.org/pdfs/memos-for-a-tech-transition-2026.pdf#page=80"
+        },
+        {
+          "title": "The Limits of Human Oversight in the Age of AI Agents",
+          "url": "https://datasociety.net/research-library/the-limits-of-human-oversight-in-the-age-of-ai-agents/"
+        },
+        {
+          "title": "Data & Society Research Institute | Scilit",
+          "url": "https://www.scilit.com/publishers/019e62635534735cbb17c3b5bd2b6c54"
+        },
+        {
+          "title": "Research Libraries – Data & Society",
+          "url": "https://datasociety.net/research-library/?subject=moral-crumple-zone"
+        },
+        {
+          "title": "RESEARCH – Ranjit Singh",
+          "url": "https://ranjitsingh.me/projects/"
+        },
+        {
+          "title": "Our New Research and Policy Collection: Governing AI Agents",
+          "url": "https://datasociety.net/research-library/our-new-research-and-policy-collection-governing-ai-agents/"
+        },
+        {
+          "title": "Research Libraries – Data & Society",
+          "url": "https://datasociety.net/research-library/?subject=ai-agents"
+        },
+        {
+          "title": "Our Year in Review: How Data & Society’s Work Met the Moment in 2026",
+          "url": "https://datasociety.net/research-library/our-year-in-review-how-data-societys-work-met-the-moment-in-2026/"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/resolve-fieldwork-pdf.json",
+      "internal_receipt_sha256": "a97ab9ab7b669e1fc6c89eb903959bdcc53264b91f876d5e538ff0c840edb838"
+    },
+    {
+      "lane": "C",
+      "event_id": "resolve-mast",
+      "phase": "adaptive_search",
+      "route": "known_item_or_version_check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:39 UTC",
+      "completed_at_utc": "2026-12-28 11:24:40 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Why Do Multi-Agent LLM Systems Fail\" paper"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://openreview.net/pdf/48bb6e2d821ebe8d36540f7d8eca125ba9638cdb.pdf#page=1"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://openreview.net/pdf/e5dfd95c87e815f4c3773cfb5e9ffc17220fd006.pdf#page=24"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://openreview.net/attachment?id=MqBzKkb8eK&name=pdf#page=3"
+        },
+        {
+          "title": "MAST",
+          "url": "https://sites.google.com/berkeley.edu/mast/home"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail? - proceedings.com",
+          "url": "https://www.proceedings.com/085713-4082.html"
+        },
+        {
+          "title": "Paper page - Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://huggingface.co/papers/2503.13657"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://mlanthology.org/neurips/2025/cemri2025neurips-multiagent/"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://www.researchgate.net/publication/389947144_Why_Do_Multi-Agent_LLM_Systems_Fail"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/resolve-mast.json",
+      "internal_receipt_sha256": "6156fe0d0dbc040882a815459f01d3e922d62e9a59340f4e42290d2cfc8de7d0"
+    },
+    {
+      "lane": "C",
+      "event_id": "resolve-oversight-fieldwork",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:24:21 UTC",
+      "completed_at_utc": "2026-12-28 11:24:21 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "https://datasociety.net/research-library/the-oversight-fallacy-why-ai-agents-require-more-than-humans-in-the-loop/"
+          }
+        ]
+      },
+      "exposed_locations": [],
+      "error_note": "At least one inaccessible/error result",
+      "internal_receipt_name": "raw/resolve-oversight-fieldwork.json",
+      "internal_receipt_sha256": "816626ab109d74c1898dcade4cc061a72b4155d0891ca16fadb53087353b8e0e"
+    },
+    {
+      "lane": "C",
+      "event_id": "vasconcelos-final",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn750681843search8"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/vasconcelos-final.json",
+      "internal_receipt_sha256": "9f82d7f2c5337faa1d899abf2f8405c2c8677312f5f57d68743066566f71759f"
+    },
+    {
+      "lane": "C",
+      "event_id": "vasconcelos-sample-lineage",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn745144133view0",
+            "lineno": 475
+          }
+        ],
+        "find": [
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "reuse"
+          },
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "re-use"
+          },
+          {
+            "ref_id": "turn745144133view0",
+            "pattern": "new participants"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/vasconcelos-sample-lineage.json",
+      "internal_receipt_sha256": "55befca2882593e5c2f257227d8f8f31c8f60b70524ca2a74aac6d6d222580b9"
+    },
+    {
+      "lane": "C",
+      "event_id": "vasconcelos-study2-results",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-results-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn745144133view0",
+            "lineno": 580
+          },
+          {
+            "ref_id": "turn745144133view0",
+            "lineno": 685
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        },
+        {
+          "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+          "url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf#page=1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/vasconcelos-study2-results.json",
+      "internal_receipt_sha256": "c50998b1f9ffceec0952f0c3b0b729a71a7df84ca55d02fc646094486daef68e"
+    },
+    {
+      "lane": "C",
+      "event_id": "wiles-author-page",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:39 UTC",
+      "completed_at_utc": "2026-12-28 11:25:40 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn565344769search0"
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Putting AI on the Org Chart: Evidence on Delegation and Oversight - Emma Wiles",
+          "url": "https://www.emmawiles.com/publication/ai-org-chart"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/wiles-author-page.json",
+      "internal_receipt_sha256": "857fd904ab29396dcf422b8fc660a149af9fc621e4c8339c529a5b8d71d38400"
+    },
+    {
+      "lane": "C",
+      "event_id": "wiles-notice",
+      "phase": "adaptive_search",
+      "route": "bounded-version-notice-check",
+      "engine": "system1",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:43 UTC",
+      "requests": {
+        "system1_search_query": [
+          {
+            "q": "\"Putting AI on the Org Chart\" Wiles correction retraction"
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "# Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+          "url": "https://www.emmawiles.com/storage/ai_employee.pdf#page=1"
+        },
+        {
+          "title": "Adding AI to the Org Chart? Do It with Intention",
+          "url": "https://ide.mit.edu/insights/adding-ai-to-the-org-chart-do-it-with-intention/"
+        },
+        {
+          "title": "Research - Emma Wiles",
+          "url": "https://www.emmawiles.com/research/"
+        },
+        {
+          "title": "Here's why you should think twice before putting AI on your org chart | Australian HR Institute",
+          "url": "https://www.ahri.com.au/articles/ai-on-your-org-chart"
+        },
+        {
+          "title": "Work Is Becoming Invisible. Management Hasn’t Caught Up.",
+          "url": "https://www.shrm.org/mena/topics-tools/news/work-is-becoming-invisible-management-hasnt-caught-up"
+        },
+        {
+          "title": "SE & AI Monthly Bulletin — November 2026",
+          "url": "https://www.sepolimi.com/p/se-and-ai-monthly-bulletin-november?action=share"
+        },
+        {
+          "title": "Putting AI on the Org Chart: Evidence on Delegation and Oversight - Emma Wiles",
+          "url": "https://www.emmawiles.com/publication/ai-org-chart"
+        },
+        {
+          "title": "whose organizations already formalize AI agents, it changes the organization of oversight in a striking way. The largest behavioral response is a sharp increase in managers’ willingness to ask someone else to review the work: costly requests for additional review rise by 44% relative to AI-tool framing, while managers in the AI employee condition do less direct oversight and shift perceived accountability away from themselves and toward the AI system.",
+          "url": "https://www.emmawiles.com/storage/ai_employee.pdf#page=23"
+        },
+        {
+          "title": "Correction - AIP Publishing LLC",
+          "url": "https://publishing.aip.org/resources/researchers/publishing-academy/publishing/correction/"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/wiles-notice.json",
+      "internal_receipt_sha256": "6c3e715632267ea7be8f9f9394cb3fb908887cc21d4b9570d72821a6b4170323"
+    },
+    {
+      "lane": "C",
+      "event_id": "worse-main-methods",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-results-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:29:42 UTC",
+      "completed_at_utc": "2026-12-28 11:29:43 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn912472085view0",
+            "lineno": 90
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/worse-main-methods.json",
+      "internal_receipt_sha256": "eed283cc8aa6a7339315127b2aa8cbe630fc6adcb9d8c614a0707f4b841bc8e2"
+    },
+    {
+      "lane": "C",
+      "event_id": "worse-methods",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary-methods-inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:28:45 UTC",
+      "completed_at_utc": "2026-12-28 11:28:46 UTC",
+      "requests": {
+        "open": [
+          {
+            "ref_id": "turn912472085view0",
+            "lineno": 195
+          },
+          {
+            "ref_id": "turn912472085view0",
+            "lineno": 540
+          }
+        ],
+        "response_length": "long"
+      },
+      "exposed_locations": [
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        },
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/worse-methods.json",
+      "internal_receipt_sha256": "d0e1595ff3b3391d8f4fe040085e9f4f5ee2ab5beed3c4a972f77cf1250c0141"
+    },
+    {
+      "lane": "C",
+      "event_id": "worse-together-full",
+      "phase": "primary_open_or_within_source_find",
+      "route": "primary_source_inspection",
+      "engine": "web_open_find_click",
+      "date": "2026-12-28",
+      "started_at_utc": "2026-12-28 11:25:10 UTC",
+      "completed_at_utc": "2026-12-28 11:25:10 UTC",
+      "requests": {
+        "click": [
+          {
+            "ref_id": "turn671414344view0",
+            "id": 9
+          }
+        ]
+      },
+      "exposed_locations": [
+        {
+          "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+          "url": "https://arxiv.org/html/2610.00583v1"
+        }
+      ],
+      "error_note": null,
+      "internal_receipt_name": "raw/worse-together-full.json",
+      "internal_receipt_sha256": "02b516f561fe641ff373c12514744415d5874d68323f1fbaa6c3d150872cfda0"
+    }
+  ]
+}

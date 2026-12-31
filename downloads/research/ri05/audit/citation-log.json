@@ -1,0 +1,162 @@
+{
+  "note": "Selected citation following only; RI05-A02 records the C-lane bound and anchor-eligibility deviations.",
+  "records": [
+    {
+      "lane": "A",
+      "anchor_source_id": "RI05-A02",
+      "lead_id": "A-CIT01",
+      "lead_url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838",
+      "direction": "backward",
+      "selection_rationale": "Resolve cited 2023 Jagged working paper to final report and prevent version double counting.",
+      "route": "Final Cybernetic bibliography, then canonical publisher open. Internal reference clicks returned no separate lead text.",
+      "disposition": "duplicate",
+      "source_id": "RI05-A03"
+    },
+    {
+      "lane": "A",
+      "anchor_source_id": "RI05-A02",
+      "lead_id": "A-CIT02",
+      "lead_url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "direction": "backward",
+      "selection_rationale": "Check workplace support-agent contrast and prior-source dependency.",
+      "route": "Final Cybernetic bibliography, then canonical publisher open.",
+      "disposition": "duplicate",
+      "source_id": "RI05-A08"
+    },
+    {
+      "lane": "A",
+      "anchor_source_id": "RI05-A02",
+      "lead_id": "A-CIT03",
+      "lead_url": "https://www.science.org/doi/10.1126/science.adh2586",
+      "direction": "backward",
+      "selection_rationale": "Selected professional-writing experiment to test transfer beyond teamwork; prior OIBOK source.",
+      "route": "Final Cybernetic bibliography, then primary publisher open; cookieAbsent returned.",
+      "disposition": "unresolved",
+      "source_id": null,
+      "next_step": "Inspect authorised author/final full methods before new RI-05 claims. No source finding used here."
+    },
+    {
+      "lane": "B",
+      "record_type": "selected-lead",
+      "anchor_source_id": "RI05-B02",
+      "lead_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4944588",
+      "direction": "backward",
+      "selection_rationale": "Known-worker task expansion and subsequent independent knowledge directly challenge equivalence between assisted output and skill acquisition.",
+      "route": "Reference observed in Shen/Tamkin; exact known-item query CIT-B02-01; author PDF then version query V03.",
+      "disposition": "unresolved",
+      "result": "Final-version sample differs from inspected author manuscript; no final-version effect admitted.",
+      "candidate_id": "RI05-B-U-Wiles",
+      "unprocessed_leads": "Other bibliography entries were not followed; this is a selected lead, not exhaustive backward coverage."
+    },
+    {
+      "lane": "B",
+      "record_type": "selected-lead",
+      "anchor_source_id": "RI05-B08",
+      "lead_url": "https://www.nature.com/articles/s41598-025-97652-6",
+      "direction": "backward re-encounter",
+      "selection_rationale": "Positive structured-tutoring contrast to blanket deskilling inference.",
+      "route": "Known-item query raw label CIT-B03-01, followed by re-encounter as Li reference 11. The raw label does not identify Bastani as the citation anchor.",
+      "disposition": "unresolved",
+      "result": "Primary access blocked; discovery snippets not used for an effect estimate.",
+      "candidate_id": "RI05-B-U-Kestin",
+      "unprocessed_leads": "Other Li references not followed; cited meta-analyses not counted as independent confirmation."
+    },
+    {
+      "lane": "B",
+      "record_type": "scope",
+      "anchor_source_id": null,
+      "lead_url": null,
+      "direction": "scope",
+      "selection_rationale": "Frozen limit: at most three anchors and three selected leads per anchor.",
+      "route": "Two anchors, one selected lead each; no general-web forward citation search conducted.",
+      "disposition": "bounded-incomplete",
+      "result": "Neither selected lead reached final-version full appraisal; no saturation or exhaustive citation-coverage claim.",
+      "unprocessed_leads": "Remaining bibliography and forward citations unprocessed."
+    },
+    {
+      "lane": "C",
+      "anchor_source": "Data & Society event bibliography: The Limits of Human Oversight in the Age of AI Agents",
+      "anchor_url": "https://datasociety.net/research-library/the-limits-of-human-oversight-in-the-age-of-ai-agents/",
+      "lead_url": "https://arxiv.org/abs/2606.05391",
+      "direction": "bibliography-to-primary report",
+      "selection_rationale": "Direct practice evidence on developers overseeing agents; accessible alternative to inaccessible computational-biology report.",
+      "route": [
+        "resolve-fieldwork-pdf",
+        "resolve-agent-field-study",
+        "field-study-primary"
+      ],
+      "disposition": "appraise",
+      "source_id": "RI05-C04",
+      "independent_report_added": true,
+      "unprocessed_leads": [
+        "https://doi.org/10.2139/ssrn.5529058",
+        "https://arxiv.org/abs/2608.23642",
+        "Elish2019 Moral Crumple Zones"
+      ],
+      "selected_lead_count_for_anchor": 1
+    },
+    {
+      "lane": "C",
+      "anchor_source": "RI05-C01",
+      "anchor_url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf",
+      "lead_url": "https://doi.org/10.1145/3710946",
+      "direction": "bounded general-web forward search",
+      "selection_rationale": "Challenge a blanket forcing/explanation claim; also exposed in C01.",
+      "route": [
+        "partial-forcing-forward",
+        "partial-forcing-primary",
+        "partial-forcing-full",
+        "partial-forcing-author-copy",
+        "partial-forcing-institutional"
+      ],
+      "disposition": "unresolved",
+      "source_id": null,
+      "independent_report_added": false,
+      "citation_relation_status": "Candidate forward connection from DOI/title search; reference relationship not confirmed in inaccessible full text.",
+      "selected_lead_count_for_anchor": 1,
+      "unprocessed_leads": "No additional forward lead selected; search is not exhaustive."
+    },
+    {
+      "lane": "C",
+      "anchor_source": "RI05-C02",
+      "anchor_url": "https://cicl.stanford.edu/papers/vasconcelos2022explanations.pdf",
+      "lead_url": "https://iis.seas.harvard.edu/papers/2021/bucinca21trust.pdf",
+      "direction": "backward reference9 confirmation",
+      "selection_rationale": "Reconcile apparent disagreement with an already-appraised reliance study.",
+      "route": [
+        "citation-anchor-confirmation"
+      ],
+      "disposition": "duplicate",
+      "source_id": "RI05-C01",
+      "independent_report_added": false,
+      "selected_lead_count_for_anchor": 1,
+      "unprocessed_leads": "Other references not followed."
+    },
+    {
+      "lane": "C",
+      "anchor_source": "RI05-C07",
+      "anchor_url": "https://arxiv.org/html/2610.00583v1",
+      "lead_url": "https://arxiv.org/abs/2503.13657",
+      "direction": "backward reference confirmation",
+      "selection_rationale": "Check benchmark lineage and version of an already-appraised technical report.",
+      "route": [
+        "citation-anchor-confirmation"
+      ],
+      "disposition": "duplicate",
+      "source_id": "RI05-C05",
+      "independent_report_added": false,
+      "selected_lead_count_for_anchor": 1,
+      "unprocessed_leads": "Other references not followed."
+    },
+    {
+      "lane": "C",
+      "record_type": "protocol_deviation",
+      "deviation_id": "RI05-A02",
+      "description": "Conservative classification counts four citation anchors, exceeding the frozen limit of three by one. Two anchors only confirmed already selected reports; one added Dhanorkar and one left de Jong unresolved.",
+      "timing": "Recognised during final provenance reconciliation after citation-anchor-confirmation; parent notified immediately on2026-12-28. Exact recognition clock not captured.",
+      "reason": "Reference/version confirmations were initially handled separately from expansion; final audit counted them conservatively as citation following.",
+      "effect_on_counts": "No added independent evidence from the two confirmations; core six searches and first-ten bounds unaffected.",
+      "remedy": "All four anchors disclosed; no further expansion. Parent requested RI05-A02 label."
+    }
+  ]
+}
