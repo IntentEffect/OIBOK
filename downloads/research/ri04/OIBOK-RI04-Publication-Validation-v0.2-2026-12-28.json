@@ -1,0 +1,225 @@
+{
+  "edition": "0.2",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "pass",
+  "scope": "Publication integrity and AI-assisted editorial/visual review. Does not establish scientific validity, independent human methodological review or field-study approval.",
+  "baseline_commit": "2642622747ec5834ccf19371d1524fbf15b5f2ba",
+  "preservation_checks": {
+    "baseline_documents_unchanged": 21,
+    "original_manifest_files_verified": 95,
+    "executed_audit_preserved": true,
+    "matching_web_and_download_reports": 4,
+    "claim_records_reconciled": 12,
+    "blank_card_fields_preserved": true,
+    "prior_register_row_fields_preserved": true,
+    "original_proposition_rows_preserved": 182,
+    "guide_markdown_copies_match": 3
+  },
+  "audit_reconstruction": {
+    "status": "pass",
+    "errors": 0,
+    "original_warning_retained": 1,
+    "fixed_queries": 24,
+    "core_query_url_occurrences": 257,
+    "source_records": 54,
+    "citation_occurrences": 863,
+    "deferred_forward_occurrences": 160,
+    "unresolved_occurrence_access_rows": 770,
+    "independent_sample_count": "unknown"
+  },
+  "research_pdf_review": {
+    "scope": "Visual layout and document-integrity review; not independent scientific or methodological review",
+    "status": "pass",
+    "total_pages_inspected": 24,
+    "documents": [
+      {
+        "filename": "OIBOK-RI04-Critical-Review-v0.2-2026-12-28.pdf",
+        "pages": 9,
+        "sha256": "1bd8ddb45c704694499b6be68783c2a5ae454c8fea27e824bffbb39b0856505d",
+        "visual_qa": "pass, every page inspected",
+        "notes": "No clipping, text overlap, broken glyphs, stranded headings or cut table rows observed. Headers, footers and version labels are consistent."
+      },
+      {
+        "filename": "OIBOK-RI04-Performance-Specification-v0.2-2026-12-28.pdf",
+        "pages": 6,
+        "sha256": "bec0e346ae92e6fba7604728445001ff76f2886abc6d9b1e19eaafd17f823a5d",
+        "visual_qa": "pass, every page inspected",
+        "notes": "No clipping, text overlap, broken glyphs, stranded headings or cut table rows observed. Headers, footers and version labels are consistent."
+      },
+      {
+        "filename": "OIBOK-RI04-Study-and-Integration-Plan-v0.2-2026-12-28.pdf",
+        "pages": 5,
+        "sha256": "9c41bf2ad71ffbd1ea71b7b45474a396c11710259066eb7fe5906cb519b2314f",
+        "visual_qa": "pass, every page inspected",
+        "notes": "No clipping, text overlap, broken glyphs, stranded headings or cut table rows observed. Headers, footers and version labels are consistent."
+      },
+      {
+        "filename": "OIBOK-RI04-Publication-Record-v0.2-2026-12-28.pdf",
+        "pages": 4,
+        "sha256": "8921cfe6ff24f20ddfa1639de3a026f0ea81d7b36eee75e2649721525988d363",
+        "visual_qa": "pass, every page inspected",
+        "notes": "No clipping, text overlap, broken glyphs, stranded headings or cut table rows observed. Headers, footers and version labels are consistent."
+      }
+    ],
+    "geometry_flags": [],
+    "visual_findings": []
+  },
+  "practice_publication_review": {
+    "scope": "RI-04 practice publications, 28 December 2026",
+    "status": "passed",
+    "publication_files_total": 14,
+    "new_source_markdown": 4,
+    "downloadable_markdown": 3,
+    "downloadable_docx": 4,
+    "downloadable_pdf": 3,
+    "preservation_checks": {
+      "guide_appendix_A_exact": true,
+      "guide_booking_example_exact": true,
+      "companion_sections_4_to_6_exact": true,
+      "silvergum_entire_body_except_edition_references": true,
+      "outcome_harbour_markdown_exact": true,
+      "outcome_harbour_docx_XML_exact": true
+    },
+    "documents": [
+      {
+        "title": "Guide",
+        "version": "0.7.9",
+        "pages": 93,
+        "figures": 9,
+        "sections": 19,
+        "template_styles_theme_and_media": "byte-identical",
+        "source_text_presence": "passed",
+        "markdown_download_matches_source": true,
+        "visual_review": "passed"
+      },
+      {
+        "title": "Working-Companion",
+        "version": "0.7.9",
+        "pages": 37,
+        "figures": 3,
+        "sections": 7,
+        "template_styles_theme_and_media": "byte-identical",
+        "source_text_presence": "passed",
+        "markdown_download_matches_source": true,
+        "visual_review": "passed"
+      },
+      {
+        "title": "Silvergum-Case-Pack",
+        "version": "0.7.9",
+        "pages": 22,
+        "figures": 0,
+        "sections": 1,
+        "template_styles_theme_and_media": "byte-identical",
+        "source_text_presence": "passed",
+        "markdown_download_matches_source": true,
+        "visual_review": "passed"
+      },
+      {
+        "title": "Outcome and Learning Record",
+        "version": "0.3",
+        "pages_in_QA_render": 9,
+        "template_styles_theme_and_media": "byte-identical",
+        "original_four_tables": "XML-identical",
+        "original_Harbour_case": "XML-identical",
+        "visual_review": "passed"
+      }
+    ],
+    "files": [
+      {
+        "path": "content/guide/guide-draft-0.7.9.md",
+        "bytes": 221811,
+        "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.docx",
+        "bytes": 2903480,
+        "sha256": "e005168a42758bb5336237e84eed5840d85fc7413840672f79edece614371edc"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.md",
+        "bytes": 221811,
+        "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Guide-Draft-0.7.9.pdf",
+        "bytes": 3379538,
+        "sha256": "ef1b03cc760d876efa88f7dbd0b3e602e19cc84dc9d51d8a610506c10b818823"
+      },
+      {
+        "path": "content/guide/working-companion-draft-0.7.9.md",
+        "bytes": 54028,
+        "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.docx",
+        "bytes": 1069915,
+        "sha256": "22d84592293c7c0edd7e2afbdf4a626a25ecbf7e0256f9cdccb1eacc7942c716"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.md",
+        "bytes": 54028,
+        "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.9.pdf",
+        "bytes": 1290268,
+        "sha256": "30643644b38197ddd3793ccbb00f88d8df74331b7f30e62d86b70630e4ef764c"
+      },
+      {
+        "path": "content/guide/silvergum-case-pack-draft-0.7.9.md",
+        "bytes": 43740,
+        "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.docx",
+        "bytes": 1044040,
+        "sha256": "eddfd85e3208b5e4aebcdbad350cdf04ef875cf944da4a9bd8ee8e31bb9aa4fd"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.md",
+        "bytes": 43740,
+        "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034"
+      },
+      {
+        "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.9.pdf",
+        "bytes": 290076,
+        "sha256": "cb1b07dc9af4fe2e6632276ea8b1481a828debd5871bf429e422cd357ccec65d"
+      },
+      {
+        "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+        "bytes": 18144,
+        "sha256": "5146a8e79c4615407e1ddfeb0fd71f3867f4a69bb6dfe3ae4cfd44912ac6d156"
+      },
+      {
+        "path": "downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.3.docx",
+        "bytes": 70729,
+        "sha256": "de68e1c3e53eedbb269f1eb90fb3ef28472f96f62e99e23b56bf897a8316eb6e"
+      }
+    ],
+    "builder_scripts": [
+      "scripts/guide/build_ri04_update.py",
+      "scripts/toolkit/build_outcome_03.py"
+    ],
+    "visual_review_method": "Every page visually reviewed; focused final rechecks plus body-pixel equivalence confirmed unchanged pages after pagination refinements. Guide and Silvergum reviewed by chapters_integration; Companion and Outcome Record by publication_audit.",
+    "claims_boundary": "Optional proposed observations within existing case records. No field result, validated score or whole-model validity claimed."
+  },
+  "site_validation": {
+    "commands": [
+      "npm run build",
+      "npm run check"
+    ],
+    "status": "pass",
+    "html_pages": 286,
+    "internal_links_and_anchors": 54924,
+    "unchanged_imported_sources": 52,
+    "search_sections": 9028,
+    "agent_source_records": 126,
+    "blog_posts_with_rss": 8
+  },
+  "deployment_provenance": {
+    "workflow": "https://github.com/IntentEffect/OIBOK/actions/workflows/pages.yml",
+    "deployed_commit_catalogue": "https://oibok.org/agents/manifest.json",
+    "note": "These live records identify the deployed source commit and deployment outcome. This file records local publication validation."
+  }
+}

@@ -1,0 +1,2979 @@
+[
+  {
+    "event_id": "MECH-Q05",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:01 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"absorptive capacity\" (\"firm performance\" OR \"organizational performance\") (\"meta-analysis\" OR longitudinal OR nonlinear)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "The capacity to innovate: a meta-analysis of absorptive capacity",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/14479338.2018.1428105",
+        "ref_id": "turn779207847search0"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn779207847search1"
+      },
+      {
+        "title": "Absorptive capacity, innovation, and financial performance",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296310002687",
+        "ref_id": "turn779207847search2"
+      },
+      {
+        "title": "Microsoft Word - TESE_Juliana_Costa_2018.docx",
+        "url": "https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/55284/R%20-%20T%20-%20JULIANA%20CONCEICAO%20NOSCHANG%20DA%20COSTA.pdf?isAllowed=y&sequence=1#page=8",
+        "ref_id": "turn779207847search7"
+      },
+      {
+        "title": "Diversification Experiences and Firm Performance in Knowledge-Intensive Industries: The Moderating Role of Absorptive Capacity | Management and Organization Review | Cambridge Core",
+        "url": "https://www.cambridge.org/core/journals/management-and-organization-review/article/abs/diversification-experiences-and-firm-performance-in-knowledgeintensive-industries-the-moderating-role-of-absorptive-capacity/0611343D6335C15472E7257984FEDC71",
+        "ref_id": "turn779207847search3"
+      },
+      {
+        "title": "The temporal effects of relative and firm-level absorptive capacity on interorganizational learning",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.1963",
+        "ref_id": "turn779207847search4"
+      },
+      {
+        "title": "Taking Stock of the Absorptive Capacity Construct and its Dimensions in the Context of Technological Innovation: A Meta-Analytic Approach | IEEE Journals & Magazine | IEEE Xplore",
+        "url": "https://ieeexplore.ieee.org/abstract/document/8347064",
+        "ref_id": "turn779207847search5"
+      },
+      {
+        "title": "Reconsidering Absorptive Capacity: A Meta-Analysis to Improve Theoretical Foundations and Measures",
+        "url": "https://journals.aom.org/doi/pdf/10.5465/ambpp.2015.298",
+        "ref_id": "turn779207847search6"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q05.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-Q06",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:02 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"dynamic capabilities\" (\"organizational performance\" OR \"firm performance\") (\"meta-analysis\" OR \"environmental dynamism\" OR \"null\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12213",
+        "ref_id": "turn732181363search0"
+      },
+      {
+        "title": "The extended dynamic capabilities model: A meta-analysis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263237319300544",
+        "ref_id": "turn732181363search1"
+      },
+      {
+        "title": "Dynamic capabilities perspective on successful technology commercialization: a meta-analysis",
+        "url": "https://www.emerald.com/cemj/article/doi/10.1108/CEMJ-01-2026-0019/1407393/Dynamic-capabilities-perspective-on-successful",
+        "ref_id": "turn732181363search2"
+      },
+      {
+        "title": "Dynamic Capabilities and Digital Technologies: A Scoping Review, Meta-Analysis, and Integrative Framework for Organizational Transformation and Performance",
+        "url": "https://www.mdpi.com/2078-2489/17/9/838",
+        "ref_id": "turn732181363search3"
+      },
+      {
+        "title": "Dynamic capabilities and firm performance",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0024630117300638",
+        "ref_id": "turn732181363search4"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2099",
+        "ref_id": "turn732181363search5"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn732181363search6"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn732181363search7"
+      },
+      {
+        "title": "The extended dynamic capabilities model: A meta-analysis",
+        "url": "https://ideas.repec.org/a/eee/eurman/v38y2020i1p108-120.html",
+        "ref_id": "turn732181363search8"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5",
+        "ref_id": "turn732181363search9"
+      }
+    ],
+    "exposed_count": 10,
+    "distinct_exposed_urls": 10,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q06.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-Q07",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:08 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational learning\" OR \"organisational learning\") performance (longitudinal OR persistence OR \"meta-analysis\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Longitudinal autoregressive cross-lagged model of training investment, organisational learning and performance",
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S0969647426000364",
+        "ref_id": "turn640255175search0"
+      },
+      {
+        "title": "A Meta-Analytic Review of the Relationship Between Learning Organization and Organizational Performance and Employee Attitudes: Using the Dimensions of Learning Organization Questionnaire",
+        "url": "https://journals.sagepub.com/doi/10.1177/1534484320987363",
+        "ref_id": "turn640255175search1"
+      },
+      {
+        "title": "A meta‑analytic study on the organisational learning–performance relationships via country cultural and economic contexts",
+        "url": "https://ideas.repec.org/a/taf/tkmrxx/v22y2024i1p17-31.html",
+        "ref_id": "turn640255175search2"
+      },
+      {
+        "title": "Organizational learning and firm performance: a systematic review",
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S1741040122000413",
+        "ref_id": "turn640255175search3"
+      },
+      {
+        "title": "Organizational Learning Capability, Firm Innovativeness, andFirm Performance: A Meta-Analysis",
+        "url": "https://journals.aom.org/doi/10.5465/AMBPP.2017.16227abstract",
+        "ref_id": "turn640255175search4"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/job.623",
+        "ref_id": "turn640255175search5"
+      },
+      {
+        "title": "How Organizational Learning Is Supported by Performance Management Systems: Evidence from a Longitudinal Case Study",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/15309576.2018.1462213",
+        "ref_id": "turn640255175search6"
+      },
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings",
+        "url": "https://strategy.sjsu.edu/www.stable/pdf/Argote%2C%20L%2C%20S%20Beckman%20and%20D%20Epple%2C%201990%2C%20Management%20Science.%2036%282%29%20pp%20140-154.pdf#page=2",
+        "ref_id": "turn640255175search10"
+      },
+      {
+        "title": "Organisational learning, innovation and performance in family-controlled manufacturing small and medium-sized enterprises (SMEs) in Australia - Bond University Research Portal",
+        "url": "https://research.bond.edu.au/en/studentTheses/organisational-learning-innovation-and-performance-in-family-cont/",
+        "ref_id": "turn640255175search7"
+      },
+      {
+        "title": "The influence of organizational learning on performance and innovation: a literature review",
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1366562620000339",
+        "ref_id": "turn640255175search8"
+      },
+      {
+        "title": "The Learning Organization and Performance: Meta-Analytic Findings and Implications for Research",
+        "url": "https://www.researchgate.net/publication/279340394_The_Learning_Organization_and_Performance_Meta-Analytic_Findings_and_Implications_for_Research",
+        "ref_id": "turn640255175search9"
+      }
+    ],
+    "exposed_count": 11,
+    "distinct_exposed_urls": 11,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q07.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-Q08",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:09 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"knowledge integration\" OR \"transactive memory\") (\"organizational performance\" OR \"firm performance\" OR \"acquisition performance\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Exploring the antecedents and consequences of the transactive memory system: an empirical analysis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1367327018000418",
+        "ref_id": "turn618674499search0"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn618674499search1"
+      },
+      {
+        "title": "Acta Univ. Sapientiae, Economics and Business, 13 (2025) 1–12",
+        "url": "https://acta.sapientia.ro/content/docs/ACTA-Economics-2025-13--1.pdf#page=1",
+        "ref_id": "turn618674499search8"
+      },
+      {
+        "title": "Knowledge integration and innovation: Securing new product advantage in high technology industry",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1047831005000088",
+        "ref_id": "turn618674499search2"
+      },
+      {
+        "title": "Effect of transactive memory systems on team performance mediated by knowledge transfer",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0268401217310162",
+        "ref_id": "turn618674499search3"
+      },
+      {
+        "title": "Innovative knowledge sharing, supply chain integration and firm performance of Australian manufacturing firms",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/00207543.2013.859760",
+        "ref_id": "turn618674499search4"
+      },
+      {
+        "title": "Transactive Memory Systems: A Microfoundation of Dynamic Capabilities",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-6486.2012.01077.x",
+        "ref_id": "turn618674499search5"
+      },
+      {
+        "title": "No Job Name",
+        "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2018-10/ArgoteRen-JMS-TransactiveMemory-2012.pdf#page=2",
+        "ref_id": "turn618674499search9"
+      },
+      {
+        "title": "A Proposed Theoretical Framework on Relationship between Knowledge Integration and Organizational Performance: An Operational Capabilities Mediated Model - International Journal of Business and Management Review (IJBMR)",
+        "url": "https://eajournals.org/ijbmr/vol-5-issue10-december-2017/proposed-theoretical-framework-relationship-knowledge-integration-organizational-performance-operational-capabilities-mediated-model/",
+        "ref_id": "turn618674499search6"
+      },
+      {
+        "title": "The impact of absorptive capability, knowledge integration on theorganizational innovation and organizational performance",
+        "url": "https://www.kygl.net.cn/EN/Y2008/V29/I1/80",
+        "ref_id": "turn618674499search7"
+      }
+    ],
+    "exposed_count": 10,
+    "distinct_exposed_urls": 10,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q08.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-Q09",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:10 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"relational coordination\" OR \"coordination quality\") (performance OR quality OR efficiency) (organization OR organisation OR service)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "What Is Relational Coordination? Relational Coordination Collaborative | The Heller School",
+        "url": "https://heller.brandeis.edu/relational-coordination/about-rc/index.html?trk=public_post_comment-text",
+        "ref_id": "turn625531197search0"
+      },
+      {
+        "title": "Revisiting Relational Coordination: A Systematic Review",
+        "url": "https://journals.sagepub.com/doi/10.1177/0021886321991597",
+        "ref_id": "turn625531197search1"
+      },
+      {
+        "title": "Why Use Relational Coordination? Relational Coordination Collaborative | The Heller School",
+        "url": "https://heller.brandeis.edu/relational-coordination/about-rc/why-rc.html",
+        "ref_id": "turn625531197search2"
+      },
+      {
+        "title": "Relational Coordination",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118785317.weom110025",
+        "ref_id": "turn625531197search3"
+      },
+      {
+        "title": "Organizing work to support relational co-ordination",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/095851900339747",
+        "ref_id": "turn625531197search4"
+      },
+      {
+        "title": "Chapter 6. Measure Maps and Profiles (continued, 18) | Agency for Healthcare Research and Quality",
+        "url": "https://www.ahrq.gov/ncepcr/care/coordination/atlas/chapter6q.html",
+        "ref_id": "turn625531197search5"
+      },
+      {
+        "title": "Relational coordination among nurses and other providers: impact on the quality of patient care.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21073566/",
+        "ref_id": "turn625531197search6"
+      },
+      {
+        "title": "Coordinating mechanisms in care provider groups: Relational coordination as a mediator and input uncertainty as a moderator of performance effects",
+        "url": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Coordinating-mechanisms-in-care-provider-groups/9924084957601921",
+        "ref_id": "turn625531197search7"
+      },
+      {
+        "title": "Contributions of Relational Coordination to Care Management in ACOs: Views of Managerial and Clinical Leaders",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5345743/",
+        "ref_id": "turn625531197search8"
+      },
+      {
+        "title": "Doing our work better, together: a relationship-based approach to defining the quality improvement agenda in trauma care",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047507/",
+        "ref_id": "turn625531197search9"
+      },
+      {
+        "title": "RELATIONAL COORDINATION AT WORK  211",
+        "url": "https://doras.dcu.ie/32774/1/RelationalCo-ordinationatwork_EdgarElgar20241.pdf#page=5",
+        "ref_id": "turn625531197search10"
+      },
+      {
+        "title": "Care Coordination Measures Atlas Updated June 2014",
+        "url": "https://www.ahrq.gov/sites/default/files/publications/files/ccm_atlas.pdf#page=265",
+        "ref_id": "turn625531197search11"
+      }
+    ],
+    "exposed_count": 12,
+    "distinct_exposed_urls": 12,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q09.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-Q10",
+    "lane": "mechanisms",
+    "phase": "core",
+    "actual_started_at_utc": "2026-12-28 08:58:12 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"decision effectiveness\" OR \"strategic decision process\") (\"firm performance\" OR \"organizational performance\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Does participatory decision‐making in top management teams enhance decision effectiveness and firm performance?",
+        "url": "https://www.researchgate.net/publication/241674357_Does_participatory_decision-making_in_top_management_teams_enhance_decision_effectiveness_and_firm_performance",
+        "ref_id": "turn971555610search0"
+      },
+      {
+        "title": "Improving firm performance by matching strategic decision-making processes to competitive dynamics",
+        "url": "https://journals.aom.org/doi/10.5465/ame.2004.15268671",
+        "ref_id": "turn971555610search1"
+      },
+      {
+        "title": "Formal Strategic Analyses and Organizational Performance: Decomposing the Rational Model",
+        "url": "https://journals.sagepub.com/doi/10.1177/0170840607075262",
+        "ref_id": "turn971555610search2"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smj.343/full",
+        "ref_id": "turn971555610search3"
+      },
+      {
+        "title": "Does Decision Process Matter? A Study Of Strategic Decision-making Effectiveness",
+        "url": "https://journals.aom.org/doi/full/10.5465/256784",
+        "ref_id": "turn971555610search4"
+      },
+      {
+        "title": "Strategic Decision Processes: Comprehensiveness and Performance in an Industry with an Unstable Environment",
+        "url": "https://journals.aom.org/doi/abs/10.5465/255932",
+        "ref_id": "turn971555610search5"
+      },
+      {
+        "title": "Strategic decision processes: Critical review and future directions",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/014920639390057T",
+        "ref_id": "turn971555610search6"
+      },
+      {
+        "title": "CLARIFYING THE MODERATED RELATIONSHIP BETWEEN",
+        "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2022-08/forbes_07_amr_acc_draft.pdf#page=37",
+        "ref_id": "turn971555610search12"
+      },
+      {
+        "title": "<visual_element id=\"e1\">",
+        "url": "https://lirias.kuleuven.be/retrieve/7f3dbebc-80f0-4e1f-a176-efb685e623e2#page=21",
+        "ref_id": "turn971555610search13"
+      },
+      {
+        "title": "Method in the madness? A meta-analysis on the strategic implications of decision comprehensiveness",
+        "url": "https://www.researchgate.net/publication/339385355_Method_in_the_madness_A_meta-analysis_on_the_strategic_implications_of_decision_comprehensiveness",
+        "ref_id": "turn971555610search7"
+      },
+      {
+        "title": "Effects of Decision Motive and Organizational Performance Level on Strategic Decision Processes",
+        "url": "https://journals.aom.org/doi/full/10.5465/256239",
+        "ref_id": "turn971555610search8"
+      },
+      {
+        "title": "Strategic decision processes: Critical review and future directions - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/014920639390057T",
+        "ref_id": "turn971555610search9"
+      },
+      {
+        "title": "The Role of Strategic Consensus in Improving Organizational Performance",
+        "url": "https://www.researchgate.net/publication/361275471_The_Role_of_Strategic_Consensus_in_Improving_Organizational_Performance",
+        "ref_id": "turn971555610search10"
+      },
+      {
+        "title": "Decision Insights",
+        "url": "https://www.bain.com/contentassets/b45363e89a0a45ae8af70e5f8280368a/decision_insights_measuring_decision_effectiveness.pdf#page=2",
+        "ref_id": "turn971555610search14"
+      },
+      {
+        "title": "Score Your Organization to Improve Decision Effectiveness",
+        "url": "https://www.forbes.com/sites/baininsights/2011/03/23/score-your-organization-to-improve-decision-effectiveness/",
+        "ref_id": "turn971555610search11"
+      }
+    ],
+    "exposed_count": 15,
+    "distinct_exposed_urls": 15,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/Q10.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-K-P02",
+    "lane": "mechanisms",
+    "phase": "known_item",
+    "actual_started_at_utc": "2026-12-28 08:58:33 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026",
+        "ref_id": "turn826015460search0"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.2026",
+        "ref_id": "turn826015460search1"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://researchconnect.suny.edu/en/publications/too-much-of-a-good-thing-absorptive-capacity-firm-performance-and/",
+        "ref_id": "turn826015460search2"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://ideas.repec.org/a/bla/stratm/v34y2013i5p622-633.html",
+        "ref_id": "turn826015460search3"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://econpapers.repec.org/article/blastratm/v_3a34_3ay_3a2013_3ai_3a5_3ap_3a622-633.htm",
+        "ref_id": "turn826015460search4"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation — Rural Innovations",
+        "url": "https://www.ruralinnovations.org/articles/wales-2012-too-much-good-thing-absorptive.html",
+        "ref_id": "turn826015460search5"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smj.2026/abstract",
+        "ref_id": "turn826015460search6"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/abs/10.1002/smj.2026",
+        "ref_id": "turn826015460search7"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/K-P02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-K-P03",
+    "lane": "mechanisms",
+    "phase": "known_item",
+    "actual_started_at_utc": "2026-12-28 08:58:35 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"A Relational Model of How High-Performance Work Systems Work\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "A relational model of how high-performance work systems work",
+        "url": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/A-relational-model-of-how-high-performance/9924084957401921?institution=01BRAND_INST&recordUsage=false&skipUsageReporting=true",
+        "ref_id": "turn152764491search0"
+      },
+      {
+        "title": "A relational model of high performance work systems",
+        "url": "https://scholarworks.brandeis.edu/esploro/outputs/conferenceProceeding/A-relational-model-of-high-performance/9924084568701921",
+        "ref_id": "turn152764491search1"
+      },
+      {
+        "title": "A RELATIONAL MODEL OF HIGH PERFORMANCE WORK SYSTEMS.",
+        "url": "https://journals.aom.org/doi/10.5465/ambpp.2008.33622315",
+        "ref_id": "turn152764491search2"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work",
+        "url": "https://ideas.repec.org/a/inm/ororsc/v21y2010i2p490-506.html",
+        "ref_id": "turn152764491search3"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work",
+        "url": "https://www.researchgate.net/publication/220520994_A_Relational_Model_of_How_High-Performance_Work_Systems_Work",
+        "ref_id": "turn152764491search4"
+      }
+    ],
+    "exposed_count": 5,
+    "distinct_exposed_urls": 5,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/K-P03.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O01",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 08:58:36 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213"
+        },
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074"
+        },
+        {
+          "ref_id": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085"
+        },
+        {
+          "ref_id": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282321"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn861619065view0"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn861619065view1"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn861619065view2"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn861619065view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 4,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O01.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-F01",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 08:58:47 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn861619065view0",
+          "pattern": "METHOD"
+        },
+        {
+          "ref_id": "turn861619065view0",
+          "pattern": "Citing"
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "pattern": "METHOD"
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "pattern": "Table 3"
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "pattern": "Method"
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "pattern": "Table 2"
+        },
+        {
+          "ref_id": "turn861619065view3",
+          "pattern": "Research method"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn773953576view0"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn773953576view1"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn773953576view2"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn773953576view3"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn773953576view4"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn773953576view5"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn773953576view6"
+      }
+    ],
+    "exposed_count": 7,
+    "distinct_exposed_urls": 4,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/F01.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P01-F",
+    "lane": "mechanisms",
+    "phase": "citation_fallback",
+    "actual_started_at_utc": "2026-12-28 08:59:31 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12213",
+        "ref_id": "turn126075197search0"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/joms.12213",
+        "ref_id": "turn126075197search1"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656",
+        "ref_id": "turn126075197search2"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://ideas.repec.org/a/bla/jomstd/v53y2016i8p1348-1380.html",
+        "ref_id": "turn126075197search3"
+      },
+      {
+        "title": "An empirical assessment of the dynamic capabilities–performance relationship",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0148296315005937",
+        "ref_id": "turn126075197search4"
+      },
+      {
+        "title": "Dynamic capabilities and performance: How has the relationship been assessed? | Journal of Management & Organization | Cambridge Core",
+        "url": "https://www.cambridge.org/core/journals/journal-of-management-and-organization/article/abs/dynamic-capabilities-and-performance-how-has-the-relationship-been-assessed/0358B6321818FA9A6B5EE160F94BC55E",
+        "ref_id": "turn126075197search5"
+      },
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+        "url": "https://econpapers.repec.org/article/blajomstd/v_3a53_3ay_3a2016_3ai_3a8_3ap_3a1348-1380.htm",
+        "ref_id": "turn126075197search6"
+      },
+      {
+        "title": "The extended dynamic capabilities model: A meta-analysis - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263237319300544",
+        "ref_id": "turn126075197search7"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P01-F.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O02",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 08:59:32 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026"
+        },
+        {
+          "ref_id": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446"
+        },
+        {
+          "ref_id": "https://ideas.repec.org/a/bla/stratm/v34y2013i5p622-633.html"
+        },
+        {
+          "ref_id": "https://ideas.repec.org/a/inm/ororsc/v21y2010i2p490-506.html"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation - Wales - 2013 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026",
+        "ref_id": "turn346778895view0"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work | Organization Science",
+        "url": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446",
+        "ref_id": "turn346778895view1"
+      },
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+        "url": "https://ideas.repec.org/a/bla/stratm/v34y2013i5p622-633.html",
+        "ref_id": "turn346778895view2"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work",
+        "url": "https://ideas.repec.org/a/inm/ororsc/v21y2010i2p490-506.html",
+        "ref_id": "turn346778895view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 4,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O03",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 08:59:48 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view1",
+          "lineno": 215
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "lineno": 287
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "lineno": 209
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "lineno": 289
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn653399851view0"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn653399851view1"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn653399851view2"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn653399851view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O03.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O04",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 09:00:03 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view1",
+          "lineno": 243
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "lineno": 259
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "lineno": 320
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "lineno": 228
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "lineno": 335
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn115189705view0"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn115189705view1"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn115189705view2"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn115189705view3"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn115189705view4"
+      }
+    ],
+    "exposed_count": 5,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O04.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O05",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 09:00:24 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://strategy.sjsu.edu/www.stable/pdf/Argote%2C%20L%2C%20S%20Beckman%20and%20D%20Epple%2C%201990%2C%20Management%20Science.%2036%282%29%20pp%20140-154.pdf"
+        },
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/10.1002/smj.343/full"
+        },
+        {
+          "ref_id": "https://journals.aom.org/doi/abs/10.5465/255932"
+        },
+        {
+          "ref_id": "https://www.tandfonline.com/doi/full/10.1080/14479338.2018.1428105"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://onlinelibrary.wiley.com/doi/10.1002/smj.343/full",
+      "https://journals.aom.org/doi/abs/10.5465/255932",
+      "https://www.tandfonline.com/doi/full/10.1080/14479338.2018.1428105"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O05.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P01-B1",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:38 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view0",
+          "lineno": 180
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn241300917view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P01-B1.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P01-B2",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:38 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view0",
+          "lineno": 370
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn880201585view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P01-B2.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P01-B3",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:39 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view0",
+          "lineno": 560
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn487692866view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P01-B3.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P01-B4",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:40 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view0",
+          "lineno": 750
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic Capabilities and Organizational Performance: A Meta‐Analytic Evaluation and Extension - Fainshmidt - 2016 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12213",
+        "ref_id": "turn249243306view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P01-B4.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P02-B",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:41 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn346778895view0",
+          "lineno": 150
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation - Wales - 2013 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026",
+        "ref_id": "turn558444258view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P02-B.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-C-P03-BF",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28 09:01:41 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn346778895view1",
+          "lineno": 160
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work | Organization Science",
+        "url": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446",
+        "ref_id": "turn888691578view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/C-P03-BF.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-P01",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:13 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1111/joms.12213\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Journal of Management Studies Content Alert: 53, 8 (December 2016) | Managerial and Organizational Cognition MOC",
+        "url": "https://moc.aom.org/communities/community-home/digestviewer/viewthread?CommunityKey=729e5b6d-ed46-4831-955a-075cf567051a&GroupId=535&MID=174069",
+        "ref_id": "turn999832011search0"
+      },
+      {
+        "title": "Discussion: View Thread - Organizational Behavior (OB)",
+        "url": "https://ob.aom.org/navigation-divider-page/division/discuss/viewthread?CommunityKey=7640e69d-4151-425e-9dd5-9f043c772c5e&GroupId=409&MID=126854",
+        "ref_id": "turn999832011search1"
+      },
+      {
+        "title": "Factors affecting on dynamic capabilities in firm performance of sustainable community enterprises",
+        "url": "https://ouci.dntb.gov.ua/works/4aBJXpa6/",
+        "ref_id": "turn999832011search2"
+      },
+      {
+        "title": "Exploring the necessity of corporate dynamic capability and sustainable performance",
+        "url": "https://www.scielo.org.za/j/sajems/a/5knhdqg3hHvCFNYsthKFGxP/?lang=en",
+        "ref_id": "turn999832011search3"
+      },
+      {
+        "title": "Correction to ‘The Devil is in the Details: Zooming out in Leadership Research’",
+        "url": "https://phds.io/papers/01KXW9945KW4HNJ5SGWVHHFTEX",
+        "ref_id": "turn999832011search4"
+      },
+      {
+        "title": "List of People Who Reviewed Papers for JMS in 2016",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12263",
+        "ref_id": "turn999832011search5"
+      },
+      {
+        "title": "Erratum",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12116",
+        "ref_id": "turn999832011search6"
+      }
+    ],
+    "exposed_count": 7,
+    "distinct_exposed_urls": 7,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-P01.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-P02",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:14 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/smj.2026\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Cites, page 1 · Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation · CoChat",
+        "url": "https://app.cochat.ai/papers/10.1002/smj.2026?cites_page=1",
+        "ref_id": "turn518901819search0"
+      },
+      {
+        "title": "Retraction Watch - Crossref",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "ref_id": "turn518901819search1"
+      },
+      {
+        "title": "International Journal of Economics, Business and Accounting Research (IJEBAR)",
+        "url": "https://jurnal.stie-aas.ac.id/index.php/IJEBAR/article/download/17973/7809#page=15",
+        "ref_id": "turn518901819search6"
+      },
+      {
+        "title": "Retracted Papers Database: Crossref, OpenAlex & PubMed | Xirva",
+        "url": "https://xirva.org/guides/retracted-papers-database-and-crossmark-status/",
+        "ref_id": "turn518901819search2"
+      },
+      {
+        "title": "Check If a Paper Is Retracted: Free Methods | JETIR",
+        "url": "https://jetir.org/blog_research/how-to-check-if-a-paper-is-retracted.html",
+        "ref_id": "turn518901819search3"
+      },
+      {
+        "title": "Correction to “Making business model decisions like scientists: Strategic commitment, uncertainty, and economic performance”",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.70033",
+        "ref_id": "turn518901819search4"
+      },
+      {
+        "title": "Correction to “A formal framework for the RBV: Resource dynamics as a Markov process”",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.3672",
+        "ref_id": "turn518901819search5"
+      },
+      {
+        "title": "SMJ Author Guidelines",
+        "url": "https://sms.onlinelibrary.wiley.com/pb-assets/hub-assets/sms/AG/SMJ-Author-Instructions-October-2026-1792510808250.pdf#page=8",
+        "ref_id": "turn518901819search7"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-P02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-P03",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:15 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1287/orsc.1090.0446\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work",
+        "url": "https://app.cochat.ai/papers/10.1287/orsc.1090.0446",
+        "ref_id": "turn715619790search0"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work.",
+        "url": "https://openurl.ebsco.com/contentitem/doi%3A10.1287%2Forsc.1090.0446?id=ebsco%3Adoi%3A10.1287%2Forsc.1090.0446&jrnl=10477039&sid=ebsco%3Aplink%3Acrawler",
+        "ref_id": "turn715619790search1"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work",
+        "url": "https://www.researchgate.net/publication/220520994_A_Relational_Model_of_How_High-Performance_Work_Systems_Work",
+        "ref_id": "turn715619790search2"
+      },
+      {
+        "title": "A Relational Model of How High-Performance Work Systems Work — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1287/orsc.1090.0446",
+        "ref_id": "turn715619790search3"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+1047-7039+AND+VI+21+AND+IP+2+AND+DT+2010&link_origin=&searchDescription=Organization+Science+%28INFORMS%29%2C+2010%2C+Vol+21%2C+Issue+2&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn715619790search4"
+      },
+      {
+        "title": "Gittell, J. H., Seidner, R., & Wimbush, J. (2009). A Relational Model of How High-Performance Work Systems Work. *Organization Science, 21*(2), 1–17. https://doi.org/10.1287/orsc.1090.0446",
+        "url": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/0e9d1311-0c71-461d-b2a9-a4c293582e5f/content#page=42",
+        "ref_id": "turn715619790search5"
+      }
+    ],
+    "exposed_count": 6,
+    "distinct_exposed_urls": 6,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-P03.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-P05",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:17 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1111/joms.13074\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+        "url": "https://research-information.bris.ac.uk/en/publications/transactive-memory-systems-and-acquisition-performance-a-strategi/",
+        "ref_id": "turn641454462search0"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074?af=R&sid=researcher",
+        "ref_id": "turn641454462search1"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn641454462search2"
+      }
+    ],
+    "exposed_count": 3,
+    "distinct_exposed_urls": 3,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-P05.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-WIL",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:18 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1111/1467-8551.12085\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism",
+        "url": "https://app.cochat.ai/papers/10.1111/1467-8551.12085",
+        "ref_id": "turn593770007search0"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-8551.12085",
+        "ref_id": "turn593770007search1"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+1045-3172+AND+VI+26+AND+DT+2015&link_origin=&searchDescription=British+Journal+of+Management%2C+2015%2C+Vol+26&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn593770007search2"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - vLex United Kingdom | vLex (Part of Clio)",
+        "url": "https://vlex.co.uk/vid/how-dynamic-capabilities-affect-855682943",
+        "ref_id": "turn593770007search3"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+10453172+AND+DT+2015+AND+VI+26&sid=ebsco%3Aocu_results%3Asitemap",
+        "ref_id": "turn593770007search4"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Wilhelm%2C+Hendrik&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+        "ref_id": "turn593770007search5"
+      },
+      {
+        "title": "Mediating Role of Dynamic Capabilities on the Relationship between Human Resource Development and Organizational Effectiveness",
+        "url": "https://reference-global.com/article/10.2478/orga-2019-0012?tab=references",
+        "ref_id": "turn593770007search6"
+      }
+    ],
+    "exposed_count": 7,
+    "distinct_exposed_urls": 7,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-WIL.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-ARG",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:19 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"The Persistence and Transfer of Learning in Industrial Settings\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings",
+        "url": "https://ideas.repec.org/a/inm/ormnsc/v36y1990i2p140-154.html",
+        "ref_id": "turn293665164search0"
+      },
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings",
+        "url": "https://econpapers.repec.org/article/inmormnsc/v_3a36_3ay_3a1990_3ai_3a2_3ap_3a140-154.htm",
+        "ref_id": "turn293665164search1"
+      },
+      {
+        "title": "Cost Reduction through Learning in Manufacturing Industries and in the Manufacture of Mobile Sources  (EPA-420-R-16-018, November 2016)",
+        "url": "https://19january2017snapshot.epa.gov/sites/production/files/2016-11/documents/420r16018.pdf#page=154",
+        "ref_id": "turn293665164search6"
+      },
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=7c5fa27e374e76c2be6696cd9fe0c4d5f5552110&repid=rep1&type=pdf#page=2",
+        "ref_id": "turn293665164search7"
+      },
+      {
+        "title": "The persistence and transfer of learing in industrial settings.",
+        "url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902019694472383",
+        "ref_id": "turn293665164search2"
+      },
+      {
+        "title": "The persistence and transfer of learning in industrial settings",
+        "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=19827011",
+        "ref_id": "turn293665164search3"
+      },
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings",
+        "url": "https://cir.nii.ac.jp/crid/1360574093521061376",
+        "ref_id": "turn293665164search4"
+      },
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings | Scilit",
+        "url": "https://www.scilit.com/publications/556c68360bf91467d768aa95dcfcb891",
+        "ref_id": "turn293665164search5"
+      },
+      {
+        "title": "About Authors",
+        "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.36.2.244#page=2",
+        "ref_id": "turn293665164search8"
+      }
+    ],
+    "exposed_count": 9,
+    "distinct_exposed_urls": 9,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-ARG.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-FRED",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:20 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.5465/255932\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Creating AI business value through BPM capabilities",
+        "url": "https://www.emerald.com/bpmj/article/30/8/1/1229917/Creating-AI-business-value-through-BPM?searchresult=1",
+        "ref_id": "turn609078537search0"
+      },
+      {
+        "title": "Creating AI business value through BPM capabilities",
+        "url": "https://ouci.dntb.gov.ua/en/works/4VOwqbyl/",
+        "ref_id": "turn609078537search1"
+      },
+      {
+        "title": "Nijmegen School of Management",
+        "url": "https://theses.ubn.ru.nl/server/api/core/bitstreams/2086c4c9-71d1-4ce7-ac0b-7b35347ff0da/content#page=42",
+        "ref_id": "turn609078537search7"
+      },
+      {
+        "title": "Strategic Choice as a Negotiated Outcome",
+        "url": "https://app.cochat.ai/papers/10.1287/mnsc.24.9.960",
+        "ref_id": "turn609078537search2"
+      },
+      {
+        "title": "Foreign subsidiary digitalization: responding to liability of foreignness",
+        "url": "https://ouci.dntb.gov.ua/en/works/7pXroNmr/",
+        "ref_id": "turn609078537search3"
+      },
+      {
+        "title": "Decision Intelligence: Creating a Fit Between Intelligence Requirements and Intelligence",
+        "url": "https://livrepository.liverpool.ac.uk/3123660/1/Final%20-%20Manuscript%20-%20UoL%20Elements.pdf#page=30",
+        "ref_id": "turn609078537search8"
+      },
+      {
+        "title": "ORIGINAL RESEARCH ARTICLE",
+        "url": "https://management-aims.com/index.php/mgmt/article/download/4621/10992/#page=17",
+        "ref_id": "turn609078537search9"
+      },
+      {
+        "title": "The impacts of ESG policy on clean technology innovation: a gateway to promote renewable energy transition",
+        "url": "https://ouci.dntb.gov.ua/en/works/4baEqaW7/",
+        "ref_id": "turn609078537search4"
+      },
+      {
+        "title": "Top Management Team Political Polarization and Its Implications for Strategic Decision-Making",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/10464964231152234",
+        "ref_id": "turn609078537search5"
+      },
+      {
+        "title": "The Effect of Muslim Religiosity and Innovation Capability on Firm Survival: A Study on Small Enterprises During the Covid-19 Pandemic",
+        "url": "https://journal.uinsuku.ac.id/index.php/IQTISHADIA/article/view/7626",
+        "ref_id": "turn609078537search6"
+      }
+    ],
+    "exposed_count": 10,
+    "distinct_exposed_urls": 10,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-FRED.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-BAUM",
+    "lane": "mechanisms",
+    "phase": "correction_replication_check",
+    "actual_started_at_utc": "2026-12-28 09:02:21 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/smj.343\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://app.cochat.ai/papers/10.1002/smj.343",
+        "ref_id": "turn594656432search0"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.343",
+        "ref_id": "turn594656432search1"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.343",
+        "ref_id": "turn594656432search2"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/pdf/10.1002/smj.343",
+        "ref_id": "turn594656432search3"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://cir.nii.ac.jp/crid/1361699994307416704",
+        "ref_id": "turn594656432search4"
+      },
+      {
+        "title": "Strategic decision speed and firm performance",
+        "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=15160027",
+        "ref_id": "turn594656432search5"
+      },
+      {
+        "title": "Baum JR, Wally S. 2003. Strategic Decision Speed and Firm Performance. *Strategic Management Journal* **24**: 1107–1129. http://dx.doi.org/10.1002/smj.343",
+        "url": "https://real.mtak.hu/38152/1/MTDP1617.pdf#page=33",
+        "ref_id": "turn594656432search7"
+      },
+      {
+        "title": "Exchange Interdependence and Interfirm Interaction: Research in a Simulated Channel Setting",
+        "url": "https://app.cochat.ai/papers/10.2307/3151880",
+        "ref_id": "turn594656432search6"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-BAUM.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O06",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 09:02:58 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://pubsonline.informs.org/doi/10.1287/mnsc.36.2.140"
+        },
+        {
+          "ref_id": "https://journals.aom.org/doi/10.5465/255932"
+        },
+        {
+          "ref_id": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.343"
+        },
+        {
+          "ref_id": "https://journals.sagepub.com/doi/10.1177/1534484320987363"
+        },
+        {
+          "ref_id": "turn861619065view2",
+          "lineno": 242
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "The Persistence and Transfer of Learning in Industrial Settings | Management Science",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.36.2.140",
+        "ref_id": "turn505717792view0"
+      },
+      {
+        "title": "A Meta-Analytic Review of the Relationship Between Learning Organization and Organizational Performance and Employee Attitudes: Using the Dimensions of Learning Organization Questionnaire - Boreum Ju, Yunsoo Lee, Sunyoung Park, Seung Won Yoon, 2021",
+        "url": "https://journals.sagepub.com/doi/10.1177/1534484320987363",
+        "ref_id": "turn505717792view3"
+      },
+      {
+        "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism - Wilhelm - 2015 - British Journal of Management - Wiley Online Library",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12085",
+        "ref_id": "turn505717792view4"
+      }
+    ],
+    "exposed_count": 3,
+    "distinct_exposed_urls": 3,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://journals.aom.org/doi/10.5465/255932",
+      "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.343"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O06.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-F02",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28 09:03:20 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn861619065view3",
+          "pattern": "Data collection"
+        },
+        {
+          "ref_id": "turn861619065view3",
+          "pattern": "studies were"
+        },
+        {
+          "ref_id": "turn861619065view3",
+          "pattern": "publication bias"
+        },
+        {
+          "ref_id": "turn861619065view1",
+          "pattern": "Limitations"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn216303662view0"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn216303662view1"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn216303662view2"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn216303662view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/F02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O07",
+    "lane": "mechanisms",
+    "phase": "targeted_report_inspection",
+    "actual_started_at_utc": "2026-12-28 09:05:49 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn861619065view3",
+          "lineno": 249
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn568314817view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O07.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-PU",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:05:54 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1371/journal.pone.0282321\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321",
+        "ref_id": "turn705274751search0"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9956603/",
+        "ref_id": "turn705274751search1"
+      },
+      {
+        "title": "PLOS One",
+        "url": "https://journals.plos.org/plosone/s/corrections-and-retractions",
+        "ref_id": "turn705274751search2"
+      },
+      {
+        "title": "PLOS One",
+        "url": "https://journals.plos.org/plosone/s/corrections-expressions-of-concern-and-retractions",
+        "ref_id": "turn705274751search3"
+      },
+      {
+        "title": "Retraction Watch - Crossref",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "ref_id": "turn705274751search4"
+      },
+      {
+        "title": "Version control, corrections, and retractions - Crossref",
+        "url": "https://www.production.crossref.org/documentation/principles-practices/best-practices/versioning/",
+        "ref_id": "turn705274751search5"
+      },
+      {
+        "title": "retraction @ METACRAN",
+        "url": "https://rversions.api.r-pkg.org/pkg/retraction",
+        "ref_id": "turn705274751search6"
+      }
+    ],
+    "exposed_count": 7,
+    "distinct_exposed_urls": 7,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-PU.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O08",
+    "lane": "mechanisms",
+    "phase": "material_boundary_report_inspection",
+    "actual_started_at_utc": "2026-12-28 09:06:59 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://www.sciencedirect.com/science/article/abs/pii/S0024630117300638"
+        },
+        {
+          "ref_id": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2099"
+        },
+        {
+          "ref_id": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5"
+        },
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/10.1002/job.623"
+        },
+        {
+          "ref_id": "https://www.sciencedirect.com/org/science/article/pii/S0969647426000364"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism - Schilke - 2014 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2099",
+        "ref_id": "turn281411339view1"
+      },
+      {
+        "title": "Longitudinal autoregressive cross-lagged model of training investment, organisational learning and performance - ScienceDirect",
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S0969647426000364",
+        "ref_id": "turn281411339view4"
+      }
+    ],
+    "exposed_count": 2,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0024630117300638",
+      "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5",
+      "https://onlinelibrary.wiley.com/doi/10.1002/job.623"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O08.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-S-DCMF",
+    "lane": "mechanisms",
+    "phase": "material_boundary_primary_access_search",
+    "actual_started_at_utc": "2026-12-28 09:07:08 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Dynamic capabilities and firm performance\" \"mutual funds\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dynamic capabilities and firm performance",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0024630117300638",
+        "ref_id": "turn310395930search0"
+      },
+      {
+        "title": "Dynamic capabilities and firm performance",
+        "url": "https://merit.url.edu/en/publications/dynamic-capabilities-and-firm-performance-3/",
+        "ref_id": "turn310395930search1"
+      },
+      {
+        "title": "Dynamic capabilities: The role of board monitoring and managerial incentives",
+        "url": "https://journals.sagepub.com/doi/10.1177/2340944420916309",
+        "ref_id": "turn310395930search2"
+      },
+      {
+        "title": "Dynamic capabilities & organizational performance: Evidence from mutual funds",
+        "url": "https://merit.url.edu/en/publications/dynamic-capabilities-amp-organizational-performance-evidence-from-3/",
+        "ref_id": "turn310395930search3"
+      },
+      {
+        "title": "Faculty & Research - Ringov, Dimo",
+        "url": "https://www.esade.edu/faculty/dimo.ringov",
+        "ref_id": "turn310395930search4"
+      },
+      {
+        "title": "Dynamic capabilities and performance: How has the relationship been assessed?",
+        "url": "https://www.researchgate.net/publication/338081790_Dynamic_capabilities_and_performance_How_has_the_relationship_been_assessed",
+        "ref_id": "turn310395930search5"
+      },
+      {
+        "title": "LI  | UNNAN SVERRE TOMASSEN BRET",
+        "url": "https://cdn.strategicmanagement.net/uploads/5fce/DC-Program-Web-version.pdf#page=66",
+        "ref_id": "turn310395930search8"
+      },
+      {
+        "title": "Dynamic capabilities and firm performance",
+        "url": "https://www.researchgate.net/publication/314719277_Dynamic_capabilities_and_firm_performance",
+        "ref_id": "turn310395930search6"
+      },
+      {
+        "title": "Dynamic capabilities: The role of board monitoring and managerial incentives",
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/2340944420916309",
+        "ref_id": "turn310395930search7"
+      }
+    ],
+    "exposed_count": 9,
+    "distinct_exposed_urls": 9,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/S-DCMF.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-S-LEARNING",
+    "lane": "mechanisms",
+    "phase": "material_boundary_primary_access_search",
+    "actual_started_at_utc": "2026-12-28 09:07:08 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"The relationship between multiple levels of learning practices and objective and subjective organizational financial performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/job.623",
+        "ref_id": "turn750920988search0"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.623",
+        "ref_id": "turn750920988search1"
+      },
+      {
+        "title": "Journal of Organizational Behavior: Vol 31, No 4",
+        "url": "https://onlinelibrary.wiley.com/toc/10991379/31/4",
+        "ref_id": "turn750920988search2"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://ethnos.app/works/12166899",
+        "ref_id": "turn750920988search3"
+      },
+      {
+        "title": "Volume 31, Issue 4 (May) (2010) — Journal of Organizational Behavior | DeepDyve",
+        "url": "https://www.deepdyve.com/browse/journals/0894-3796/2010/v31/i4?rows=10&start=0",
+        "ref_id": "turn750920988search4"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://v2.eurekamag.com/research/064/002/064002204.php",
+        "ref_id": "turn750920988search5"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance - vLex United States | vLex (Part of Clio)",
+        "url": "https://law-journals-books.vlex.com/vid/the-relationship-between-multiple-855672570",
+        "ref_id": "turn750920988search6"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Birdi%2C+Kamal&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+        "ref_id": "turn750920988search7"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/S-LEARNING.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-S-RECONFIG",
+    "lane": "mechanisms",
+    "phase": "material_boundary_primary_access_search",
+    "actual_started_at_utc": "2026-12-28 09:07:08 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Reconfiguration, restructuring and firm performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002%2Fsmj.2543",
+        "ref_id": "turn924683181search0"
+      },
+      {
+        "title": "Reconfiguration, Restructuring and Firm Performance: Dynamic Capabilities and Environmental Dynamism:",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe#page=1",
+        "ref_id": "turn924683181search7"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5",
+        "ref_id": "turn924683181search1"
+      },
+      {
+        "title": "The effect of downsizing-redesign strategies on business performance:                 Evidence from Australia",
+        "url": "https://journals.sagepub.com/doi/10.1177/1038411105050309",
+        "ref_id": "turn924683181search2"
+      },
+      {
+        "title": "When do Restructuring and Reconfiguration Pay? The Contingencies of Environment and Sequence",
+        "url": "https://journals.aom.org/doi/10.5465/AMBPP.2012.15752abstract",
+        "ref_id": "turn924683181search3"
+      },
+      {
+        "title": "Organization Design: Current Insights and Future Research Directions",
+        "url": "https://journals.sagepub.com/doi/10.1177/01492063241271242",
+        "ref_id": "turn924683181search4"
+      },
+      {
+        "title": "Interaction effects of restructuring decisions on operating profit following performance shocks",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148619508000295",
+        "ref_id": "turn924683181search5"
+      },
+      {
+        "title": "Business portfolio reconfiguration and firm performance: The contingency role of organizational capabilities, slack and ownership",
+        "url": "https://www.cambridge.org/core/journals/journal-of-management-and-organization/article/abs/business-portfolio-reconfiguration-and-firm-performance-the-contingency-role-of-organizational-capabilities-slack-and-ownership/EAD08A3EA15F28E59BBFB642A081B11D",
+        "ref_id": "turn924683181search6"
+      },
+      {
+        "title": "REPRINT R1702K",
+        "url": "https://www.tselubes.com/wp-content/uploads/2017/03/hbr-restructure-or-reconfigure.pdf#page=4",
+        "ref_id": "turn924683181search8"
+      }
+    ],
+    "exposed_count": 9,
+    "distinct_exposed_urls": 9,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/S-RECONFIG.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-S-SCHILKE",
+    "lane": "mechanisms",
+    "phase": "material_boundary_primary_access_search",
+    "actual_started_at_utc": "2026-12-28 09:07:08 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"On the contingent value of dynamic capabilities for competitive advantage\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2099",
+        "ref_id": "turn648220512search0"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf#page=1",
+        "ref_id": "turn648220512search6"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://experts.arizona.edu/en/publications/on-the-contingent-value-of-dynamic-capabilities-for-competitive-a/",
+        "ref_id": "turn648220512search1"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf#page=19",
+        "ref_id": "turn648220512search7"
+      },
+      {
+        "title": "On the Contingent Relationship between Dynamic Capabilities and Competitive Advantage",
+        "url": "https://journals.aom.org/doi/abs/10.5465/AMBPP.2012.14737abstract",
+        "ref_id": "turn648220512search2"
+      },
+      {
+        "title": "When do Dynamic Capabilities Lead to Competitive Advantage? The Importance of Strategic Fit",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12415",
+        "ref_id": "turn648220512search3"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/epdf/10.1002/smj.2099",
+        "ref_id": "turn648220512search4"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2099",
+        "ref_id": "turn648220512search5"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/S-SCHILKE.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O09",
+    "lane": "mechanisms",
+    "phase": "material_boundary_report_inspection",
+    "actual_started_at_utc": "2026-12-28 09:07:17 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf"
+        },
+        {
+          "ref_id": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe"
+        },
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.623"
+        },
+        {
+          "ref_id": "https://doi.org/10.1108/TLO-06-2025-0145"
+        },
+        {
+          "ref_id": "https://merit.url.edu/en/publications/dynamic-capabilities-and-firm-performance-3/"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn191700688view0"
+      },
+      {
+        "title": "Reconfiguration, Restructuring and Firm Performance: Dynamic Capabilities and Environmental Dynamism: ",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe",
+        "ref_id": "turn191700688view1"
+      },
+      {
+        "title": "Dynamic capabilities and firm performance - Ramon Llull University",
+        "url": "https://merit.url.edu/en/publications/dynamic-capabilities-and-firm-performance-3/",
+        "ref_id": "turn191700688view4"
+      }
+    ],
+    "exposed_count": 3,
+    "distinct_exposed_urls": 3,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.623",
+      "https://doi.org/10.1108/TLO-06-2025-0145"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O09.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-F03",
+    "lane": "mechanisms",
+    "phase": "targeted_report_inspection",
+    "actual_started_at_utc": "2026-12-28 09:07:22 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn191700688view0",
+          "pattern": "Data collection"
+        },
+        {
+          "ref_id": "turn191700688view0",
+          "pattern": "Competitive advantage"
+        },
+        {
+          "ref_id": "turn191700688view1",
+          "pattern": "METHODS"
+        },
+        {
+          "ref_id": "turn191700688view1",
+          "pattern": "RESULTS"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn880277792view0"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn880277792view1"
+      }
+    ],
+    "exposed_count": 2,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe",
+      "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/F03.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O10",
+    "lane": "mechanisms",
+    "phase": "material_boundary_methods_inspection",
+    "actual_started_at_utc": "2026-12-28 09:07:27 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn191700688view0",
+          "lineno": 620
+        },
+        {
+          "ref_id": "https://ora.ox.ac.uk/objects/uuid:eb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe",
+          "lineno": 300
+        },
+        {
+          "ref_id": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn518185239view0"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn518185239view2"
+      }
+    ],
+    "exposed_count": 2,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://ora.ox.ac.uk/objects/uuid%3Aeb6fb2f1-3cf9-4965-91d0-ed45cc6aa3c5/files/m28a30a62f4fbc4a5afaabc75987fabbe"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O10.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-F04",
+    "lane": "mechanisms",
+    "phase": "targeted_report_inspection",
+    "actual_started_at_utc": "2026-12-28 09:07:32 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn518185239view2",
+          "pattern": "METHODS"
+        },
+        {
+          "ref_id": "turn518185239view2",
+          "pattern": "RESULTS"
+        },
+        {
+          "ref_id": "turn191700688view0",
+          "pattern": "The potential for endogeneity"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn191700688view0",
+          "lineno": 815
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn272621432view0"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn272621432view1"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn272621432view2"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn272621432view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/F04.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O11",
+    "lane": "mechanisms",
+    "phase": "material_boundary_appraisal",
+    "actual_started_at_utc": "2026-12-28 09:07:37 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn191700688view0",
+          "lineno": 864
+        },
+        {
+          "ref_id": "turn191700688view0",
+          "lineno": 1285
+        },
+        {
+          "ref_id": "turn518185239view2",
+          "lineno": 150
+        },
+        {
+          "ref_id": "turn518185239view2",
+          "lineno": 336
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn267789021view0"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.oliverschilke.com/fileadmin/pdf/Schilke._On_the_contingent_value_of_dynamic_capabilities_for_competitive_advantage.pdf",
+        "ref_id": "turn267789021view1"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn267789021view2"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn267789021view3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 2,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O11.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O12",
+    "lane": "mechanisms",
+    "phase": "panel_identification_inspection",
+    "actual_started_at_utc": "2026-12-28 09:07:43 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn518185239view2",
+          "lineno": 164
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn114537055view0"
+      }
+    ],
+    "exposed_count": 1,
+    "distinct_exposed_urls": 1,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O12.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-DIMILIA",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:07:48 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/job.623\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+4+AND+DT+2010&link_origin=&searchDescription=Journal+of+Organizational+Behavior+%28John+Wiley+%26+Sons%2C+Inc.%29%2C+2010%2C+Vol+31%2C+Issue+4&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn101671237search0"
+      },
+      {
+        "title": "Volume 31, Issue 4 (May) (2010) — Journal of Organizational Behavior | DeepDyve",
+        "url": "https://www.deepdyve.com/browse/journals/0894-3796/2010/v31/i4?rows=10&start=0",
+        "ref_id": "turn101671237search1"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+4+AND+DT+2010&page=1&sid=ebsco%3Aocu_results%3Acache",
+        "ref_id": "turn101671237search2"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+1+AND+DT+2010&link_origin=&searchDescription=Journal+of+Organizational+Behavior+%28John+Wiley+%26+Sons%2C+Inc.%29%2C+2010%2C+Vol+31%2C+Issue+1&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn101671237search3"
+      },
+      {
+        "title": "Beyond top‐down and bottom‐up work redesign: Customizing job content through idiosyncratic deals",
+        "url": "https://app.cochat.ai/papers/10.1002/job.625",
+        "ref_id": "turn101671237search4"
+      }
+    ],
+    "exposed_count": 5,
+    "distinct_exposed_urls": 5,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-DIMILIA.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-GIROD",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:07:48 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/smj.2543\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Activating Data-Driven Effects: How Dynamic Capabilities Drive Digital Transformation in Construction Enterprises",
+        "url": "https://ascelibrary.org/doi/10.1061/JMENEA.MEENG-7709",
+        "ref_id": "turn639552781search0"
+      },
+      {
+        "title": "# SMJ Author Guidelines",
+        "url": "https://onlinelibrary.wiley.com/pb-assets/assets/10970266/SMJ-Author-Instructions-May-2026-1779825088740.pdf#page=8",
+        "ref_id": "turn639552781search9"
+      },
+      {
+        "title": "Retraction Watch - Crossref",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "ref_id": "turn639552781search1"
+      },
+      {
+        "title": "Retracted Papers Database: Crossref, OpenAlex & PubMed | Xirva",
+        "url": "https://xirva.org/guides/retracted-papers-database-and-crossmark-status/",
+        "ref_id": "turn639552781search2"
+      },
+      {
+        "title": "How do I check whether a literature review cites retracted papers?",
+        "url": "https://fonsa.elidot.com/en/answers/check-retracted-citations",
+        "ref_id": "turn639552781search3"
+      },
+      {
+        "title": "Retraction Checker: find retracted papers in a reference list | Purplelink",
+        "url": "https://purplelink.llc/tools/retraction-check/",
+        "ref_id": "turn639552781search4"
+      },
+      {
+        "title": "TUM Citation Guide",
+        "url": "https://tu-dresden.de/bu/umwelt/geo/ifk/ressourcen/dateien/downloads/TUM-Citation-Guide.pdf?lang=en#page=49",
+        "ref_id": "turn639552781search10"
+      },
+      {
+        "title": "Check If a Paper Is Retracted: Free Methods | JETIR",
+        "url": "https://jetir.org/blog_research/how-to-check-if-a-paper-is-retracted.html",
+        "ref_id": "turn639552781search5"
+      },
+      {
+        "title": "How to Check If a Study Was Retracted or Corrected Before Citing It",
+        "url": "https://www.nicheangle.com/check-retractions-corrections-before-citing-study",
+        "ref_id": "turn639552781search6"
+      },
+      {
+        "title": "OPERATIONALIZING ORGANIZATIONAL ADAPTATION IN DEAM: AN EVENT-LEVEL MEASUREMENT PROTOCOL FOR AI-AUGMENTED SOFTWARE DELIVERY",
+        "url": "https://snku.krok.edu.ua/index.php/vcheni-zapiski-universitetu-krok/en/article/view/1327",
+        "ref_id": "turn639552781search7"
+      },
+      {
+        "title": "Toward a dynamic capabilities scale: measuring organizational sensing, seizing, and transforming capacities",
+        "url": "https://ouci.dntb.gov.ua/en/works/4YoPnZq9/",
+        "ref_id": "turn639552781search8"
+      }
+    ],
+    "exposed_count": 11,
+    "distinct_exposed_urls": 11,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-GIROD.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-OH",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:07:48 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1108/TLO-06-2025-0145\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "연세대학교 교원정보 시스템 | 이름검색",
+        "url": "https://eduyonsei.yonsei.ac.kr/faculty/name_search.do?mode=view&sosokcd=&userId=gh1jwpsw1tWOROlQnary%2FQ%3D%3D",
+        "ref_id": "turn311129744search0"
+      },
+      {
+        "title": "Cited by, page 4 · Approaches for Organizational Learning: A Literature Review · CoChat",
+        "url": "https://app.cochat.ai/papers/10.1177/2158244018794224?cited_by_page=4",
+        "ref_id": "turn311129744search1"
+      },
+      {
+        "title": "Organizational learning ambidexterity and openness, as determinants of SMEs' innovation performance — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1108/ejim-05-2019-0140",
+        "ref_id": "turn311129744search2"
+      },
+      {
+        "title": "Approaches for Organizational Learning: A Literature Review — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1177/2158244018794224",
+        "ref_id": "turn311129744search3"
+      }
+    ],
+    "exposed_count": 4,
+    "distinct_exposed_urls": 4,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-OH.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-RINGOV",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:07:48 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1016/j.lrp.2017.02.005\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "Dimo Ringov | Ramon Llull University | 20 Publications | 14 Citations | Related Authors",
+        "url": "https://scispace.com/authors/dimo-ringov-3shv93dr58",
+        "ref_id": "turn955648447search0"
+      },
+      {
+        "title": "Entrepreneurial competencies and performance of Ugandan SMEs: the mediating role of firm capabilitie",
+        "url": "https://nru.uncst.go.ug/server/api/core/bitstreams/b94b45a0-9da5-44bc-a295-c235070c6b8b/content#page=15",
+        "ref_id": "turn955648447search4"
+      },
+      {
+        "title": "Kisubi, Moses Kisame; Aruo, Francis; Wakibi, Aziz; Mukyala, Veronica; Ssenyange,",
+        "url": "https://www.econstor.eu/bitstream/10419/289222/1/10.1080_23311975.2022.2115622.pdf#page=16",
+        "ref_id": "turn955648447search5"
+      },
+      {
+        "title": "The nexus between dynamic capabilities and competitive firm performance: the mediating role of open innovation",
+        "url": "https://ouci.dntb.gov.ua/en/works/4NmJNYv7/",
+        "ref_id": "turn955648447search1"
+      },
+      {
+        "title": "Liang et al.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9204422/pdf/#page=13",
+        "ref_id": "turn955648447search6"
+      },
+      {
+        "title": "Genetic algorithm modeling of European Union firms' competitive advantage — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1108/ejmbe-11-2021-0314",
+        "ref_id": "turn955648447search2"
+      },
+      {
+        "title": "Items where Year is 2017 - WRAP: Warwick Research Archive Portal",
+        "url": "https://wrap.warwick.ac.uk/view/year/2017.html",
+        "ref_id": "turn955648447search3"
+      },
+      {
+        "title": "608.docx",
+        "url": "https://ieomsociety.org/brazil2020/papers/608.pdf#page=8",
+        "ref_id": "turn955648447search7"
+      }
+    ],
+    "exposed_count": 8,
+    "distinct_exposed_urls": 8,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-RINGOV.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-N-SCHILKE",
+    "lane": "mechanisms",
+    "phase": "notice_replication_validation_check",
+    "actual_started_at_utc": "2026-12-28 09:07:48 UTC",
+    "engine": "System1",
+    "tool": "search_service_web_run",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/smj.2099\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://experts.arizona.edu/en/publications/on-the-contingent-value-of-dynamic-capabilities-for-competitive-a/",
+        "ref_id": "turn831196188search0"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2099",
+        "ref_id": "turn831196188search1"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/pdf/10.1002/smj.2099",
+        "ref_id": "turn831196188search2"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/abs/10.1002/smj.2099?=%3Futm_source%3Dblog%26utm_campaign%3Dprojeto%2Bblog%26utm_medium%3DBasics+of+UX%3A+Fundamentos+do+UX",
+        "ref_id": "turn831196188search3"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://www.mendeley.com/catalogue/80fdc06b-f6a4-3020-aaba-7ee40d84c594/",
+        "ref_id": "turn831196188search4"
+      },
+      {
+        "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2099",
+        "ref_id": "turn831196188search5"
+      },
+      {
+        "title": "Recent papers in Strategic Management Journal | MetaTOC",
+        "url": "https://metatoc.com/journals/1738-strategic-management-journal",
+        "ref_id": "turn831196188search6"
+      }
+    ],
+    "exposed_count": 7,
+    "distinct_exposed_urls": 7,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/N-SCHILKE.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-O13",
+    "lane": "mechanisms",
+    "phase": "seed_institutional_fulltext_access",
+    "actual_started_at_utc": "2026-12-28 09:11:32 UTC",
+    "engine": null,
+    "tool": "search_service_web_run",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656"
+        },
+        {
+          "ref_id": "https://researchconnect.suny.edu/en/publications/too-much-of-a-good-thing-absorptive-capacity-firm-performance-and/"
+        },
+        {
+          "ref_id": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/A-relational-model-of-how-high-performance/9924084957401921?institution=01BRAND_INST&recordUsage=false&skipUsageReporting=true"
+        }
+      ],
+      "response_length": "long"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Dynamic-Capabilities-and-Organizational-Performance-A/991005932568702656",
+      "https://researchconnect.suny.edu/en/publications/too-much-of-a-good-thing-absorptive-capacity-firm-performance-and/",
+      "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/A-relational-model-of-how-high-performance/9924084957401921?institution=01BRAND_INST&recordUsage=false&skipUsageReporting=true"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/O13.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-P01",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28T08:59:22.662862+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/joms.12213",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "HTTP Error 403: Forbidden"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-P01.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-P02",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28T08:59:26.577195+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2026",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "HTTP Error 403: Forbidden"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-P02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-P03",
+    "lane": "mechanisms",
+    "phase": "source_inspection",
+    "actual_started_at_utc": "2026-12-28T08:59:30.080744+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://pubsonline.informs.org/doi/10.1287/orsc.1090.0446",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [
+      "HTTP Error 403: Forbidden"
+    ],
+    "http_status": null,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-P03.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-C-P01",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28T08:59:59.614296+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://ideas.repec.org/a/bla/jomstd/v53y2016i8p1348-1380.html",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": 200,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-C-P01.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-C-P02",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28T09:00:03.823570+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://ideas.repec.org/a/bla/stratm/v34y2013i5p622-633.html",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": 200,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-C-P02.json",
+    "raw_not_for_public_distribution": true
+  },
+  {
+    "event_id": "MECH-HTTP-C-P03",
+    "lane": "mechanisms",
+    "phase": "citation_lists",
+    "actual_started_at_utc": "2026-12-28T09:00:07.120975+00:00",
+    "engine": null,
+    "tool": "urllib.request",
+    "request": {
+      "url": "https://ideas.repec.org/a/inm/ororsc/v21y2010i2p490-506.html",
+      "method": "GET"
+    },
+    "exposed_result_metadata": [],
+    "exposed_count": 0,
+    "distinct_exposed_urls": 0,
+    "rank_status": "provider rank not supplied; exposure order retained",
+    "errors": [],
+    "http_status": 200,
+    "raw_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/mechanisms/raw/HTTP-C-P03.json",
+    "raw_not_for_public_distribution": true
+  }
+]

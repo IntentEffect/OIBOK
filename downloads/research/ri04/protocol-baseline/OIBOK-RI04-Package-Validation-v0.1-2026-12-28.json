@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "initiative": "RI-04",
+  "package_version": "0.1",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "source_commit": "2642622747ec5834ccf19371d1524fbf15b5f2ba",
+  "status": "Initiation package assembly, content consistency and PDF checks passed; formal review remains unexecuted",
+  "checks": [
+    {
+      "check": "pinned_baseline",
+      "passed": true,
+      "detail": "All 21 local documents match the pinned remote Git tree and carry SHA-256 fingerprints."
+    },
+    {
+      "check": "historical_lead_records_preserved",
+      "passed": true,
+      "detail": "RI03-R098 formal retained lead and RI03-R162 possible lead keep exact earlier records and distinct dispositions."
+    },
+    {
+      "check": "open_records_preserved",
+      "passed": true,
+      "detail": "14 core and 10 conditional mappings retain exact source records; 28 integrated questions and 173 source items remain baseline counts."
+    },
+    {
+      "check": "twelve_sources_and_mapping",
+      "passed": true,
+      "detail": "M01–M05, P01–P05, L01–L02; P03 Gittell, P04 Bloom, P05 Lou."
+    },
+    {
+      "check": "source_csv_matches_json",
+      "passed": true,
+      "detail": "Every CSV cell matches the corresponding JSON field after explicit null/list serialisation."
+    },
+    {
+      "check": "provisional_status",
+      "passed": true,
+      "detail": "No seed is relabelled as an included or fully appraised main-review study."
+    },
+    {
+      "check": "access_classes_exact",
+      "passed": true,
+      "detail": "Detailed preparation access classifications are retained exactly."
+    },
+    {
+      "check": "unresolved_l01_metadata",
+      "passed": true,
+      "detail": "Candidate DOI is separately marked unverified; historical unresolved fields are not overwritten."
+    },
+    {
+      "check": "exact_query_matrix",
+      "passed": true,
+      "detail": "All 24 strings are extracted verbatim from QUERY: lines and keep Q01–Q24 order."
+    },
+    {
+      "check": "single_engine_and_cap",
+      "passed": true,
+      "detail": "System1 only; 20 distinct exposed URLs each; 480 retained-event maximum; no execution claimed."
+    },
+    {
+      "check": "citation_seed_set",
+      "passed": true,
+      "detail": "The seven citation seeds exactly match the plan; checkpoint 200 is not a silent truncation rule."
+    },
+    {
+      "check": "blank_Search-Execution-Template",
+      "passed": true,
+      "detail": "44 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Screening-Template",
+      "passed": true,
+      "detail": "46 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Study-Extraction-Template",
+      "passed": true,
+      "detail": "115 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Appraisal-Template",
+      "passed": true,
+      "detail": "34 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Amendment-Template",
+      "passed": true,
+      "detail": "23 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Citation-Queue-Template",
+      "passed": true,
+      "detail": "39 unique headers; no data rows."
+    },
+    {
+      "check": "blank_Claim-Ledger-Template",
+      "passed": true,
+      "detail": "46 unique headers; no data rows."
+    },
+    {
+      "check": "null_performance_card",
+      "passed": true,
+      "detail": "50 null fields; no example, score, threshold or case result."
+    },
+    {
+      "check": "preparation_log_sanitised",
+      "passed": true,
+      "detail": "Recursive whitelist check excludes raw result/content/text/abstract/full-text body fields."
+    },
+    {
+      "check": "root_timestamps_not_invented",
+      "passed": true,
+      "detail": "Root calls retain client date with null exact timestamps."
+    },
+    {
+      "check": "formal_counts_zero",
+      "passed": true,
+      "detail": "Preparation activity is separate from all formal-review and field-work counts."
+    },
+    {
+      "check": "method_references_resolved",
+      "passed": true,
+      "detail": "Five bibliographic entries appended in protocol §16; root-authored sections remain outside builder edit scope."
+    },
+    {
+      "check": "baseline_files_still_unchanged",
+      "passed": true,
+      "detail": "No baseline repository content changed during assembly."
+    }
+  ],
+  "all_passed": true,
+  "baseline_documents": 21,
+  "preparation_sources": 12,
+  "planned_core_queries": 24,
+  "core_url_event_cap": 480,
+  "citation_generation_seeds": [
+    "M01",
+    "M02",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "L02"
+  ],
+  "citation_new_candidate_checkpoint": 200,
+  "formal_core_queries_executed": 0,
+  "main_review_inclusions": 0,
+  "completed_full_ri04_appraisals": 0,
+  "new_oibok_field_observations": 0,
+  "completed_evidence_review": false,
+  "preregistered": false,
+  "independent_human_review_completed": false,
+  "repository_modified": false,
+  "library_saved_by_builder": false,
+  "pdf_or_zip_created_by_builder": false,
+  "intended_bundle_files_checked": [
+    "OIBOK-RI04-Amendment-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Appraisal-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Baseline-Manifest-v0.1-2026-12-28.json",
+    "OIBOK-RI04-Citation-Queue-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Claim-Ledger-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Evidence-Search-Plan-v0.1-2026-12-28.md",
+    "OIBOK-RI04-Performance-Card-Template-v0.1-2026-12-28.json",
+    "OIBOK-RI04-Preparation-Search-and-Access-Log-v0.1-2026-12-28.json",
+    "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Preparation-Source-Register-v0.1-2026-12-28.json",
+    "OIBOK-RI04-Research-Protocol-v0.1-2026-12-28.md",
+    "OIBOK-RI04-Screening-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Search-Execution-Template-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Search-Matrix-v0.1-2026-12-28.csv",
+    "OIBOK-RI04-Sources-and-Baseline-v0.1-2026-12-28.md",
+    "OIBOK-RI04-Study-Extraction-Template-v0.1-2026-12-28.csv",
+    "README.md"
+  ],
+  "preparation_operation_counts": {
+    "system1_search_query": 8,
+    "system2_search_query": 5,
+    "open": 21,
+    "click": 1,
+    "find": 1,
+    "web_tool_calls": 13,
+    "query_strings": 13,
+    "search_bearing_calls": 8,
+    "formal_core_queries_executed": 0,
+    "main_review_inclusions": 0,
+    "completed_full_appraisals": 0,
+    "retained_response_locator_records": 60
+  },
+  "package_frozen_at_utc": "2026-12-28 08:13:40 UTC",
+  "freeze_is_preregistration": false,
+  "final_document_checks": {
+    "performed_by": "AI-assisted preparation and verification",
+    "independent_human_review": false,
+    "source_fingerprints_match_pdf": true,
+    "exact_query_matrix_matches_search_plan": true,
+    "blank_formal_templates_verified": true,
+    "pdf_filename": "OIBOK-RI04-Protocol-and-Search-Plan-v0.1-2026-12-28.pdf",
+    "pdf_sha256": "eaac3088563d6e40bcd1ae0c4b25f061636ba0f9718a980a75478e3d57b1e6c2",
+    "pdf_pages": 25,
+    "pdf_clickable_links": 127,
+    "pdf_outline_entries": 34,
+    "pdf_content_checks": "All source content units, 24 query strings, 12 source IDs and expected link targets present",
+    "pdf_geometry_checks": "No text outside page bounds",
+    "visual_review": {
+      "status": "passed",
+      "contact_sheet_pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "readable_scale_pages_reviewed": [
+        1,
+        2,
+        3,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        24,
+        25
+      ],
+      "checks": [
+        "Cover metadata and preparation status are legible.",
+        "TOC and all 34 outline destinations match the body.",
+        "Query labels and wrapped monospace text are separated without background overlap.",
+        "Reference entries and source-baseline tables are readable and complete.",
+        "No clipped content, overlapping text, orphaned query-group headings or near-empty overflow pages remain."
+      ],
+      "renderer_corrections": [
+        "Suppressed non-content HTML bibliography marker comments.",
+        "Set bibliography-specific typography to avoid a short overflow page.",
+        "Adjusted baseline/version/source column widths and compact source table padding.",
+        "Kept each query-group heading with its first label and query.",
+        "Corrected query-box padding and spacing to avoid label overlap.",
+        "Adjusted search-plan paragraph spacing to fit its closing section."
+      ],
+      "inputs_changed": false,
+      "review_scope": "AI-assisted internal layout and completeness review; no substantive or independent methodological review."
+    }
+  }
+}

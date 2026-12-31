@@ -1,0 +1,13 @@
+﻿lane,seed_id,core_retrieved,core_occurrence_ids,known_item_fallback_event,study_id
+direct,L01,true,"[""D-Q04-01""]",,RI04-D-S01
+direct,L02,true,"[""D-Q03-01""]",,RI04-D-S02
+mechanisms,P01,true,"[""MECH-Q06-01"",""MECH-Q06-08""]",,MECH-P01
+mechanisms,P02,false,[],MECH-K-P02,MECH-P02
+mechanisms,P03,false,[],MECH-K-P03,MECH-P03
+mechanisms,P05,true,"[""MECH-Q08-02""]",,MECH-P05
+interventions,P04,true,"[""I-Q11-01"",""I-Q11-06"",""I-Q11-08""]",I-S01,I01
+methods,M01,false,[],METHODS-K01,RI04-M01
+methods,M02,true,"[""Q13-S01"",""Q13-S07"",""Q13-S09"",""Q15-S05"",""Q15-S10""]",,RI04-M02
+methods,M03,false,[],METHODS-K03,RI04-M03
+methods,M04,false,[],METHODS-K04,RI04-M04
+methods,M05,false,[],METHODS-K05,RI04-M05

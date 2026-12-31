@@ -290,7 +290,8 @@ for (const page of workingResearchPages) {
   errors.push(`Working research: incorrect visible release label at ${page.path}`);
 }
 const outcomeUpdate = catalogue.documents.find(doc => doc.html_url === info.siteUrl + '/tools/outcome-and-learning/');
-if (!outcomeUpdate || outcomeUpdate.kind !== 'practice-tool-update' || outcomeUpdate.component_version !== '0.2' || outcomeUpdate.toolkit_version !== null || outcomeUpdate.based_on_toolkit_edition !== '0.1')
+const outcomePage = expectedPages.find(page => page.path === '/tools/outcome-and-learning/');
+if (!outcomeUpdate || outcomeUpdate.kind !== 'practice-tool-update' || outcomeUpdate.component_version !== outcomePage?.component_version || outcomeUpdate.repository_path !== outcomePage?.source || outcomeUpdate.toolkit_version !== null || outcomeUpdate.based_on_toolkit_edition !== '0.1')
  errors.push('Outcome record: update must not masquerade as a complete toolkit edition');
 const workingRegisterPage = expectedPages.find(page => page.path === '/research/propositions/working/');
 const workingRegisterText = fs.readFileSync(path.join(root, workingRegisterPage.source), 'utf8');

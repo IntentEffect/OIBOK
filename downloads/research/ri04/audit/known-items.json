@@ -1,0 +1,260 @@
+[
+  {
+    "lane": "direct",
+    "seed_id": "L01",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "D-Q04-01"
+    ],
+    "known_item_fallback_event": null,
+    "study_id": "RI04-D-S01",
+    "original_metadata": {
+      "lead_id": "L01",
+      "study_id": "RI04-D-S01",
+      "core_retrieved": true,
+      "core_occurrences": [
+        "D-Q04-01"
+      ],
+      "known_item_fallback_required": false,
+      "identity": "Nurse WFC/OI study; journal-year/DOI uncertainty retained."
+    }
+  },
+  {
+    "lane": "direct",
+    "seed_id": "L02",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "D-Q03-01"
+    ],
+    "known_item_fallback_event": null,
+    "study_id": "RI04-D-S02",
+    "original_metadata": {
+      "lead_id": "L02",
+      "study_id": "RI04-D-S02",
+      "core_retrieved": true,
+      "core_occurrences": [
+        "D-Q03-01"
+      ],
+      "known_item_fallback_required": false,
+      "additional_exact_title_event": "RI04-D-S01",
+      "purpose": "Access and citation discovery, not a recovery of an absent core seed."
+    }
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P01",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "MECH-Q06-01",
+      "MECH-Q06-08"
+    ],
+    "known_item_fallback_event": null,
+    "study_id": "MECH-P01",
+    "original_metadata": {
+      "seed_id": "P01",
+      "record_id": "MECH-P01",
+      "core_retrieved": true,
+      "core_occurrences": [
+        "MECH-Q06-01",
+        "MECH-Q06-08"
+      ],
+      "known_item_query_event": null,
+      "match": "Title and DOI 10.1111/joms.12213",
+      "inspection": "Publisher abstract and complete visible references; full methods not accessible",
+      "disposition": "included_claim_bounded"
+    }
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P02",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "MECH-K-P02",
+    "study_id": "MECH-P02",
+    "original_metadata": {
+      "seed_id": "P02",
+      "record_id": "MECH-P02",
+      "core_retrieved": false,
+      "core_occurrences": [],
+      "known_item_query_event": "MECH-K-P02",
+      "match": "Title and DOI 10.1002/smj.2026",
+      "inspection": "Publisher abstract and complete visible references; full methods not accessible",
+      "disposition": "included_claim_bounded"
+    }
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P03",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "MECH-K-P03",
+    "study_id": "MECH-P03",
+    "original_metadata": {
+      "seed_id": "P03",
+      "record_id": "MECH-P03",
+      "core_retrieved": false,
+      "core_occurrences": [],
+      "known_item_query_event": "MECH-K-P03",
+      "match": "Title and DOI 10.1287/orsc.1090.0446",
+      "inspection": "Publisher/institutional abstract and metadata; publisher reference and citing-list headings did not expose lists",
+      "disposition": "included_claim_bounded"
+    }
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P05",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "MECH-Q08-02"
+    ],
+    "known_item_fallback_event": null,
+    "study_id": "MECH-P05",
+    "original_metadata": {
+      "seed_id": "P05",
+      "record_id": "MECH-P05",
+      "core_retrieved": true,
+      "core_occurrences": [
+        "MECH-Q08-02"
+      ],
+      "known_item_query_event": null,
+      "match": "Title and DOI 10.1111/joms.13074",
+      "inspection": "Publisher methods, measures, results and limitations inspected; supplement item bank not inspected",
+      "disposition": "included_claim_bounded"
+    }
+  },
+  {
+    "lane": "interventions",
+    "seed_id": "P04",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "I-Q11-01",
+      "I-Q11-06",
+      "I-Q11-08"
+    ],
+    "known_item_fallback_event": "I-S01",
+    "study_id": "I01",
+    "original_metadata": {
+      "seed": "P04",
+      "title": "Does Management Matter? Evidence from India",
+      "authors": [
+        "Nicholas Bloom",
+        "Benn Eifert",
+        "Aprajit Mahajan",
+        "David McKenzie",
+        "John Roberts"
+      ],
+      "year": 2013,
+      "doi": "10.1093/qje/qjs044",
+      "core_retrieved": true,
+      "core_events": [
+        "I-Q11"
+      ],
+      "retrieval_records": [
+        "I-Q11-01",
+        "I-Q11-06",
+        "I-Q11-08"
+      ],
+      "final_version_verified": true,
+      "publisher_url": "https://academic.oup.com/qje/article/128/1/1/1838606",
+      "fulltext_url": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf",
+      "version_note": "2010/2011 working-paper estimates differ from final 2013 estimate; same experiment, not independent replications",
+      "doi_title_check_event": "I-S01",
+      "correction_replication_query_event": "I-V01",
+      "status": "retrieved final primary report",
+      "study_id": "I01",
+      "timestamp_utc": "2026-12-28T09:17:01.893396+00:00"
+    }
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M01",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K01",
+    "study_id": "RI04-M01",
+    "original_metadata": {
+      "seed_id": "M01",
+      "study_id": "RI04-M01",
+      "core_retrieved": false,
+      "core_occurrence_ids": [],
+      "known_item_fallback_event": "METHODS-K01",
+      "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+    }
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M02",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "Q13-S01",
+      "Q13-S07",
+      "Q13-S09",
+      "Q15-S05",
+      "Q15-S10"
+    ],
+    "known_item_fallback_event": null,
+    "study_id": "RI04-M02",
+    "original_metadata": {
+      "seed_id": "M02",
+      "study_id": "RI04-M02",
+      "core_retrieved": true,
+      "core_occurrence_ids": [
+        "Q13-S01",
+        "Q13-S07",
+        "Q13-S09",
+        "Q15-S05",
+        "Q15-S10"
+      ],
+      "known_item_fallback_event": null,
+      "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+    }
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M03",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K03",
+    "study_id": "RI04-M03",
+    "original_metadata": {
+      "seed_id": "M03",
+      "study_id": "RI04-M03",
+      "core_retrieved": false,
+      "core_occurrence_ids": [],
+      "known_item_fallback_event": "METHODS-K03",
+      "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+    }
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M04",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K04",
+    "study_id": "RI04-M04",
+    "original_metadata": {
+      "seed_id": "M04",
+      "study_id": "RI04-M04",
+      "core_retrieved": false,
+      "core_occurrence_ids": [],
+      "known_item_fallback_event": "METHODS-K04",
+      "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+    }
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M05",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K05",
+    "study_id": "RI04-M05",
+    "original_metadata": {
+      "seed_id": "M05",
+      "study_id": "RI04-M05",
+      "core_retrieved": false,
+      "core_occurrence_ids": [],
+      "known_item_fallback_event": "METHODS-K05",
+      "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+    }
+  }
+]

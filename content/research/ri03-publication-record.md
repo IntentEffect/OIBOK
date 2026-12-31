@@ -37,7 +37,7 @@ The [integration decisions](/research/ri03-integration/) contain the detailed ma
 | Propositions | [0.4](/research/propositions/working/) | [RI-01 working 0.3](/research/propositions/archive/0-3/) |
 | Cross-chapter traceability | [0.4](/research/traceability/working/) | [RI-02 working 0.3](/research/traceability/archive/0-3/) |
 | Open questions | [0.5](/research/open-questions/working/) | [RI-02 working 0.4](/research/open-questions/archive/0-4/) |
-| Guide, Companion and Silvergum | [Draft 0.7.8](/guide/) | Draft 0.7.7 downloads and all earlier issued editions |
+| Guide, Companion and Silvergum | [Archived draft 0.7.8, PDF](/downloads/guide/OIBOK-Guide-Draft-0.7.8.pdf) | Draft 0.7.7 downloads and all earlier issued editions |
 
 The publication baseline is commit [89ecb73be8f1dfd651ea32756aa76609da2b88d9](https://github.com/IntentEffect/OIBOK/commit/89ecb73be8f1dfd651ea32756aa76609da2b88d9). Before integration, all 483 tracked files in the local publication snapshot were reconciled to the remote Git objects. The original imported-source fingerprints, research-release files, 182 proposition source rows, existing identifiers and evidence grades are preserved. The current inventory remains 437 failure modes, 205 quality IDs, 97 indicator groups and 253 semantic indicators.
 

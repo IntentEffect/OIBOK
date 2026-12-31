@@ -1,0 +1,2444 @@
+[
+  {
+    "event_id": "METHODS-C02",
+    "query_id": null,
+    "phase": "citation_access_and_full_text",
+    "timestamp_utc": "2026-12-28 09:01:58 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://journals.sagepub.com/doi/10.1177/0149206308330560"
+        },
+        {
+          "ref_id": "turn330180532search7"
+        },
+        {
+          "ref_id": "turn322641761search4"
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn372917476view0",
+          "id": 57
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-C02-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice - Pierre J. Richard, Timothy M. Devinney, George S. Yip, Gerry Johnson, 2009",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206308330560",
+        "ref_id": "turn529207448view0"
+      },
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn529207448view1"
+      },
+      {
+        "title": "EconPapers: Crossroads---Organizational Performance as a Dependent Variable",
+        "url": "https://econpapers.repec.org/article/inmororsc/v_3a8_3ay_3a1997_3ai_3a6_3ap_3a698-706.htm",
+        "ref_id": "turn529207448view2"
+      },
+      {
+        "title": "Crossroads—Organizational Performance as a Dependent Variable",
+        "url": "https://pubsonline.informs.org/doi/epdf/10.1287/orsc.8.6.698",
+        "ref_id": "turn529207448view3"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-C03",
+    "query_id": null,
+    "phase": "citation_list_access",
+    "timestamp_utc": "2026-12-28 09:03:19 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn529207448view0",
+          "lineno": 40
+        },
+        {
+          "ref_id": "turn529207448view0",
+          "lineno": 400
+        },
+        {
+          "ref_id": "turn529207448view0",
+          "lineno": 750
+        },
+        {
+          "ref_id": "turn529207448view0",
+          "lineno": 1040
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn529207448view2",
+          "id": 22
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-C03-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "EconPapers: Citations to Crossroads---Organizational Performance as a Dependent Variable",
+        "url": "https://econpapers.repec.org/scripts/showcites.pf?h=repec%3Ainm%3Aororsc%3Av%3A8%3Ay%3A1997%3Ai%3A6%3Ap%3A698-706 ; rewritten summary of https://econpapers.repec.org/scripts/showcites.pf?h=repec:inm:ororsc:v:8:y:1997:i:6:p:698-706",
+        "ref_id": "turn615916339view4"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-C04",
+    "query_id": null,
+    "phase": "backward_citation_access",
+    "timestamp_utc": "2026-12-28 09:04:33 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn529207448view1",
+          "lineno": 4890
+        },
+        {
+          "ref_id": "turn529207448view1",
+          "lineno": 5040
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-C04-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn912728375view0"
+      },
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn912728375view1"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-C05",
+    "query_id": null,
+    "phase": "citation_fallback",
+    "timestamp_utc": "2026-12-28 09:04:33 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Measuring Organizational Performance: Towards Methodological Best Practice\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-C05-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 11,
+    "distinct_search_exposed_urls": 11,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/0149206308330560",
+        "ref_id": "turn428524099search0"
+      },
+      {
+        "title": "Measuring organizational performance: Towards methodological best practice",
+        "url": "https://opus.lib.uts.edu.au/handle/10453/10286",
+        "ref_id": "turn428524099search1"
+      },
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://pure.eur.nl/en/publications/measuring-organizational-performance-towards-methodological-best-/",
+        "ref_id": "turn428524099search2"
+      },
+      {
+        "title": "Measuring organizational performance: Towards methodological best practice",
+        "url": "https://research.manchester.ac.uk/en/publications/measuring-organizational-performance-towards-methodological-best-/",
+        "ref_id": "turn428524099search3"
+      },
+      {
+        "title": "Journal of Management OnlineFirst, published on February 6, 2009 as doi:10.1177/0149206308330560",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=6dde1399baf2f7bdb23a9e1f1a73fb321fa04b29&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn428524099search8"
+      },
+      {
+        "title": "# Journal of Management",
+        "url": "https://businessmanagementphd.wordpress.com/wp-content/uploads/2014/11/richard-et-al-2009-measuring-organizational-performance-jm.pdf#page=1",
+        "ref_id": "turn428524099search9"
+      },
+      {
+        "title": "# Measuring Organizational Performance: Towards Methodological Best Practice†",
+        "url": "https://businessmanagementphd.wordpress.com/wp-content/uploads/2014/11/richard-et-al-2009-measuring-organizational-performance-jm.pdf#page=2",
+        "ref_id": "turn428524099search10"
+      },
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://repub.eur.nl/pub/19615/",
+        "ref_id": "turn428524099search4"
+      },
+      {
+        "title": "Measuring organizational performance: towards methodological best practice",
+        "url": "https://research.lancaster-university.uk/en/publications/measuring-organizational-performance-towards-methodological-best-/",
+        "ref_id": "turn428524099search5"
+      },
+      {
+        "title": "Measuring Organizational Performance as a Dependent Variable: Towards Methodological Best Practice",
+        "url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID814285_code283089.pdf?abstractid=814285&mirid=1",
+        "ref_id": "turn428524099search6"
+      },
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://www.researchgate.net/publication/228133369_Measuring_Organizational_Performance_Towards_Methodological_Best_Practice",
+        "ref_id": "turn428524099search7"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-K01",
+    "query_id": null,
+    "phase": "known_item",
+    "timestamp_utc": "2026-12-28 09:00:59 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Organizational Performance as a Dependent Variable\" \"March\" \"Sutton\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-K01-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Organizational Performance as a Dependent Variable | Stanford Graduate School of Business",
+        "url": "https://www.gsb.stanford.edu/faculty-research/research/publications/organizational-performance-dependent-variable",
+        "ref_id": "turn322641761search0"
+      },
+      {
+        "title": "Crossroads---Organizational Performance as a Dependent Variable",
+        "url": "https://ideas.repec.org/a/inm/ororsc/v8y1997i6p698-706.html",
+        "ref_id": "turn322641761search1"
+      },
+      {
+        "title": "Robert Sutton's Profile | Stanford Profiles",
+        "url": "https://profiles.stanford.edu/robert-sutton?tab=bio",
+        "ref_id": "turn322641761search2"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Sutton%2C+Robert+I.&link_origin=&searchDescription=Sutton%2C+Robert+I.&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn322641761search3"
+      },
+      {
+        "title": "Crossroads---Organizational Performance as a Dependent Variable",
+        "url": "https://econpapers.repec.org/article/inmororsc/v_3a8_3ay_3a1997_3ai_3a6_3ap_3a698-706.htm",
+        "ref_id": "turn322641761search4"
+      },
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://www.researchgate.net/publication/228133369_Measuring_Organizational_Performance_Towards_Methodological_Best_Practice",
+        "ref_id": "turn322641761search5"
+      },
+      {
+        "title": "Richard et al. / Organizational Performance 719",
+        "url": "https://businessmanagementphd.wordpress.com/wp-content/uploads/2014/11/richard-et-al-2009-measuring-organizational-performance-jm.pdf#page=3",
+        "ref_id": "turn322641761search7"
+      },
+      {
+        "title": "Measuring Organizational Performance: A Case for Subjective Measures",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12126",
+        "ref_id": "turn322641761search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-K03",
+    "query_id": null,
+    "phase": "known_item",
+    "timestamp_utc": "2026-12-28 09:00:59 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Measurement of Business Performance in Strategy Research: A Comparison of Approaches\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-K03-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches",
+        "url": "https://journals.aom.org/doi/10.5465/amr.1986.4283976",
+        "ref_id": "turn707210219search0"
+      },
+      {
+        "title": "On the measurement of business performance in strategy research : a comparison of approaches",
+        "url": "https://www.ideals.illinois.edu/items/29400/bitstreams/97934/data.pdf#page=7",
+        "ref_id": "turn707210219search6"
+      },
+      {
+        "title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1504502",
+        "ref_id": "turn707210219search1"
+      },
+      {
+        "title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches",
+        "url": "https://bishtref.com/articles/10.2307/258398",
+        "ref_id": "turn707210219search2"
+      },
+      {
+        "title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches.",
+        "url": "https://openurl.ebsco.com/contentitem/gcd%3A4283976?crl=c&id=ebsco%3Agcd%3A4283976&jrnl=03637425&sid=ebsco%3Aplink%3Acrawler-gcd",
+        "ref_id": "turn707210219search3"
+      },
+      {
+        "title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches",
+        "url": "https://journals.aom.org/doi/10.5465/AMR.1986.4283976",
+        "ref_id": "turn707210219search4"
+      },
+      {
+        "title": "Measurement of Business Performance in Strategy Re | PDF | Strategic Management | Data",
+        "url": "https://www.scribd.com/document/716346096/Measurement-of-Business-Performance-in-Strategy-Re",
+        "ref_id": "turn707210219search5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-K04",
+    "query_id": null,
+    "phase": "known_item",
+    "timestamp_utc": "2026-12-28 09:00:59 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Functional Relations Among Constructs in the Same Content Domain at Different Levels of Analysis\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-K04-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Functional relations among constructs in the same content domain at different levels of analysis: A typology of composition models",
+        "url": "https://smusg.elsevierpure.com/en/publications/functional-relations-among-constructs-in-the-same-content-domain-/",
+        "ref_id": "turn484848424search1"
+      },
+      {
+        "title": "Journal of Applied Psychology",
+        "url": "https://www.phdgps.com/_files/ugd/db3e44_531534843e7b4d9a984ae688b5b14c96.pdf#page=1",
+        "ref_id": "turn484848424search7"
+      },
+      {
+        "title": "Functional relations among constructs in the same content domain at different levels of analysis: A typology of composition models.",
+        "url": "https://openurl.ebsco.com/contentitem/pdh%3A1998-01190-008?crl=c&id=ebsco%3Apdh%3A1998-01190-008&sid=ebsco%3Aplink%3Ascholar",
+        "ref_id": "turn484848424search2"
+      },
+      {
+        "title": "Functional relations among constructs in the same content domain at different levels of analysis: A typology of composition models",
+        "url": "https://www.academia.edu/81876020/Functional_relations_among_constructs_in_the_same_content_domain_at_different_levels_of_analysis_A_typology_of_composition_models",
+        "ref_id": "turn484848424search4"
+      },
+      {
+        "title": "Functional relations among constructs in the same content domain at different levels of analysis: A typology of composition models.",
+        "url": "https://phds.io/papers/01KXSQ11ATKRRQKK2R4VVFRZSJ",
+        "ref_id": "turn484848424search5"
+      },
+      {
+        "title": "Levels of Analysis",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118785317.weom110065",
+        "ref_id": "turn484848424search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-K05",
+    "query_id": null,
+    "phase": "known_item",
+    "timestamp_utc": "2026-12-28 09:00:59 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"A Critique of the Cross-Lagged Panel Model\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-K05-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "A critique of the cross-lagged panel model.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25822208/",
+        "ref_id": "turn291333810search0"
+      },
+      {
+        "title": "Psychological Methods",
+        "url": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf#page=2",
+        "ref_id": "turn291333810search4"
+      },
+      {
+        "title": "A critique of the cross-lagged panel model",
+        "url": "https://research-portal.uu.nl/en/publications/a-critique-of-the-cross-lagged-panel-model/",
+        "ref_id": "turn291333810search1"
+      },
+      {
+        "title": "University of Amsterdam",
+        "url": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf#page=1",
+        "ref_id": "turn291333810search5"
+      },
+      {
+        "title": "A critique of the cross-lagged panel model | JoVE Visualize",
+        "url": "https://visualize.jove.com/25822208-a-critique-of-the-cross-lagged-panel-model",
+        "ref_id": "turn291333810search2"
+      },
+      {
+        "title": "A critique of the cross-lagged panel model",
+        "url": "https://dare.uva.nl/id/beddfba2-8f40-4d05-97cd-c42808debe04",
+        "ref_id": "turn291333810search3"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-M19",
+    "query_id": null,
+    "phase": "primary_appraisal_and_notice_check",
+    "timestamp_utc": "2026-12-28 09:12:10 UTC",
+    "engine": "System1",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn237567425search3"
+        }
+      ],
+      "system1_search_query": [
+        {
+          "q": "\"10.1002/smj.3476\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-M19-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/abs/10.1002/smj.3476",
+        "ref_id": "turn681520619search0"
+      },
+      {
+        "title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.3476",
+        "ref_id": "turn681520619search1"
+      },
+      {
+        "title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3476",
+        "ref_id": "turn681520619search2"
+      },
+      {
+        "title": "Meta‐analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://www.researchgate.net/publication/365655668_Meta-analysis_of_the_corporate_planning-organizational_performance_relationship_A_research_note",
+        "ref_id": "turn681520619search3"
+      },
+      {
+        "title": "Meta‐analysis of the corporate planning–organizational performance relationship: A research note - vLex United States | vLex (Part of Clio)",
+        "url": "https://law-journals-books.vlex.com/vid/metaanalysis-of-the-corporate-1049451286",
+        "ref_id": "turn681520619search4"
+      },
+      {
+        "title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smj.3476?af=R",
+        "ref_id": "turn681520619search5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M06",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/1094428112470007\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M06-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Exploring the Dimensions of Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/10.1177/1094428112470007",
+        "ref_id": "turn111716247search0"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance: A Construct Validity Study",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2073275",
+        "ref_id": "turn111716247search1"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance: A Construct Validity Study",
+        "url": "https://research.rug.nl/en/publications/exploring-the-dimensions-of-organizational-performance-a-construc/",
+        "ref_id": "turn111716247search2"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+10944281+AND+DT+2013+AND+VI+16+AND+IP+1&sid=ebsco%3Aocu_results%3Asitemap",
+        "ref_id": "turn111716247search3"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance: A Construct Validity Study",
+        "url": "https://fis.uni-bamberg.de/entities/publication/8bba3d68-f3af-4bb9-b409-c83bcd9b7bdc",
+        "ref_id": "turn111716247search4"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance A Construct Validity Study",
+        "url": "https://scispace.com/papers/exploring-the-dimensions-of-organizational-performance-a-1xgakvmptn?citations_page=16",
+        "ref_id": "turn111716247search5"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance: A Construct Validity Study",
+        "url": "https://mas.wiwi.uni-due.de/research/publikationen/exploring-the-dimensions-of-organizational-performance-a-construct-validity-study-17542/",
+        "ref_id": "turn111716247search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M07",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1016/j.jbusres.2021.01.012\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M07-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Organizational performance as a set of four dimensions: An empirical analysis",
+        "url": "https://econpapers.repec.org/article/eeejbrese/v_3a127_3ay_3a2021_3ai_3ac_3ap_3a45-65.htm",
+        "ref_id": "turn532171877search0"
+      },
+      {
+        "title": "Journal of Business Research | ScienceDirect.com by Elsevier",
+        "url": "https://www.sciencedirect.com/science/journal/01482963",
+        "ref_id": "turn532171877search1"
+      },
+      {
+        "title": "Pdf",
+        "url": "https://businessperspectives.org/journals?controller=pdfview&item_id=15282&task=download#page=11",
+        "ref_id": "turn532171877search7"
+      },
+      {
+        "title": "The Effect of Procurement Efficiency on Organisational Performance by YAP NTOMP Emmanuel Johan",
+        "url": "https://www.academia.edu/179692331/The_Effect_of_Procurement_Efficiency_on_Organisational_Performance_by_YAP_NTOMP_Emmanuel_Johan",
+        "ref_id": "turn532171877search2"
+      },
+      {
+        "title": "Method to integrate management tools aiming organizational excellence",
+        "url": "https://www.scielo.br/j/prod/a/Vwbkwr3wFtk7JMhYXXDTZRs/?ilang=en&lang=en",
+        "ref_id": "turn532171877search3"
+      },
+      {
+        "title": "Organizational Effectiveness: A Multiple-Constituency Approach — CiteStamp",
+        "url": "https://citestamp.com/paper/10.2307/257430",
+        "ref_id": "turn532171877search4"
+      },
+      {
+        "title": "Human capital management and decent work: a systematic literature review of mediating mechanisms",
+        "url": "https://jurnal.konselingindonesia.com/index.php/jkp/article/view/2122",
+        "ref_id": "turn532171877search5"
+      },
+      {
+        "title": "Financial Performance – Determinants and Interdependencies Between Measurement Indicators",
+        "url": "https://www.academia.edu/165791877/Financial_Performance_Determinants_and_Interdependencies_Between_Measurement_Indicators",
+        "ref_id": "turn532171877search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M08",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1093/jopart/mus057\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M08-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Subjective Organizational Performance and Measurement Error: Common Source Bias and Spurious Relationships",
+        "url": "https://academic.oup.com/jpart/article-abstract/23/2/429/1002311?login=true",
+        "ref_id": "turn400952324search0"
+      },
+      {
+        "title": "Volume 23 Issue 2 | Journal of Public Administration Research and Theory | Oxford Academic",
+        "url": "https://academic.oup.com/jpart/issue/23/2",
+        "ref_id": "turn400952324search1"
+      },
+      {
+        "title": "Subjective Organizational Performance and Measurement Error: Common Source Bias and Spurious Relationships",
+        "url": "https://app.cochat.ai/papers/10.1093/jopart/mus057",
+        "ref_id": "turn400952324search2"
+      },
+      {
+        "title": "Retraction Watch - Crossref",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "ref_id": "turn400952324search3"
+      },
+      {
+        "title": "Subjective Organizational Performance and Measurement Error: Common Source Bias and Spurious Relationships | OpenAlex",
+        "url": "https://openalex.org/works/W2104999458",
+        "ref_id": "turn400952324search4"
+      },
+      {
+        "title": "Subjective organizational performance and measurement error: Common source bias and spurious relationships",
+        "url": "https://research.utwente.nl/en/publications/subjective-organizational-performance-and-measurement-error-commo/",
+        "ref_id": "turn400952324search5"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+O%27Toole%2C+Laurence+J.&page=1&sid=ebsco%3Aocu_results%3Acache",
+        "ref_id": "turn400952324search6"
+      },
+      {
+        "title": "Retraction Watch Database User Guide – Retraction Watch",
+        "url": "https://retractionwatch.com/retraction-watch-database-user-guide/",
+        "ref_id": "turn400952324search8"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M09",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1111/j.1744-6570.2004.tb02485.x\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M09-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn364714287search0"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE | OpenAlex",
+        "url": "https://openalex.org/works/W2161639602",
+        "ref_id": "turn364714287search1"
+      },
+      {
+        "title": "On the Validity of subjective measures of company performance",
+        "url": "https://research.birmingham.ac.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn364714287search2"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://research.aston.ac.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn364714287search3"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://research.lancaster-university.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn364714287search4"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE.",
+        "url": "https://openurl.ebsco.com/contentitem/doi%3A10.1111%2Fj.1744-6570.2004.tb02485.x?id=ebsco%3Adoi%3A10.1111%2Fj.1744-6570.2004.tb02485.x&sid=ebsco%3Aplink%3Acrawler",
+        "ref_id": "turn364714287search5"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://ora.ox.ac.uk/ark%3A/29072/ora_165b9694edb84d71a25bf3911e9bfd7d",
+        "ref_id": "turn364714287search6"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn364714287search7"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Wall%2C+Toby+D.&page=1&sid=ebsco%3Aocu_results%3Acache",
+        "ref_id": "turn364714287search8"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M10",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1016/j.jom.2004.02.002\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M10-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "The Role of Trust and Contractual Safeguards on Cooperation in Non-equity Alliances — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1016/j.jm.2004.02.002",
+        "ref_id": "turn609760909search0"
+      },
+      {
+        "title": "Reflections on replication in OM research and this special issue",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1016/j.jom.2005.11.001",
+        "ref_id": "turn609760909search1"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+0272-6963+AND+VI+22+AND+IP+3+AND+DT+2004&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+        "ref_id": "turn609760909search2"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+0272-6963+AND+VI+22+AND+IP+3+AND+DT+2004&link_origin=&searchDescription=Journal+of+Operations+Management%2C+2004%2C+Vol+22%2C+Issue+3&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn609760909search3"
+      },
+      {
+        "title": "The Role of Trust and Contractual Safeguards on Cooperation in Non-equity Alliances",
+        "url": "https://app.cochat.ai/papers/10.1016/j.jm.2004.02.002",
+        "ref_id": "turn609760909search4"
+      },
+      {
+        "title": "Constructive replication, reproducibility, and generalizability: Getting theory testing for JOMSR right",
+        "url": "https://journals.sagepub.com/doi/10.1177/27550311231176016",
+        "ref_id": "turn609760909search5"
+      }
+    ],
+    "amendment_note": "Initial DOI was incorrect; exact-title event METHODS-N-RESOLVE verifies 10.1016/j.jom.2002.07.001. This original query is preserved, not counted as a valid notice check."
+  },
+  {
+    "event_id": "METHODS-N-M12",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1111/joms.12881\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M12-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12881",
+        "ref_id": "turn479292631search0"
+      },
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111%2Fjoms.12881",
+        "ref_id": "turn479292631search1"
+      },
+      {
+        "title": "A theory-based analysis of null causality between HRM practices and outcomes: Evidence from four-wave longitudinal data",
+        "url": "https://researchportal.bath.ac.uk/en/publications/a-theory-based-analysis-of-null-causality-between-hrm-practices-a/",
+        "ref_id": "turn479292631search2"
+      },
+      {
+        "title": "A theory-based analysis of null causality between HRM practices and outcomes: Evidence from four-wave longitudinal data",
+        "url": "https://kar.kent.ac.uk/97540/",
+        "ref_id": "turn479292631search3"
+      },
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111%2Fjoms.12881",
+        "ref_id": "turn479292631search4"
+      },
+      {
+        "title": "A theory-based analysis of null causality between HRM practices and outcomes: Evidence from four-wave longitudinal data",
+        "url": "https://research-portal.uea.ac.uk/en/publications/a-theory-based-analysis-of-null-causality-between-hrm-practices-a/",
+        "ref_id": "turn479292631search5"
+      },
+      {
+        "title": "UNIVERSITY OF",
+        "url": "https://researchportal.bath.ac.uk/files/251295648/Main_document_30.09.2022_JMS_ACCEPTED_VERSION_.pdf#page=1",
+        "ref_id": "turn479292631search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M13",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1016/j.jom.2014.06.003\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M13-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2014.06.003",
+        "ref_id": "turn329321332search0"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross‐sectional and a longitudinal study",
+        "url": "https://app.cochat.ai/papers/10.1016/j.jom.2014.06.003",
+        "ref_id": "turn329321332search1"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Koufteros%2C+Xenophon+A.&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+        "ref_id": "turn329321332search2"
+      },
+      {
+        "title": "ORCID",
+        "url": "https://orcid.org/0000-0003-1932-186X",
+        "ref_id": "turn329321332search3"
+      },
+      {
+        "title": "Kang, N., Zhao, C., Li, J., & Horst",
+        "url": "https://research.wu.ac.at/ws/files/17008020/21582440211040126.pdf#page=19",
+        "ref_id": "turn329321332search5"
+      },
+      {
+        "title": "Effects of monitoring and incentives on supplier performance: An agency theory perspective",
+        "url": "https://ouci.dntb.gov.ua/en/works/ld5ezO09/",
+        "ref_id": "turn329321332search4"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M14",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1016/j.jbusres.2016.03.055\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M14-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "From knowledge sharing to firm performance: A predictive model comparison",
+        "url": "https://app.cochat.ai/papers/10.1016/j.jbusres.2016.03.055",
+        "ref_id": "turn372750395search0"
+      },
+      {
+        "title": "Piri Keşif Aracı",
+        "url": "https://kesifaraci.com/index.jsp?fields=keywords&modul=advantage-search&operator=or&p=1&searchword=%22prediction+power%22",
+        "ref_id": "turn372750395search1"
+      },
+      {
+        "title": "Priem, R. L. (1994). Executive judgment",
+        "url": "https://sure.sunderland.ac.uk/id/eprint/16215/9/JBR_Olan%20et%20al_final.pdf#page=21",
+        "ref_id": "turn372750395search6"
+      },
+      {
+        "title": "Turning lurkers into innovation agents: An interactionist perspective of self-determinant theory — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1016/j.jbusres.2021.11.087",
+        "ref_id": "turn372750395search2"
+      },
+      {
+        "title": "The contingent roles of market turbulence and organizational innovativeness on the relationships among interfirm trust, formal contracts, interfirm knowledge sharing and firm performance — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1108/jkm-04-2022-0289",
+        "ref_id": "turn372750395search3"
+      },
+      {
+        "title": "Top 2059 papers published by China University of Mining and Technology in 2016",
+        "url": "https://scispace.com/institutions/china-university-of-mining-and-technology-23ejbpzh/2016",
+        "ref_id": "turn372750395search4"
+      },
+      {
+        "title": "Controlling for Common Method Variance in PLS Analysis: The Measured Latent Marker Variable Approach",
+        "url": "https://app.cochat.ai/papers/10.1007/978-1-4614-8283-3_16",
+        "ref_id": "turn372750395search5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M16",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/0149206314544746\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M16-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 11,
+    "distinct_search_exposed_urls": 11,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/0149206314544746",
+        "ref_id": "turn952803027search0"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://app.cochat.ai/papers/10.1177/0149206314544746",
+        "ref_id": "turn952803027search1"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=DE+%22HIGH+performance+work+systems%22&limiters=RV%3AY&link_origin=&searchDescription=HIGH+performance+work+systems&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn952803027search2"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/0149206314544746",
+        "ref_id": "turn952803027search3"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://explore.metascienceobservatory.org/papers/W2047113881",
+        "ref_id": "turn952803027search4"
+      },
+      {
+        "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+        "url": "https://openurl.ebsco.com/results?bquery=IS+0149-2063+AND+VI+43+AND+IP+4+AND+DT+2017&link_origin=&searchDescription=Journal+of+Management%2C+2017%2C+Vol+43%2C+Issue+4&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn952803027search5"
+      },
+      {
+        "title": "What do we know about High Performance Work Systems? A bibliometric summary of 30 years of research",
+        "url": "https://ouci.dntb.gov.ua/en/works/4aYkyVg4/",
+        "ref_id": "turn952803027search6"
+      },
+      {
+        "title": "Human resource management–well‐being–performance research revisited: Past, present, and future — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1111/1748-8583.12254",
+        "ref_id": "turn952803027search7"
+      },
+      {
+        "title": "Seven Practices of Successful Organizations",
+        "url": "https://scispace.com/papers/seven-practices-of-successful-organizations-42ms3ly12y06",
+        "ref_id": "turn952803027search8"
+      },
+      {
+        "title": "Making Stronger Causal Inferences: Accounting for Selection Bias in Associations Between High Performance Work Systems, Leadership, and Employee and Customer Satisfaction",
+        "url": "https://www.researchgate.net/publication/325209736_Making_Stronger_Causal_Inferences_Accounting_for_Selection_Bias_in_Associations_Between_High_Performance_Work_Systems_Leadership_and_Employee_and_Customer_Satisfaction",
+        "ref_id": "turn952803027search9"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://documentsdelivered.com/source/046/205/046205926.php",
+        "ref_id": "turn952803027search10"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-M17",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "timestamp_utc": "2026-12-28 09:08:11 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/0149206312466146\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-M17-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Exploration and Long-Run Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/0149206312466146",
+        "ref_id": "turn129306476search0"
+      },
+      {
+        "title": "Statement of Correction",
+        "url": "https://journals.sagepub.com/doi/10.1177/01492063211024457",
+        "ref_id": "turn129306476search1"
+      },
+      {
+        "title": "MetaCheck Report: Tales from the CREP: A Report on Varied Implementations of the Collaborative Replications and Education Project",
+        "url": "https://lakens.github.io/psyarxiv_metacheck/r2x76_v1/",
+        "ref_id": "turn129306476search2"
+      },
+      {
+        "title": "Organizational Ambidexterity and Performance: Assessment Approaches and Empirical Evidence — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1007/s13132-018-0560-y",
+        "ref_id": "turn129306476search3"
+      },
+      {
+        "title": "Watch the Time Carefully: The Use and Misuse of Time Effects in Management Research — CiteStamp",
+        "url": "https://citestamp.com/paper/10.1177/014920639301900310",
+        "ref_id": "turn129306476search4"
+      },
+      {
+        "title": "brought to you by",
+        "url": "https://files01.core.ac.uk/download/232859256.pdf#page=141",
+        "ref_id": "turn129306476search7"
+      },
+      {
+        "title": "How to Check if a Study Has Been Replicated: 5 Steps",
+        "url": "https://blog.researchpal.co/academic-research/how-to-check-if-a-study-has-been-replicated/",
+        "ref_id": "turn129306476search5"
+      },
+      {
+        "title": "Exploration and Long-Run Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206312466146",
+        "ref_id": "turn129306476search6"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-N-RESOLVE",
+    "query_id": null,
+    "phase": "notice_and_identifier_resolution",
+    "timestamp_utc": "2026-12-28 09:08:24 UTC",
+    "engine": "System1",
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn129306476search1"
+        },
+        {
+          "ref_id": "turn129306476search0"
+        }
+      ],
+      "system1_search_query": [
+        {
+          "q": "\"Perceptual measures of performance: fact or fiction?\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-N-RESOLVE-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Perceptual measures of performance: fact or fiction?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272696304000075",
+        "ref_id": "turn307495692search0"
+      },
+      {
+        "title": "Perceptual measures of performance: fact or fiction?",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2002.07.001",
+        "ref_id": "turn307495692search1"
+      },
+      {
+        "title": "Perceptual measures of performance: Fact or fiction?",
+        "url": "https://experts.umn.edu/en/publications/perceptual-measures-of-performance-fact-or-fiction/",
+        "ref_id": "turn307495692search2"
+      },
+      {
+        "title": "Perceptual measures of performance: Fact or fiction?",
+        "url": "https://research.aalto.fi/en/publications/perceptual-measures-of-performance-fact-or-fiction/",
+        "ref_id": "turn307495692search3"
+      },
+      {
+        "title": "Perceptual measures of performance: fact or fiction?",
+        "url": "https://explore.metascienceobservatory.org/papers/W2064054595",
+        "ref_id": "turn307495692search4"
+      },
+      {
+        "title": "Editorial",
+        "url": "https://ie-scholars.net/wp-content/uploads/2015/08/Guide-and-Ketokivi-2015.pdf#page=4",
+        "ref_id": "turn307495692search6"
+      },
+      {
+        "title": "Ketokivi, M. A., & Schroeder, R. G. (2004). Perceptual measures of performance: fact or fiction?. *Journal of operations management, 22*(3), 247-264.",
+        "url": "https://cris.unibo.it/retrieve/handle/11585/977934/48052ad4-b3ac-4800-93a7-00d3e8a364bf/AAM.pdf#page=28",
+        "ref_id": "turn307495692search7"
+      },
+      {
+        "title": "Ketokivi, M., & Schroeder, R. G. (2004a). Manufacturing practices, strategic fit and performance: a routine-based view. *International Journal of Operations & Production Management, 24*(2), 171-191.",
+        "url": "https://etd.uum.edu.my/6589/3/s92222_02.pdf#page=37",
+        "ref_id": "turn307495692search8"
+      },
+      {
+        "title": "TM43_Losonci_",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2022/03/TM43_Losonci_.pdf#page=91",
+        "ref_id": "turn307495692search9"
+      },
+      {
+        "title": "Perceptual measures of performance: fact or fiction?",
+        "url": "https://cir.nii.ac.jp/crid/1362544421023372928?lang=en",
+        "ref_id": "turn307495692search5"
+      }
+    ],
+    "resolution": "Ketokivi/Schroeder DOI corrected; notice DOI 10.1177/01492063211024457 belongs to Jensen et al.2013, not Vagnani2015."
+  },
+  {
+    "event_id": "METHODS-O01",
+    "query_id": null,
+    "phase": "report_inspection",
+    "timestamp_utc": "2026-12-28 08:59:38 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698"
+        },
+        {
+          "ref_id": "turn330180532search0"
+        },
+        {
+          "ref_id": "turn330180532search1"
+        },
+        {
+          "ref_id": "turn369940113search1"
+        },
+        {
+          "ref_id": "turn369940113search3"
+        },
+        {
+          "ref_id": "turn744990923search0"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-O01-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "Crossroads—Organizational Performance as a Dependent Variable | Organization Science",
+        "url": "https://pubsonline.informs.org/doi/10.1287/orsc.8.6.698",
+        "ref_id": "turn372917476view0"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance - P. Maik Hamann, Frank Schiemann, Lucia Bellora, Thomas W. Guenther, 2013",
+        "url": "https://journals.sagepub.com/doi/10.1177/1094428112470007",
+        "ref_id": "turn372917476view2"
+      },
+      {
+        "title": "oup.silverchair-cdn.com",
+        "url": "https://academic.oup.com/jpart/article-abstract/23/2/429/1002311 ; rewritten summary of https://oup.silverchair-cdn.com/article-minimal/1002311",
+        "ref_id": "turn372917476view3"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-O02",
+    "query_id": null,
+    "phase": "primary_inspection_and_citation_access",
+    "timestamp_utc": "2026-12-28 09:03:57 UTC",
+    "engine": null,
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn529207448view1",
+          "pattern": "References"
+        },
+        {
+          "ref_id": "turn529207448view0",
+          "pattern": "References"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn529207448view1",
+          "lineno": 4550
+        },
+        {
+          "ref_id": "turn483036087search0"
+        },
+        {
+          "ref_id": "turn696967045search2"
+        },
+        {
+          "ref_id": "turn899806959search1"
+        },
+        {
+          "ref_id": "turn369940113search0"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-O02-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn813663219view0"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272696314000473 ; rewritten summary of https://www.sciencedirect.com/science/article/abs/pii/S0272696314000473",
+        "ref_id": "turn813663219view2"
+      },
+      {
+        "title": "-  Aston Research Explorer",
+        "url": "https://research.aston.ac.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn813663219view3"
+      },
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn813663219view5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-O03",
+    "query_id": null,
+    "phase": "primary_inspection",
+    "timestamp_utc": "2026-12-28 09:04:33 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn483036087search7"
+        },
+        {
+          "ref_id": "turn707210219search6"
+        },
+        {
+          "ref_id": "turn291333810search4"
+        },
+        {
+          "ref_id": "turn484848424search1"
+        },
+        {
+          "ref_id": "turn369940113search4"
+        },
+        {
+          "ref_id": "turn330180532search2"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-O03-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "HRM PRACTICES AND NULL CAUSALITY",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf#page=2",
+        "ref_id": "turn407020733view0"
+      },
+      {
+        "title": "On the measurement of business performance in strategy research : a comparison of approaches",
+        "url": "https://www.ideals.illinois.edu/items/29400/bitstreams/97934/data.pdf#page=7",
+        "ref_id": "turn407020733view1"
+      },
+      {
+        "title": "Psychological Methods",
+        "url": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf#page=2",
+        "ref_id": "turn407020733view2"
+      },
+      {
+        "title": "Perceptual measures of performance: fact or fiction? - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272696304000075 ; rewritten summary of https://www.sciencedirect.com/science/article/abs/pii/S0272696304000075",
+        "ref_id": "turn407020733view4"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-O04",
+    "query_id": null,
+    "phase": "primary_inspection",
+    "timestamp_utc": "2026-12-28 09:07:33 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn237567425search2"
+        },
+        {
+          "ref_id": "turn237567425search1"
+        },
+        {
+          "ref_id": "turn744990923search4"
+        },
+        {
+          "ref_id": "turn744990923search7"
+        },
+        {
+          "ref_id": "https://ink.library.smu.edu.sg/soss_research/224/"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-O04-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "From knowledge sharing to firm performance: A predictive model comparison - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296316301692 ; rewritten summary of https://www.sciencedirect.com/science/article/abs/pii/S0148296316301692",
+        "ref_id": "turn812197976view0"
+      },
+      {
+        "title": "Exploration and Long-Run Organizational Performance - Gianluca Vagnani, 2015",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206312466146",
+        "ref_id": "turn812197976view2"
+      },
+      {
+        "title": "What’s holding back empirical research into organizational capabilities? Remedies for common problems - Robert M Grant, Gianmario Verona, 2015",
+        "url": "https://journals.sagepub.com/doi/10.1177/1476127014565988",
+        "ref_id": "turn812197976view3"
+      },
+      {
+        "title": "\"Functional Relations among Constructs in the Same Content Domain at Di\" by David CHAN",
+        "url": "https://ink.library.smu.edu.sg/soss_research/224/",
+        "ref_id": "turn812197976view4"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-O05",
+    "query_id": null,
+    "phase": "notice_resolution_and_primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:08:41 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/01492063211024457\""
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn812197976view0",
+          "id": 11
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn297502589search0"
+        },
+        {
+          "ref_id": "turn307495692search0"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-O05-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 4,
+    "distinct_search_exposed_urls": 4,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Statement of Correction",
+        "url": "https://journals.sagepub.com/doi/10.1177/01492063211024457",
+        "ref_id": "turn640664819search0"
+      },
+      {
+        "title": "Statement of Correction",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/01492063211024457#page=1",
+        "ref_id": "turn640664819search5"
+      },
+      {
+        "title": "\"High-performance work systems and job control: Consequences for anxiety, role overload, and turnover intentions\": Correction - 科研通",
+        "url": "https://www.ablesci.com/assist/detail?id=vrjpBx",
+        "ref_id": "turn640664819search1"
+      },
+      {
+        "title": "Browse by Publisher - Kent Academic Repository",
+        "url": "https://kar.kent.ac.uk/view/publisher/Sage.date.html",
+        "ref_id": "turn640664819search2"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance - Duckjung Shin, Alison M. Konrad, 2017",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206314544746",
+        "ref_id": "turn640664819view0"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-P01",
+    "query_id": null,
+    "phase": "backward_list_visual_access",
+    "timestamp_utc": "2026-12-28 09:04:40 UTC",
+    "engine": null,
+    "request": {
+      "screenshot": [
+        {
+          "ref_id": "turn529207448view3",
+          "pageno": 7
+        },
+        {
+          "ref_id": "turn529207448view3",
+          "pageno": 8
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-P01-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "Crossroads—Organizational Performance as a Dependent Variable",
+        "url": "https://pubsonline.informs.org/doi/epdf/10.1287/orsc.8.6.698",
+        "ref_id": "turn849705433view0"
+      },
+      {
+        "title": "Crossroads—Organizational Performance as a Dependent Variable",
+        "url": "https://pubsonline.informs.org/doi/epdf/10.1287/orsc.8.6.698",
+        "ref_id": "turn849705433view1"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-QA01",
+    "query_id": null,
+    "phase": "parent_primary_verification",
+    "timestamp_utc": "2026-12-28 09:17:28 UTC",
+    "engine": null,
+    "request": {
+      "open": [
+        {
+          "ref_id": "turn241760397view0"
+        },
+        {
+          "ref_id": "turn218525453view0"
+        },
+        {
+          "ref_id": "turn216303662view2"
+        },
+        {
+          "ref_id": "turn114537055view0"
+        },
+        {
+          "ref_id": "turn115189705view2"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-QA01-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "OP-QJEC120031 1..52",
+        "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf",
+        "ref_id": "turn919022939view0"
+      },
+      {
+        "title": "Working Differently, Performing Similarly: Systems Intelligence and Job Crafting as Predictors of Job Performance in a Three-Wave Longitudinal Study",
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255",
+        "ref_id": "turn919022939view1"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321 ; rewritten summary of https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282321",
+        "ref_id": "turn919022939view2"
+      },
+      {
+        "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism - Girod - 2017 - Strategic Management Journal - Wiley Online Library",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.2543",
+        "ref_id": "turn919022939view3"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn919022939view4"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-QA02",
+    "query_id": null,
+    "phase": "parent_primary_verification",
+    "timestamp_utc": "2026-12-28 09:21:22 UTC",
+    "engine": null,
+    "request": {
+      "find": [
+        {
+          "ref_id": "turn919022939view0",
+          "pattern": "0.061"
+        },
+        {
+          "ref_id": "turn919022939view2",
+          "pattern": "objective"
+        },
+        {
+          "ref_id": "turn919022939view4",
+          "pattern": "not supported"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn407020733view0"
+        },
+        {
+          "ref_id": "https://academic.oup.com/qje/article/140/2/889/7990658"
+        },
+        {
+          "ref_id": "turn781385489view4"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-QA02-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "retrieval, no search query",
+    "exposed_result_metadata": [
+      {
+        "title": "HRM PRACTICES AND NULL CAUSALITY",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf#page=2",
+        "ref_id": "turn503766578view0"
+      },
+      {
+        "title": "oup.silverchair-cdn.com",
+        "url": "https://academic.oup.com/qje/article/140/2/889/7990658 ; rewritten summary of https://oup.silverchair-cdn.com/article-minimal/7990658",
+        "ref_id": "turn503766578view1"
+      },
+      {
+        "title": "najm",
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "ref_id": "turn503766578view2"
+      },
+      {
+        "title": "OP-QJEC120031 1..52",
+        "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf",
+        "ref_id": "turn503766578view3"
+      },
+      {
+        "title": "Is absorptive capacity the \"panacea\" for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism | PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0282321 ; rewritten summary of https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282321",
+        "ref_id": "turn503766578view4"
+      },
+      {
+        "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective - Lou - 2025 - Journal of Management Studies - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.13074",
+        "ref_id": "turn503766578view5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-R01",
+    "query_id": null,
+    "phase": "primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:01:58 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-R01-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12881",
+        "ref_id": "turn483036087search0"
+      },
+      {
+        "title": "A Theory‐Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four‐Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joms.12881#page=1",
+        "ref_id": "turn483036087search6"
+      },
+      {
+        "title": "A theory-based analysis of null causality between HRM practices and outcomes: Evidence from four-wave longitudinal data",
+        "url": "https://research-portal.uea.ac.uk/en/publications/a-theory-based-analysis-of-null-causality-between-hrm-practices-a/",
+        "ref_id": "turn483036087search1"
+      },
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111%2Fjoms.12881",
+        "ref_id": "turn483036087search2"
+      },
+      {
+        "title": "HRM PRACTICES AND NULL CAUSALITY",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf#page=2",
+        "ref_id": "turn483036087search7"
+      },
+      {
+        "title": "A theory-based analysis of null causality between HRM practices and outcomes: Evidence from four-wave longitudinal data",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/",
+        "ref_id": "turn483036087search3"
+      },
+      {
+        "title": "A Theory‐Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four‐Wave Longitudinal Data",
+        "url": "https://ideas.repec.org/a/bla/jomstd/v60y2023i6p1448-1484.html",
+        "ref_id": "turn483036087search4"
+      },
+      {
+        "title": "# HRM PRACTICES AND NULL CAUSALITY",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf#page=1",
+        "ref_id": "turn483036087search8"
+      },
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111%2Fjoms.12881",
+        "ref_id": "turn483036087search5"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-R02",
+    "query_id": null,
+    "phase": "primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:01:58 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"The effect of performance measurement systems on firm performance\" \"longitudinal\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-R02-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272696314000473",
+        "ref_id": "turn696967045search0"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2014.06.003",
+        "ref_id": "turn696967045search1"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272696314000473",
+        "ref_id": "turn696967045search2"
+      },
+      {
+        "title": "The Effect Of Performance Measurement Systems On Firm Performance: A Cross-Sectional And A Longitudinal Study",
+        "url": "https://www.researchgate.net/publication/263663479_The_Effect_Of_Performance_Measurement_Systems_On_Firm_Performance_A_Cross-Sectional_And_A_Longitudinal_Study",
+        "ref_id": "turn696967045search3"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://ricerca.unich.it/handle/11564/543702?mode=complete",
+        "ref_id": "turn696967045search4"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://ricerca.unich.it/handle/11564/543702",
+        "ref_id": "turn696967045search5"
+      },
+      {
+        "title": "UNIFIND - UNICH - The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://unich.unifind.cineca.it/resource/item/50943?language=en_US",
+        "ref_id": "turn696967045search6"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://hero.epa.gov/reference/2650839/",
+        "ref_id": "turn696967045search7"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-R03",
+    "query_id": null,
+    "phase": "primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:01:58 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"On the Validity of Subjective Measures of Company Performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-R03-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn899806959search0"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://research.aston.ac.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn899806959search1"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A165b9694-edb8-4d71-a25b-f3911e9bfd7d",
+        "ref_id": "turn899806959search2"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn899806959search3"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn899806959search4"
+      },
+      {
+        "title": "On the validity of subjective measures of company performance",
+        "url": "https://ora.ox.ac.uk/ark%3A/29072/ora_165b9694edb84d71a25bf3911e9bfd7d",
+        "ref_id": "turn899806959search5"
+      },
+      {
+        "title": "On the Validity of subjective measures of company performance",
+        "url": "https://research.birmingham.ac.uk/en/publications/on-the-validity-of-subjective-measures-of-company-performance/",
+        "ref_id": "turn899806959search6"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://cir.nii.ac.jp/crid/1361981471341253760",
+        "ref_id": "turn899806959search7"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-R04",
+    "query_id": null,
+    "phase": "primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:07:34 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "\"Causality Between High-Performance Work Systems and Organizational Performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/METHODS-R04-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 6,
+    "distinct_search_exposed_urls": 6,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206314544746",
+        "ref_id": "turn297502589search0"
+      },
+      {
+        "title": "Causality between high-performance work systems and organizational performance - Canadian Research Data Centre Network",
+        "url": "https://crdcn.ca/publication/causality-between-high-performance-work-systems-and-organizational-performance/",
+        "ref_id": "turn297502589search1"
+      },
+      {
+        "title": "Journal of Management - Volume 43, Number 4",
+        "url": "https://journals.sagepub.com/toc/joma/43/4",
+        "ref_id": "turn297502589search2"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://www.researchgate.net/publication/273589125_Causality_Between_High-Performance_Work_Systems_and_Organizational_Performance",
+        "ref_id": "turn297502589search3"
+      },
+      {
+        "title": "Examining Causality between High Performance Work Systems and Organizational Performance",
+        "url": "https://journals.aom.org/doi/full/10.5465/ambpp.2013.16169abstract",
+        "ref_id": "turn297502589search4"
+      },
+      {
+        "title": "HOW MUCH DO HIGH-PERFORMANCE WORK PRACTICES MATTER? A META-ANALYSIS OF THEIR EFFECTS ON ORGANIZATIONAL PERFORMANCE",
+        "url": "https://members.bestbusinesscoach.ca/wp-content/uploads/2022/11/HOW-MUCH-DO-HIGH-PERFORMANCE-WORK-PRACTICES-MATTER_-A-META-ANALYSIS-OF-THEIR-EFFECTS-ON-ORGANIZATIONAL-PERFORMANCE.pdf#page=23",
+        "ref_id": "turn297502589search6"
+      }
+    ]
+  },
+  {
+    "event_id": "Q13",
+    "query_id": "Q13",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:08 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational performance\" OR \"organisational performance\") (measurement OR \"construct validity\" OR multidimensional)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q13-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/0149206308330560",
+        "ref_id": "turn330180532search0"
+      },
+      {
+        "title": "Exploring the Dimensions of Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/10.1177/1094428112470007",
+        "ref_id": "turn330180532search1"
+      },
+      {
+        "title": "Organizational performance as a set of four dimensions: An empirical analysis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296321000126",
+        "ref_id": "turn330180532search2"
+      },
+      {
+        "title": "The Dimensionality of Organizational Performance and its Implications for Strategic Management Research",
+        "url": "https://www.emerald.com/books/edited-volume/14020/chapter-abstract/84905072/The-Dimensionality-of-Organizational-Performance?redirectFrom=fulltext",
+        "ref_id": "turn330180532search3"
+      },
+      {
+        "title": "Subsidiary performance measurement in international business research: A systematic review and future directions",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296323006112",
+        "ref_id": "turn330180532search4"
+      },
+      {
+        "title": "Organizational performance as a set of four dimensions: An empirical analysis - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0148296321000126",
+        "ref_id": "turn330180532search5"
+      },
+      {
+        "title": "Measuring Organizational Performance:",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf#page=1",
+        "ref_id": "turn330180532search7"
+      },
+      {
+        "title": "CBS  COPENHAGEN BUSINESS SCHOOL",
+        "url": "https://research.cbs.dk/files/58951506/WP01_AnnetteRisberg_MA_performance.pdf#page=7",
+        "ref_id": "turn330180532search8"
+      },
+      {
+        "title": "Measuring organizational performance: Towards methodological best practice",
+        "url": "https://research.manchester.ac.uk/en/publications/measuring-organizational-performance-towards-methodological-best-/",
+        "ref_id": "turn330180532search6"
+      }
+    ]
+  },
+  {
+    "event_id": "Q14",
+    "query_id": "Q14",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:32 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"firm performance\" OR \"organizational performance\") (\"subjective measures\" OR \"objective measures\" OR \"common method bias\" OR \"criterion contamination\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q14-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Measuring Organizational Performance: A Case for Subjective Measures",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1467-8551.12126",
+        "ref_id": "turn369940113search0"
+      },
+      {
+        "title": "Subjective Organizational Performance and Measurement Error: Common Source Bias and Spurious Relationships",
+        "url": "https://academic.oup.com/jpart/article-abstract/23/2/429/1002311",
+        "ref_id": "turn369940113search1"
+      },
+      {
+        "title": "Objective and subjective measurement in applied business settings: Improving research in organizations",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/03128962241286258",
+        "ref_id": "turn369940113search2"
+      },
+      {
+        "title": "ON THE VALIDITY OF SUBJECTIVE MEASURES OF COMPANY PERFORMANCE",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1744-6570.2004.tb02485.x",
+        "ref_id": "turn369940113search3"
+      },
+      {
+        "title": "Perceptual measures of performance: fact or fiction?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0272696304000075",
+        "ref_id": "turn369940113search4"
+      },
+      {
+        "title": "Subsidiary performance measurement in international business research: A systematic review and future directions",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296323006112",
+        "ref_id": "turn369940113search5"
+      },
+      {
+        "title": "Organizational performance as a set of four dimensions: An empirical analysis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296321000126",
+        "ref_id": "turn369940113search6"
+      },
+      {
+        "title": "Measuring Organizational Performance: A Case for Subjective Measures",
+        "url": "https://www.onlinelibrary.wiley.com/doi/10.1111/1467-8551.12126",
+        "ref_id": "turn369940113search7"
+      },
+      {
+        "title": "D:\\AA Journals\\AEJ\\AEJ Vol 11 No 2 2005.wpd",
+        "url": "https://researchmgt.monash.edu/ws/portalfiles/portal/261689912/261689851_oa.pdf#page=8",
+        "ref_id": "turn369940113search9"
+      },
+      {
+        "title": "Principles of Organizational Behavior: The Handbook of Evidence-Based Management [3&nbsp;ed.] 1119828546, 9781119828549 - DOKUMEN.PUB",
+        "url": "https://dokumen.pub/principles-of-organizational-behavior-the-handbook-of-evidence-based-management-3nbsped-1119828546-9781119828549.html",
+        "ref_id": "turn369940113search8"
+      }
+    ]
+  },
+  {
+    "event_id": "Q15",
+    "query_id": "Q15",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:32 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational performance\" OR \"organisational performance\") (multilevel OR aggregation OR \"within firm\" OR \"between firms\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q15-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 13,
+    "distinct_search_exposed_urls": 13,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "# A Multilevel Theory of Organizational Performance: Seeing the Forest and the Trees",
+        "url": "https://files.eric.ed.gov/fulltext/ED453429.pdf#page=3",
+        "ref_id": "turn717537176search9"
+      },
+      {
+        "title": "Multilevel organisational learning mechanisms and their implications for organisational performance",
+        "url": "https://ideas.repec.org/a/ids/ijbexc/v18y2019i3p388-409.html",
+        "ref_id": "turn717537176search0"
+      },
+      {
+        "title": "The embeddedness of organizational performance: Multiple membership multiple classification models for the analysis of multilevel networks",
+        "url": "https://gala.gre.ac.uk/id/eprint/13779/",
+        "ref_id": "turn717537176search1"
+      },
+      {
+        "title": "Understanding multilevel organizing: a focus of customer satisfaction on firm performance",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/10696679.2024.2431237",
+        "ref_id": "turn717537176search2"
+      },
+      {
+        "title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/0149206308330560",
+        "ref_id": "turn717537176search3"
+      },
+      {
+        "title": "Antecedents and measures of organizational effectiveness: A systematic review of literature",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1053482222000286",
+        "ref_id": "turn717537176search4"
+      },
+      {
+        "title": "Joan Luft and Michael D. Shields　　　　　　　　　　　　　　　　　　　　　　　　　Volume 1",
+        "url": "https://api.pageplace.de/preview/DT0400.9780080879307_A24386439/preview-9780080879307_A24386439.pdf#page=63",
+        "ref_id": "turn717537176search10"
+      },
+      {
+        "title": "can contribute to our understanding overall performance even though good administrative performance is not the same as an agency achieving its legally mandated goals of better health and social welfare in the community.",
+        "url": "https://georgeakrause.com/wp-content/uploads/2024/07/comparative_agency_performance.Krause-Lewis.04-24-2024.pdf#page=12",
+        "ref_id": "turn717537176search11"
+      },
+      {
+        "title": "The home country effect on between- and within-firm performance differences",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1090951624000749",
+        "ref_id": "turn717537176search5"
+      },
+      {
+        "title": "Measuring organizational performance: Towards methodological best practice",
+        "url": "https://research.manchester.ac.uk/en/publications/measuring-organizational-performance-towards-methodological-best-/",
+        "ref_id": "turn717537176search6"
+      },
+      {
+        "title": "The home country effect on between- and within-firm performance differences",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1090951624000749",
+        "ref_id": "turn717537176search7"
+      },
+      {
+        "title": "The relationship between organisation identity and organisational performance",
+        "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/27UOJ_INST/storage/alma/7D/94/08/38/64/71/50/6C/98/BF/84/E8/DF/10/45/A3/uj_2518%2BCONTENT1%2BCONTENT1.1.pdf#page=75",
+        "ref_id": "turn717537176search12"
+      },
+      {
+        "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+        "url": "https://ethnos.app/works/12166899",
+        "ref_id": "turn717537176search8"
+      }
+    ]
+  },
+  {
+    "event_id": "Q19",
+    "query_id": "Q19",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:32 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational performance\" OR \"firm performance\") (capability OR learning) (endogeneity OR \"reverse causality\" OR \"selection bias\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q19-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 12,
+    "distinct_search_exposed_urls": 12,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111%2Fjoms.12881",
+        "ref_id": "turn744990923search0"
+      },
+      {
+        "title": "Encouraging Best Practice in Quantitative Management Research: An Incomplete List of Opportunities*",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1467-6486.2006.00660.x",
+        "ref_id": "turn744990923search1"
+      },
+      {
+        "title": "Correcting for Self-selection Based Endogeneity in Management Research",
+        "url": "https://journals.sagepub.com/doi/10.1177/1094428115619013",
+        "ref_id": "turn744990923search2"
+      },
+      {
+        "title": "Inferring superior capabilities from sustained superior performance: A Bayesian analysis",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smj.2001/abstract",
+        "ref_id": "turn744990923search3"
+      },
+      {
+        "title": "Exploration and Long-Run Organizational Performance",
+        "url": "https://journals.sagepub.com/doi/10.1177/0149206312466146",
+        "ref_id": "turn744990923search4"
+      },
+      {
+        "title": "Causality Between High-Performance Work Systems and Organizational Performance",
+        "url": "https://www.researchgate.net/publication/273589125_Causality_Between_High-Performance_Work_Systems_and_Organizational_Performance",
+        "ref_id": "turn744990923search5"
+      },
+      {
+        "title": "Organizational Capital, Skills and Productivity",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/roiw.12663",
+        "ref_id": "turn744990923search6"
+      },
+      {
+        "title": "How endogeneity problems are addressed in analyzing the relationship between diversity in top management teams and company financial performance—a systematic literature review",
+        "url": "https://fis.uni-bamberg.de/server/api/core/bitstreams/206bd5b5-8885-4c6a-9357-3890e106247b/content#page=5",
+        "ref_id": "turn744990923search11"
+      },
+      {
+        "title": "What’s holding back empirical research into organizational capabilities? Remedies for common problems",
+        "url": "https://journals.sagepub.com/doi/10.1177/1476127014565988",
+        "ref_id": "turn744990923search7"
+      },
+      {
+        "title": "The Perils of Partial Reform: Capability Systems and Public Organization Performance",
+        "url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+        "ref_id": "turn744990923search8"
+      },
+      {
+        "title": "Organizational Learning in Target Setting",
+        "url": "https://journals.aom.org/doi/abs/10.5465/amj.2014.0897",
+        "ref_id": "turn744990923search9"
+      },
+      {
+        "title": "Armstrong's Handbook of Performance Management 4th Ed",
+        "url": "https://studylib.net/doc/28446442/armstrong-handbook-on-performance-management",
+        "ref_id": "turn744990923search10"
+      }
+    ]
+  },
+  {
+    "event_id": "Q20",
+    "query_id": "Q20",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:32 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational capability\" OR \"organisational capability\") performance (mediation OR \"time lag\" OR longitudinal)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q20-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "The associations between management control systems, organisational capabilities and performance | Journal of Management Control | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s00187-024-00365-6",
+        "ref_id": "turn556439921search0"
+      },
+      {
+        "title": "The mediating role of organizational capabilities between organizational performance and its determinants",
+        "url": "https://link.springer.com/article/10.1186/s40497-019-0155-5",
+        "ref_id": "turn556439921search1"
+      },
+      {
+        "title": "The role of organisational capability mediates the relationship between external and internal support on SMEs performance",
+        "url": "https://etd.uum.edu.my/8960/",
+        "ref_id": "turn556439921search2"
+      },
+      {
+        "title": "Associations Among Organizational Capabilities, Organizational Performance and the Medical Alliance Implementation Effect in Community Health Centers in China: A Moderated Mediation Model",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543936/",
+        "ref_id": "turn556439921search3"
+      },
+      {
+        "title": "The mediating role of organizational capabilities in the relationship between middle managers’ involvement and firm performance: A European study",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0263237313000303",
+        "ref_id": "turn556439921search4"
+      },
+      {
+        "title": "The mediating role of organizational capabilities in the relationship between middle managers’ involvement and firm performance: A European study",
+        "url": "https://ideas.repec.org/a/eee/eurman/v32y2014i2p305-318.html",
+        "ref_id": "turn556439921search5"
+      },
+      {
+        "title": "Examining the influence of organizational capability in innovative business operations and the mediation of profitability on customer satisfaction: An application in intermodal transport operators in Taiwan",
+        "url": "https://ideas.repec.org/a/eee/proeco/v171y2016ip2p179-188.html",
+        "ref_id": "turn556439921search6"
+      },
+      {
+        "title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272696314000473",
+        "ref_id": "turn556439921search7"
+      },
+      {
+        "title": "What a Difference a Year Makes: Time Lag Effect of Information Technology Investment on Firm Performance",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/10919392.2012.696944",
+        "ref_id": "turn556439921search8"
+      },
+      {
+        "title": "Analysing the effect of managerial and organisational capability on bank performance an IPMA-mediated efficiency study",
+        "url": "https://link.springer.com/article/10.1007/s44282-026-00453-z",
+        "ref_id": "turn556439921search9"
+      }
+    ]
+  },
+  {
+    "event_id": "Q21",
+    "query_id": "Q21",
+    "phase": "core_search",
+    "timestamp_utc": "2026-12-28 08:58:32 UTC",
+    "engine": "System1",
+    "request": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational performance\" OR \"firm performance\") (\"incremental validity\" OR \"out of sample\" OR \"predictive validity\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/methods/Q21-raw.json",
+    "status": "executed",
+    "search_exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "result_order": "actual exposed order, not engine rank",
+    "per_query_attribution": "single query",
+    "exposed_result_metadata": [
+      {
+        "title": "Personnel selection : a longstanding story of impact at the individual, firm, and societal level",
+        "url": "https://biblio.ugent.be/publication/8702836",
+        "ref_id": "turn237567425search0"
+      },
+      {
+        "title": "From analytics capability to sustainable firm performance: a business-analytics decision-support approach using PLS-SEM and neural networks in BRICS firms",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/2573234X.2026.2775847",
+        "ref_id": "turn237567425search1"
+      },
+      {
+        "title": "From knowledge sharing to firm performance: A predictive model comparison",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296316301692",
+        "ref_id": "turn237567425search2"
+      },
+      {
+        "title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+        "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.3476",
+        "ref_id": "turn237567425search3"
+      },
+      {
+        "title": "Development and Validation of the Performance Management Behavior Questionnaire",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/peps.12013",
+        "ref_id": "turn237567425search4"
+      },
+      {
+        "title": "Investigating the incremental validity of employee engagement in the prediction of employee effectiveness: A meta-analytic path analysis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1053482216300146",
+        "ref_id": "turn237567425search5"
+      },
+      {
+        "title": "The incremental validity of organizational commitment, organizational trust, and organizational identification",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0001879115000287",
+        "ref_id": "turn237567425search6"
+      },
+      {
+        "title": "Impact of Organizational Culture Values on Organizational Agility",
+        "url": "https://www.mdpi.com/2071-1050/9/12/2354",
+        "ref_id": "turn237567425search7"
+      },
+      {
+        "title": "Incremental Validity",
+        "url": "https://sk.sagepub.com/ency/edvol/embed/organizationalpsychology/chpt/incremental-validity",
+        "ref_id": "turn237567425search8"
+      }
+    ]
+  },
+  {
+    "event_id": "METHODS-HTTP-PDF-M01",
+    "phase": "local_retrieval_attempt",
+    "timestamp_utc": "2026-12-28T09:02:33.137124+00:00",
+    "record": {
+      "event_id": "PDF-M01",
+      "phase": "primary_full_text_retrieval",
+      "url": "https://pubsonline.informs.org/doi/epdf/10.1287/orsc.8.6.698",
+      "timestamp_utc": "2026-12-28T09:02:33.137124+00:00",
+      "actor": "root AI assistant via urllib",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "status": "executed"
+  },
+  {
+    "event_id": "METHODS-HTTP-PDF-M02",
+    "phase": "local_retrieval_attempt",
+    "timestamp_utc": "2026-12-28T09:02:33.137790+00:00",
+    "record": {
+      "event_id": "PDF-M02",
+      "phase": "primary_full_text_retrieval",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=cb3255bf4e1b91f171155cbfac51ec001b921e58&repid=rep1&type=pdf",
+      "timestamp_utc": "2026-12-28T09:02:33.137790+00:00",
+      "actor": "root AI assistant via urllib",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "status": "executed"
+  },
+  {
+    "event_id": "METHODS-HTTP-PDF-M03",
+    "phase": "local_retrieval_attempt",
+    "timestamp_utc": "2026-12-28T09:02:33.138394+00:00",
+    "record": {
+      "event_id": "PDF-M03",
+      "phase": "primary_full_text_retrieval",
+      "url": "https://www.ideals.illinois.edu/items/29400/bitstreams/97934/data.pdf",
+      "timestamp_utc": "2026-12-28T09:02:33.138394+00:00",
+      "actor": "root AI assistant via urllib",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "status": "executed"
+  },
+  {
+    "event_id": "METHODS-HTTP-PDF-M05",
+    "phase": "local_retrieval_attempt",
+    "timestamp_utc": "2026-12-28T09:02:33.139041+00:00",
+    "record": {
+      "event_id": "PDF-M05",
+      "phase": "primary_full_text_retrieval",
+      "url": "https://pure.uva.nl/ws/files/2688454/168970_Hamaker_Kuiper_Grasman_2015_A_Critique_of_Cross_Lagged_Panel_Model.pdf",
+      "timestamp_utc": "2026-12-28T09:02:33.139041+00:00",
+      "actor": "root AI assistant via urllib",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "status": "executed"
+  },
+  {
+    "event_id": "METHODS-HTTP-PDF-H01",
+    "phase": "local_retrieval_attempt",
+    "timestamp_utc": "2026-12-28T09:02:33.139493+00:00",
+    "record": {
+      "event_id": "PDF-H01",
+      "phase": "primary_full_text_retrieval",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf",
+      "timestamp_utc": "2026-12-28T09:02:33.139493+00:00",
+      "actor": "root AI assistant via urllib",
+      "status": 200,
+      "final_url": "https://ueaeprints.uea.ac.uk/id/eprint/89197/1/HRM_and_outcomes_accepted.pdf",
+      "content_type": "application/pdf",
+      "bytes": 561121,
+      "pages": 60,
+      "extracted_characters": 120266,
+      "local_pdf": "work/ri04_review/methods/pdf/H01.pdf"
+    },
+    "status": "executed"
+  }
+]

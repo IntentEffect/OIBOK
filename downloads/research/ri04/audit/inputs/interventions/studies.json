@@ -1,0 +1,821 @@
+[
+  {
+    "study_id": "I01",
+    "title": "Does Management Matter? Evidence from India",
+    "authors": [
+      "Nicholas Bloom",
+      "Benn Eifert",
+      "Aprajit Mahajan",
+      "David McKenzie",
+      "John Roberts"
+    ],
+    "year": 2013,
+    "doi": "10.1093/qje/qjs044",
+    "publication": "Quarterly Journal of Economics 128(1):1-51",
+    "urls": [
+      "https://academic.oup.com/qje/article/128/1/1/1838606",
+      "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf"
+    ],
+    "tool_refs": [
+      "turn831997214view0",
+      "turn241760397view0"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; adjacent management intervention",
+    "status": "include_with_limits",
+    "access": {
+      "class": "primary_final_full_text_claim_sections",
+      "inspected": "Final PDF pp 1-4,7-19,25-28,48-51; not every appendix"
+    },
+    "design": "Firm-randomised consulting implementation versus diagnostic advice; small-cluster trial",
+    "units": {
+      "assignment": "firm",
+      "observation": "plant-week; practices",
+      "respondent": "managers plus consultant-recorded operational data",
+      "analysis": "plant with firm-clustered inference",
+      "inference": "volunteering textile firms near Mumbai"
+    },
+    "denominators": {
+      "eligible_contacted": 66,
+      "interested": 34,
+      "firms_enrolled": 17,
+      "firms_treated": 11,
+      "firms_control": 6,
+      "plants_total": 28,
+      "experimental_plants": 20,
+      "treated_experimental_plants": 14,
+      "control_experimental_plants": 6
+    },
+    "timing": "2008-2010 intervention; weekly outcomes and subsequent tracking to 2011",
+    "outcomes": [
+      {
+        "claim": "Bundled implementation improved operational performance",
+        "estimate": "ITT log TFP .154, SE .084; about 16.6%, rounded 17%; permutation p .061",
+        "source": "Final Table II, pp 25-28",
+        "confidence": "causal within sample, imprecise with 17 firms"
+      },
+      {
+        "claim": "Profit gain",
+        "estimate": "about $325,000 annually per plant is imputed, not observed profit",
+        "confidence": "model-dependent accounting estimate"
+      }
+    ],
+    "capability_criterion_independence": "Practice adoption recorded separately from output, defects and inventory; implementers also measured outcomes, with oversight but no blinding.",
+    "selection_attribution": "Volunteer sample; diagnostic advice and measurement in controls. Bundle of 38 practices plus intensive consultants, not an isolated OI construct. No attrition reported in original 17 firms.",
+    "costs": "About 781 versus 273 consulting hours; project-funded treatment. Approximate discounted first-wave cost $75,000 per treatment plant; commercial-equivalent estimate $250,000. Cost estimates not net realised ROI.",
+    "distribution": "One industry and region, family-owned larger firms; no basis for universal organisational uplift.",
+    "lineage": {
+      "group": "Bloom-India-2008",
+      "versions": "2010/2011 working papers and final 2013 are one experiment; I11 is follow-up, not replication"
+    },
+    "claim_appraisal": "Supports a specific management intervention affecting operational outcomes. Does not validate OIBOK OI measurement, a universal effect size, or independent effects of data collection alone.",
+    "notice_check": {
+      "event": "I-V01",
+      "publisher_record_inspected": true,
+      "result": "No linked correction or retraction exposed; no independent replication established by this search."
+    }
+  },
+  {
+    "study_id": "I02",
+    "title": "Is This Really Kneaded? Identifying and Eliminating Potentially Harmful Forms of Workplace Control",
+    "authors": [
+      "Guido Friebel",
+      "Matthias Heinz",
+      "Mitchell Hoffman",
+      "Tobias Kretschmer",
+      "Nick Zubanov"
+    ],
+    "year": 2026,
+    "doi": "10.3386/w34122",
+    "publication": "RF Berlin Discussion Paper 065/26; NBER 34122(2025), not peer reviewed",
+    "urls": [
+      "https://www.rfberlin.com/wp-content/uploads/2026/03/26065.pdf",
+      "https://www.nber.org/papers/w34122",
+      "https://cepr.org/publications/dp20517"
+    ],
+    "tool_refs": [
+      "turn241760397view1",
+      "turn918271842search4",
+      "turn220955180view2"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; adverse/control-removal intervention",
+    "status": "include_with_limits",
+    "access": {
+      "class": "primary_working_paper_full_text_claim_sections",
+      "inspected": "PDF pp 1-6,17-21,46-47"
+    },
+    "design": "Stratified store-randomised removal of two selected checklists, with trust-framed management message",
+    "units": {
+      "assignment": "store",
+      "observation": "store-month; worker-month and survey",
+      "respondent": "administrative systems, workers, managers, blinded mystery shoppers",
+      "analysis": "store-clustered ANCOVA and randomisation inference",
+      "inference": "one German bakery chain"
+    },
+    "denominators": {
+      "stores": 145,
+      "sales_store_months": 1431,
+      "workers_turnover_models": 1637,
+      "mystery_shop_stores": 144,
+      "worker_survey_response_rate": "35%"
+    },
+    "timing": "6 April 2021 to January 2022; registry dated 14 April 2021, after intervention onset. Planned 6 months extended 10 months for logistical reasons.",
+    "outcomes": [
+      {
+        "claim": "Sales increased after removing selected controls",
+        "estimate": "log sales .027, SE .015; randomisation p .074",
+        "source": "Table 2",
+        "confidence": "randomised but modest precision"
+      },
+      {
+        "claim": "No detected quality deterioration",
+        "estimate": "shrinkage .002(SE.016); mystery-shop score .003(SE.070)",
+        "source": "Table 2",
+        "confidence": "bounded by outcome coverage and uncertainty"
+      }
+    ],
+    "capability_criterion_independence": "Administrative sales and operational quality separate from checklist removal; trust survey is a proposed mechanism, not independent causal mediation.",
+    "selection_attribution": "Two low-value controls chosen after worker/manager consultation; removal and message bundled. Survey nonresponse limits worker-attitude inference.",
+    "costs": "Time savings were not supported as the dominant mechanism. No comprehensive net resource-cost estimate appraised.",
+    "distribution": "Overall turnover unchanged; trained/untrained worker effects differ, and regional managers predicted heterogeneous sales effects. Do not generalise to removal of useful controls.",
+    "lineage": {
+      "group": "Friebel-bakery-2021",
+      "versions": "2024 ECONtribute,2025 NBER/CEPR,2026 RF are companion versions"
+    },
+    "claim_appraisal": "Counterexample to monotonic claims that more monitoring always improves performance. The firm retained a useful coordination checklist in later rollout.",
+    "notice_check": {
+      "event": "I-V01",
+      "publisher_record_inspected": "RF/CEPR full manuscript and indexed NBER; direct NBER open failed",
+      "result": "No correction/retraction or independent replication exposed."
+    }
+  },
+  {
+    "study_id": "I03",
+    "title": "When Using Knowledge Can Hurt Performance: The Value of Organizational Capabilities in a Management Consulting Company",
+    "authors": [
+      "Martine R. Haas",
+      "Morten T. Hansen"
+    ],
+    "year": 2005,
+    "doi": "10.1002/smj.429",
+    "publication": "Strategic Management Journal 26(1):1-24",
+    "urls": [
+      "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.429",
+      "https://ecommons.cornell.edu/entities/publication/1e665fe8-ff36-433e-ad02-4500a4aa3958",
+      "https://ecommons.cornell.edu/server/api/core/bitstreams/d8769843-f755-424c-a859-f90979591244/content"
+    ],
+    "tool_refs": [
+      "turn918271842search6",
+      "turn198455793view0",
+      "turn711222459search5"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "B/D; knowledge use and adverse contingencies",
+    "status": "include_association_only",
+    "access": {
+      "class": "primary_author_manuscript_claim_sections",
+      "inspected": "56-page final author manuscript pp 15-20,26-32; publisher metadata indexed"
+    },
+    "design": "Observational proposal-level study; two-stage logit for competitive-bid selection",
+    "units": {
+      "assignment": "none",
+      "observation": "sales proposal",
+      "respondent": "bid leader",
+      "analysis": "competitive proposal",
+      "inference": "teams in one US consulting company"
+    },
+    "denominators": {
+      "eligible_bids": 812,
+      "sampled_bids": 259,
+      "survey_returns": 191,
+      "final_bids_known_outcome": 182,
+      "competitive_bids_main_outcome_models": 102,
+      "exclusive_bids": 80,
+      "wins_total": 112,
+      "losses_total": 70
+    },
+    "timing": "Recent 1-3 month bids, mostly surveyed after outcome; active bids followed 2 months later. Calendar fieldwork year not extracted.",
+    "outcomes": [
+      {
+        "claim": "Knowledge-use associations varied with experience and competition",
+        "estimate": "No common effect size extracted; codified and personal knowledge interactions differ",
+        "source": "Results pp 29-32",
+        "confidence": "observational, task-specific"
+      }
+    ],
+    "capability_criterion_independence": "Knowledge-use survey differs from client-letter-confirmed win criterion. Retrospective exposure reporting creates attribution risk despite authors’ checks.",
+    "selection_attribution": "74% response; nine unknown outcomes removed; small competitive sample with many covariates. Selection model cannot establish exchangeability or remove all confounding.",
+    "costs": "Search/transfer opportunity costs are proposed explanations, not separately randomised mechanisms or audited net costs.",
+    "distribution": "Experienced teams and strongly differentiated bids can show adverse associations; advice and documents are not interchangeable.",
+    "lineage": {
+      "group": "Haas-Hansen-consulting-proposals",
+      "versions": "Author final manuscript matched to 2005 published report"
+    },
+    "claim_appraisal": "Supports contextual rather than monotonic knowledge-use hypotheses. Winning a proposal is not whole-firm profit or validated organisational intelligence.",
+    "notice_check": {
+      "event": "I-V01",
+      "publisher_record_inspected": "Indexed Wiley record; direct open unavailable",
+      "result": "No authoritative correction/retraction or independent replication exposed; automated third-party integrity page rejected as authority."
+    }
+  },
+  {
+    "study_id": "I04",
+    "title": "Capability Erosion Dynamics",
+    "authors": [
+      "Hazhir Rahmandad",
+      "Nelson Repenning"
+    ],
+    "year": 2016,
+    "doi": "10.1002/smj.2354",
+    "publication": "Strategic Management Journal 37(4):649-672",
+    "urls": [
+      "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2354",
+      "https://mitsloan.mit.edu/shared/ods/documents?PublicationDocumentID=4096",
+      "https://dspace.mit.edu/entities/publication/97a22b8e-2e63-453c-b88b-e93cddb85afc"
+    ],
+    "tool_refs": [
+      "turn198455793view1",
+      "turn918271842search7",
+      "turn316597203search3"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; workload and capability erosion mechanism",
+    "status": "context_or_mechanism_only",
+    "access": {
+      "class": "primary_author_manuscript_claim_sections",
+      "inspected": "40-page manuscript pp 7-8,16-17; file labels itself pre-peer-reviewed version"
+    },
+    "design": "Purposive polar-case comparison plus system-dynamics simulation",
+    "units": {
+      "assignment": "none",
+      "observation": "interviews, product histories, archival software metrics",
+      "respondent": "staff across functions",
+      "analysis": "two product teams and simulated system",
+      "inference": "theory for testable mechanisms"
+    },
+    "denominators": {
+      "company": 1,
+      "product_teams": 2,
+      "initial_interviews": 48,
+      "later_interviews": 22,
+      "group_session_participants": 26
+    },
+    "timing": "Fieldwork summer 2004 through spring 2005, with retrospective product histories",
+    "outcomes": [
+      {
+        "claim": "Local workload optimisation can erode routines and performance through delayed rework",
+        "estimate": null,
+        "source": "Case comparison and model",
+        "confidence": "mechanism proposition, not causal population estimate"
+      }
+    ],
+    "capability_criterion_independence": "Routines and quality/cost/schedule discussed separately, but case selection deliberately used divergent development outcomes.",
+    "selection_attribution": "One company, two selected teams; no counterfactual assignment. Generic model is stylised and not numerically calibrated, even though detailed predecessor model used historical data.",
+    "costs": "Work pressure, rework and loss of capability are central proposed costs.",
+    "distribution": "Boundary depends on feedback delays, workload and ability to maintain routines; simulated thresholds are not organisational benchmarks.",
+    "lineage": {
+      "group": "Sigma-Alpha-Beta",
+      "versions": "Online 2014, issue 2016; repository citation year inconsistent, publisher metadata used"
+    },
+    "claim_appraisal": "Use to specify workload and delayed-harm observations, not to assert a measured universal adaptation trap.",
+    "notice_check": {
+      "event": "I-V01",
+      "publisher_record_inspected": "Indexed Wiley and MIT repository, direct Wiley unavailable",
+      "result": "No correction/retraction or external validation study exposed."
+    }
+  },
+  {
+    "study_id": "I05",
+    "title": "Measuring Organizational Resilience as a Performance Outcome",
+    "authors": [
+      "Ekin Ilseven",
+      "Phanish Puranam"
+    ],
+    "year": 2021,
+    "doi": "10.1007/s41469-021-00107-1",
+    "publication": "Journal of Organization Design 10:127-137",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8631567/",
+      "https://doi.org/10.1007/s41469-021-00107-1",
+      "https://crossmark.crossref.org/dialog/?doi=10.1007/s41469-021-00107-1"
+    ],
+    "tool_refs": [
+      "turn994270502search7",
+      "turn969558152search7",
+      "turn819936292view1"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "C; resilience outcome specification",
+    "status": "context_with_access_limit",
+    "access": {
+      "class": "indexed_primary_abstract_and_excerpts_only",
+      "inspected": "Abstract and indexed conceptual excerpts; PMC challenge and Springer errors prevented independent complete full-text inspection"
+    },
+    "design": "Conceptual measurement analysis",
+    "units": {
+      "assignment": "none",
+      "observation": "not empirical",
+      "analysis": "outcome definition",
+      "inference": "measurement choices"
+    },
+    "denominators": null,
+    "timing": "Choice of shock and observation window is a measurement decision, not an estimated universal horizon",
+    "outcomes": [
+      {
+        "claim": "Resilience-as-outcome requires explicit counterfactual and time-window choices",
+        "estimate": null,
+        "source": "Primary abstract",
+        "confidence": "conceptual guidance"
+      }
+    ],
+    "capability_criterion_independence": "Keep recovery performance separate from a capability claimed to predict recovery.",
+    "selection_attribution": "No empirical effect appraised.",
+    "costs": "No intervention cost estimate.",
+    "distribution": "Shock exposure, counterfactual and horizon can change resilience interpretation.",
+    "lineage": {
+      "group": "Ilseven-Puranam-resilience-methods"
+    },
+    "claim_appraisal": "Supports a separate recovery outcome card; cannot establish that an OI score causes resilience.",
+    "notice_check": {
+      "event": "I-V03",
+      "publisher_record_inspected": "Publisher-linked Crossmark",
+      "result": "Crossmark displayed document current on 28 Dec 2026. This is status metadata, not validation of claims."
+    }
+  },
+  {
+    "study_id": "I06",
+    "title": "Mapping AI into Production: A Field Experiment on Firm Performance",
+    "authors": [
+      "Hyunjin Kim",
+      "Dahyeon Kim",
+      "Rembrand Koning"
+    ],
+    "year": 2026,
+    "doi": "10.2139/ssrn.6513481",
+    "publication": "INSEAD Working Paper 2026/20/STR,30 March 2026, not peer reviewed",
+    "urls": [
+      "https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343",
+      "https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm"
+    ],
+    "tool_refs": [
+      "turn936020072view2",
+      "turn676171119view1"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; AI workflow-to-firm pathway",
+    "status": "include_with_limits",
+    "access": {
+      "class": "primary_working_paper_claim_sections",
+      "inspected": "PDF pp 1-5,7-8,11-20,29-32"
+    },
+    "design": "Stratified firm-randomised accelerator intervention",
+    "units": {
+      "assignment": "startup",
+      "observation": "founder weekly report and endline",
+      "respondent": "founder/team",
+      "analysis": "firm",
+      "inference": "selected preseed/high-growth accelerator cohort"
+    },
+    "denominators": {
+      "randomised_startups": 515,
+      "any_postbaseline_reports": 507,
+      "endline_performance": 479,
+      "all_eight_reports": "81%"
+    },
+    "timing": "Three-month accelerator; baseline before week 3; performance at week 10",
+    "outcomes": [
+      {
+        "claim": "AI mapping treatment improved some venture outcomes",
+        "estimate": "Progress index .158 SD(SE.075); customers +.110(SE.041); tasks +2.276(SE 1.030)",
+        "source": "Tables 3-4"
+      },
+      {
+        "claim": "Revenue estimate is uncertain and concentrated toward upper tail",
+        "estimate": "log(1+revenue) .653(SE.382), p<.10, N 479",
+        "source": "Table 4 and distribution analysis"
+      }
+    ],
+    "capability_criterion_independence": "AI use cases and tasks coded blind from self-reports; financial outcomes remain self-reported, not audited.",
+    "selection_attribution": "Both arms received AI credits, training and mentoring; contrast is AI-mapping cases/masterclasses/peer activity versus general cases. ITT supports bundle, not generic AI adoption or IV mediation.",
+    "costs": "Both arms had about$25,000 in-kind AI credits. Lower desired external capital is not observed cost savings; no net profit estimate.",
+    "distribution": "Revenue gains concentrated upper tail; no detected average investment/pivot/shutdown effect. Short selected-cohort horizon.",
+    "lineage": {
+      "group": "Kim-startup-AI-mapping",
+      "versions": "Former title Reimagining the Firm with AI; one cohort"
+    },
+    "claim_appraisal": "Promising causal evidence about workflow discovery inside selected young firms, with missing endline reports and weak revenue precision. Does not establish broad AI ROI, long-run skill retention or OI validity.",
+    "notice_check": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    }
+  },
+  {
+    "study_id": "I07",
+    "title": "The Rise of Industrial AI in America: Microfoundations of the Productivity J-curve(s)",
+    "authors": [
+      "Kristina McElheran",
+      "Mu-Jeung Yang",
+      "Zachary Kroff",
+      "Erik Brynjolfsson"
+    ],
+    "year": 2025,
+    "doi": null,
+    "publication": "US Census CES Working Paper 25-27,April 2025",
+    "urls": [
+      "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-27.pdf",
+      "https://www.census.gov/library/working-papers/2025/adrm/CES-WP-25-27.html"
+    ],
+    "tool_refs": [
+      "turn936020072view1",
+      "turn676171119view0",
+      "turn513548097search4"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; industrial AI adjustment and adverse outcomes",
+    "status": "include_conditional_association_and_identification",
+    "access": {
+      "class": "primary_working_paper_claim_sections",
+      "inspected": "PDF pp 1-7,19-27,42; indexed publisher summary"
+    },
+    "design": "Linked survey/administrative establishment and firm data; controls, IV and firm fixed effects",
+    "units": {
+      "assignment": "none; self-selected AI use",
+      "observation": "establishment or firm-year, separate datasets",
+      "respondent": "plant/firm survey respondent",
+      "analysis": "MOPS-ASM establishment; ABS-CMF firm",
+      "inference": "US manufacturing under identification assumptions"
+    },
+    "denominators": {
+      "MOPS_ASM_establishments": "approximately 28500",
+      "ABS_CMF_firms": "approximately 55000",
+      "MOPS2021_response": "68%"
+    },
+    "timing": "2017 and 2021 AI data; firm fixed-effects comparison 2012-2017 assumes negligible 2012 AI adoption",
+    "outcomes": [
+      {
+        "claim": "Industrial AI adoption associated with initial adjustment losses and later growth among survivors",
+        "estimate": "Direction only; no pooled magnitude extracted",
+        "source": "Primary abstract and publisher summary",
+        "confidence": "depends on selection/IV assumptions"
+      }
+    ],
+    "capability_criterion_independence": "Survey AI usage separated from administrative production/profit inputs; predictive AI distinguished from descriptive analytics.",
+    "selection_attribution": "IV is reported absence of AI expertise barrier; expertise may affect productivity directly. Firm fixed effects do not remove time-varying selection. Later growth conditional on survival.",
+    "costs": "Adjustment indicators include work-in-progress inventory, robots and labour shedding. No universal net return established.",
+    "distribution": "Age, strategy, organisational design and within-firm spillovers condition findings; not generative-AI task evidence.",
+    "lineage": {
+      "group": "Census-industrial-AI-2025",
+      "versions": "2026 conference presentations same working-paper programme"
+    },
+    "claim_appraisal": "Useful adverse and lagged evidence; authors’ causal language requires unverified exclusion assumptions. Do not merge 28,500 plants and 55,000 firms or interpret as randomised adoption.",
+    "notice_check": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    }
+  },
+  {
+    "study_id": "I08",
+    "title": "Waiting for Takeoff: The Short-Term Impact of AI Adoption on Firm Productivity",
+    "authors": [
+      "Viet Vu",
+      "Vivian Li",
+      "Angus Lockhart",
+      "Graham Dobbs",
+      "Christelle Tessono"
+    ],
+    "year": 2024,
+    "doi": null,
+    "publication": "The Dais, Toronto Metropolitan University,December 2024",
+    "urls": [
+      "https://dais.ca/reports/waiting-for-takeoff/"
+    ],
+    "tool_refs": [
+      "turn831997214view3",
+      "turn756403289view0",
+      "turn513548097search5"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; firm AI null/short-horizon evidence",
+    "status": "include_with_major_identification_limits",
+    "access": {
+      "class": "primary_report_html_claim_sections",
+      "inspected": "Methods, sample rules, model descriptions and results; final regression sample denominator not extracted"
+    },
+    "design": "SDTIU 2019/2021 linked tax records; difference-in-differences and alternatives",
+    "units": {
+      "assignment": "none; new AI adopters versus non-adopters",
+      "observation": "firm-year",
+      "respondent": "business survey plus tax records",
+      "analysis": "firm",
+      "inference": "Canadian firms repeatedly observed"
+    },
+    "denominators": {
+      "repeated_survey_firms": "more than 2000",
+      "final_model_n": null
+    },
+    "timing": "Adoption between 2019 and 2021; outcomes 2017-2022; precise adoption date unavailable",
+    "outcomes": [
+      {
+        "claim": "No consistent positive incremental short-term TFP-growth result",
+        "estimate": "Some model estimates negative; alternatives not consistently negative. No single numeric effect adopted.",
+        "source": "Primary report results",
+        "confidence": "not a precise causal null"
+      }
+    ],
+    "capability_criterion_independence": "AI-adoption survey separated from tax-based performance; adoption binary does not measure workflow quality or intensity.",
+    "selection_attribution": "Earlier adopters excluded. Adoption selection and differential pandemic shocks threaten parallel trends. Report says errors cluster by three firm-size categories, raising few-cluster inference concerns.",
+    "costs": "TFP may miss transition investment; net AI resource costs not isolated.",
+    "distribution": "Predates broad generative AI; first 1-2 years may differ from long-run impacts.",
+    "lineage": {
+      "group": "Canada-SDTIU-AI-2019-2021",
+      "versions": "Related Future Skills project summary is not another study"
+    },
+    "claim_appraisal": "Supports uncertainty about short-run firm gains, not proof AI has no effect. Clustering cannot itself remove time-varying confounding.",
+    "notice_check": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    }
+  },
+  {
+    "study_id": "I09",
+    "title": "Generative AI at Work",
+    "authors": [
+      "Erik Brynjolfsson",
+      "Danielle Li",
+      "Lindsey Raymond"
+    ],
+    "year": 2025,
+    "doi": "10.1093/qje/qjae044",
+    "publication": "Quarterly Journal of Economics 140(2):889-942",
+    "urls": [
+      "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"
+    ],
+    "tool_refs": [
+      "turn833250463view0",
+      "turn711222459view0",
+      "turn198455793view2"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; workflow mechanism, not whole-firm outcome",
+    "status": "include_with_level_boundary",
+    "discovery": "I-S 02 explicit targeted known-study retrieval after core queries, not a core hit or citation census",
+    "access": {
+      "class": "primary_final_claim_sections",
+      "inspected": "Publisher introduction/deployment/data/results; final PDF pp 16,19,21"
+    },
+    "design": "Staggered nonrandom AI rollout, Di D and event studies",
+    "units": {
+      "assignment": "agent rollout timing chosen by managers under training/capacity constraints",
+      "observation": "chat and agent-month",
+      "respondent": "administrative chat data; customer surveys",
+      "analysis": "agent-month, agent-clustered errors",
+      "inference": "customer-support workflow in one firm and subcontractors"
+    },
+    "denominators": {
+      "agents_total": 5172,
+      "chats": 3006395,
+      "agents_post_AI": 1636,
+      "main_productivity_agent_months": 12295
+    },
+    "timing": "Rollout mainly autumn 2020 and winter 2021; medium-run study",
+    "outcomes": [
+      {
+        "claim": "AI access associated with higher resolved issues per hour",
+        "estimate": ".301(SE.0329), about 15.2% against pretreatment baseline",
+        "source": "Final Table II",
+        "confidence": "quasi-experimental, conditional on counterfactual trends"
+      },
+      {
+        "claim": "Benefits distributed unevenly",
+        "estimate": "Larger gains for less experienced/skilled agents; small quality decline at highest skill",
+        "source": "Final introduction and heterogeneity summaries"
+      }
+    ],
+    "capability_criterion_independence": "Tool activation separate from administrative productivity; complete resolution/quality measures cover a subset.",
+    "selection_attribution": "Managers controlled onboarding; stronger baseline treated agents and differential trends remain risks. Pilot RCT control identities unavailable, so pilot comparison is not a clean separate RCT.",
+    "costs": "Three-hour training and costly licensed tool; no net whole-firm profit/ROI calculation.",
+    "distribution": "No wage, total employment or hiring-composition estimates. Outage persistence is suggestive learning; long-run expertise erosion remains unresolved.",
+    "lineage": {
+      "group": "Generative-AI-customer-support",
+      "versions": "Use final 2025 sample/estimate, not earlier working-paper 14%/larger-sample headlines"
+    },
+    "claim_appraisal": "Workflow-level productivity improvement does not identify firm-wide gains or OIBOK intelligence. Maintain separate speed, quality, worker experience and skill-horizon outcomes.",
+    "notice_check": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed; publisher corrected-and-typeset date is normal production metadata."
+    }
+  },
+  {
+    "study_id": "I10",
+    "title": "Organizational Resilience and Firm Performance: Short- and Long-Term Effects",
+    "authors": [
+      "Yan Li",
+      "Liutao Zhang",
+      "Huanjie Li"
+    ],
+    "year": 2026,
+    "doi": "10.3390/su18041731",
+    "publication": "Sustainability 18(4):1731",
+    "urls": [
+      "https://www.mdpi.com/2071-1050/18/4/1731",
+      "https://www.mdpi.com/2071-1050/18/4/1731/notes"
+    ],
+    "tool_refs": [
+      "turn833250463view1",
+      "turn676171119view4",
+      "turn711222459view1",
+      "turn969558152search1"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D/C; resilience association and construct caution",
+    "status": "include_association_with_measurement_caution",
+    "access": {
+      "class": "primary_final_claim_sections",
+      "inspected": "HTMLmethods/results/Appendix A; final PDFpp 11-12,21"
+    },
+    "design": "Chinese listed-manufacturing panel, industry/year controls, internal/instrumental robustness",
+    "units": {
+      "assignment": "none",
+      "observation": "firm-year",
+      "respondent": "financial databases and reports",
+      "analysis": "firm-year",
+      "inference": "listed Chinese manufacturing firms"
+    },
+    "denominators": {
+      "unadjusted_firm_years": 13357,
+      "adjusted_firm_years": 11630,
+      "distinct_firms": null
+    },
+    "timing": "2009-2022; main model concurrent, one-period lags as robustness",
+    "outcomes": [
+      {
+        "claim": "Positive adjusted index associations",
+        "estimate": "OR→short-term index .719(SE.328); OR→growth index .337(SE.145)",
+        "source": "Table 3",
+        "confidence": "association, construct-dependent"
+      }
+    ],
+    "capability_criterion_independence": "OR composite includes financial assets, leverage and asset turnover, economically overlapping performance inputs. Short/long-term labels are different contemporaneous indices, not observed multi-horizon recovery trajectories.",
+    "selection_attribution": "Distressed ST firms and missing values excluded. Industry/year effects are not firm effects. Instrument strength does not establish exclusion; industry averages and cubed deviations do not automatically remove endogeneity.",
+    "costs": "R&D mediation not a separately identified causal trade-off.",
+    "distribution": "Net headcount decline is labelled turnover, but is not employee exits; AI report-word frequency includes broad digital terms, not verified AI deployment.",
+    "lineage": {
+      "group": "Li-China-resilience-2009-2022"
+    },
+    "claim_appraisal": "Do not use as validation that an independent resilience capability causes financial performance or AI improves it. Useful warning about proxy validity and temporal naming.",
+    "notice_check": {
+      "event": "I-V03",
+      "publisher_record_inspected": true,
+      "result": "Version notes show HTML updates 8 Feb and 2 Sep 2026; no substantive correction/retraction identified. Direct notes open failed, indexed publisher version history inspected."
+    }
+  },
+  {
+    "study_id": "I11",
+    "title": "Do Management Interventions Last? Evidence from India",
+    "authors": [
+      "Nicholas Bloom",
+      "Aprajit Mahajan",
+      "David McKenzie",
+      "John Roberts"
+    ],
+    "year": 2020,
+    "doi": "10.1257/app.20180369",
+    "publication": "American Economic Journal: Applied Economics 12(2):198-219",
+    "urls": [
+      "https://www.aeaweb.org/articles?id=10.1257/app.20180369",
+      "https://documents1.worldbank.org/curated/en/346001518549616744/pdf/WPS8339.pdf",
+      "https://microdata.worldbank.org/catalog/3545"
+    ],
+    "tool_refs": [
+      "turn483049136view0",
+      "turn596721333view0",
+      "turn715187060view3"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; persistence and depreciation follow-up",
+    "status": "include_companion_followup_with_version_limit",
+    "access": {
+      "class": "publisher_abstract_plus_primary_2018_working_paper_methods",
+      "inspected": "Final 2020 publisherabstract; WPmethods pp 8-11,17-18,Appendix A; finalfulltext paywall"
+    },
+    "design": "Longitudinal follow-up of original firm-randomised experiment",
+    "units": {
+      "assignment": "original 17 firms",
+      "observation": "plants and firms revisited",
+      "respondent": "same consulting team and managers",
+      "analysis": "plant practice adoption; firm basic productivity proxy",
+      "inference": "same original trial cohort"
+    },
+    "denominators": {
+      "original_firms": 17,
+      "recontact_agreement": 17,
+      "operating_firms_reported2017": 16,
+      "plants_in2017": 30
+    },
+    "timing": "January 2017 follow-up; original intervention 2008-2010; reports describe approximately nine years after start",
+    "outcomes": [
+      {
+        "claim": "Management differences persisted with substantial practice loss",
+        "estimate": "Final abstract: about half adopted practices subsequently dropped; no final numeric performance effect extracted",
+        "source": "Finalpublisherabstract"
+      },
+      {
+        "claim": "Long-run productivity headline is a proxy/imputation",
+        "estimate": "WP 35.3% labour-productivity impact imputed using looms/employee; direct 2017 TFP/output not collected",
+        "source": "WPpp 17-18",
+        "confidence": "model-based, not observed follow-up TFP"
+      }
+    ],
+    "capability_criterion_independence": "Practices separate from basic equipment/employment data; budget prevented comparable detailed performance measurement.",
+    "selection_attribution": "One owner-death firm closure and plant consolidations complicate survivor comparisons; same implementer team measures practices.",
+    "costs": "Manager turnover and director time identified retrospectively as reasons for depreciation; not randomised mechanisms.",
+    "distribution": "Within-firm diffusion, limited between-firm diffusion; persistence is not continuous improvement.",
+    "lineage": {
+      "group": "Bloom-India-2008",
+      "relation": "Follow-up of I01, no new independent randomisation"
+    },
+    "claim_appraisal": "Durability evidence supports measuring both maintained routines and later outputs. Cannot claim the original 17%TFPeffect was directly measured again nineyears later.",
+    "notice_check": {
+      "event": "I-V04",
+      "publisher_record_inspected": true,
+      "result": "Replication package linked by AEA/World Bank; materials not independently rerun. No correction/retraction exposed."
+    }
+  },
+  {
+    "study_id": "I12",
+    "title": "The Impact of Management Practices on Employee Productivity: A Field Experiment with Airline Captains",
+    "authors": [
+      "Greer K. Gosnell",
+      "John A. List",
+      "Robert D. Metcalfe"
+    ],
+    "year": 2020,
+    "doi": "10.1086/705375",
+    "publication": "Journal of Political Economy 128(4):1195-1233",
+    "urls": [
+      "https://www.journals.uchicago.edu/doi/full/10.1086/705375",
+      "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2017/01/working-paper-262-Gosnell-et-al-March-2019.pdf"
+    ],
+    "tool_refs": [
+      "turn356054180search5",
+      "turn253059610view1",
+      "turn596721333view1",
+      "turn175469664view2"
+    ],
+    "reviewer": "AI-assisted reviewer, no independent human verification",
+    "stream": "D; targeted monitoring/feedback/targets",
+    "status": "include_with_claim_specific_identification",
+    "access": {
+      "class": "publisher_abstract_plus_primary_2019_working_paper_methods",
+      "inspected": "WPpp 3-7,11,14-17,53-54; finalpublishermetadata; finalfulltext unavailable"
+    },
+    "design": "Matched-quadruplet captain randomisation for incremental feedback/targets/prosocial incentives; monitoring before/after only",
+    "units": {
+      "assignment": "captain",
+      "observation": "flight and fuel-relevant behaviour",
+      "respondent": "aircraft operational records; post studysurvey",
+      "analysis": "flight with captain fixed effects/clustered errors",
+      "inference": "eligible Virgin Atlantic captains"
+    },
+    "denominators": {
+      "initial_randomised": 340,
+      "participating": 335,
+      "flights": 42012,
+      "behaviour_observations": 110489,
+      "poststudy_survey": 202
+    },
+    "timing": "January 2013-March 2015 data; intervention February-September 2014; six months post period",
+    "outcomes": [
+      {
+        "claim": "Personalised targets improve targeted behaviours beyond monitoring",
+        "estimate": "Direction only; no final-version numeric effect adopted",
+        "source": "WPresults; finalabstract confirms direction"
+      },
+      {
+        "claim": "Prosocial incentives add no detected productivity gain over targets",
+        "estimate": null,
+        "source": "WPresults"
+      }
+    ],
+    "capability_criterion_independence": "Assignment separate from logged behaviours; targeted behaviours are process outcomes, fuel savings exploratory calculations.",
+    "selection_attribution": "All captains aware of study, so monitoring effect is not randomised. Five departures precede announcement. One firm, repeated flights not independent captains.",
+    "costs": "Fuel/cost savings include assumed monitoring effect; do not interpret headline$6.1 m as wholly randomised increment. No granular safety-risk test.",
+    "distribution": "Job satisfaction survey 60% response; no fuel-related incidents reported is not evidence of zero nuanced safety trade-off. Effects partly attenuate after feedback stops.",
+    "lineage": {
+      "group": "Gosnell-VAA-2014",
+      "versions": "2017 title A New Approach to an Age-Old Problem;2019 WP;2020 final same experiment"
+    },
+    "claim_appraisal": "Useful counterbalance to blanket anti-monitoring claims: effects depend on task, feedback, autonomy and recurrence. No basis for whole-firm OI effect.",
+    "notice_check": {
+      "event": "I-V04",
+      "publisher_record_inspected": "Indexed finalpublisherrecord;directopenfailed",
+      "result": "Data archive linked; no independently rerun replication or correction/retraction exposed."
+    }
+  }
+]

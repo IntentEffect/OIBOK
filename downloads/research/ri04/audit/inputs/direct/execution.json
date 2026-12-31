@@ -1,0 +1,4212 @@
+[
+  {
+    "event_id": "RI04-D-Q01",
+    "query_id": "Q01",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:57:50 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational intelligence\" OR \"organisational intelligence\") (\"organizational performance\" OR \"organisational performance\" OR \"firm performance\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q01.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn730278382search0"
+        ],
+        "url": "https://journals.kmanpub.com/index.php/ijimob/article/view/305",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn730278382search1"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/21582440211052550",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn730278382search2"
+        ],
+        "url": "https://www.magiran.org/paper/1992256/the-relationship-between-organizational-intelligence-and-organizational-performance-with-the-mediation-of-creativity-case-study-university-of-tehran?lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn730278382search3"
+        ],
+        "url": "https://www.magiran.org/paper/2701951/the-mediating-role-of-job-satisfaction-in-the-relationship-between-organizational-intelligence-and-organizational-performance-case-study-isfahan-industrial-estates?lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn730278382search8"
+        ],
+        "url": "https://abjournals.org/jarms/wp-content/uploads/sites/21/journal/published_paper/volume-6/issue-2/JARMS_LH7FNNHR.pdf#page=15",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn730278382search4"
+        ],
+        "url": "https://bluprintpub.com/index.php/JOBEMRS/article/view/179",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn730278382search5"
+        ],
+        "url": "https://isnac.ir/SA/XBED-DCFDD",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn730278382search6"
+        ],
+        "url": "https://thesis.rawdatalibrary.net/en/thesis/stratejik-ustunluk-acsndan-bilgi-yonetimi-uygulamalar-orgutsel-zekann",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn730278382search7"
+        ],
+        "url": "https://www.mdpi.com/2076-3387/16/11/560",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q01-01",
+      "D-Q01-02",
+      "D-Q01-03",
+      "D-Q01-04",
+      "D-Q01-05",
+      "D-Q01-06",
+      "D-Q01-07",
+      "D-Q01-08",
+      "D-Q01-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-Q02",
+    "query_id": "Q02",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:58:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational intelligence\" OR \"organisational intelligence\") (effectiveness OR productivity OR \"service performance\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q02.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn407407208search0"
+        ],
+        "url": "https://econpapers.repec.org/bookchap/sprsprchp/978-981-99-7301-9_5f23.htm",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn407407208search1"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/00081256231211020",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn407407208search2"
+        ],
+        "url": "https://www.magiran.org/paper/2372203/investigating-the-effect-of-organizational-intelligence-of-employees-on-improving-the-effectiveness-of-hamedan-municipality?lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn407407208search3"
+        ],
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.1051028/full",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn407407208search4"
+        ],
+        "url": "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Exploring-the-applicability-and-validity-of/991017130275704721",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn407407208search5"
+        ],
+        "url": "https://indianjournals.com/article/ajrbem-6-1-004",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn407407208search8"
+        ],
+        "url": "https://www.pfu-emea.ricoh.com/_Assets/Documents/RICOH_Organisation_Intelligence_Report_120824_EN.pdf#page=4",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn407407208search9"
+        ],
+        "url": "https://snuhome.org/~jsmith/library/body/v16.pdf#page=172",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn407407208search6"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1053482222000286",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn407407208search7"
+        ],
+        "url": "https://www.mdpi.com/2071-1050/18/12/6020",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 11,
+        "reference_ids": [
+          "turn407407208search10"
+        ],
+        "url": "https://bookstore.emerald.com/media/preview/9781802621785-23-2.pdf#page=9",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q02-01",
+      "D-Q02-02",
+      "D-Q02-03",
+      "D-Q02-04",
+      "D-Q02-05",
+      "D-Q02-06",
+      "D-Q02-07",
+      "D-Q02-08",
+      "D-Q02-09",
+      "D-Q02-10",
+      "D-Q02-11"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 11,
+    "retained_distinct_urls": 11,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-Q03",
+    "query_id": "Q03",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:58:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational intelligence\" OR \"organisational intelligence\") (longitudinal OR experiment OR \"panel data\" OR \"causal effect\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q03.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn590738934search0"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn590738934search1"
+        ],
+        "url": "https://www.researchgate.net/publication/408935058_Developing_the_personal_and_functional_skills_and_strategic_thinking_of_university_sports_managers",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn590738934search8"
+        ],
+        "url": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn590738934search2"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/105960119001500306",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn590738934search3"
+        ],
+        "url": "https://www.researchgate.net/publication/247737961_Organizational_Information-Processing_Capabilities_and_Degree_of_Employee_Participation",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn590738934search4"
+        ],
+        "url": "https://www.academia.edu/91458389/Organizational_intelligence_a_structuration_view",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn590738934search5"
+        ],
+        "url": "https://ideas.repec.org/a/wsi/ijimxx/v24y2019i04ns1363919620500760.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn590738934search6"
+        ],
+        "url": "https://www.mdpi.com/2071-1050/18/12/6020",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn590738934search7"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467773/",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q03-01",
+      "D-Q03-02",
+      "D-Q03-03",
+      "D-Q03-04",
+      "D-Q03-05",
+      "D-Q03-06",
+      "D-Q03-07",
+      "D-Q03-08",
+      "D-Q03-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-Q04",
+    "query_id": "Q04",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:58:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational intelligence\" OR \"organisational intelligence\") (performance OR effectiveness) (replication OR limitations OR \"mixed findings\" OR \"negative relationship\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q04.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn276332717search9"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf#page=5",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn276332717search0"
+        ],
+        "url": "https://www.mdpi.com/2071-1050/18/12/6020",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn276332717search1"
+        ],
+        "url": "https://www.emerald.com/jocm/article-abstract/20/3/272/252554/Organizational-intelligence-a-structuration-view?redirectedFrom=fulltext",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn276332717search2"
+        ],
+        "url": "https://www.emerald.com/oth/article/doi/10.1108/oth.2002.27410dab.001/317610/Organizational-intelligence-a-broader-framework",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn276332717search3"
+        ],
+        "url": "https://www.isnac.ir/public/show-paper/103357",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn276332717search10"
+        ],
+        "url": "https://www.econstor.eu/bitstream/10419/317184/1/1778376304.pdf#page=25",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn276332717search4"
+        ],
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn276332717search5"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/pii/S0090261626000951?dgcid=author",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn276332717search6"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S204082692000028X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn276332717search7"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/14761270251350678",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 11,
+        "reference_ids": [
+          "turn276332717search8"
+        ],
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2267750",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q04-01",
+      "D-Q04-02",
+      "D-Q04-03",
+      "D-Q04-04",
+      "D-Q04-05",
+      "D-Q04-06",
+      "D-Q04-07",
+      "D-Q04-08",
+      "D-Q04-09",
+      "D-Q04-10",
+      "D-Q04-11"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 11,
+    "retained_distinct_urls": 11,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-Q16",
+    "query_id": "Q16",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:58:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational capability\" OR \"organisational capability\") (\"public service performance\" OR \"nonprofit performance\" OR \"service outcomes\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q16.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn623233071search0"
+        ],
+        "url": "https://www.ijssrjournal.org/index.php/ijssr/article/view/445?articlesBySimilarityPage=10",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn623233071search1"
+        ],
+        "url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn623233071search2"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9513309/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn623233071search3"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036674/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn623233071search4"
+        ],
+        "url": "https://www.tandfonline.com/doi/full/10.1080/10495142.2023.2290531",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn623233071search5"
+        ],
+        "url": "https://www.cambridge.org/core/journals/voluntas/article/abs/dimensions-of-capacity-in-nonprofit-human-service-organizations/BD6A7CAF9A871E02A66D07B92F4C1DDF",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn623233071search9"
+        ],
+        "url": "https://www.parliament.vic.gov.au/4a4715/contentassets/d60349112d994a5fbff36ae37183f8f6/20121217_paec_final_report_-_updated.pdf#page=27",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn623233071search6"
+        ],
+        "url": "https://www.tandfonline.com/doi/abs/10.2753/PMR1530-9576290301",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn623233071search7"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/08933189241249759",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn623233071search8"
+        ],
+        "url": "https://www.researchgate.net/publication/274710252_Organizational_Capability_in_the_Public_Sector_A_Configurational_Approach",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q16-01",
+      "D-Q16-02",
+      "D-Q16-03",
+      "D-Q16-04",
+      "D-Q16-05",
+      "D-Q16-06",
+      "D-Q16-07",
+      "D-Q16-08",
+      "D-Q16-09",
+      "D-Q16-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-Q17",
+    "query_id": "Q17",
+    "phase": "core_search",
+    "started_at_utc": "2026-12-28 08:58:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational learning\" OR \"absorptive capacity\" OR \"organizational intelligence\") (SME OR \"small business\") performance"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/Q17.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn346405889search0"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S1934883521000136",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn346405889search1"
+        ],
+        "url": "https://www.ajol.info/index.php/jriie/article/view/317589",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn346405889search2"
+        ],
+        "url": "https://www.emerald.com/ejtd/article-abstract/33/4/356/223138/The-relationship-between-organizational-learning?redirectedFrom=fulltext",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn346405889search3"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/pii/S0024630122000395",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn346405889search4"
+        ],
+        "url": "https://www.jmseleyon.com/index.php/jms/article/view/89",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn346405889search5"
+        ],
+        "url": "https://eudl.eu/doi/10.4108/eai.18-12-2023.2349523",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn346405889search6"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=abstract",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn346405889search7"
+        ],
+        "url": "https://www.scielo.br/j/ram/a/CVsQ4rYwzt9FrCd6fW5d3Kc/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn346405889search8"
+        ],
+        "url": "https://www.emerald.com/ejtd/article-abstract/50/7-8/868/1369175/Learning-under-pressure-unpacking-employee-and?redirectedFrom=fulltext",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn346405889search10"
+        ],
+        "url": "https://jsbs.scholasticahq.com/article/126638-business-consulting-and-sme-performance-unraveling-the-role-of-absorptive-capacity.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 11,
+        "reference_ids": [
+          "turn346405889search9"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1057/jit.2008.18",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-Q17-01",
+      "D-Q17-02",
+      "D-Q17-03",
+      "D-Q17-04",
+      "D-Q17-05",
+      "D-Q17-06",
+      "D-Q17-07",
+      "D-Q17-08",
+      "D-Q17-09",
+      "D-Q17-10",
+      "D-Q17-11"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 11,
+    "retained_distinct_urls": 11,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O01",
+    "query_id": null,
+    "phase": "primary_report_retrieval",
+    "started_at_utc": "2026-12-28 08:58:34 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://journals.sagepub.com/doi/10.1177/21582440211052550"
+        },
+        {
+          "ref_id": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full"
+        },
+        {
+          "ref_id": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf"
+        },
+        {
+          "ref_id": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=abstract"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O01.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn990601398view0"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn990601398view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://journals.sagepub.com/doi/10.1177/21582440211052550\",\"lineno\":null}); \nURL https://journals.sagepub.com/doi/10.1177/21582440211052550 is not accessible via this tool."
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn990601398view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn990601398view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full\",\"lineno\":null}); \nURL https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full is not access"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn990601398view2"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn990601398view3"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=abstract",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O01-03",
+      "D-O01-04"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 2
+  },
+  {
+    "event_id": "RI04-D-O02",
+    "query_id": null,
+    "phase": "primary_report_retrieval",
+    "started_at_utc": "2026-12-28 08:58:47 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://bluprintpub.com/index.php/JOBEMRS/article/view/179"
+        },
+        {
+          "ref_id": "https://journals.vu.lt/omee/article/download/19272/23404"
+        },
+        {
+          "ref_id": "https://link.springer.com/article/10.1007/s11115-025-00977-z"
+        },
+        {
+          "ref_id": "https://www.sciencedirect.com/science/article/pii/S0090261626000951?dgcid=author"
+        },
+        {
+          "ref_id": "https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O02.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn932586108view0"
+        ],
+        "url": "https://bluprintpub.com/index.php/JOBEMRS/article/view/179",
+        "status": "access_failed_or_verification"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn932586108view1"
+        ],
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn932586108view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn932586108view2】 [wordlim: 200] Source: open({\"ref_id\":\"https://link.springer.com/article/10.1007/s11115-025-00977-z\",\"lineno\":null}); \nURL https://link.springer.com/article/10.1007/s11115-025-00977-z is not accessible via this tool."
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn932586108view3"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn932586108view3】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.sciencedirect.com/science/article/pii/S0090261626000951?dgcid=author\",\"lineno\":null}); \nURL https://www.sciencedirect.com/science/article/pii/S0090261626000951?dgcid=author is not accessible via this tool."
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn932586108view4"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn932586108view4】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X\",\"lineno\":null}); \nURL https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X is not accessible via this tool."
+      }
+    ],
+    "occurrences": [
+      "D-O02-01",
+      "D-O02-02"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 4
+  },
+  {
+    "event_id": "RI04-D-S01",
+    "query_id": null,
+    "phase": "citation_list_fallback",
+    "started_at_utc": "2026-12-28 08:59:07 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Unveiling the nexus of organizational intelligence, resilience capacity and financial performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S01.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn532082542search0"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn532082542search6"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn532082542search1"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn532082542search2"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn532082542search7"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=15",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn532082542search3"
+        ],
+        "url": "https://akaturk.com/akademisyenler/makaleler/1829311?lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn532082542search4"
+        ],
+        "url": "https://avesis.yildiz.edu.tr/yayin/2a5976b1-8778-4b22-bcf7-3a92f63cbdd2/unveiling-the-nexus-of-organizational-intelligence-resilience-capacity-and-financial-performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn532082542search5"
+        ],
+        "url": "https://avesis.yildiz.edu.tr/aakgun/yayinlar",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S01-01",
+      "D-S01-02",
+      "D-S01-03",
+      "D-S01-04",
+      "D-S01-05",
+      "D-S01-06",
+      "D-S01-07",
+      "D-S01-08"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 8,
+    "retained_distinct_urls": 8,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S02",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "started_at_utc": "2026-12-28 08:59:07 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Information Management, Organizational Intelligence, and Innovation Performance Triangle\" \"sample\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S02.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn702003044search0"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/21582440211052550",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn702003044search1"
+        ],
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/21582440211052550",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn702003044search2"
+        ],
+        "url": "https://www.researchgate.net/publication/355678505_Information_Management_Organizational_Intelligence_and_Innovation_Performance_Triangle_Empirical_Research_on_Turkish_IT_Firms",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn702003044search4"
+        ],
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550#page=7",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn702003044search5"
+        ],
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550#page=3",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn702003044search6"
+        ],
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550#page=11",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S02-01",
+      "D-S02-02",
+      "D-S02-03",
+      "D-S02-04",
+      "D-S02-05",
+      "D-S02-06"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 6,
+    "retained_distinct_urls": 6,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S03",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "started_at_utc": "2026-12-28 08:59:07 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"The Perils of Partial Reform\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S03.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn875510125search0"
+        ],
+        "url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn875510125search1"
+        ],
+        "url": "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn875510125search4"
+        ],
+        "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/489543202/HardmanJ2025NILQTheChallengeOfEffectiveCorporatePurposeLaw.pdf#page=27",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn875510125search2"
+        ],
+        "url": "https://www.routledge.com/China-In-the-Post-Utopian-Age-1st-Edition/Smith/p/book/9781138341159",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn875510125search5"
+        ],
+        "url": "https://nilq.qub.ac.uk/index.php/nilq/article/download/1171/993#page=19",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn875510125search3"
+        ],
+        "url": "https://www.yes24.com/product/goods/95105894",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn875510125search6"
+        ],
+        "url": "https://escholarship.org/content/qt00z9w1jk/qt00z9w1jk_noSplash_396b9b1ded3b70dd3a5813aed6a5471b.pdf#page=119",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S03-01",
+      "D-S03-02",
+      "D-S03-03",
+      "D-S03-04",
+      "D-S03-05",
+      "D-S03-06",
+      "D-S03-07"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 7,
+    "retained_distinct_urls": 7,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S04",
+    "query_id": null,
+    "phase": "authorship_verification",
+    "started_at_utc": "2026-12-28 08:59:07 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"When Smarter Tools Do Not Make Smarter Organizations\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S04.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn710403447search0"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/pii/S0090261626000951",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn710403447search1"
+        ],
+        "url": "https://www.scilit.com/publications/f0a3ac9b57435f6e5f759cd52e93f807",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn710403447search2"
+        ],
+        "url": "https://www.scilit.com/sources/019f25dea6e273a2abb74d204d09001c",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn710403447search3"
+        ],
+        "url": "https://arcadiagames.net/discover/2e126a3781/sciencedirect-com-journal-organizational-dynamics",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S04-01",
+      "D-S04-02",
+      "D-S04-03",
+      "D-S04-04"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 4,
+    "retained_distinct_urls": 4,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O03",
+    "query_id": null,
+    "phase": "primary_full_text_retrieval",
+    "started_at_utc": "2026-12-28 08:59:25 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content"
+        },
+        {
+          "ref_id": "https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf"
+        },
+        {
+          "ref_id": "https://journals.sagepub.com/doi/full/10.1177/21582440211052550"
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn990601398view3",
+          "id": 67
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O03.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn635944950view0"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn635944950view1"
+        ],
+        "url": "https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn635944950view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn635944950view2】 [wordlim: 200] Source: open({\"ref_id\":\"https://journals.sagepub.com/doi/full/10.1177/21582440211052550\",\"lineno\":null}); \nURL https://journals.sagepub.com/doi/full/10.1177/21582440211052550 is not accessible via this tool."
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn635944950view3"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=download",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O03-01",
+      "D-O03-02",
+      "D-O03-04"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 1
+  },
+  {
+    "event_id": "RI04-D-O04",
+    "query_id": null,
+    "phase": "full_text_navigation",
+    "started_at_utc": "2026-12-28 08:59:37 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "find": [
+        {
+          "ref_id": "turn635944950view0",
+          "pattern": "3.1"
+        },
+        {
+          "ref_id": "turn635944950view0",
+          "pattern": "References"
+        },
+        {
+          "ref_id": "turn635944950view1",
+          "pattern": "Sample"
+        },
+        {
+          "ref_id": "turn932586108view1",
+          "pattern": "6. Research"
+        },
+        {
+          "ref_id": "turn990601398view2",
+          "pattern": "Table 4"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn635944950view3",
+          "lineno": 15
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O04.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn752744605view0"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=download",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn752744605view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn752744605view1】 [wordlim: 200] Source: find({\"ref_id\":\"turn635944950view0\",\"pattern\":\"3.1\"}); \nURL https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn752744605view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn752744605view2】 [wordlim: 200] Source: find({\"ref_id\":\"turn635944950view0\",\"pattern\":\"References\"}); \nURL https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content is not accessible via this tool."
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn752744605view3"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn752744605view3】 [wordlim: 200] Source: find({\"ref_id\":\"turn635944950view1\",\"pattern\":\"Sample\"}); \nURL https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf is not accessible via this tool."
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn752744605view4"
+        ],
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn752744605view5"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O04-01",
+      "D-O04-05",
+      "D-O04-06"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 3
+  },
+  {
+    "event_id": "RI04-D-O05",
+    "query_id": null,
+    "phase": "methods_results_inspection",
+    "started_at_utc": "2026-12-28 08:59:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "turn635944950view0",
+          "lineno": 430
+        },
+        {
+          "ref_id": "turn635944950view1",
+          "lineno": 180
+        },
+        {
+          "ref_id": "turn932586108view1",
+          "lineno": 180
+        },
+        {
+          "ref_id": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550"
+        },
+        {
+          "ref_id": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O05.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn354037216view0"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn354037216view0】 [wordlim: 200] Source: open({\"ref_id\":\"turn635944950view0\",\"lineno\":430}); \nURL https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content is not accessible via this tool."
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn354037216view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn354037216view1】 [wordlim: 200] Source: open({\"ref_id\":\"turn635944950view1\",\"lineno\":180}); \nURL https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn354037216view2"
+        ],
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn354037216view3"
+        ],
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn354037216view4"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O05-03",
+      "D-O05-04",
+      "D-O05-05"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 2
+  },
+  {
+    "event_id": "RI04-D-O06",
+    "query_id": null,
+    "phase": "methods_results_inspection",
+    "started_at_utc": "2026-12-28 09:00:16 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=10",
+          "lineno": 430
+        },
+        {
+          "ref_id": "https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf#page=7",
+          "lineno": 190
+        },
+        {
+          "ref_id": "turn354037216view3",
+          "lineno": 430
+        },
+        {
+          "ref_id": "turn354037216view4",
+          "lineno": 65
+        },
+        {
+          "ref_id": "turn932586108view1",
+          "lineno": 240
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O06.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn781385489view0"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn781385489view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=10\",\"lineno\":430}); \nURL https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c997"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn781385489view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn781385489view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf#page=7\",\"lineno\":190}); \nURL https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn781385489view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn781385489view2】 [wordlim: 200] Source: open({\"ref_id\":\"turn354037216view3\",\"lineno\":430}); \nURL https://journals.sagepub.com/doi/pdf/10.1177/21582440211052550 is not accessible via this tool."
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn781385489view3"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn781385489view4"
+        ],
+        "url": "https://journals.vu.lt/omee/article/download/19272/23404",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O06-04",
+      "D-O06-05"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 3
+  },
+  {
+    "event_id": "RI04-D-S05",
+    "query_id": null,
+    "phase": "targeted_full_text_section_retrieval",
+    "started_at_utc": "2026-12-28 09:00:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Unveiling the nexus of organizational intelligence\" \"sample\" \"measurement\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S05.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn918007626search0"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn918007626search4"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn918007626search1"
+        ],
+        "url": "https://www.researchgate.net/publication/228314208_Organisational_intelligence",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn918007626search2"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11080214/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn918007626search5"
+        ],
+        "url": "https://karlalbrecht.com/wordpress/wp-content/uploads/2014/12/Albrecht-OrganizationalIntelligenceProfile-Qnr.pdf#page=3",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn918007626search6"
+        ],
+        "url": "https://karlalbrecht.com/wordpress/wp-content/uploads/2014/12/Albrecht-OrganizationalIntelligenceProfile-Qnr.pdf#page=2",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn918007626search7"
+        ],
+        "url": "https://med.stanford.edu/content/dam/sm/CME/documents/Organizational-Intelligence.pdf#page=2",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn918007626search3"
+        ],
+        "url": "https://search.trdizin.gov.tr/en/yayin/detay/1279002/adaptation-of-organizational-intelligence-scale-into-arabic-language",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn918007626search8"
+        ],
+        "url": "https://biblat.unam.mx/hevila/BARBrazilianadministrationreview/2019/vol16/no3/4.pdf#page=27",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S05-01",
+      "D-S05-02",
+      "D-S05-03",
+      "D-S05-04",
+      "D-S05-05",
+      "D-S05-06",
+      "D-S05-07",
+      "D-S05-08",
+      "D-S05-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S06",
+    "query_id": null,
+    "phase": "targeted_full_text_section_retrieval",
+    "started_at_utc": "2026-12-28 09:00:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"The Perils of Partial Reform\" \"2008\" \"measurement\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S06.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn934312840search0"
+        ],
+        "url": "https://orcid.org/0000-0002-1815-7992",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn934312840search1"
+        ],
+        "url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn934312840search2"
+        ],
+        "url": "https://www.researchgate.net/publication/399723280_The_Perils_of_Partial_Reform_Capability_Systems_and_Public_Organization_Performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn934312840search3"
+        ],
+        "url": "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn934312840search4"
+        ],
+        "url": "https://ethnos.app/works/22426524",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S06-01",
+      "D-S06-02",
+      "D-S06-03",
+      "D-S06-04",
+      "D-S06-05"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 5,
+    "retained_distinct_urls": 5,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S07",
+    "query_id": null,
+    "phase": "targeted_full_text_section_retrieval",
+    "started_at_utc": "2026-12-28 09:00:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Information Management, Organizational Intelligence\" \"performance\" \"items\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S07.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn760543458search0"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/21582440211052550",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn760543458search1"
+        ],
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/21582440211052550",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn760543458search2"
+        ],
+        "url": "https://link.springer.com/article/10.1186/s12912-024-01933-w",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn760543458search3"
+        ],
+        "url": "https://www.researchgate.net/publication/375061669_Does_learning_culture_enhance_organizational_performance_A_serial_mediator_with_knowledge_management_and_organizational_intelligence",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn760543458search4"
+        ],
+        "url": "https://ideas.repec.org/a/sae/sagope/v11y2021i4p21582440211052550.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn760543458search5"
+        ],
+        "url": "https://ideas.repec.org/f/pva306.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn760543458search6"
+        ],
+        "url": "https://www.academia.edu/100577860/Organizational_Intelligence_and_Employee_Performance_The_Mediating_Role_of_Distributive_Justice",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn760543458search9"
+        ],
+        "url": "https://bookstore.emerald.com/media/preview/9781802621785-23-2.pdf#page=9",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn760543458search7"
+        ],
+        "url": "https://www.emerald.com/oth/article/doi/10.1108/oth.2002.27410dab.001/317610/Organizational-intelligence-a-broader-framework",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn760543458search8"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S0368492X19001129",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S07-01",
+      "D-S07-02",
+      "D-S07-03",
+      "D-S07-04",
+      "D-S07-05",
+      "D-S07-06",
+      "D-S07-07",
+      "D-S07-08",
+      "D-S07-09",
+      "D-S07-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O07",
+    "query_id": null,
+    "phase": "methods_results_inspection",
+    "started_at_utc": "2026-12-28 09:00:45 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "turn354037216view4",
+          "lineno": 185
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O07.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn781613053view0"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O07-01"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 1,
+    "retained_distinct_urls": 1,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O08",
+    "query_id": null,
+    "phase": "primary_pdf_page_inspection",
+    "started_at_utc": "2026-12-28 09:01:06 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "screenshot": [
+        {
+          "ref_id": "turn635944950view0",
+          "pageno": 9
+        },
+        {
+          "ref_id": "turn635944950view1",
+          "pageno": 6
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O08.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn903396754view0"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn903396754view0】 [wordlim: 200] Source: screenshot({\"ref_id\":\"turn635944950view0\",\"pageno\":9,\"height\":null,\"offset\":null}); \nURL https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content is not accessible via this tool."
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn903396754view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn903396754view1】 [wordlim: 200] Source: screenshot({\"ref_id\":\"turn635944950view1\",\"pageno\":6,\"height\":null,\"offset\":null}); \nURL https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf is not accessible via this tool."
+      }
+    ],
+    "occurrences": [],
+    "rank_available": false,
+    "exposed_url_occurrences": 0,
+    "retained_distinct_urls": 0,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 2
+  },
+  {
+    "event_id": "RI04-D-S08",
+    "query_id": null,
+    "phase": "targeted_primary_section_retrieval",
+    "started_at_utc": "2026-12-28 09:01:51 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "site:openaccess.ihu.edu.tr \"MD-12-2023-2284\" \"data collection\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S08.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn667111583search2"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn667111583search0"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn667111583search1"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S08-01",
+      "D-S08-02",
+      "D-S08-03"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S09",
+    "query_id": null,
+    "phase": "backward_reference_list_retrieval",
+    "started_at_utc": "2026-12-28 09:01:51 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "site:openaccess.ihu.edu.tr \"MD-12-2023-2284\" \"References\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S09.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn832969542search8"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn832969542search0"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn832969542search1"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn832969542search2"
+        ],
+        "url": "https://akademik.ihu.edu.tr/tr/ekrem-tatoglu/articles",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn832969542search3"
+        ],
+        "url": "https://akademik.ihu.edu.tr/en/ekrem-tatoglu/articles",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn832969542search4"
+        ],
+        "url": "https://avesis.yildiz.edu.tr/yayin/2a5976b1-8778-4b22-bcf7-3a92f63cbdd2/unveiling-the-nexus-of-organizational-intelligence-resilience-capacity-and-financial-performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn832969542search9"
+        ],
+        "url": "https://fs.ihu.edu.tr/siteler/kalite.ihu.edu.tr/68e616645144b/files/2024-2025-egitim-ogretim-yili-faaliyet-raporu-pdf.pdf#page=110",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn832969542search5"
+        ],
+        "url": "https://www.scihuhuan.com/literature/61175/unveiling-the-nexus-of-organizational-intelligence-resilience-capacity-and-financial-perfo",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn832969542search6"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn832969542search7"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S09-01",
+      "D-S09-02",
+      "D-S09-03",
+      "D-S09-04",
+      "D-S09-05",
+      "D-S09-06",
+      "D-S09-07",
+      "D-S09-08",
+      "D-S09-09",
+      "D-S09-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S10",
+    "query_id": null,
+    "phase": "targeted_primary_section_retrieval",
+    "started_at_utc": "2026-12-28 09:01:51 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"The Perils of Partial Reform\" \"respondents\" \"performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S10.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn312740066search0"
+        ],
+        "url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn312740066search1"
+        ],
+        "url": "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn312740066search2"
+        ],
+        "url": "https://www.researchgate.net/publication/399723280_The_Perils_of_Partial_Reform_Capability_Systems_and_Public_Organization_Performance",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S10-01",
+      "D-S10-02",
+      "D-S10-03"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K01",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Investigating the Relationship between Work-Family Conflict (WFC) and Organizational Intelligence\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K01.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn740455862search0"
+        ],
+        "url": "https://paperity.org/p/280561978/investigating-the-relationship-between-work-family-conflict-wfc-and-organizational",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn740455862search1"
+        ],
+        "url": "https://www.academia.edu/97946092/Investigating_the_Relationship_between_Work_Family_Conflict_WFC_and_Organizational_Intelligence_with_the_Mediating_Role_of_Perceived_Organizational_Support_and_Job_Performance_of_Nurses_in_Golestan_Hospital_of_Ahvaz_City_Khuzestan_Iran?force_claim_to_highlight=true",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn740455862search5"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf#page=5",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn740455862search6"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn740455862search2"
+        ],
+        "url": "https://www.researchgate.net/publication/353438209_Investigating_the_Relationship_between_Work-Family_Conflict_WFC_and_Organizational_Intelligence_with_the_Mediating_Role_of_Perceived_Organizational_Support_and_Job_Performance_of_Nurses_in_Golestan_Ho",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn740455862search3"
+        ],
+        "url": "https://www.virascience.com/paper/investigating-the-relationship-between-work-family-conflict-wfc-and-organizational-intelligence-with-the-mediating-role-of-perceived-organizational-support-and-job-performance-of-nurses-in-golestan-hospital-of-ahvaz-city-khuzestan-iran/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn740455862search4"
+        ],
+        "url": "https://www.virascience.com/people/334449/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn740455862search7"
+        ],
+        "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf#page=3",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K01-01",
+      "D-K01-02",
+      "D-K01-03",
+      "D-K01-04",
+      "D-K01-05",
+      "D-K01-06",
+      "D-K01-07",
+      "D-K01-08"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 8,
+    "retained_distinct_urls": 8,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K02",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1108/MD-12-2023-2284\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K02.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn918145920search8"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn918145920search0"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn918145920search1"
+        ],
+        "url": "https://openaccess.ihu.edu.tr/entities/publication/ea28e70d-9d04-45ce-9a32-aeb23bfe753f/full",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn918145920search2"
+        ],
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S002517472600039X",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn918145920search3"
+        ],
+        "url": "https://www.deepdyve.com/browse/journals/0025-1747/2026/v64/i5?rows=10&start=0",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn918145920search4"
+        ],
+        "url": "https://www.growkudos.com/publications/10.1108%252Fmd-12-2023-2284/reader",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn918145920search5"
+        ],
+        "url": "https://akademik.ihu.edu.tr/en/ekrem-tatoglu/articles",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn918145920search6"
+        ],
+        "url": "https://avesis.yildiz.edu.tr/yayin/2a5976b1-8778-4b22-bcf7-3a92f63cbdd2/unveiling-the-nexus-of-organizational-intelligence-resilience-capacity-and-financial-performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn918145920search7"
+        ],
+        "url": "https://www.ablesci.com/assist/detail?id=weyrmd",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K02-01",
+      "D-K02-02",
+      "D-K02-03",
+      "D-K02-04",
+      "D-K02-05",
+      "D-K02-06",
+      "D-K02-07",
+      "D-K02-08",
+      "D-K02-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K03",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/21582440211052550\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K03.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn382231482search0"
+        ],
+        "url": "https://www.researchgate.net/publication/355678505_Information_Management_Organizational_Intelligence_and_Innovation_Performance_Triangle_Empirical_Research_on_Turkish_IT_Firms",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn382231482search1"
+        ],
+        "url": "https://ideas.repec.org/a/sae/sagope/v11y2021i4p21582440211052550.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn382231482search2"
+        ],
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn382231482search3"
+        ],
+        "url": "https://osintjet.com/en/research-paper-retraction-check-osint/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn382231482search4"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/02663821261460766",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn382231482search8"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11080214/pdf/#page=11",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn382231482search5"
+        ],
+        "url": "https://jetir.org/blog_research/how-to-check-if-a-paper-is-retracted.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn382231482search6"
+        ],
+        "url": "https://blog.researchpal.co/academic-research/how-to-check-if-a-study-has-been-replicated/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn382231482search7"
+        ],
+        "url": "https://lakens.github.io/psyarxiv_metacheck/h66rs_v1/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn382231482search9"
+        ],
+        "url": "https://cse.memberclicks.net/assets/CSE-Recommendations_Aug2024Edits_v0.pdf#page=91",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K03-01",
+      "D-K03-02",
+      "D-K03-03",
+      "D-K03-04",
+      "D-K03-05",
+      "D-K03-06",
+      "D-K03-07",
+      "D-K03-08",
+      "D-K03-09",
+      "D-K03-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K04",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.15388/omee.2021.12.55\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K04.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn592055040search4"
+        ],
+        "url": "https://www.journals.vu.lt/omee/article/download/19272/23403/47391#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn592055040search0"
+        ],
+        "url": "https://zurnalai.vu.lt/omee/article/view/19272",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn592055040search5"
+        ],
+        "url": "https://www.econstor.eu/bitstream/10419/317184/1/1778376304.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn592055040search1"
+        ],
+        "url": "https://ouci.dntb.gov.ua/en/works/7BQRLOo9/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn592055040search2"
+        ],
+        "url": "https://www.researchgate.net/publication/351733853_Organizational_Intelligence_and_Market_Expansion_in_Jordanian_Pharmaceutical_Companies",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn592055040search3"
+        ],
+        "url": "https://www.researchgate.net/publication/377466003_Technology_Intelligence_as_a_One_of_the_Key_Factors_for_Successful_Strategic_Management_in_the_Smart_World",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K04-01",
+      "D-K04-02",
+      "D-K04-03",
+      "D-K04-04",
+      "D-K04-05",
+      "D-K04-06"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 6,
+    "retained_distinct_urls": 6,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K05",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.2478/ijme-2023-0003\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K05.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn976962134search5"
+        ],
+        "url": "https://reference-global.com/download/article/10.2478/ijme-2023-0003.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn976962134search0"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn976962134search1"
+        ],
+        "url": "https://www.mendeley.com/catalogue/3556508b-d9c0-3a01-b2a3-1c242e304550/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn976962134search2"
+        ],
+        "url": "https://ideas.repec.org/a/vrs/ijomae/v59y2023i2p137-149n3.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn976962134search3"
+        ],
+        "url": "https://econpapers.repec.org/article/vrsijomae/v_3a59_3ay_3a2023_3ai_3a2_3ap_3a137-149_3an_3a3.htm",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn976962134search4"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=authors",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K05-01",
+      "D-K05-02",
+      "D-K05-03",
+      "D-K05-04",
+      "D-K05-05",
+      "D-K05-06"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 6,
+    "retained_distinct_urls": 6,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K06",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1007/s11115-025-00977-z\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K06.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn748642077search0"
+        ],
+        "url": "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn748642077search1"
+        ],
+        "url": "https://www.mendeley.com/catalogue/63b850f4-dc5d-37bf-a709-c5e735e41354/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn748642077search2"
+        ],
+        "url": "https://orcid.org/0000-0002-1815-7992",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn748642077search3"
+        ],
+        "url": "https://ethnos.app/works/22426524",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn748642077search4"
+        ],
+        "url": "https://www.researchgate.net/publication/399723280_The_Perils_of_Partial_Reform_Capability_Systems_and_Public_Organization_Performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn748642077search5"
+        ],
+        "url": "https://ouci.dntb.gov.ua/en/works/4OKPOZq4/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn748642077search8"
+        ],
+        "url": "https://www.scielo.br/j/ram/a/4835gSYMWj477xgbxc8rgSz/?format=pdf&lang=en#page=37",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn748642077search6"
+        ],
+        "url": "https://new.scielo.br/j/ram/a/4835gSYMWj477xgbxc8rgSz/?ilang=en&lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn748642077search7"
+        ],
+        "url": "https://citestamp.com/paper/10.1080/14719037.2012.708358",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K06-01",
+      "D-K06-02",
+      "D-K06-03",
+      "D-K06-04",
+      "D-K06-05",
+      "D-K06-06",
+      "D-K06-07",
+      "D-K06-08",
+      "D-K06-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K07",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.61838/kman.ijimob.1.2.4\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K07.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn736431045search0"
+        ],
+        "url": "https://journals.kmanpub.com/index.php/ijimob/index",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn736431045search1"
+        ],
+        "url": "https://journals.kmanpub.com/index.php/ijimob/Ethics",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn736431045search2"
+        ],
+        "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/corrections-and-version-control.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn736431045search3"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2802086/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn736431045search4"
+        ],
+        "url": "https://www.alexis-roux.com/verifier-statut-publication.php?lang=en",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn736431045search5"
+        ],
+        "url": "https://www.manuelgarcia.info/guides/research/guide/check-paper-corrected-or-retracted",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn736431045search9"
+        ],
+        "url": "https://www.icmje.org/news-and-editorials/icmje-recommendations_annotated_jan24.pdf#page=8",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn736431045search6"
+        ],
+        "url": "https://gurjas.org/knowledge/library/publication-update-status/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn736431045search7"
+        ],
+        "url": "https://journal.ump.edu.my/ijim/misconduct",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn736431045search8"
+        ],
+        "url": "https://ejournal.indonesianknowledge.org/index.php/jimae/correction-retraction",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K07-01",
+      "D-K07-02",
+      "D-K07-03",
+      "D-K07-04",
+      "D-K07-05",
+      "D-K07-06",
+      "D-K07-07",
+      "D-K07-08",
+      "D-K07-09",
+      "D-K07-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K08",
+    "query_id": null,
+    "phase": "correction_version_replication_check",
+    "started_at_utc": "2026-12-28 09:02:30 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.69897/jobemrs.v2i2.179\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K08.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn368164750search0"
+        ],
+        "url": "https://bluprintpub.com/index.php/JOBEMRS/article/view/179",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn368164750search1"
+        ],
+        "url": "https://blueprintacademicpublishers.com/index.php/JOBEMRS/issue/view/21",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn368164750search2"
+        ],
+        "url": "https://blueprintacademicpublishers.com/index.php/JOBEMRS/citationstylelanguage/get/apa?publicationId=179&submissionId=179",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn368164750search3"
+        ],
+        "url": "https://www.academia.edu/178066546/Investigating_the_Impact_of_Organizational_Intelligence_on_the_Political_Ethics_of_Employees_at_Payame_Noor_University_West_Azerbaijan_Province",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K08-01",
+      "D-K08-02",
+      "D-K08-03",
+      "D-K08-04"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 4,
+    "retained_distinct_urls": 4,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O09",
+    "query_id": null,
+    "phase": "primary_record_and_citation_list_retrieval",
+    "started_at_utc": "2026-12-28 09:02:47 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://akaturk.com/akademisyenler/makaleler/1829311?lang=en"
+        },
+        {
+          "ref_id": "https://journals.kmanpub.com/index.php/ijimob/article/view/305"
+        },
+        {
+          "ref_id": "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/"
+        },
+        {
+          "ref_id": "https://doi.org/10.52547/pcnm.9.3.1"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O09.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn280984459view0"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn280984459view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://akaturk.com/akademisyenler/makaleler/1829311?lang=en\",\"lineno\":null}); \nURL https://akaturk.com/akademisyenler/makaleler/1829311?lang=en is not accessible via this tool."
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn280984459view1"
+        ],
+        "url": "https://journals.kmanpub.com/index.php/ijimob/article/view/305",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn280984459view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn280984459view2】 [wordlim: 200] Source: open({\"ref_id\":\"https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi/\",\"lineno\":null}); \nURL https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-cap"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn280984459view3"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn280984459view3】 [wordlim: 200] Source: open({\"ref_id\":\"https://doi.org/10.52547/pcnm.9.3.1\",\"lineno\":null}); \nURL https://doi.org/10.52547/pcnm.9.3.1 is not accessible via this tool."
+      }
+    ],
+    "occurrences": [
+      "D-O09-02"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 1,
+    "retained_distinct_urls": 1,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 3
+  },
+  {
+    "event_id": "RI04-D-C01",
+    "query_id": null,
+    "phase": "first_generation_forward_candidate_retrieval",
+    "started_at_utc": "2026-12-28 09:03:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Digital leadership as micro-foundations of digital transformation, technology adaptive capability and financial performance\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/C01.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn911626128search0"
+        ],
+        "url": "https://www.sciencedirect.com/science/article/pii/S0953481426000175",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn911626128search1"
+        ],
+        "url": "https://www.emerald.com/jocm/article-abstract/39/2/414/1308498/Digital-leadership-as-micro-foundations-of-digital?redirectedFrom=fulltext",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn911626128search2"
+        ],
+        "url": "https://www.emerald.com/jocm/issue/39/2",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn911626128search3"
+        ],
+        "url": "https://www.scribd.com/document/1096945475/jocm-12-2024-0792en-pdf",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn911626128search4"
+        ],
+        "url": "https://ouci.dntb.gov.ua/en/works/4M13d0wb/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn911626128search5"
+        ],
+        "url": "https://ojs3.unpatti.ac.id/index.php/manis/article/view/28097",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn911626128search6"
+        ],
+        "url": "https://link.springer.com/article/10.2478/mmcks-2025-0011",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn911626128search7"
+        ],
+        "url": "https://www.tandfonline.com/doi/full/10.1080/0960085X.2024.2347950",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-C01-01",
+      "D-C01-02",
+      "D-C01-03",
+      "D-C01-04",
+      "D-C01-05",
+      "D-C01-06",
+      "D-C01-07",
+      "D-C01-08"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 8,
+    "retained_distinct_urls": 8,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-C02",
+    "query_id": null,
+    "phase": "first_generation_forward_candidate_retrieval",
+    "started_at_utc": "2026-12-28 09:03:02 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"ÖRGÜT KÜLTÜRÜ, ÖRGÜTSEL DAYANIKLILIK VE FİRMA PERFORMANSI ALGISI İLİŞKİSİ\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/C02.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn599981931search0"
+        ],
+        "url": "https://dergipark.org.tr/tr/pub/dpusbe/article/1755941",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn599981931search5"
+        ],
+        "url": "https://dergipark.org.tr/en/download/article-file/5112368#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn599981931search1"
+        ],
+        "url": "https://tracademia.info/en/hoca/yasemin-durmaz/yayinlar",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn599981931search2"
+        ],
+        "url": "https://dergipark.org.tr/en/pub/dpusbe/issue/95297",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn599981931search3"
+        ],
+        "url": "https://www.acarindex.com/keywords/orgutsel-dayaniklilik",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn599981931search4"
+        ],
+        "url": "https://dergipark.org.tr/tr/pub/%40songul-yildirim-dogan",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn599981931search6"
+        ],
+        "url": "https://dergipark.org.tr/tr/download/article-file/5112368#page=3",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn599981931search7"
+        ],
+        "url": "https://dergipark.org.tr/tr/download/article-file/5112368#page=17",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn599981931search8"
+        ],
+        "url": "https://dergipark.org.tr/en/download/article-file/5112368#page=7",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-C02-01",
+      "D-C02-02",
+      "D-C02-03",
+      "D-C02-04",
+      "D-C02-05",
+      "D-C02-06",
+      "D-C02-07",
+      "D-C02-08",
+      "D-C02-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O10",
+    "query_id": null,
+    "phase": "full_text_and_conclusion_inspection",
+    "started_at_utc": "2026-12-28 09:03:04 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "click": [
+        {
+          "ref_id": "turn280984459view1",
+          "id": 20
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn354037216view4",
+          "lineno": 398
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O10.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn279708448view0"
+        ],
+        "url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn279708448view1"
+        ],
+        "url": "https://journals.kmanpub.com/index.php/ijimob/article/view/305/289",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O10-01",
+      "D-O10-02"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O11",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "started_at_utc": "2026-12-28 09:06:34 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf"
+        },
+        {
+          "ref_id": "https://journals.sagepub.com/doi/10.1177/105960119001500306"
+        },
+        {
+          "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467773/"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O11.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn758509771view0"
+        ],
+        "url": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf",
+        "status": "access_failed_or_verification"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn758509771view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn758509771view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://journals.sagepub.com/doi/10.1177/105960119001500306\",\"lineno\":null}); \nURL https://journals.sagepub.com/doi/10.1177/105960119001500306 is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn758509771view2"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467773/",
+        "status": "access_failed_or_verification"
+      }
+    ],
+    "occurrences": [
+      "D-O11-01",
+      "D-O11-03"
+    ],
+    "rank_available": false,
+    "logging_note": "Same open request was attempted immediately before this event, but a malformed apply_patch terminator prevented raw persistence and output. This event is the recorded retry; previous exact UTC and raw response are unavailable.",
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 3
+  },
+  {
+    "event_id": "RI04-D-S11",
+    "query_id": null,
+    "phase": "high_relevance_report_retrieval",
+    "started_at_utc": "2026-12-28 09:06:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Effect of Organizational Intelligence Educational Intervention on the Job and Organizational Variables in Sports Managers\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S11.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn979500409search1"
+        ],
+        "url": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn979500409search0"
+        ],
+        "url": "https://ijdri.com/me/vol-7-no-8-2021/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn979500409search2"
+        ],
+        "url": "https://journalppw.com/index.php/jppw/article/download/9971/6485/11624#page=2",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S11-01",
+      "D-S11-02",
+      "D-S11-03"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S12",
+    "query_id": null,
+    "phase": "high_relevance_report_retrieval",
+    "started_at_utc": "2026-12-28 09:06:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Organizational Information-Processing Capabilities and Degree of Employee Participation\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S12.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn672089055search0"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/105960119001500306",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn672089055search1"
+        ],
+        "url": "https://www.researchgate.net/publication/247737961_Organizational_Information-Processing_Capabilities_and_Degree_of_Employee_Participation",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn672089055search2"
+        ],
+        "url": "https://www.academia.edu/83728870/Organizational_Information_Processing_Capabilities_and_Degree_of_Employee_Participation_A_Longitudinal_Field_Experiment",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn672089055search3"
+        ],
+        "url": "https://ttu.academia.edu/BarryMacy/Papers",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn672089055search4"
+        ],
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Castrogiovanni%2C+Gary+J.&link_origin=&searchDescription=Castrogiovanni%2C+Gary+J.&sid=ebsco%3Aocu%3Arecord",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn672089055search5"
+        ],
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781405186407.wbiecp008",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S12-01",
+      "D-S12-02",
+      "D-S12-03",
+      "D-S12-04",
+      "D-S12-05",
+      "D-S12-06"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 6,
+    "retained_distinct_urls": 6,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-S13",
+    "query_id": null,
+    "phase": "high_relevance_report_retrieval",
+    "started_at_utc": "2026-12-28 09:06:44 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Working Differently, Performing Similarly\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S13.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn202620426search0"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn202620426search1"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467773/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn202620426search2"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41009285/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn202620426search3"
+        ],
+        "url": "https://www.mdpi.com/2076-328x/15/9/1255",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn202620426search4"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255/reprints",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn202620426search12"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467773/pdf/#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn202620426search13"
+        ],
+        "url": "https://pdfs.semanticscholar.org/9d5e/bb0faf0d5f671c113206d3c3830e948da79c.pdf#page=6",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn202620426search5"
+        ],
+        "url": "https://tomesphere.com/paper/PMC12467773",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn202620426search6"
+        ],
+        "url": "https://www.omicsdi.org/dataset/biostudies-literature/S-EPMC12467773",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn202620426search7"
+        ],
+        "url": "https://jordiescartin.com/publicaciones/",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S13-01",
+      "D-S13-02",
+      "D-S13-03",
+      "D-S13-04",
+      "D-S13-05",
+      "D-S13-06",
+      "D-S13-07",
+      "D-S13-08",
+      "D-S13-09",
+      "D-S13-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K09",
+    "query_id": null,
+    "phase": "notice_check",
+    "started_at_utc": "2026-12-28 09:06:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.5281/zenodo.5177196\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K09.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn341323913search1"
+        ],
+        "url": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn341323913search0"
+        ],
+        "url": "https://ijdri.com/me/vol-7-no-8-2021/",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K09-01",
+      "D-K09-02"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K10",
+    "query_id": null,
+    "phase": "notice_check",
+    "started_at_utc": "2026-12-28 09:06:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1177/105960119001500306\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K10.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn475728344search0"
+        ],
+        "url": "https://journals.sagepub.com/doi/10.1177/105960119001500306",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn475728344search1"
+        ],
+        "url": "https://scispace.com/journals/group-organization-management-3uulewft/1990",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn475728344search2"
+        ],
+        "url": "https://ouci.dntb.gov.ua/en/works/4LbgRvL9/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn475728344search3"
+        ],
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Castrogiovanni%2C+Gary+J.&link_origin=&searchDescription=Castrogiovanni%2C+Gary+J.&sid=ebsco%3Aocu%3Arecord",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn475728344search4"
+        ],
+        "url": "https://www.researchgate.net/publication/247737961_Organizational_Information-Processing_Capabilities_and_Degree_of_Employee_Participation",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn475728344search5"
+        ],
+        "url": "https://www.researchgate.net/publication/341118689_Improving_Information_Sharing_in_Major_Construction_Projects_through_OC_and_POC_-_a_RDT_Perspective",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn475728344search6"
+        ],
+        "url": "https://citestamp.com/paper/10.1037/h0028657",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn475728344search7"
+        ],
+        "url": "https://ouci.dntb.gov.ua/en/works/4wyE0Yz9/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn475728344search8"
+        ],
+        "url": "https://citestamp.com/paper/10.1108/jbim-05-2021-0262",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K10-01",
+      "D-K10-02",
+      "D-K10-03",
+      "D-K10-04",
+      "D-K10-05",
+      "D-K10-06",
+      "D-K10-07",
+      "D-K10-08",
+      "D-K10-09"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 9,
+    "retained_distinct_urls": 9,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K11",
+    "query_id": null,
+    "phase": "notice_check",
+    "started_at_utc": "2026-12-28 09:06:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.3390/bs15091255\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K11.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn819722587search0"
+        ],
+        "url": "https://www.mdpi.com/2076-328x/15/9/1255",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn819722587search1"
+        ],
+        "url": "https://www.mdpi.com/subjects/computer-science/34636-job-performance",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn819722587search2"
+        ],
+        "url": "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+2076-328X+AND+VI+15+AND+IP+9+AND+DT+2025&link_origin=&searchDescription=Behavioral+Sciences+%282076-328X%29%2C+2025%2C+Vol+15%2C+Issue+9&sid=ebsco%3Aocu%3Arecord",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn819722587search3"
+        ],
+        "url": "https://www.mdpi.com/ethics",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn819722587search4"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn819722587search5"
+        ],
+        "url": "https://icmje.acponline.org/recommendations/browse/publishing-and-editorial-issues/corrections-and-version-control.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn819722587search8"
+        ],
+        "url": "https://publicationethics.org/sites/default/files/2025-09/retraction-guidelines-cope.pdf#page=6",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn819722587search6"
+        ],
+        "url": "https://www.elsevier.com/en-gb/about/policies-and-standards/article-withdrawal",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn819722587search9"
+        ],
+        "url": "https://icmje.org/news-and-editorials/icmje-recommendations_annotated_may22.pdf#page=8",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn819722587search7"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2802086/",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K11-01",
+      "D-K11-02",
+      "D-K11-03",
+      "D-K11-04",
+      "D-K11-05",
+      "D-K11-06",
+      "D-K11-07",
+      "D-K11-08",
+      "D-K11-09",
+      "D-K11-10"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 10,
+    "retained_distinct_urls": 10,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O12",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "started_at_utc": "2026-12-28 09:06:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://www.mdpi.com/2076-328X/15/9/1255"
+        },
+        {
+          "ref_id": "https://doi.org/10.5281/zenodo.5177196"
+        },
+        {
+          "ref_id": "https://journals.sagepub.com/doi/pdf/10.1177/105960119001500306"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O12.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn416322058view0"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn416322058view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn416322058view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://doi.org/10.5281/zenodo.5177196\",\"lineno\":null}); \nURL https://doi.org/10.5281/zenodo.5177196 is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn416322058view2"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn416322058view2】 [wordlim: 200] Source: open({\"ref_id\":\"https://journals.sagepub.com/doi/pdf/10.1177/105960119001500306\",\"lineno\":null}); \nURL https://journals.sagepub.com/doi/pdf/10.1177/105960119001500306 is not accessible via this tool."
+      }
+    ],
+    "occurrences": [
+      "D-O12-01"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 1,
+    "retained_distinct_urls": 1,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 2
+  },
+  {
+    "event_id": "RI04-D-S14",
+    "query_id": null,
+    "phase": "lineage_check",
+    "started_at_utc": "2026-12-28 09:06:56 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"Developing the personal and functional skills and strategic thinking of university sports managers\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/S14.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn450324399search0"
+        ],
+        "url": "https://www.researchgate.net/publication/408935058_Developing_the_personal_and_functional_skills_and_strategic_thinking_of_university_sports_managers",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn450324399search10"
+        ],
+        "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559#page=1",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn450324399search1"
+        ],
+        "url": "https://collections.westernsydney.edu.au/pdf/4.0.189/web/viewer.html?file=%2Fassets%2Fdisplaypdf%2F152409",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn450324399search2"
+        ],
+        "url": "https://research.bond.edu.au/en/publications/strategic-thinking-in-sport-management/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 5,
+        "reference_ids": [
+          "turn450324399search11"
+        ],
+        "url": "https://newmiracle.eu/wp-content/uploads/2024/01/II.-Relevant-Sport-Management-Knowledge-Competencies-and-Skills-An-Umbrella-Review-Sustainability.pdf#page=15",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 6,
+        "reference_ids": [
+          "turn450324399search3"
+        ],
+        "url": "https://journals.sagepub.com/doi/full/10.1177/09504222211016284",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 7,
+        "reference_ids": [
+          "turn450324399search4"
+        ],
+        "url": "https://www.academia.edu/34520298/7_TH_INTERNATIONAL_SCIENTIFIC_CONFERENCE_ON_KINESIOLOGY_FUNDAMENTAL_AND_APPLIED_KINESIOLOGY_STEPS_FORWARD_Proceedings_Editors_in_Chief",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 8,
+        "reference_ids": [
+          "turn450324399search12"
+        ],
+        "url": "https://web.richmond.ac.uk/Marketing/Documents/2025-2026/Specifications/Courses/Postgraduate/SPT%207200%20Strategic%20Sport%20Management.pdf#page=3",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 9,
+        "reference_ids": [
+          "turn450324399search5"
+        ],
+        "url": "https://www.uow.edu.au/student/careers/what-can-i-do-with-my-degree/business-marketing--management/",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 10,
+        "reference_ids": [
+          "turn450324399search6"
+        ],
+        "url": "https://www.vu.edu.au/courses/bachelor-of-sport-management-sbsm",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 11,
+        "reference_ids": [
+          "turn450324399search7"
+        ],
+        "url": "https://www.uts.edu.au/courses/bachelor-of-sport-and-exercise-management",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 12,
+        "reference_ids": [
+          "turn450324399search8"
+        ],
+        "url": "https://handbook.westernsydney.edu.au/2024-2025/subject-details/busm3070/index.html",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 13,
+        "reference_ids": [
+          "turn450324399search9"
+        ],
+        "url": "https://bond.edu.au/subject-outline/SPMT11-115_2026_JAN_STD_01",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-S14-01",
+      "D-S14-02",
+      "D-S14-03",
+      "D-S14-04",
+      "D-S14-05",
+      "D-S14-06",
+      "D-S14-07",
+      "D-S14-08",
+      "D-S14-09",
+      "D-S14-10",
+      "D-S14-11",
+      "D-S14-12",
+      "D-S14-13"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 13,
+    "retained_distinct_urls": 13,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-O13",
+    "query_id": null,
+    "phase": "report_retrieval_and_version",
+    "started_at_utc": "2026-12-28 09:07:12 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "turn416322058view0",
+          "lineno": 293
+        },
+        {
+          "ref_id": "https://zenodo.org/records/5177196"
+        },
+        {
+          "ref_id": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559"
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn416322058view0",
+          "id": 72
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O13.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn599583485view0"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn599583485view1"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn599583485view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://zenodo.org/records/5177196\",\"lineno\":null}); \nURL https://zenodo.org/records/5177196 is not accessible via this tool."
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn599583485view2"
+        ],
+        "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559",
+        "status": "opened_source"
+      },
+      {
+        "block_order": 4,
+        "reference_ids": [
+          "turn599583485view3"
+        ],
+        "status": "error_or_no_exposed_url",
+        "error_excerpt": "Internal Error ()\n【turn599583485view3】 [wordlim: 200] Source: click({\"ref_id\":\"turn416322058view0\",\"id\":72}); \nURL https://www.mdpi.com/2076-328X/15/9/1255/notes is not accessible via this tool."
+      }
+    ],
+    "occurrences": [
+      "D-O13-01",
+      "D-O13-03"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 2,
+    "retained_distinct_urls": 2,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 2
+  },
+  {
+    "event_id": "RI04-D-O14",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "started_at_utc": "2026-12-28 09:07:25 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "open": [
+        {
+          "ref_id": "https://www.mdpi.com/2076-328X/15/9/1255",
+          "lineno": 340
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/O14.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn218525453view0"
+        ],
+        "url": "https://www.mdpi.com/2076-328X/15/9/1255",
+        "status": "opened_source"
+      }
+    ],
+    "occurrences": [
+      "D-O14-01"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 1,
+    "retained_distinct_urls": 1,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-K12",
+    "query_id": null,
+    "phase": "notice_check_related_report",
+    "started_at_utc": "2026-12-28 09:11:16 UTC",
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "tool_args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.62540/mjss.2024.1.6.21\" (correction OR retraction OR replication OR validation)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/K12.json",
+    "status": "executed",
+    "source_blocks": [
+      {
+        "block_order": 1,
+        "reference_ids": [
+          "turn301650961search0"
+        ],
+        "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/view/1051",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 2,
+        "reference_ids": [
+          "turn301650961search1"
+        ],
+        "url": "https://www.researchgate.net/publication/408935058_Developing_the_personal_and_functional_skills_and_strategic_thinking_of_university_sports_managers",
+        "status": "search_exposure"
+      },
+      {
+        "block_order": 3,
+        "reference_ids": [
+          "turn301650961search2"
+        ],
+        "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/issue/view/28",
+        "status": "search_exposure"
+      }
+    ],
+    "occurrences": [
+      "D-K12-01",
+      "D-K12-02",
+      "D-K12-03"
+    ],
+    "rank_available": false,
+    "exposed_url_occurrences": 3,
+    "retained_distinct_urls": 3,
+    "deferred_distinct_urls": 0,
+    "access_failure_blocks": 0
+  },
+  {
+    "event_id": "RI04-D-LOCAL-keskin",
+    "phase": "local_primary_retrieval",
+    "started_at_utc": "2026-12-28T08:59:38.579794+00:00",
+    "tool": "Python urllib public document retrieval",
+    "tool_args": {
+      "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/dc770378-97bd-43ba-a30c-a35d2c99757f/content"
+    },
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable",
+    "bytes": null,
+    "pages": null,
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/local-downloads.json",
+    "note": "A downloaded file is not by itself evidence of full-text inspection; consult study access field."
+  },
+  {
+    "event_id": "RI04-D-LOCAL-nurse",
+    "phase": "local_primary_retrieval",
+    "started_at_utc": "2026-12-28T08:59:38.580903+00:00",
+    "tool": "Python urllib public document retrieval",
+    "tool_args": {
+      "url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf"
+    },
+    "status": "downloaded",
+    "error": null,
+    "bytes": 605411,
+    "pages": 9,
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/local-downloads.json",
+    "note": "A downloaded file is not by itself evidence of full-text inspection; consult study access field."
+  },
+  {
+    "event_id": "RI04-D-LOCAL-perils",
+    "phase": "local_primary_retrieval",
+    "started_at_utc": "2026-12-28T08:59:38.581880+00:00",
+    "tool": "Python urllib public document retrieval",
+    "tool_args": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s11115-025-00977-z.pdf"
+    },
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable",
+    "bytes": null,
+    "pages": null,
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/local-downloads.json",
+    "note": "A downloaded file is not by itself evidence of full-text inspection; consult study access field."
+  },
+  {
+    "event_id": "RI04-D-LOCAL-jordan",
+    "phase": "local_primary_retrieval",
+    "started_at_utc": "2026-12-28T08:59:38.582718+00:00",
+    "tool": "Python urllib public document retrieval",
+    "tool_args": {
+      "url": "https://www.econstor.eu/bitstream/10419/317184/1/1778376304.pdf"
+    },
+    "status": "downloaded",
+    "error": null,
+    "bytes": 7874,
+    "pages": 2,
+    "raw_response_internal_path": "/workspace/scratch/d7db475f74c1/work/ri04_review/direct/raw/local-downloads.json",
+    "note": "A downloaded file is not by itself evidence of full-text inspection; consult study access field."
+  }
+]
