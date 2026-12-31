@@ -48,7 +48,13 @@ The most important unresolved question is whether OIBOK adds useful explanatory 
 
 ## Release checks and publication verification
 
-The publication change is carried by [PR #30](https://github.com/IntentEffect/OIBOK/pull/30). Its release gates include the website build, links and footnotes, original-source integrity, source discovery, edition metadata, downloadable document consistency and rendered document inspection. Successful build and deployment records, together with live-page verification, will be recorded after those events occur.
+**Publication verified, 28 December 2026.** [PR #30](https://github.com/IntentEffect/OIBOK/pull/30) passed its [publication-head build and checks](https://github.com/IntentEffect/OIBOK/actions/runs/52220833016) and was merged. The [GitHub Pages release](https://github.com/IntentEffect/OIBOK/actions/runs/52220979614) reported successful publication at **15:02:27 AEDT** from commit [9897dacf3264d42e10aa21888afb00fd84d29bf4](https://github.com/IntentEffect/OIBOK/commit/9897dacf3264d42e10aa21888afb00fd84d29bf4).
+
+The full checker passed locally and in the publication-head workflow: **208 HTML pages, 38,228 internal links and anchors, 52 unchanged imported sources, 6,168 searchable sections, 87 source records and eight blog posts with RSS**. All 426 blobs in the prepared publication tree matched the locally checked files, including the nine new binary downloads. The Guide, Companion and Silvergum PDFs contain 90, 33 and 21 pages respectively; the updated Word record renders to eight pages. All 152 rendered practice-document pages were visually inspected, and the three books' contents lists were checked against final pagination.
+
+At **15:06:12 AEDT**, targeted browser checks had confirmed 13 live pages: the review landing page and manuscript, article and blog index, Guide hub, outcome record, three working chapters, two working registers, this decision record and search. The working-edition labels and Guide 0.7.6 were visible. Searching for RI-01 returned 148 matching sections, including the article, manuscript and amended working material. The Guide and review PDFs downloaded successfully from the live site. These targeted checks do not claim a separate byte-for-byte download audit of every live file.
+
+This completes the publication scope authorised for RI-01. The verification establishes publication integrity and accessibility within the checks described; independent specialist review and empirical validation remain outstanding.
 
 ## Reconsideration and corrections
 
