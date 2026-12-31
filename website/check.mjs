@@ -289,10 +289,15 @@ for (const page of workingResearchPages) {
  if (!html.includes('aria-label="Working research edition"') || html.includes('<strong>OIBOK 1.0 · Released working synthesis'))
   errors.push(`Working research: incorrect visible release label at ${page.path}`);
 }
-const outcomeUpdate = catalogue.documents.find(doc => doc.html_url === info.siteUrl + '/tools/outcome-and-learning/');
-const outcomePage = expectedPages.find(page => page.path === '/tools/outcome-and-learning/');
-if (!outcomeUpdate || outcomeUpdate.kind !== 'practice-tool-update' || outcomeUpdate.component_version !== outcomePage?.component_version || outcomeUpdate.repository_path !== outcomePage?.source || outcomeUpdate.toolkit_version !== null || outcomeUpdate.based_on_toolkit_edition !== '0.1')
- errors.push('Outcome record: update must not masquerade as a complete toolkit edition');
+for (const route of ['/tools/outcome-and-learning/', '/tools/ai-opportunity-and-work-design/']) {
+ const update = catalogue.documents.find(doc => doc.html_url === info.siteUrl + route);
+ const page = expectedPages.find(page => page.path === route);
+ if (!update || update.kind !== 'practice-tool-update' || update.component_version !== page?.component_version || update.repository_path !== page?.source || update.toolkit_version !== null || update.based_on_toolkit_edition !== '0.1')
+  errors.push(`Practice tool: update must not masquerade as a complete toolkit edition at ${route}`);
+ const html = fs.readFileSync(path.join(dist, route, 'index.html'), 'utf8');
+ if (!html.includes(`<strong>${page.title} ${page.component_version}.</strong>`) || !html.includes(`${base}${route}archive/0-1/`))
+  errors.push(`Practice tool: edition notice must name this resource and link its original archive at ${route}`);
+}
 const workingRegisterPage = expectedPages.find(page => page.path === '/research/propositions/working/');
 const workingRegisterText = fs.readFileSync(path.join(root, workingRegisterPage.source), 'utf8');
 const workingSourceRows = [...workingRegisterText.matchAll(/^\| OI-PROP-[A-Z]+-\d+ \|[^\n]+/gm)].map(match => match[0]);
@@ -367,7 +372,7 @@ if(!discovery.startsWith('# Organisation Intelligence Body of Knowledge (OIBOK)\
 // Draft practice resources must retain their status in every published representation.
 const draftPages=expectedPages.filter(page=>page.status==='draft-for-practitioner-review');
 const diagramFigures=JSON.parse(fs.readFileSync(path.join(root,'website/diagrams.json'),'utf8')).figures;
-const expectedDraftRoutes=['/knowledge/signals-and-attention/reader/','/knowledge/organisational-context/reader/','/knowledge/knowledge-and-expertise/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
+const expectedDraftRoutes=['/knowledge/signals-and-attention/reader/','/knowledge/organisational-context/reader/','/knowledge/knowledge-and-expertise/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/tools/opportunity-selection/','/tools/opportunity-selection/templates/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
 if(draftPages.length!==expectedDraftRoutes.length || expectedDraftRoutes.some(route=>!draftPages.some(page=>page.path===route)))errors.push('Draft publication: missing or unexpected draft route');
 for(const page of draftPages){
  const file=path.join(dist,page.path,'index.html');

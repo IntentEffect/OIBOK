@@ -1,5 +1,14 @@
 # Versions and corrections
 
+## 31 December 2026: selecting and sequencing improvement opportunities
+
+- Add the optional [application draft 0.1](/tools/opportunity-selection/), its original fictional Banksia Field Services example and [blank comparison and decision templates](/tools/opportunity-selection/templates/), with matching web, Markdown, Word and PDF resources.
+- Integrate the prepared Chapter 2 cross-reference and Companion section 3 prompts in Guide and Companion **0.7.15**. Silvergum **0.7.15** updates edition references while preserving all previous fictional observations and pending inquiries.
+- Issue [AI Opportunity and Work Design Canvas 0.2](/tools/ai-opportunity-and-work-design/) with a conditional labelled-outcome prompt. Preserve the original Canvas 0.1, its A3 sheet and Toolkit 0.1 bundle.
+- Reuse RI-08, RI-09 and Outcome and Learning Record 0.4; add no new research initiative, capability category, priority score or compulsory approval stage.
+- Register the application, templates, downloads and [publication decisions](/tools/opportunity-selection/publication-record/) in the reading, search and agent discovery paths. Preserve the original review pack and templates as dated preparation records.
+- The application and templates remain unvalidated proposals. Publication and technical checks do not establish independent human review, practitioner usability or field effectiveness.
+
 ## 31 December 2026: RI-09 decision-enabling artefacts and acceptance
 
 - Added a bounded 22-source review, 12 qualified claims, source/access audit, optional decision-artefact records and prospective study plan.

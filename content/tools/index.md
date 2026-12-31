@@ -1,5 +1,7 @@
 # Practical tools
 
+**31 December opportunity-selection update.** Use the optional [Selecting and sequencing improvement opportunities application](/tools/opportunity-selection/) and [blank templates](/tools/opportunity-selection/templates/) when proposals share resources, dependencies or benefits. [Canvas 0.2](/tools/ai-opportunity-and-work-design/) adds a conditional data prompt for methods that need labelled outcomes. These additions are unvalidated practice proposals. [Publication decisions](/tools/opportunity-selection/publication-record/).
+
 **28 December RI-05 update.** [Outcome and Learning Record 0.4](/tools/outcome-and-learning/) adds optional human-AI comparison, oversight and later-capability prompts using the same case record. [Read the publication decisions](/research/ri-05/publication-record/). Earlier editions and Toolkit 0.1 remain available.
 
 **28 December RI-04 update.** [Outcome and Learning Record 0.3](/tools/outcome-and-learning/archive/0-3/) adds optional population, period, comparison, denominator, resource-cost and persistence fields within the existing record. [Read the publication decisions](/research/ri-04/publication-record/). Earlier record editions and Toolkit 0.1 remain available.
@@ -14,7 +16,7 @@ Start with one recurring decision or workflow. Use the OIBOK toolkit to investig
 
 For a small, reversible change, [review two cases with the one-page A4 worksheet](/tools/two-case-review/). You can fill it in on screen, print it or copy the prompts into your work notes.
 
-The [OIBOK Guide (draft 0.7.14)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
+The [OIBOK Guide (draft 0.7.15)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
 
 **Working with an AI assistant?** [Use these tools with an AI assistant or agent](/for-agents/) for a starter prompt and a method for selecting sources, comparing explanations and drafting a practical working record.
 
@@ -28,11 +30,22 @@ The [OIBOK Guide (draft 0.7.14)](/guide/read/) connects the chapters and tools i
 
 The tools can be revisited as understanding changes. If the proposed intervention contains no AI, connect the Practice Review directly to the Outcome and Learning Record.
 
+## Compare several improvement opportunities
+
+Bring existing proposal records into one bounded comparison when changes compete for people, depend on unfinished work or claim the same benefit. The [application draft 0.1](/tools/opportunity-selection/) explains how to inspect the combination, record the actual sequence and keep uncertainty visible. Its Banksia Field Services example is fictional and supplies no field result.
+
+Use the [blank templates](/tools/opportunity-selection/templates/) within the existing decision record. They link the candidate set, shared resources, benefit overlap, authority, receiving responsibilities and next evidence checks. This optional supplement reuses RI-08, RI-09 and Outcome and Learning Record 0.4; it introduces no mandatory stage or validated priority score.
+
+- Application 0.1: [Word](/downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.docx) · [PDF](/downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.pdf) · [Markdown](/downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.md).
+- Templates 0.1: [Word](/downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.docx) · [PDF](/downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.pdf) · [Markdown](/downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.md).
+
 ## Test workforce development as work changes
 
 Use the [workforce development review records](/tools/workforce-development-review/) with the [prepared field pilot](/research/workforce-development-pilot/). These draft 0.1 records connect changes to entry roles and practice opportunities with supervision, workflow outcomes and a comparison of OIBOK with usual review. They are a separate pilot supplement; the five Toolkit 0.1 canvases retain their existing editions.
 
 ## Download the A3 canvases
+
+These are the original Toolkit 0.1 sheets. The expanded Canvas 0.2 guidance and editable record below add the conditional data prompt; the issued A3 sheet remains available unchanged.
 
 Each canvas is one **A3 landscape page, 420 × 297 mm**, with fillable fields. Use these for a workshop or a concise working record.
 
@@ -52,7 +65,10 @@ The Word documents include facilitation guidance, blank worksheets and worked ex
 
 - [Practical Toolkit Guide 0.1, Word](/downloads/toolkit/00-OIBOK-Practical-Toolkit-Guide-v0.1.docx)
 - [Practice Review, Word](/downloads/toolkit/01-OIBOK-Practice-Review-v0.1.docx)
-- [AI Opportunity and Work Design Canvas, Word](/downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.docx)
+- [AI Opportunity and Work Design Canvas 0.2, Word](/downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.docx)
+- [AI Opportunity and Work Design Canvas 0.2, PDF](/downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.pdf)
+- [AI Opportunity and Work Design Canvas 0.2, Markdown](/downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.md)
+- [AI Opportunity and Work Design Canvas 0.1, archived guidance](/tools/ai-opportunity-and-work-design/archive/0-1/)
 - [Outcome and Learning Record 0.4, Word](/downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.docx)
 - [Outcome and Learning Record 0.4, PDF](/downloads/toolkit/03-OIBOK-Outcome-and-Learning-Record-v0.4.pdf)
 - [Archived complete Practical Toolkit 0.1, ZIP](/downloads/toolkit/OIBOK-Practical-Toolkit-v0.1.zip)
