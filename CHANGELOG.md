@@ -1,5 +1,11 @@
 # Versions and corrections
 
+## 29 December 2026 · RI-06 blog editorial revision
+
+Publish [Your AI needs to know what ‘done’ means](/blog/when-an-organisational-ontology-helps/), Article **1.1**, at the existing RI-06 blog URL. Apply the supplied writing guidance through a sharper opening, a sustained hypothetical invoicing example, substantial paragraphs and six practical evaluation questions. Update the article title and summary in the blog index, feed and source catalogue.
+
+Preserve the original article source and its RI-06 review fingerprint. Keep the original publication date, feed identifier and research claims. This is a change to the blog's voice and presentation; the research package, six evaluation distinctions and pending empirical work retain their published status.
+
 ## 28 December 2026 · Organisational intelligence and organisational ontologies
 
 Publish [RI-06 working publication edition 0.1](/research/ri-06/): a bounded critical review, candidate representation specification, proposed evaluation pathway, 18 source appraisals, 12 qualified claims, optional blank records and the executed search/access audit. Thirty-eight logged query strings span thirteen search calls, including ten preliminary title-disambiguation queries. Report counts are not independent-study counts; the protocol was not preregistered.
