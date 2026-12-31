@@ -112,17 +112,17 @@
     "component_version": "1.0"
   },
   {
-    "source": "content/blog/when-an-organisational-ontology-helps.md",
+    "source": "content/blog/your-ai-needs-to-know-what-done-means.md",
     "path": "/blog/when-an-organisational-ontology-helps/",
-    "title": "When an organisational ontology helps",
-    "description": "Give a representation a specific job, compare feasible alternatives and keep technical validity separate from useful organisational results.",
+    "title": "Your AI needs to know what ‘done’ means",
+    "description": "An AI assistant sends an invoice before customer acceptance. What this hypothetical handoff reveals about organisational ontologies, meaning and permission to act.",
     "section": "Blog",
     "author": "OIBOK",
     "published": "2026-12-28",
     "published_at": "2026-12-28T12:00:00Z",
     "category": "Research and practice",
     "kind": "blog-post",
-    "version": "Article 1.0",
-    "component_version": "1.0"
+    "version": "Article 1.1 · Revised 29 December 2026",
+    "component_version": "1.1"
   }
 ]
