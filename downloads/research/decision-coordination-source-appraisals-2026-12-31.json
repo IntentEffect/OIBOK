@@ -1,0 +1,189 @@
+{
+  "version": "0.1",
+  "assessment_date": "2026-12-31",
+  "date_timezone": "Australia/Sydney",
+  "scope": "Targeted primary-source checks for reader drafts 0.1 of Chapters 4 and 5; no systematic review, complete bibliography audit or reproduced analysis.",
+  "preparation": "AI-assisted retrieval, drafting and editorial consistency review. Independent subject review and field evaluation remain pending.",
+  "record_url": "https://oibok.org/research/decision-coordination-source-checks/",
+  "basis": {
+    "research_release": "1.0",
+    "working_chapter_4": "0.6",
+    "working_chapter_5": "0.5",
+    "guide_and_companion": "0.7.15"
+  },
+  "access_summary": {
+    "selected_full_text_sources": 3,
+    "abstract_only_sources": 2,
+    "total_sources": 5
+  },
+  "sources": [
+    {
+      "id": "C4-S1",
+      "authors": [
+        "Philippe Aghion",
+        "Jean Tirole"
+      ],
+      "year": 1997,
+      "title": "Formal and Real Authority in Organizations",
+      "journal": "Journal of Political Economy",
+      "volume": "105",
+      "issue": "1",
+      "pages": "1–29",
+      "doi": "10.1086/262063",
+      "chapters": [
+        "OI-BOK-004"
+      ],
+      "evidence_type": "Theoretical model",
+      "access_status": "abstract-only-in-this-refresh",
+      "inspected_copies": [
+        {
+          "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/262063",
+          "access": "Indexed publisher abstract",
+          "locations": "Abstract"
+        },
+        {
+          "url": "https://dash.harvard.edu/entities/publication/73120378-825e-6bd4-e053-0100007fdf3b",
+          "access": "Indexed author-repository record",
+          "locations": "Abstract and bibliographic metadata"
+        }
+      ],
+      "access_limits": "The Duke-hosted PDF initially exposed metadata and the opening page, but follow-up retrieval of the introduction failed. The UCL route also failed. Detailed model assumptions and proofs were not re-examined. Earlier dated checks retain their separate scope.",
+      "unsuccessful_access_attempts": [
+        "https://people.duke.edu/~qc2/BA532/1997%20JPE%20Aghion%20and%20Tirole.pdf",
+        "https://discovery.ucl.ac.uk/id/eprint/17678/1/17678.pdf"
+      ],
+      "reader_use": "Broad distinction between formal decision rights and effective influence; fictional AI application identified separately.",
+      "not_established": "The appropriate delegation or effectiveness of the booking process.",
+      "publication_url": "https://doi.org/10.1086/262063",
+      "assessment_date": "2026-12-31"
+    },
+    {
+      "id": "C4-S2",
+      "authors": [
+        "Mark Bovens"
+      ],
+      "year": 2007,
+      "title": "Analysing and Assessing Accountability: A Conceptual Framework",
+      "journal": "European Law Journal",
+      "volume": "13",
+      "issue": "4",
+      "pages": "447–468",
+      "doi": "10.1111/j.1468-0386.2007.00378.x",
+      "chapters": [
+        "OI-BOK-004"
+      ],
+      "evidence_type": "Conceptual analysis",
+      "access_status": "selected-full-text-passages",
+      "inspected_copies": [
+        {
+          "url": "https://library.bpk.go.id/storage/files/digital_libraries/2026/03/2.%20Bovens,%20Mark.%202007.%20Analysing%20and%20Assessing%20Accountability.pdf",
+          "access": "Published article reproduced in a public audit library",
+          "locations": "Printed pp. 450–453, sections II.B–II.D"
+        }
+      ],
+      "access_limits": "Targeted passage check, not a review of the whole paper or subsequent applications.",
+      "reader_use": "Conceptual distinction between an accountable relationship and information visibility.",
+      "not_established": "The effects of the proposed booking challenge or review arrangements.",
+      "publication_url": "https://doi.org/10.1111/j.1468-0386.2007.00378.x",
+      "assessment_date": "2026-12-31"
+    },
+    {
+      "id": "C4-S3",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "year": 2023,
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "report_number": "NIST AI 100-1",
+      "doi": "10.6028/NIST.AI.100-1",
+      "chapters": [
+        "OI-BOK-004"
+      ],
+      "evidence_type": "Governance guidance",
+      "access_status": "selected-full-text-passages",
+      "inspected_copies": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+          "access": "Official publication",
+          "locations": "GOVERN 2.1 and 3.2, printed p. 23"
+        }
+      ],
+      "access_limits": "These selected provisions were checked, not the complete framework or its implementation evidence.",
+      "reader_use": "Roles, responsibilities and human–AI oversight.",
+      "not_established": "An empirical effectiveness estimate for the reader practice.",
+      "publication_url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "assessment_date": "2026-12-31"
+    },
+    {
+      "id": "C5-S1",
+      "authors": [
+        "Thomas W. Malone",
+        "Kevin Crowston"
+      ],
+      "year": 1994,
+      "title": "The Interdisciplinary Study of Coordination",
+      "journal": "ACM Computing Surveys",
+      "volume": "26",
+      "issue": "1",
+      "pages": "87–119",
+      "doi": "10.1145/174666.174668",
+      "chapters": [
+        "OI-BOK-005"
+      ],
+      "evidence_type": "Interdisciplinary survey and conceptual framework",
+      "access_status": "selected-full-text-passages",
+      "inspected_copies": [
+        {
+          "url": "https://crowston.syr.edu/sites/crowston.syr.edu/files/acmcs94.pdf",
+          "access": "Author-hosted published article",
+          "locations": "Selected passages in sections 2.1 and 2.2.1–2.2.2, printed pp. 90–95, including Table 1"
+        }
+      ],
+      "access_limits": "No exhaustive appraisal of the survey, its cited studies or cross-domain analogies.",
+      "reader_use": "Dependency enquiry, shared resources and the usability of a contribution.",
+      "not_established": "The performance of the fictional allocation, sequencing or AI arrangement.",
+      "publication_url": "https://doi.org/10.1145/174666.174668",
+      "assessment_date": "2026-12-31"
+    },
+    {
+      "id": "C5-S2",
+      "authors": [
+        "Gerardo A. Okhuysen",
+        "Beth A. Bechky"
+      ],
+      "year": 2009,
+      "title": "Coordination in Organizations: An Integrative Perspective",
+      "journal": "Academy of Management Annals",
+      "volume": "3",
+      "issue": "1",
+      "pages": "463–502",
+      "doi": "10.5465/19416520903047533",
+      "chapters": [
+        "OI-BOK-005"
+      ],
+      "evidence_type": "Integrative review",
+      "access_status": "abstract-only-in-this-refresh",
+      "inspected_copies": [
+        {
+          "url": "https://journals.aom.org/doi/full/10.5465/19416520903047533",
+          "access": "Indexed publisher abstract; direct full-text retrieval failed",
+          "locations": "Abstract"
+        }
+      ],
+      "access_limits": "Detailed review methods, underlying studies and full-text qualifications were not inspected in this check. Earlier OIBOK checks retain their own dated scope.",
+      "unsuccessful_access_attempts": [
+        "https://journals.aom.org/doi/full/10.5465/19416520903047533"
+      ],
+      "reader_use": "Broad account of accountability, predictability and common understanding.",
+      "not_established": "Validated OIBOK dimensions, universal conditions or a coordination score.",
+      "publication_url": "https://doi.org/10.5465/19416520903047533",
+      "assessment_date": "2026-12-31"
+    }
+  ],
+  "case_boundary": "The fictional booking retains quote acceptance, access after 10 am, outstanding building-manager approval and an unconfirmed appointment. Proposed enquiries, responses and variations are not observations.",
+  "remaining_work": [
+    "Inspect the relevant full text before adding claims dependent on Aghion–Tirole model details or Okhuysen–Bechky review findings.",
+    "Obtain independent subject and intended-reader review; this editorial check supplies no independent-review result.",
+    "Evaluate any practice change against competent existing practice, including recipient consequences and burdens across roles."
+  ]
+}

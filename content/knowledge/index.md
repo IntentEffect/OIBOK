@@ -38,11 +38,11 @@ Think of the last time it happened. Start with the question that fits that case.
 
 **Work keeps coming back.** What did the receiving team need before it could accept the last handoff?
 
-[Coordination and Collective Action](/knowledge/coordination-and-collective-action/) · [Improvement and handoff worksheet](/tools/practice-review/#improvement-and-handoff-worksheet)
+[Coordination and Collective Action, reader draft](/knowledge/coordination-and-collective-action/reader/) · [Improvement and handoff worksheet](/tools/practice-review/#improvement-and-handoff-worksheet)
 
 **Everyone agrees there’s a problem, but nobody can decide.** Who can authorise the change, and what evidence do they need?
 
-[Decision and Authority](/knowledge/decision-and-authority/) · [Decision and Coordination Canvas](/tools/practice-review/#decision-and-coordination-canvas)
+[Decision and Authority, reader draft](/knowledge/decision-and-authority/reader/) · [Clarify decision authority activity](/companion/clarify-decision-authority/)
 
 **The pilot looked promising. Did it actually help?** What changed for the people receiving the work, and what else could explain that?
 
@@ -102,15 +102,17 @@ Read [Chapter 10](/knowledge/integrated-and-responsible-organisational-intellige
 
 ## Reader editions
 
-Follow one fictional booking through three connected explanations. Each reader chapter develops the central argument, considers competing explanations and links to its research basis and practical questions.
+Follow one fictional booking through five connected explanations. Each reader chapter develops the central argument, considers competing explanations and links to its research basis and practical questions.
 
 | Reader chapter | What it helps you examine |
 | --- | --- |
 | [1. Signals and attention](/knowledge/signals-and-attention/reader/) | Whether a useful clue reaches someone who can act on it. |
 | [2. Organisational context](/knowledge/organisational-context/reader/) | How current conditions, purpose and authority affect what the same information means. |
 | [3. Knowledge and expertise](/knowledge/knowledge-and-expertise/reader/) | How relevant expertise becomes available, influences the work and remains usable by colleagues. |
+| [4. Decision and authority](/knowledge/decision-and-authority/reader/) | How advice becomes an authorised commitment, with conditions, responsibilities and challenge kept visible. |
+| [5. Coordination and collective action](/knowledge/coordination-and-collective-action/reader/) | How dependencies, receiving work and unresolved conditions shape what people can do together. |
 
-These are **draft reader editions for practitioner review**, based on research release 1.0. The [2 December source check](/research/context-expertise-source-checks/) records the inspected sources and remaining access limits for Chapters 2 and 3. The full research chapters below provide the extended arguments, references and research records.
+These are **draft reader editions for practitioner review**, based on research release 1.0. The [2 December source check](/research/context-expertise-source-checks/) records the inspected sources and remaining access limits for Chapters 2 and 3. The [31 December source checks](/research/decision-coordination-source-checks/) cover Chapters 4 and 5. Chapter 4 links the [decision-authority activity](/companion/clarify-decision-authority/); Chapter 5 connects the explanation to the existing [handoff worksheet](/tools/practice-review/#improvement-and-handoff-worksheet). The full research chapters below provide the extended arguments, references and research records.
 
 ## The ten chapters
 

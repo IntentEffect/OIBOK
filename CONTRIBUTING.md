@@ -4,7 +4,7 @@ Help make Organisation Intelligence more useful, better evidenced and easier to 
 
 **You do not need to agree with the current model to contribute.** Contrary findings and strong alternative explanations are valuable.
 
-We are seeking one small-business team and one independent subject reviewer for the [Chapter 1 field pilot](/research/chapter-one-pilot/#join-the-pilot).
+Recruitment for the [Chapter 1 field pilot](/research/chapter-one-pilot/#join-the-pilot) was reported handled on 28 November 2026. Returned pilot findings and external reviews remain unrecorded in the published edition. The invitations remain open for additional expressions of interest from small-business teams and independent subject reviewers.
 
 ## Start with a question or a correction
 

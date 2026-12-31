@@ -154,7 +154,7 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
   const groups = [
     ['Start here', startRoutes.map(byRoute)],
     ['Knowledge', documents.filter(doc => ['chapter', 'working-research-chapter'].includes(doc.kind) || doc.html_url === absolute('/knowledge/') || doc.html_url === absolute('/knowledge/glossary/'))],
-    ['Practical tools', documents.filter(doc => ['tool', 'practice-tool-update'].includes(doc.kind) || doc.html_url === absolute('/tools/'))],
+    ['Practical tools', documents.filter(doc => ['tool', 'practice-tool-update'].includes(doc.kind) || doc.html_url === absolute('/tools/') || doc.html_url === absolute('/companion/'))],
     ['Draft readers, Guide and visual resources', documents.filter(doc => doc.status === 'draft-for-practitioner-review')],
     ['Research and evidence', documents.filter(doc => (['research-register', 'working-research-register', 'editorial-evidence-update', 'editorial-source-check'].includes(doc.kind) || doc.html_url === absolute('/research/')) && !startIds.has(doc.id) && doc.html_url !== absolute('/knowledge/glossary/'))],
     ['Blog', documents.filter(doc => doc.kind === 'blog-post' || doc.kind === 'blog-index')],

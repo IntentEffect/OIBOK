@@ -57,6 +57,8 @@ Guide 0.7.15 is the current complete edition. On 28 November 2026, the Chapter 6
 
 ## Read and download
 
+[Start reading the Guide](/guide/start/) · [Browse practical activities in the Companion](/companion/) · [Go to the chapter list](#read-by-chapter).
+
 Trying the Guide on a small, reversible change? [Use the one-page pilot worksheet](/tools/two-case-review/) with a colleague who receives the work.
 
 **How this edition was prepared.** AI tools assisted with writing and editing the Guide. Independent editorial review is pending. [Research methods and AI use](/methodology/#how-ai-was-used-to-develop-oibok).
@@ -75,6 +77,8 @@ For a choice across several proposals, use the optional [opportunity-selection a
 The [interactive OIBOK model](/model/) provides another way to explore the six capabilities, their connections and the relevant research and tools. It is also a draft.
 
 ## Read the research behind the work
+
+[Browse the five reader editions](/knowledge/#reader-editions) for shorter explanations with a connected fictional booking. The [Decision and Authority reader](/knowledge/decision-and-authority/reader/) connects the research to a [Companion activity](/companion/clarify-decision-authority/) and blank worksheet. Continue with [Coordination and Collective Action](/knowledge/coordination-and-collective-action/reader/) to examine dependencies and receiving work.
 
 The [Organisational context reader](/knowledge/organisational-context/reader/) and [Knowledge and expertise reader](/knowledge/knowledge-and-expertise/reader/) develop the ideas behind the Guide's [work and knowledge chapter](/guide/work-and-knowledge/). They follow a fictional booking from interpreting the request to bringing the right expertise into the decision. Each links to the full research chapter, practical questions and the [source checks and their limits](/research/context-expertise-source-checks/).
 

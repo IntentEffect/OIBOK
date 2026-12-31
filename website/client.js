@@ -21,6 +21,12 @@
   const contents = document.querySelector('.contents');
   if (contents && window.matchMedia('(max-width: 800px)').matches) contents.removeAttribute('open');
 
+  const printWorksheet = document.querySelector('[data-print-worksheet]');
+  if (printWorksheet) {
+    printWorksheet.hidden = false;
+    printWorksheet.addEventListener('click', () => window.print());
+  }
+
   const citationButton = document.querySelector('[data-copy-citation]');
   const citationText = document.querySelector('#page-citation-text');
   const citationStatus = document.querySelector('#citation-status');
@@ -250,7 +256,7 @@
       shown.forEach(({ entry }) => appendResult(entry, words));
     } catch {
       if (currentQuery !== queryNumber) return;
-      status.textContent = 'Search is temporarily unavailable. Please try again, or use Knowledge in the navigation to browse the chapters.';
+      status.textContent = 'Search is temporarily unavailable. Please try again, or use the Guide in the navigation to browse the publication.';
     }
   }
 

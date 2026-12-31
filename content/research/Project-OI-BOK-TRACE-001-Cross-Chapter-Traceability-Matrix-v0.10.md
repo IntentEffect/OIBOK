@@ -17,7 +17,7 @@
 **Quality dimensions linked through quality families:** 205  
 **Semantic indicators linked through evidence roles:** 253  
 **Canonical status:** Working research edition; not a completed OIBOK 1.1 release  
-**Update disposition:** RI-06 editorial record; earlier updates and first-release gates remain historical context  
+**Update disposition:** RI-09 editorial record; earlier updates and first-release gates remain historical context\
 **Product-contract status:** Research traceability only; does not create product, architecture, schema or API contracts  
 **Date:** 31 December 2026  
 
@@ -1099,7 +1099,7 @@ It should:
 
 ## 15. Machine-Readable Artefacts
 
-The current v0.7 working inventories retain every earlier field, value and stable ID, including prior research qualifications and family provenance. Additive RI-06 fields qualify 16 existing propositions with claims, known conceptual/standards sources and permitted inference. Blank RI-06 fields mean no note in this stream. Row counts remain 11 integrated stages, nine chapters, 103 process stages, 14 transitions, 47 constructs and 182 proposition traces.
+The current v0.10 working inventories retain every earlier field, value and stable ID, including prior research qualifications and family provenance. Dated fields preserve the earlier corrections and qualifications alongside the RI-07, RI-08 and RI-09 additions. The latest RI-09 update adds eight artefact/decision qualifications with claim and source links; their empirical status remains open. A blank update field means no dated addition in that stream. Row counts remain 11 integrated stages, nine chapters, 103 process stages, 14 transitions, 47 constructs and 182 proposition traces.
 
 - [Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.10.csv](/downloads/research/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.10.csv)
 - [Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.10.csv](/downloads/research/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.10.csv)
