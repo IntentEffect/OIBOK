@@ -260,6 +260,11 @@
       "sha256": "b63540d68cbe4418e73cff938d1f433f50cb1959a2b29af3722e5d80ca10f24d"
     },
     {
+      "path": "website/agents.mjs",
+      "bytes": 17061,
+      "sha256": "4135cd545927709c6050b894129b0a8993ba17be16040344093cf8382b9eeaa0"
+    },
+    {
       "path": "website/build.mjs",
       "bytes": 33699,
       "sha256": "a1063212e2a91dddf1599c0f3f778ffbf94e9e803225fbff109a8513c4115cf9"
