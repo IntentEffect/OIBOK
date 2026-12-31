@@ -372,7 +372,7 @@ if(!discovery.startsWith('# Organisation Intelligence Body of Knowledge (OIBOK)\
 // Draft practice resources must retain their status in every published representation.
 const draftPages=expectedPages.filter(page=>page.status==='draft-for-practitioner-review');
 const diagramFigures=JSON.parse(fs.readFileSync(path.join(root,'website/diagrams.json'),'utf8')).figures;
-const expectedDraftRoutes=['/knowledge/decision-and-authority/reader/','/knowledge/coordination-and-collective-action/reader/','/companion/clarify-decision-authority/','/companion/clarify-decision-authority/worksheet/','/companion/trace-a-claim/','/companion/trace-a-claim/worksheet/','/research/focused-review/','/research/focused-review/return-record/','/knowledge/signals-and-attention/reader/','/knowledge/organisational-context/reader/','/knowledge/knowledge-and-expertise/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/tools/opportunity-selection/','/tools/opportunity-selection/templates/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
+const expectedDraftRoutes=['/practice/','/practice/editorial-standard/','/practice/programme/','/practice/readiness/','/practice/readiness/facilitation/','/practice/readiness/worked-example/','/practice/readiness/worksheet/','/practice/readiness/evidence/','/practice/review/','/practice/implementation-record/','/knowledge/decision-and-authority/reader/','/knowledge/coordination-and-collective-action/reader/','/companion/clarify-decision-authority/','/companion/clarify-decision-authority/worksheet/','/companion/trace-a-claim/','/companion/trace-a-claim/worksheet/','/research/focused-review/','/research/focused-review/return-record/','/knowledge/signals-and-attention/reader/','/knowledge/organisational-context/reader/','/knowledge/knowledge-and-expertise/reader/','/tools/two-case-review/','/research/chapter-one-pilot/','/research/workforce-development-pilot/','/tools/workforce-development-review/','/tools/opportunity-selection/','/tools/opportunity-selection/templates/','/guide/','/guide/read/','/guide/companion/','/guide/silvergum/','/model/','/model/reference/','/diagrams/',...diagramFigures.map(d=>`/diagrams/${d.slug}/`)];
 if(draftPages.length!==expectedDraftRoutes.length || expectedDraftRoutes.some(route=>!draftPages.some(page=>page.path===route)))errors.push('Draft publication: missing or unexpected draft route');
 for(const page of draftPages){
  const file=path.join(dist,page.path,'index.html');
@@ -383,6 +383,24 @@ for(const page of draftPages){
  if(!doc || doc.status!=='draft-for-practitioner-review' || doc.kind!==page.kind || doc.component_version!==page.component_version || doc.publication_edition!==null || doc.toolkit_version!==null || doc.based_on_research_edition!=='1.0')errors.push(`Draft publication: incorrect agent metadata for ${page.path}`);
  if(!search.some(entry=>entry.url===base+page.path || entry.url.startsWith(base+page.path+'#')))errors.push(`Draft publication: missing search entry for ${page.path}`);
 }
+
+// The practical entry must remain discoverable without adding a competing record system.
+for (const prefix of ['', 'brutalist/']) {
+ const practiceHome=fs.readFileSync(path.join(dist,prefix,'practice/index.html'),'utf8');
+ const readinessPage=fs.readFileSync(path.join(dist,prefix,'practice/readiness/index.html'),'utf8');
+ const readinessWorksheet=fs.readFileSync(path.join(dist,prefix,'practice/readiness/worksheet/index.html'),'utf8');
+ const reviewPage=fs.readFileSync(path.join(dist,prefix,'practice/review/index.html'),'utf8');
+ const routeBase=base+(prefix ? '/brutalist' : '');
+ if(!practiceHome.includes(`href="${routeBase}/practice/" aria-current="page">Practice</a>`))errors.push(`${prefix}Practice Library: active navigation missing`);
+ for(const route of ['/practice/readiness/', '/practice/readiness/facilitation/', '/practice/readiness/worked-example/', '/practice/readiness/worksheet/', '/practice/readiness/evidence/', '/companion/', '/tools/']) {
+  if(!practiceHome.includes(`href="${routeBase}${route}"`))errors.push(`${prefix}Practice Library: missing usable starting route ${route}`);
+ }
+ if(!readinessPage.includes('aria-label="Activity resources"'))errors.push(`${prefix}Readiness playbook: resource actions missing`);
+ for(const [name,html] of [['Readiness worksheet',readinessWorksheet],['Practice review',reviewPage]]) {
+  if(!html.includes('worksheet-page') || !html.includes('data-print-worksheet'))errors.push(`${prefix}${name}: print control or layout missing`);
+ }
+}
+
 if(!discovery.includes('## Draft readers, Guide and visual resources\n') || !discovery.includes('DRAFT resources for practitioner review'))errors.push('Draft publication: missing agent discovery status');
 const modelReferenceSource=expectedPages.find(page=>page.path==='/model/reference/')?.source;
 if(!modelReferenceSource || fs.readFileSync(path.join(root,modelReferenceSource),'utf8')!==renderModelReference())errors.push('Model reference: readable content differs from interactive source');

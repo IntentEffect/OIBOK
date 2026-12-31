@@ -1,6 +1,6 @@
 # OIBOK editorial presentation
 
-This pattern was prepared on 11 December 2026 and refreshed on 31 December 2026 for the homepage, research Chapter 4 and 5 readers, and connected Companion activities. It changes the reader's route into the publication without redefining OIBOK or changing an issued research edition.
+This pattern was prepared on 11 December 2026 and refreshed on 1 January 2027 for the Practice Library, alongside the homepage, research Chapter 4 and 5 readers, and connected Companion activities. It changes the reader's route into the publication without redefining OIBOK or changing an issued research edition.
 
 ## Reference points
 
@@ -18,7 +18,7 @@ These are presentation and information-architecture references. They are not evi
 | Navigation | Reader's purpose | Existing material retained |
 | --- | --- | --- |
 | Guide | Understand the working method and read the research explanations | `/guide/`, generated Guide chapters, `/knowledge/`, readers and released research chapters |
-| Companion | Prepare a session, try an activity and record the work | `/companion/`, `/guide/companion/`, `/tools/` and issued downloads |
+| Practice | Start with a work problem, follow a playbook or choose a focused activity | `/practice/`, `/companion/`, `/guide/companion/`, `/tools/` and issued downloads |
 | Evidence | Inspect findings, interpretation, limits and subsequent updates | `/research/`, registers, evidence watches and `/blog/` |
 | Contribute | Correct, review or contribute | `/contribute/` |
 | About | Understand purpose, provenance and stewardship | `/about/`, policy and methodology pages |
@@ -27,7 +27,7 @@ The main navigation groups destinations; it does not rename the research or prac
 
 ## Homepage
 
-Lead with **Start with the work.** Explain the publication briefly, offer the Guide and a practical activity, then give readers familiar questions. Continue with the connected booking, the existing Orient / Coordinate / Improve model, recent editorial articles and the invitation to contribute.
+Lead with **Start with the work.** Explain the publication briefly, offer a practical playbook and the Guide, then give readers familiar questions. Continue with the connected booking, the existing Orient / Coordinate / Improve model, recent editorial articles and the invitation to contribute.
 
 Use a restrained type hierarchy, readable text, rules and open space. The questions, model and evidence sections each have a different job. Keep the fictional case labelled, and present the model as a working synthesis with field validation pending. Source the latest article dates and destinations from the blog registry.
 
@@ -49,6 +49,14 @@ Aim for a focused reading experience. Use the page contents for navigation and t
 Give the activity a practical purpose, a suggested duration, participants, preparation, steps and a concrete record to produce. Distinguish proposed timing from observed completion time. Finish with a read-back and later review of effects, extra effort and alternative explanations.
 
 Provide the blank record as native Markdown at a stable download address, and register the same file as a reading page for printing. Set each page's `resource_links` in `extra-pages.json` to its own worksheet, instructions or reader explanation; the shared layout must not assume every activity uses the decision-authority worksheet. Preserve identification, version, status, basis and licence in print. Interactive controls are progressively enhanced and are absent from print. Authoritative records can remain in the organisation's own authorised systems.
+
+## Practice Library
+
+The main Practice link opens `/practice/`. Keep the Companion as a focused activity collection and retain its existing URLs. The first library edition contains one complete readiness pack; route other questions to useful existing material and label later development as proposed. Avoid empty playbook cards or claims that planned resources are available.
+
+The library and its playbook, facilitation and example pages use the existing article layout and per-page resource actions. Worksheet and practitioner review pages use the existing print behaviour. Keep a clear path from each part back to the playbook and to the evidence notes. New content lives under `content/practice/` with its own draft version; it does not require changing an issued Guide, Toolkit or research edition.
+
+Give each practical resource a bounded purpose, concrete preparation and steps, a useful output and a follow-up. See the [practice editorial standard](/practice/editorial-standard/) for the content requirements. Keep the fictional case separate from observed workplace findings.
 
 ## Implementation and verification
 

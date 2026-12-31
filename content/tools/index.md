@@ -1,5 +1,7 @@
 # Practical tools
 
+**1 January 2027 practice update.** The [Practice Library](/practice/) adds a complete [readiness playbook](/practice/readiness/), facilitator guidance, a fictional worked case and an editable worksheet. Use it to connect the tools to one readiness decision. The pack is draft 0.1 for practitioner review; existing toolkit and Guide editions remain available.
+
 **31 December opportunity-selection update.** Use the optional [Selecting and sequencing improvement opportunities application](/tools/opportunity-selection/) and [blank templates](/tools/opportunity-selection/templates/) when proposals share resources, dependencies or benefits. [Canvas 0.2](/tools/ai-opportunity-and-work-design/) adds a conditional data prompt for methods that need labelled outcomes. These additions are unvalidated practice proposals. [Publication decisions](/tools/opportunity-selection/publication-record/).
 
 **28 December RI-05 update.** [Outcome and Learning Record 0.4](/tools/outcome-and-learning/) adds optional human-AI comparison, oversight and later-capability prompts using the same case record. [Read the publication decisions](/research/ri-05/publication-record/). Earlier editions and Toolkit 0.1 remain available.

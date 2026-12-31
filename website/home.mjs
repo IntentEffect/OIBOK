@@ -18,8 +18,8 @@ export function renderHome({basePath = '', blogPosts = []} = {}) {
       <p>It began with a question about using AI effectively, and grew into an inquiry into how organisations understand situations, act together and improve.</p>
     </div>
     <div class="hero-actions">
-      <a class="button" href="${url('/guide/')}">Read the Guide</a>
-      <a class="text-link" href="${url('/companion/')}">Try a practical activity</a>
+      <a class="button" href="${url('/practice/')}">Use a practical playbook</a>
+      <a class="text-link" href="${url('/guide/')}">Read the Guide</a>
     </div>
     <p class="hero-access">Free to read, use and question.<br><a href="${url('/research/')}">A working synthesis</a> · Guide draft ${escape(guideVersion)}</p>
   </div>
@@ -29,7 +29,7 @@ export function renderHome({basePath = '', blogPosts = []} = {}) {
   <div class="home-section-heading"><p class="eyebrow">Find your starting point</p><h2 id="questions-title">What is happening in your work?</h2></div>
   <div class="question-columns">
     <div><span class="home-index">01</span><h3>We have the information.<br> Can we use it?</h3><p>Follow how signals, context and expertise become available to the people who need them.</p><a href="${url('/knowledge/knowledge-and-expertise/reader/')}">Read about knowledge and expertise</a></div>
-    <div><span class="home-index">02</span><h3>We see the problem.<br> Who can decide?</h3><p>Clarify the commitment, the authority to make it and the conditions still to resolve.</p><a href="${url('/knowledge/decision-and-authority/reader/')}">Read about decision and authority</a></div>
+    <div><span class="home-index">02</span><h3>The idea looks promising.<br> Can we operate it?</h3><p>Examine the work, evidence, review capacity and conditions needed for a specific change.</p><a href="${url('/practice/readiness/')}">Use the readiness playbook</a></div>
     <div><span class="home-index">03</span><h3>We changed the process.<br> Did it help?</h3><p>Examine the effects, compare other explanations and decide what to retain or change.</p><a href="${url('/guide/evaluate/')}">Evaluate a change</a></div>
   </div>
 </section>

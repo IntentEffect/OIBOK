@@ -7,7 +7,7 @@ import { publicationCreator, publicationCreatorCredit } from './publication-cred
 
 const researchRelease = { version: '1.0', date: '2026-08-15' };
 const toolkitRelease = { version: '0.1', date: '2026-11-22' };
-const agentGuide = { version: '0.4', date: '2026-12-31' };
+const agentGuide = { version: '0.5', date: '2027-01-01' };
 
 // Adapt publication links in served copies without changing the authored or imported sources.
 export function rewritePublicationLinks(text, siteUrl, legacySiteUrls = []) {
