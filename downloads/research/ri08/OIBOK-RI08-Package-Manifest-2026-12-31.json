@@ -1,0 +1,178 @@
+{
+  "initiative": "RI-08",
+  "version": "0.1",
+  "date": "2026-12-31",
+  "scope": "Original research outputs, source metadata and verification records; no third-party full texts",
+  "files": [
+    {
+      "path": "OIBOK-RI08-Capability-Evidence-Specification-v0.1-2026-12-31.md",
+      "bytes": 14115,
+      "sha256": "07214cc40b7da4c2afec34ab79916129978318e05b111b002228e2dd11882a8b"
+    },
+    {
+      "path": "OIBOK-RI08-Capability-Evidence-Specification-v0.1-2026-12-31.pdf",
+      "bytes": 61573,
+      "sha256": "a07a02ddc9528dcc4994745d8db6da05bb5b22175bed99611d93a08c6555c976"
+    },
+    {
+      "path": "OIBOK-RI08-Capability-Evidence-Template-v0.1-2026-12-31.md",
+      "bytes": 6104,
+      "sha256": "21bad01308707ed5997ee18b8573006332d57c98d8d29a6790cf66aada995d28"
+    },
+    {
+      "path": "OIBOK-RI08-Capability-Evidence-Template-v0.1-2026-12-31.pdf",
+      "bytes": 53126,
+      "sha256": "938482961d04a2d078dcd0f5e1113b8853c00f8dcc5d3de72b018946376240da"
+    },
+    {
+      "path": "OIBOK-RI08-Capability-Inventory-Relation-Template-v0.1-2026-12-31.csv",
+      "bytes": 603,
+      "sha256": "f5c1ddff71987e6884f44388a7931835b4ab9ffa7671fc1a9069994826933421"
+    },
+    {
+      "path": "OIBOK-RI08-Capability-Inventory-Relation-Template-v0.1-2026-12-31.json",
+      "bytes": 898,
+      "sha256": "ea11b39c4279ec9b28b86c649244c6c06ccd161034bbe47c5924c216c9a0f19a"
+    },
+    {
+      "path": "OIBOK-RI08-Claim-Ledger-v0.1-2026-12-31.csv",
+      "bytes": 9412,
+      "sha256": "59ccecefec82e6081ffec2d660f03d5bdf12790f0a0fa9ae3241b269bd20ec09"
+    },
+    {
+      "path": "OIBOK-RI08-Claim-Ledger-v0.1-2026-12-31.json",
+      "bytes": 13319,
+      "sha256": "bf4a0e0599626c5421e399bfc48ca1722d0f2bfbe443300ff9706cb47473efcd"
+    },
+    {
+      "path": "OIBOK-RI08-Claim-Ledger-v0.1-2026-12-31.md",
+      "bytes": 9112,
+      "sha256": "d266d0c5990594ae8b846b1183ef3ad0d6c63beecb3f3242b083a7cf106923fa"
+    },
+    {
+      "path": "OIBOK-RI08-Editorial-Amendments-2026-12-31.json",
+      "bytes": 22325,
+      "sha256": "e720ca56fad6f9a1d968a566913c7c9658e64e55e041cb0c6906fe56d6d0d555"
+    },
+    {
+      "path": "OIBOK-RI08-Evaluation-Maintenance-Exit-Template-v0.1-2026-12-31.csv",
+      "bytes": 652,
+      "sha256": "7779f5b4de1fa173ca791e2a0540279975f33da3db5c746fc1b6012e9ffd58a0"
+    },
+    {
+      "path": "OIBOK-RI08-Evaluation-Maintenance-Exit-Template-v0.1-2026-12-31.json",
+      "bytes": 936,
+      "sha256": "5a5249f885039c9fe4b6ba5a6b0200203172965872de3992611a96a4196e9bc6"
+    },
+    {
+      "path": "OIBOK-RI08-Executed-Audit-2026-12-31.md",
+      "bytes": 5266,
+      "sha256": "99e785c49e99fb7756628cc058488fb1314f2dbad6f601fd75e16e494266762e"
+    },
+    {
+      "path": "OIBOK-RI08-Gap-Remedy-Evidence-Template-v0.1-2026-12-31.csv",
+      "bytes": 507,
+      "sha256": "07137ad677a229e31773f3f57cd48cfc844a0553b7e65543aa86243d67ff1fd0"
+    },
+    {
+      "path": "OIBOK-RI08-Gap-Remedy-Evidence-Template-v0.1-2026-12-31.json",
+      "bytes": 798,
+      "sha256": "10552cdda6c312c5994542c57fffc285248a8933629accdaad0458ecce040517"
+    },
+    {
+      "path": "OIBOK-RI08-Integration-Build-Record-2026-12-31.json",
+      "bytes": 1190,
+      "sha256": "3ae030fb1789dabeaa35f05fbafe79328a66990b23905d12a2827fb93bc1f2a4"
+    },
+    {
+      "path": "OIBOK-RI08-Integration-Plan-Data-2026-12-31.json",
+      "bytes": 16161,
+      "sha256": "dbaa2dc7dc4d7b665f236dec2e45167ca1de403dffc815353100ff30dbb36dbd"
+    },
+    {
+      "path": "OIBOK-RI08-Integrity-Checks-2026-12-31.json",
+      "bytes": 2513,
+      "sha256": "c851b7d72d3c7647b4d3353287165e88d30b280e5f261a4cea1668115de7913e"
+    },
+    {
+      "path": "OIBOK-RI08-Internal-Review-Record-2026-12-31.md",
+      "bytes": 14892,
+      "sha256": "462fbc6c1a4def14ded5bc7c2f1510de62b464ae13d4e8ff17ea9d3df058d29d"
+    },
+    {
+      "path": "OIBOK-RI08-Practitioner-Checks-2026-12-31.json",
+      "bytes": 48446,
+      "sha256": "6ca5e85df06369233c18d00b84017baa25d3eac414dcf32adef98a0a6ffd5b88"
+    },
+    {
+      "path": "OIBOK-RI08-Publication-Record-2026-12-31.md",
+      "bytes": 5447,
+      "sha256": "f09b3a23a950a6683a2cc233c7b0ca36203951ee56dfa53e3fec8608c325328e"
+    },
+    {
+      "path": "OIBOK-RI08-Repository-Baseline-2026-12-31.json",
+      "bytes": 197390,
+      "sha256": "d2ccb524ad6ca805d397242f13d0cc7394c99653f7a3a6981aa050a983ca9666"
+    },
+    {
+      "path": "OIBOK-RI08-Research-PDF-Checks-2026-12-31.json",
+      "bytes": 14090,
+      "sha256": "a3afcd060c9219cbfa62eb8bdca8bca16a6ebdc482299d055df0b615db06e086"
+    },
+    {
+      "path": "OIBOK-RI08-Research-Protocol-v0.1-2026-12-31.md",
+      "bytes": 5090,
+      "sha256": "ff6982f22f666024b045cb4c23f83c2e885b8ba225c80917abd53a923da65ed0"
+    },
+    {
+      "path": "OIBOK-RI08-Research-Protocol-v0.1-2026-12-31.pdf",
+      "bytes": 47814,
+      "sha256": "b2d2e65084c7fff4b84621401b08b3e3b8ce64763495fe87a1ad35090df64b3b"
+    },
+    {
+      "path": "OIBOK-RI08-Review-v0.1-2026-12-31.md",
+      "bytes": 30981,
+      "sha256": "f8c47110dbc9da4dc17a8d63779ab17d75fc1e2fc73c654e6cc9319389078dff"
+    },
+    {
+      "path": "OIBOK-RI08-Review-v0.1-2026-12-31.pdf",
+      "bytes": 79434,
+      "sha256": "3a1e01579e5ce8b7606f6516e215fb803f6a6d09c7433a91b4a36212a38cc932"
+    },
+    {
+      "path": "OIBOK-RI08-Search-and-Access-Log-2026-12-31.json",
+      "bytes": 49862,
+      "sha256": "f818c76a53ba9da56fd8bc8627568f45937370bf656e932a603f6759be54ec0f"
+    },
+    {
+      "path": "OIBOK-RI08-Site-Checks-2026-12-31.json",
+      "bytes": 1533,
+      "sha256": "5687ed583e472a5df4c496781453dd0177d9809619c8350d4f343f8eadad6162"
+    },
+    {
+      "path": "OIBOK-RI08-Source-Appraisals-v0.1-2026-12-31.csv",
+      "bytes": 43068,
+      "sha256": "d13ca3eb8cba73ed8d88ed1caecdc5cdb22b94d31e1aec390ba734f5a15bd7f1"
+    },
+    {
+      "path": "OIBOK-RI08-Source-Appraisals-v0.1-2026-12-31.json",
+      "bytes": 56147,
+      "sha256": "4162de509dcb109a279933fd4dd056c5ebb6619b13d22557950076f2bc4d5f7b"
+    },
+    {
+      "path": "OIBOK-RI08-Source-Appraisals-v0.1-2026-12-31.md",
+      "bytes": 48792,
+      "sha256": "7c4af0fb920d2fe896462cdf0a25e4d463b254ffed1548905ec93106b1a88f98"
+    },
+    {
+      "path": "OIBOK-RI08-Study-and-Integration-Plan-v0.1-2026-12-31.md",
+      "bytes": 16239,
+      "sha256": "e564f1e50c0934cf0bf4e0a02c43988f5e5bae3b06ffaf740dd67c6c52439e6e"
+    },
+    {
+      "path": "OIBOK-RI08-Study-and-Integration-Plan-v0.1-2026-12-31.pdf",
+      "bytes": 61183,
+      "sha256": "86a2e5f209b936201c69a0b6364fc2fcdd0aa56eeec8e707c97c926d22d8552c"
+    }
+  ]
+}

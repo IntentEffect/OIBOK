@@ -1,0 +1,447 @@
+{
+  "issued_on": "2026-12-31",
+  "timezone": "Australia/Sydney",
+  "scope": "Five RI-08 public research PDFs; source Markdown remains the publication authority.",
+  "page_size": "A4",
+  "renderer": "scripts/research/render_ri08_reports.py",
+  "automated_checks": {
+    "public_protocol_preserved": true,
+    "total_pages": 24,
+    "all_source_paragraphs_present": true,
+    "all_source_links_present": true,
+    "no_off_page_text": true,
+    "no_body_margin_overflow": true,
+    "no_possible_orphan_headings": true,
+    "no_empty_body_pages": true,
+    "all_pages_A4": true,
+    "source_paragraphs_checked": 367,
+    "four_public_copies_match_final_drafts": true
+  },
+  "visual_checks": {
+    "status": "completed",
+    "performed_by": "Internal AI assistant; not independent human review",
+    "method": "Inspected all final pages in four Poppler contact sheets at 100 dpi; additionally inspected template page 3 and study page 1 at full rendered size.",
+    "pages_inspected": 24,
+    "contact_sheets_inspected": [
+      "ri08/qa/research-pdf-contact-01.png",
+      "ri08/qa/research-pdf-contact-02.png",
+      "ri08/qa/research-pdf-contact-03.png",
+      "ri08/qa/research-pdf-contact-04.png"
+    ],
+    "full_size_pages_inspected": [
+      "template page 3",
+      "study page 1"
+    ],
+    "observed_result": "No unresolved text clipping, overlapping elements, unreadable glyphs, overwide tables, orphaned headings or blank body pages. Repeated table headings, page numbers and writing areas inspected.",
+    "layout_corrections": [
+      "Removed a trailing table spacer that generated an empty final review page.",
+      "Added minimum blank-row heights and cell boundaries to the printable template.",
+      "Kept the template structured-version heading and its explanatory material together on a new page."
+    ],
+    "remaining_issues": []
+  },
+  "documents": [
+    {
+      "filename": "OIBOK-RI08-Review-v0.1-2026-12-31.pdf",
+      "source_filename": "OIBOK-RI08-Review-v0.1-2026-12-31.md",
+      "pages": 8,
+      "pdf_sha256": "3a1e01579e5ce8b7606f6516e215fb803f6a6d09c7433a91b4a36212a38cc932",
+      "source_sha256": "f8c47110dbc9da4dc17a8d63779ab17d75fc1e2fc73c654e6cc9319389078dff",
+      "paragraphs_checked": 145,
+      "missing_source_paragraphs": [],
+      "missing_source_link_targets": [],
+      "unexpected_replacement_glyphs": 0,
+      "pages_checked": [
+        {
+          "page": 1,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3752,
+          "body_text_characters": 3620
+        },
+        {
+          "page": 2,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 4358,
+          "body_text_characters": 4223
+        },
+        {
+          "page": 3,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3795,
+          "body_text_characters": 3662
+        },
+        {
+          "page": 4,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3242,
+          "body_text_characters": 3100
+        },
+        {
+          "page": 5,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3870,
+          "body_text_characters": 3737
+        },
+        {
+          "page": 6,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3445,
+          "body_text_characters": 3310
+        },
+        {
+          "page": 7,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3801,
+          "body_text_characters": 3665
+        },
+        {
+          "page": 8,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3104,
+          "body_text_characters": 2968
+        }
+      ],
+      "page_images": [
+        "ri08/qa/research-pdf-review-1.png",
+        "ri08/qa/research-pdf-review-2.png",
+        "ri08/qa/research-pdf-review-3.png",
+        "ri08/qa/research-pdf-review-4.png",
+        "ri08/qa/research-pdf-review-5.png",
+        "ri08/qa/research-pdf-review-6.png",
+        "ri08/qa/research-pdf-review-7.png",
+        "ri08/qa/research-pdf-review-8.png"
+      ],
+      "matches_final_draft": true
+    },
+    {
+      "filename": "OIBOK-RI08-Research-Protocol-v0.1-2026-12-31.pdf",
+      "source_filename": "OIBOK-RI08-Research-Protocol-v0.1-2026-12-31.md",
+      "pages": 2,
+      "pdf_sha256": "b2d2e65084c7fff4b84621401b08b3e3b8ce64763495fe87a1ad35090df64b3b",
+      "source_sha256": "ff6982f22f666024b045cb4c23f83c2e885b8ba225c80917abd53a923da65ed0",
+      "paragraphs_checked": 23,
+      "missing_source_paragraphs": [],
+      "missing_source_link_targets": [],
+      "unexpected_replacement_glyphs": 0,
+      "pages_checked": [
+        {
+          "page": 1,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3351,
+          "body_text_characters": 3223
+        },
+        {
+          "page": 2,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1879,
+          "body_text_characters": 1771
+        }
+      ],
+      "page_images": [
+        "ri08/qa/research-pdf-protocol-1.png",
+        "ri08/qa/research-pdf-protocol-2.png"
+      ]
+    },
+    {
+      "filename": "OIBOK-RI08-Capability-Evidence-Specification-v0.1-2026-12-31.pdf",
+      "source_filename": "OIBOK-RI08-Capability-Evidence-Specification-v0.1-2026-12-31.md",
+      "pages": 4,
+      "pdf_sha256": "a07a02ddc9528dcc4994745d8db6da05bb5b22175bed99611d93a08c6555c976",
+      "source_sha256": "07214cc40b7da4c2afec34ab79916129978318e05b111b002228e2dd11882a8b",
+      "paragraphs_checked": 60,
+      "missing_source_paragraphs": [],
+      "missing_source_link_targets": [],
+      "unexpected_replacement_glyphs": 0,
+      "pages_checked": [
+        {
+          "page": 1,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3018,
+          "body_text_characters": 2883
+        },
+        {
+          "page": 2,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 4139,
+          "body_text_characters": 4005
+        },
+        {
+          "page": 3,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3827,
+          "body_text_characters": 3685
+        },
+        {
+          "page": 4,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1605,
+          "body_text_characters": 1493
+        }
+      ],
+      "page_images": [
+        "ri08/qa/research-pdf-specification-1.png",
+        "ri08/qa/research-pdf-specification-2.png",
+        "ri08/qa/research-pdf-specification-3.png",
+        "ri08/qa/research-pdf-specification-4.png"
+      ],
+      "matches_final_draft": true
+    },
+    {
+      "filename": "OIBOK-RI08-Study-and-Integration-Plan-v0.1-2026-12-31.pdf",
+      "source_filename": "OIBOK-RI08-Study-and-Integration-Plan-v0.1-2026-12-31.md",
+      "pages": 5,
+      "pdf_sha256": "86a2e5f209b936201c69a0b6364fc2fcdd0aa56eeec8e707c97c926d22d8552c",
+      "source_sha256": "e564f1e50c0934cf0bf4e0a02c43988f5e5bae3b06ffaf740dd67c6c52439e6e",
+      "paragraphs_checked": 78,
+      "missing_source_paragraphs": [],
+      "missing_source_link_targets": [],
+      "unexpected_replacement_glyphs": 0,
+      "pages_checked": [
+        {
+          "page": 1,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3213,
+          "body_text_characters": 3058
+        },
+        {
+          "page": 2,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 4076,
+          "body_text_characters": 3944
+        },
+        {
+          "page": 3,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 4234,
+          "body_text_characters": 4099
+        },
+        {
+          "page": 4,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 3267,
+          "body_text_characters": 3129
+        },
+        {
+          "page": 5,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 900,
+          "body_text_characters": 796
+        }
+      ],
+      "page_images": [
+        "ri08/qa/research-pdf-study-1.png",
+        "ri08/qa/research-pdf-study-2.png",
+        "ri08/qa/research-pdf-study-3.png",
+        "ri08/qa/research-pdf-study-4.png",
+        "ri08/qa/research-pdf-study-5.png"
+      ],
+      "matches_final_draft": true
+    },
+    {
+      "filename": "OIBOK-RI08-Capability-Evidence-Template-v0.1-2026-12-31.pdf",
+      "source_filename": "OIBOK-RI08-Capability-Evidence-Template-v0.1-2026-12-31.md",
+      "pages": 5,
+      "pdf_sha256": "938482961d04a2d078dcd0f5e1113b8853c00f8dcc5d3de72b018946376240da",
+      "source_sha256": "21bad01308707ed5997ee18b8573006332d57c98d8d29a6790cf66aada995d28",
+      "paragraphs_checked": 61,
+      "missing_source_paragraphs": [],
+      "missing_source_link_targets": [],
+      "unexpected_replacement_glyphs": 0,
+      "pages_checked": [
+        {
+          "page": 1,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 926,
+          "body_text_characters": 819
+        },
+        {
+          "page": 2,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1143,
+          "body_text_characters": 1024
+        },
+        {
+          "page": 3,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1113,
+          "body_text_characters": 998
+        },
+        {
+          "page": 4,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1045,
+          "body_text_characters": 924
+        },
+        {
+          "page": 5,
+          "size_points": [
+            595.276,
+            841.89
+          ],
+          "off_page_spans": [],
+          "outside_body_margin_spans": [],
+          "possible_orphan_heading": false,
+          "text_characters": 1818,
+          "body_text_characters": 1708
+        }
+      ],
+      "page_images": [
+        "ri08/qa/research-pdf-template-1.png",
+        "ri08/qa/research-pdf-template-2.png",
+        "ri08/qa/research-pdf-template-3.png",
+        "ri08/qa/research-pdf-template-4.png",
+        "ri08/qa/research-pdf-template-5.png"
+      ],
+      "matches_final_draft": true
+    }
+  ],
+  "limitations": [
+    "Static printable template, not an interactive AcroForm.",
+    "Visual and text checks assess rendering; they do not validate the research claims or the proposed record."
+  ],
+  "contact_sheets": [
+    "ri08/qa/research-pdf-contact-01.png",
+    "ri08/qa/research-pdf-contact-02.png",
+    "ri08/qa/research-pdf-contact-03.png",
+    "ri08/qa/research-pdf-contact-04.png"
+  ],
+  "renderer_sha256": "12ee8cb08eaaac2b082dade654086d33f942ad3cc59ee450fb70fc5b3c043c1a"
+}
