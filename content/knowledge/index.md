@@ -1,5 +1,7 @@
 # Body of knowledge
 
+**28 December 2026: organisational intelligence measurement and assessment.** The [RI-02 review](/research/organisational-intelligence-measurement-assessment/) publishes a candidate evidence profile, a validation plan and corrected working editions of the diagnostic, traceability and open-question registers and Chapter 10. [Read the editorial decisions](/research/ri02-publication-record/). The assessment remains unvalidated; the historical research release remains available.
+
 **28 December 2026: organisational intelligence and AI transformation.** Read the [RI-01 review](/research/organisational-intelligence-ai-transformation/) and [publication record](/research/ri01-publication-record/) for the new working chapter and register editions, source evidence and open tests. The historical OIBOK 1.0 sources remain available below.
 
 OIBOK began with a practical question: **how can organisations improve their ability to use AI effectively?** Investigating that question led to this broader account of organisational intelligence, including how organisations use knowledge, exercise judgement, coordinate work and learn.
@@ -48,7 +50,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.6)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.7)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 

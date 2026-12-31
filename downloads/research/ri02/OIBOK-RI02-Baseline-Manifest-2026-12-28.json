@@ -1,0 +1,2512 @@
+{
+  "artifact": "OIBOK RI-02 baseline inventory audit",
+  "version": "0.1",
+  "date": "2026-12-28",
+  "status": "Research working audit; no release edits; inventory consistency is not empirical validation",
+  "protocol_declared_baseline_commit": "496a9047466bd66bb144ff8f4a3cc351bc8220c2",
+  "commit_verification_scope": "Pinned by parent protocol; child inspected local files and fingerprints, not an independent git checkout.",
+  "archive": {
+    "path": "downloads/research/Project-OI-BOK-RELEASE-001-Complete-Research-Release-v1.0.zip",
+    "sha256": "503ea0a59109123827813864c3682d5166286578171b655a4e872119f6167560",
+    "bytes": 1030188,
+    "members": 60
+  },
+  "counts": {
+    "csv_files_in_complete_archive": 29,
+    "failure_modes": 437,
+    "quality_dimensions": 205,
+    "quality_unique_ids": 205,
+    "quality_unique_exact_names": 167,
+    "repeated_quality_names": 25,
+    "source_quality_rows_with_repeated_names": 63,
+    "indicator_groups": 97,
+    "semantic_indicators": 253,
+    "quality_dimensions_by_chapter": {
+      "OI-BOK-001": 8,
+      "OI-BOK-002": 12,
+      "OI-BOK-003": 14,
+      "OI-BOK-004": 18,
+      "OI-BOK-005": 25,
+      "OI-BOK-006": 30,
+      "OI-BOK-007": 30,
+      "OI-BOK-008": 33,
+      "OI-BOK-009": 35
+    },
+    "quality_dimensions_by_family": {
+      "Q01": 16,
+      "Q02": 18,
+      "Q03": 9,
+      "Q04": 15,
+      "Q05": 14,
+      "Q06": 4,
+      "Q07": 10,
+      "Q08": 17,
+      "Q09": 34,
+      "Q10": 17,
+      "Q11": 13,
+      "Q12": 17,
+      "Q13": 8,
+      "Q14": 5,
+      "Q15": 4,
+      "Q16": 4
+    },
+    "failure_modes_by_primary_class": {
+      "CAP": 36,
+      "EPI": 41,
+      "FBL": 75,
+      "GOV": 47,
+      "OPS": 108,
+      "PAD": 112,
+      "TRN": 18
+    },
+    "semantic_indicators_by_evidence_role": {
+      "DCE": 14,
+      "ENC": 27,
+      "GVE": 25,
+      "LAE": 22,
+      "OCE": 9,
+      "PCE": 105,
+      "RSE": 28,
+      "TCE": 23
+    },
+    "semantic_indicators_by_proxy_risk": {
+      "Moderate": 192,
+      "High": 61
+    },
+    "index_source_chapters_001_to_009_quality_count": 205,
+    "index_chapter010_integrated_family_count": 16
+  },
+  "source_chapter_matrix": [
+    {
+      "chapter": "OI-BOK-001",
+      "quality_dimension_count": 8,
+      "families": {
+        "Q01": 1,
+        "Q02": 1,
+        "Q03": 1,
+        "Q04": 2,
+        "Q07": 1,
+        "Q08": 1,
+        "Q13": 1
+      },
+      "failure_mode_count": 15,
+      "indicator_group_count": 6,
+      "indicator_count": 26
+    },
+    {
+      "chapter": "OI-BOK-002",
+      "quality_dimension_count": 12,
+      "families": {
+        "Q01": 2,
+        "Q02": 2,
+        "Q03": 1,
+        "Q04": 2,
+        "Q05": 2,
+        "Q07": 1,
+        "Q13": 1,
+        "Q14": 1
+      },
+      "failure_mode_count": 18,
+      "indicator_group_count": 6,
+      "indicator_count": 20
+    },
+    {
+      "chapter": "OI-BOK-003",
+      "quality_dimension_count": 14,
+      "families": {
+        "Q01": 1,
+        "Q02": 3,
+        "Q03": 1,
+        "Q04": 1,
+        "Q05": 1,
+        "Q07": 2,
+        "Q08": 1,
+        "Q09": 1,
+        "Q11": 1,
+        "Q12": 1,
+        "Q13": 1
+      },
+      "failure_mode_count": 21,
+      "indicator_group_count": 8,
+      "indicator_count": 27
+    },
+    {
+      "chapter": "OI-BOK-004",
+      "quality_dimension_count": 18,
+      "families": {
+        "Q01": 1,
+        "Q02": 2,
+        "Q03": 1,
+        "Q05": 3,
+        "Q06": 3,
+        "Q07": 1,
+        "Q09": 1,
+        "Q10": 1,
+        "Q11": 1,
+        "Q13": 2,
+        "Q14": 1,
+        "Q15": 1
+      },
+      "failure_mode_count": 38,
+      "indicator_group_count": 11,
+      "indicator_count": 37
+    },
+    {
+      "chapter": "OI-BOK-005",
+      "quality_dimension_count": 25,
+      "families": {
+        "Q01": 2,
+        "Q05": 1,
+        "Q07": 3,
+        "Q08": 13,
+        "Q09": 1,
+        "Q10": 1,
+        "Q11": 1,
+        "Q13": 1,
+        "Q14": 1,
+        "Q16": 1
+      },
+      "failure_mode_count": 47,
+      "indicator_group_count": 12,
+      "indicator_count": 34
+    },
+    {
+      "chapter": "OI-BOK-006",
+      "quality_dimension_count": 30,
+      "families": {
+        "Q01": 1,
+        "Q02": 2,
+        "Q03": 1,
+        "Q04": 2,
+        "Q05": 1,
+        "Q07": 1,
+        "Q08": 1,
+        "Q09": 20,
+        "Q15": 1
+      },
+      "failure_mode_count": 67,
+      "indicator_group_count": 14,
+      "indicator_count": 16
+    },
+    {
+      "chapter": "OI-BOK-007",
+      "quality_dimension_count": 30,
+      "families": {
+        "Q01": 1,
+        "Q02": 3,
+        "Q03": 2,
+        "Q04": 2,
+        "Q07": 1,
+        "Q09": 3,
+        "Q10": 13,
+        "Q11": 1,
+        "Q13": 2,
+        "Q15": 2
+      },
+      "failure_mode_count": 66,
+      "indicator_group_count": 12,
+      "indicator_count": 29
+    },
+    {
+      "chapter": "OI-BOK-008",
+      "quality_dimension_count": 33,
+      "families": {
+        "Q01": 3,
+        "Q02": 3,
+        "Q03": 2,
+        "Q04": 3,
+        "Q05": 4,
+        "Q08": 1,
+        "Q09": 4,
+        "Q11": 9,
+        "Q12": 1,
+        "Q14": 1,
+        "Q16": 2
+      },
+      "failure_mode_count": 85,
+      "indicator_group_count": 14,
+      "indicator_count": 29
+    },
+    {
+      "chapter": "OI-BOK-009",
+      "quality_dimension_count": 35,
+      "families": {
+        "Q01": 4,
+        "Q02": 2,
+        "Q04": 3,
+        "Q05": 2,
+        "Q06": 1,
+        "Q09": 4,
+        "Q10": 2,
+        "Q12": 15,
+        "Q14": 1,
+        "Q16": 1
+      },
+      "failure_mode_count": 80,
+      "indicator_group_count": 14,
+      "indicator_count": 35
+    }
+  ],
+  "sense_quality_rows": [
+    {
+      "id": "OI-QUAL-SEN-001",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.1 Materiality Discrimination",
+      "name": "Materiality Discrimination",
+      "definition": "Can the organisation distinguish potentially consequential signals from noise without requiring certainty before attention is allocated?",
+      "quality_family": "Q01",
+      "quality_family_name": "Purpose, relevance and scope",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-002",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.2 Channel Coverage and Diversity",
+      "name": "Channel Coverage and Diversity",
+      "definition": "Can materially different signals enter through customers, employees, operations, partners, systems, external sources and affected stakeholders rather than only formal reporting channels?",
+      "quality_family": "Q04",
+      "quality_family_name": "Availability, accessibility and capacity",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-003",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.3 Timeliness",
+      "name": "Timeliness",
+      "definition": "Can a signal reach attention within the period in which interpretation or response remains useful?",
+      "quality_family": "Q03",
+      "quality_family_name": "Temporal integrity, currentness and timeliness",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-004",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.4 Provenance and Attribution",
+      "name": "Provenance and Attribution",
+      "definition": "Can the organisation identify where the signal came from, how it was transformed and which confidence or uncertainty attaches to it?",
+      "quality_family": "Q02",
+      "quality_family_name": "Epistemic integrity, evidence and provenance",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-005",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.5 Routing Clarity",
+      "name": "Routing Clarity",
+      "definition": "Is responsibility visible for receiving, qualifying, escalating, dismissing or monitoring the signal?",
+      "quality_family": "Q07",
+      "quality_family_name": "Clarity, interpretability and common understanding",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-006",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.6 Attention Capacity and Saturation Control",
+      "name": "Attention Capacity and Saturation Control",
+      "definition": "Can the organisation manage signal volume, competing priorities and alert fatigue without allowing material conditions to disappear inside overload?",
+      "quality_family": "Q04",
+      "quality_family_name": "Availability, accessibility and capacity",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-007",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.7 Contestability of Suppression or Dismissal",
+      "name": "Contestability of Suppression or Dismissal",
+      "definition": "Can an authorised or affected actor challenge the decision to ignore, downgrade or close a signal without relying solely on hierarchy or personal access?",
+      "quality_family": "Q13",
+      "quality_family_name": "Contestability, fairness and relational quality",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    },
+    {
+      "id": "OI-QUAL-SEN-008",
+      "chapter": "OI-BOK-001",
+      "chapter_title": "Signals and Attention",
+      "capability_position": "Sense",
+      "source_heading": "11A.8 Follow-Through Into Contextualisation",
+      "name": "Follow-Through Into Contextualisation",
+      "definition": "Does an attended signal move into purpose-bound contextualisation, or does the organisation merely acknowledge it without creating a usable next step?",
+      "quality_family": "Q08",
+      "quality_family_name": "Coordination, interface, handoff and integration",
+      "modifiers": "",
+      "exact_name_collision_id": "",
+      "classification_status": "Project OI synthesis introduced in OI-BOK-001 v0.2 and retained in v0.3; not a validated scale",
+      "disposition_flags": "RETAIN_SOURCE; CANDIDATE_EVIDENCE_ONLY; NO_STANDALONE_PROOF"
+    }
+  ],
+  "repeated_quality_names": [
+    {
+      "name": "Accessibility",
+      "count": 3,
+      "ids": [
+        "OI-QUAL-CTX-008",
+        "OI-QUAL-KNW-007",
+        "OI-QUAL-LRN-009"
+      ]
+    },
+    {
+      "name": "Accountability",
+      "count": 3,
+      "ids": [
+        "OI-QUAL-DEC-015",
+        "OI-QUAL-COO-005",
+        "OI-QUAL-LRN-022"
+      ]
+    },
+    {
+      "name": "Actionability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-CTX-010",
+        "OI-QUAL-KNW-010"
+      ]
+    },
+    {
+      "name": "Adaptability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-COO-016",
+        "OI-QUAL-ADP-025"
+      ]
+    },
+    {
+      "name": "Authority",
+      "count": 4,
+      "ids": [
+        "OI-QUAL-CTX-003",
+        "OI-QUAL-KNW-004",
+        "OI-QUAL-DEC-003",
+        "OI-QUAL-LRN-012"
+      ]
+    },
+    {
+      "name": "Availability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EXE-008",
+        "OI-QUAL-LRN-008"
+      ]
+    },
+    {
+      "name": "Coherence",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EVL-026",
+        "OI-QUAL-ADP-026"
+      ]
+    },
+    {
+      "name": "Contestability",
+      "count": 4,
+      "ids": [
+        "OI-QUAL-CTX-011",
+        "OI-QUAL-KNW-011",
+        "OI-QUAL-DEC-014",
+        "OI-QUAL-EVL-024"
+      ]
+    },
+    {
+      "name": "Evidence Quality",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-LRN-020",
+        "OI-QUAL-ADP-014"
+      ]
+    },
+    {
+      "name": "Freshness",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-CTX-005",
+        "OI-QUAL-LRN-013"
+      ]
+    },
+    {
+      "name": "Knowledge Fit",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-DEC-004",
+        "OI-QUAL-ADP-006"
+      ]
+    },
+    {
+      "name": "Learning",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-DEC-018",
+        "OI-QUAL-COO-025"
+      ]
+    },
+    {
+      "name": "Learning Readiness",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EXE-030",
+        "OI-QUAL-EVL-030"
+      ]
+    },
+    {
+      "name": "Local-System Alignment",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-COO-018",
+        "OI-QUAL-EXE-026"
+      ]
+    },
+    {
+      "name": "Maintainability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EXE-016",
+        "OI-QUAL-ADP-020"
+      ]
+    },
+    {
+      "name": "Outcome Observability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-DEC-017",
+        "OI-QUAL-EVL-016"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-CTX-004",
+        "OI-QUAL-LRN-003"
+      ]
+    },
+    {
+      "name": "Readiness",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EXE-004",
+        "OI-QUAL-ADP-015"
+      ]
+    },
+    {
+      "name": "Relevance",
+      "count": 3,
+      "ids": [
+        "OI-QUAL-CTX-001",
+        "OI-QUAL-KNW-001",
+        "OI-QUAL-DEC-002"
+      ]
+    },
+    {
+      "name": "Reliability",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-EXE-007",
+        "OI-QUAL-ADP-012"
+      ]
+    },
+    {
+      "name": "Resilience",
+      "count": 4,
+      "ids": [
+        "OI-QUAL-KNW-012",
+        "OI-QUAL-COO-022",
+        "OI-QUAL-EXE-013",
+        "OI-QUAL-ADP-021"
+      ]
+    },
+    {
+      "name": "Reversibility",
+      "count": 2,
+      "ids": [
+        "OI-QUAL-DEC-016",
+        "OI-QUAL-EXE-018"
+      ]
+    },
+    {
+      "name": "Security",
+      "count": 3,
+      "ids": [
+        "OI-QUAL-CTX-009",
+        "OI-QUAL-EXE-027",
+        "OI-QUAL-LRN-018"
+      ]
+    },
+    {
+      "name": "Timeliness",
+      "count": 4,
+      "ids": [
+        "OI-QUAL-SEN-003",
+        "OI-QUAL-DEC-008",
+        "OI-QUAL-EXE-010",
+        "OI-QUAL-EVL-022"
+      ]
+    },
+    {
+      "name": "Traceability",
+      "count": 3,
+      "ids": [
+        "OI-QUAL-CTX-012",
+        "OI-QUAL-DEC-013",
+        "OI-QUAL-COO-021"
+      ]
+    }
+  ],
+  "csv_inventory": [
+    {
+      "archive_member": "governance/Project-OI-BOK-CORR-001-Correction-Status-v0.1.csv",
+      "sha256": "343d59dd481f6d15e18d297b7c645edb7a782653a9f1ecda06cf3c014ab559f7",
+      "bytes": 2162,
+      "rows": 21,
+      "fields": [
+        "correction_id",
+        "status",
+        "result"
+      ],
+      "row_identifier_field": "correction_id",
+      "unique_identifier_count": 21,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "sha256": "ef0e6a638cd06d8cdbf466b2741524f5569bcd6be7218ced02b29c4152d4ff17",
+      "bytes": 11326,
+      "rows": 18,
+      "fields": [
+        "evidence_id",
+        "title_key",
+        "display_title",
+        "affected_chapters",
+        "source_type",
+        "publication_status",
+        "verified_date",
+        "current_status",
+        "primary_verification_url",
+        "supersession_or_version_note",
+        "next_review_trigger",
+        "release_rule"
+      ],
+      "row_identifier_field": "evidence_id",
+      "unique_identifier_count": 18,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "sha256": "12fe880254bc0d6d990e4e45a3eb776de485341207c7bd979de4be84a730b41f",
+      "bytes": 339894,
+      "rows": 338,
+      "fields": [
+        "occurrence_id",
+        "chapter_id",
+        "chapter_file_v0_3",
+        "source_section",
+        "entry_id",
+        "entry_type",
+        "title",
+        "year",
+        "doi",
+        "url",
+        "citation_text_v0_2",
+        "citation_text_v0_3",
+        "change_type",
+        "verification_scope",
+        "verification_status",
+        "verification_notes",
+        "time_sensitive",
+        "ai_evidence_key"
+      ],
+      "row_identifier_field": "occurrence_id",
+      "unique_identifier_count": 338,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "governance/Project-OI-BOK-CORR-002-Correction-Status-v0.2.csv",
+      "sha256": "59eae1e4e61f466dfc87c5b2fee03315167d2c4e6e20b12d5c60d147a83a484d",
+      "bytes": 2481,
+      "rows": 21,
+      "fields": [
+        "correction_id",
+        "status",
+        "result"
+      ],
+      "row_identifier_field": "correction_id",
+      "unique_identifier_count": 21,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.2.csv",
+      "sha256": "a2b6471127f731fef928ae22d60668811f6616f3e6a249255ebbbe8329be1838",
+      "bytes": 140472,
+      "rows": 437,
+      "fields": [
+        "id",
+        "chapter",
+        "chapter_title",
+        "capability_position",
+        "source_heading",
+        "name",
+        "description",
+        "primary_class",
+        "secondary_classes",
+        "diagnostic_family",
+        "diagnostic_family_name",
+        "modifiers",
+        "exact_name_collision_id",
+        "classification_status",
+        "disposition_flags"
+      ],
+      "row_identifier_field": "id",
+      "unique_identifier_count": 437,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.2.csv",
+      "sha256": "b91841eb8dc341957c1182aac08b263f9733795f3d5be424421064f520dcb50d",
+      "bytes": 23431,
+      "rows": 97,
+      "fields": [
+        "id",
+        "chapter",
+        "chapter_title",
+        "capability_position",
+        "source_heading",
+        "group_name",
+        "indicator_count",
+        "source_body",
+        "exact_name_collision_id"
+      ],
+      "row_identifier_field": "id",
+      "unique_identifier_count": 97,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-DIAG-001-Indicator-Register-v0.2.csv",
+      "sha256": "84b7fdb30da417651294b9df0e7ae6aca1f26dc4a6fe797ccb1daba6b73c7603",
+      "bytes": 131363,
+      "rows": 253,
+      "fields": [
+        "id",
+        "group_id",
+        "group_name",
+        "chapter",
+        "chapter_title",
+        "capability_position",
+        "source_text",
+        "indicator",
+        "normalization",
+        "evidence_role",
+        "evidence_role_name",
+        "quality_family",
+        "quality_family_name",
+        "proxy_risk",
+        "modifiers",
+        "standalone_proof",
+        "classification_status",
+        "disposition_flags"
+      ],
+      "row_identifier_field": "id",
+      "unique_identifier_count": 253,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.2.csv",
+      "sha256": "91c1a8943647a134636735d7953dc7daccfe7651cb2891795625336525ab04f1",
+      "bytes": 61111,
+      "rows": 205,
+      "fields": [
+        "id",
+        "chapter",
+        "chapter_title",
+        "capability_position",
+        "source_heading",
+        "name",
+        "definition",
+        "quality_family",
+        "quality_family_name",
+        "modifiers",
+        "exact_name_collision_id",
+        "classification_status",
+        "disposition_flags"
+      ],
+      "row_identifier_field": "id",
+      "unique_identifier_count": 205,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "sha256": "2a7502373303d917afeb48abda832c06de1dc56191442dd7c884b4e870f0b2d1",
+      "bytes": 118618,
+      "rows": 432,
+      "fields": [
+        "term",
+        "definition",
+        "owner",
+        "source",
+        "status",
+        "usage_note",
+        "tier_code",
+        "tier"
+      ],
+      "row_identifier_field": "term",
+      "unique_identifier_count": 432,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "index/Project-OI-BOK-INDEX-001-Artefact-Register-v0.2.csv",
+      "sha256": "fb2cd87e7d11335d994f1b7e7e86bb66acac8657b109546188ba5b5e7352ee0c",
+      "bytes": 8307,
+      "rows": 35,
+      "fields": [
+        "file_name",
+        "family_id",
+        "format",
+        "size_bytes",
+        "word_count",
+        "row_count",
+        "sha256",
+        "lifecycle_state"
+      ],
+      "row_identifier_field": "file_name",
+      "unique_identifier_count": 35,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "index/Project-OI-BOK-INDEX-001-Chapter-Register-v0.2.csv",
+      "sha256": "21e0adb365ed57e711be2be41c95beaa7ea65c1425f20ea2e1faf0cc26d53cc3",
+      "bytes": 5645,
+      "rows": 10,
+      "fields": [
+        "chapter",
+        "chapter_title",
+        "file_name",
+        "version",
+        "status",
+        "domain",
+        "primary_capability_or_function",
+        "transformation",
+        "operational_capability",
+        "integrated_stage",
+        "process_name",
+        "proposition_count",
+        "failure_mode_count",
+        "quality_dimension_count",
+        "indicator_count",
+        "reference_occurrences",
+        "unique_sources",
+        "word_count",
+        "line_count",
+        "size_bytes",
+        "sha256",
+        "lifecycle_state"
+      ],
+      "row_identifier_field": "chapter",
+      "unique_identifier_count": 10,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "sha256": "bb2a510fbc9ef8dcb5975cd5f93ab3984610302cb796c3c9d85df8977ea7c27d",
+      "bytes": 155467,
+      "rows": 338,
+      "fields": [
+        "occurrence_id",
+        "source_id",
+        "chapter_id",
+        "chapter_file",
+        "source_section",
+        "entry_id",
+        "entry_type",
+        "citation_text",
+        "title",
+        "year",
+        "doi",
+        "url"
+      ],
+      "row_identifier_field": "occurrence_id",
+      "unique_identifier_count": 338,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "sha256": "95b2ea11c5f48f18f1e45a597fcf8382e70a10abbeefaec77b4abaef0ede4a98",
+      "bytes": 155430,
+      "rows": 290,
+      "fields": [
+        "source_id",
+        "canonical_citation",
+        "title",
+        "year",
+        "doi",
+        "url",
+        "chapter_ids",
+        "chapter_count",
+        "citation_occurrence_count",
+        "source_type",
+        "time_sensitive",
+        "verification_status",
+        "verified_date",
+        "next_review_trigger"
+      ],
+      "row_identifier_field": "source_id",
+      "unique_identifier_count": 290,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "sha256": "243f155d22fd44a58a91b8dfbcd92ba2ca294fd31213bba30c2ecc7097073a0d",
+      "bytes": 25834,
+      "rows": 28,
+      "fields": [
+        "integrated_question_id",
+        "group",
+        "title",
+        "question",
+        "why_open",
+        "source_basis",
+        "priority",
+        "primary_target",
+        "minimum_disposition_or_evidence",
+        "post_release_status",
+        "status",
+        "source_or_synthesis",
+        "working_disposition_v0_2",
+        "release_status_v0_2",
+        "next_empirical_target"
+      ],
+      "row_identifier_field": "integrated_question_id",
+      "unique_identifier_count": 28,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.2.csv",
+      "sha256": "dd5148607698ba99f7a6551484e48c843d01184d466db3ccc5de1f459ad70cb6",
+      "bytes": 96670,
+      "rows": 173,
+      "fields": [
+        "open_item_id",
+        "record_type",
+        "source_code",
+        "source_title",
+        "source_file",
+        "source_heading",
+        "source_text",
+        "primary_class",
+        "primary_class_name",
+        "secondary_classes",
+        "priority",
+        "disposition",
+        "status",
+        "source_or_synthesis"
+      ],
+      "row_identifier_field": "open_item_id",
+      "unique_identifier_count": 173,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "sha256": "a55e9e23ca21d900aa3ed410d698e93e1bd4f5cf6c8354f457be514d573f181f",
+      "bytes": 94375,
+      "rows": 182,
+      "fields": [
+        "global_id",
+        "chapter",
+        "chapter_title",
+        "capability",
+        "source_file",
+        "local_id",
+        "short_title",
+        "statement",
+        "basis_code",
+        "basis",
+        "confidence",
+        "evidence_anchors",
+        "glossary_terms",
+        "clusters",
+        "disposition_code",
+        "disposition",
+        "validation_codes"
+      ],
+      "row_identifier_field": "global_id",
+      "unique_identifier_count": 182,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "sha256": "9a1803e7d5db6df8879adcaae18cb650692491e86265c89ba7c173d886f3e0f1",
+      "bytes": 6629,
+      "rows": 30,
+      "fields": [
+        "claim_id",
+        "category",
+        "statement",
+        "release_status",
+        "qualification_or_reason"
+      ],
+      "row_identifier_field": "claim_id",
+      "unique_identifier_count": 30,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "sha256": "02e2d180ed0a764148dc96d445d343f2573b0eb0394abd230a3c5df822645c20",
+      "bytes": 8904,
+      "rows": 21,
+      "fields": [
+        "correction_id",
+        "priority",
+        "required_change",
+        "pre_release_status",
+        "final_status",
+        "closure_evidence",
+        "acceptance_criteria",
+        "release_closed"
+      ],
+      "row_identifier_field": "correction_id",
+      "unique_identifier_count": 21,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Release-Manifest-v1.0.csv",
+      "sha256": "2238c5c2df9f8af3163808729743e7152c100f7865aadadb26272b622b2c4b39",
+      "bytes": 11575,
+      "rows": 57,
+      "fields": [
+        "file_name",
+        "role",
+        "component_version",
+        "format",
+        "size_bytes",
+        "sha256",
+        "release_state"
+      ],
+      "row_identifier_field": "file_name",
+      "unique_identifier_count": 57,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "sha256": "ff6076ee1a11cbb0db7c41e0d4d0bf544b3a3f12796cfa6d4ba7a0c312714375",
+      "bytes": 12543,
+      "rows": 44,
+      "fields": [
+        "finding_id",
+        "severity",
+        "review_domain",
+        "title",
+        "release_gate",
+        "final_status",
+        "closure_basis",
+        "post_release_note"
+      ],
+      "row_identifier_field": "finding_id",
+      "unique_identifier_count": 44,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "governance/Project-OI-BOK-REVIEW-001-Correction-Plan-v0.1.csv",
+      "sha256": "a27b80e9f0b7d65a69a729ea254b22ee8bb6f42f52e16329fd4a323ba362bf41",
+      "bytes": 9528,
+      "rows": 21,
+      "fields": [
+        "correction_id",
+        "priority",
+        "target_file",
+        "target_section",
+        "action_type",
+        "required_change",
+        "reason",
+        "dependent_artifacts",
+        "acceptance_criteria"
+      ],
+      "row_identifier_field": "correction_id",
+      "unique_identifier_count": 21,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "governance/Project-OI-BOK-REVIEW-001-Finding-Register-v0.1.csv",
+      "sha256": "62eed188745eedd8226d63ebdf72b0b27f04b6e0f5b2ddf6f20f6c1a862c1bb3",
+      "bytes": 31739,
+      "rows": 44,
+      "fields": [
+        "finding_id",
+        "severity",
+        "review_domain",
+        "title",
+        "source_scope",
+        "finding",
+        "adversarial_concern",
+        "required_action",
+        "release_gate",
+        "disposition"
+      ],
+      "row_identifier_field": "finding_id",
+      "unique_identifier_count": 44,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.2.csv",
+      "sha256": "da9718492a727e91a7f8ccf9aabf3890784ea2de8cb65be7358074f98353552e",
+      "bytes": 8280,
+      "rows": 9,
+      "fields": [
+        "chapter",
+        "chapter_title",
+        "transformation",
+        "operational_capability",
+        "capability_type",
+        "integrated_stage",
+        "chapter_role",
+        "core_constructs",
+        "process_name",
+        "process_stage_count",
+        "owned_process_stage_count",
+        "source_output",
+        "next_stage_input",
+        "proposition_count",
+        "evidence_anchor_count",
+        "failure_mode_count",
+        "quality_dimension_count",
+        "indicator_count",
+        "diagnostic_families",
+        "quality_families",
+        "indicator_roles",
+        "validation_boundary"
+      ],
+      "row_identifier_field": "chapter",
+      "unique_identifier_count": 9,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.2.csv",
+      "sha256": "df6e2bfd75f335e23d2373ba47a4ac39faba47114598b06308c6cf9e11d8d819",
+      "bytes": 26740,
+      "rows": 47,
+      "fields": [
+        "term",
+        "owner",
+        "source",
+        "status",
+        "definition",
+        "proposition_count",
+        "proposition_ids",
+        "chapters",
+        "transformations",
+        "capability_positions"
+      ],
+      "row_identifier_field": "term",
+      "unique_identifier_count": 47,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.2.csv",
+      "sha256": "aab1100f55e976aaccb57aef370f1cb723149dfde940d1e2139e663760242667",
+      "bytes": 2592,
+      "rows": 11,
+      "fields": [
+        "integrated_id",
+        "transformation",
+        "operational_capability",
+        "stage_type",
+        "stage",
+        "owner",
+        "input",
+        "output",
+        "primary_transition"
+      ],
+      "row_identifier_field": "integrated_id",
+      "unique_identifier_count": 11,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.2.csv",
+      "sha256": "715de503cc8953ec7e23566241d15cbc08d2689da5e4070ddcd6b833f85f8eb4",
+      "bytes": 28046,
+      "rows": 103,
+      "fields": [
+        "process_stage_id",
+        "chapter",
+        "chapter_title",
+        "transformation",
+        "operational_capability",
+        "integrated_stage",
+        "process_name",
+        "stage_order",
+        "stage_text",
+        "ownership_status",
+        "source_file"
+      ],
+      "row_identifier_field": "process_stage_id",
+      "unique_identifier_count": 103,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.2.csv",
+      "sha256": "653f72426520203ce8526999b93f07f620a67339e6d30657d72556113c4d2207",
+      "bytes": 421564,
+      "rows": 182,
+      "fields": [
+        "proposition_id",
+        "chapter",
+        "chapter_title",
+        "transformation",
+        "operational_capability",
+        "integrated_stage",
+        "semantic_owner",
+        "construct_terms",
+        "process_name",
+        "process_stage_ids",
+        "process_stages",
+        "process_mapping_confidence",
+        "process_mapping_status",
+        "short_title",
+        "statement",
+        "evidence_class",
+        "confidence",
+        "evidence_anchor_codes",
+        "evidence_anchors",
+        "proposition_clusters",
+        "related_diagnostic_family_codes",
+        "related_diagnostic_families",
+        "related_quality_family_codes",
+        "related_quality_families",
+        "recommended_indicator_evidence_roles",
+        "recommended_indicator_evidence_role_names",
+        "chapter_indicator_roles_available",
+        "validation_codes",
+        "unresolved_validation_questions",
+        "disposition_code",
+        "disposition",
+        "trace_status"
+      ],
+      "row_identifier_field": "proposition_id",
+      "unique_identifier_count": 182,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "sha256": "75d115e78a6b9c9c4d500884c56aa4bbe147ed83fc3e7a920aefa80559fde094",
+      "bytes": 14922,
+      "rows": 14,
+      "fields": [
+        "transition_id",
+        "transformation",
+        "operational_capability",
+        "source_condition",
+        "target_condition",
+        "owning_chapters",
+        "conversion_question",
+        "proposition_ids",
+        "diagnostic_families",
+        "quality_families",
+        "indicator_evidence_roles",
+        "validation_codes",
+        "validation_questions",
+        "status"
+      ],
+      "row_identifier_field": "transition_id",
+      "unique_identifier_count": 14,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "sha256": "5ffd17583305cc40304ab1537930323bc5c1b433aa7788d08caf718e12f5507d",
+      "bytes": 5046,
+      "rows": 37,
+      "fields": [
+        "test_id",
+        "category",
+        "requirement",
+        "actual",
+        "result",
+        "blocking",
+        "note"
+      ],
+      "row_identifier_field": "test_id",
+      "unique_identifier_count": 37,
+      "empty_identifier_count": 0,
+      "duplicate_identifiers": []
+    }
+  ],
+  "csv_json_comparisons": [
+    {
+      "json": "registers/Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "array": "failure_modes",
+      "csv": "registers/Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.2.csv",
+      "json_rows": 437,
+      "csv_rows": 437,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "array": "quality_dimensions",
+      "csv": "registers/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.2.csv",
+      "json_rows": 205,
+      "csv_rows": 205,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "array": "indicator_groups",
+      "csv": "registers/Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.2.csv",
+      "json_rows": 97,
+      "csv_rows": 97,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "array": "indicators",
+      "csv": "registers/Project-OI-BOK-DIAG-001-Indicator-Register-v0.2.csv",
+      "json_rows": 253,
+      "csv_rows": 253,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "chapters",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.2.csv",
+      "json_rows": 9,
+      "csv_rows": 9,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "integrated_stages",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.2.csv",
+      "json_rows": 11,
+      "csv_rows": 11,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "process_stages",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.2.csv",
+      "json_rows": 103,
+      "csv_rows": 103,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "transitions",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "json_rows": 14,
+      "csv_rows": 14,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "constructs",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.2.csv",
+      "json_rows": 47,
+      "csv_rows": 47,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "array": "propositions",
+      "csv": "registers/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.2.csv",
+      "json_rows": 182,
+      "csv_rows": 182,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-OPEN-001-Complete-Register-v0.2.json",
+      "array": "source_open_items",
+      "csv": "registers/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.2.csv",
+      "json_rows": 173,
+      "csv_rows": 173,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-OPEN-001-Complete-Register-v0.2.json",
+      "array": "integrated_open_questions",
+      "csv": "registers/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "json_rows": 28,
+      "csv_rows": 28,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "index/Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "array": "chapters",
+      "csv": "index/Project-OI-BOK-INDEX-001-Chapter-Register-v0.2.csv",
+      "json_rows": 10,
+      "csv_rows": 10,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "index/Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "array": "artifacts",
+      "csv": "index/Project-OI-BOK-INDEX-001-Artefact-Register-v0.2.csv",
+      "json_rows": 35,
+      "csv_rows": 35,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "index/Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "array": "unique_sources",
+      "csv": "sources/Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "json_rows": 290,
+      "csv_rows": 290,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "index/Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "array": "source_occurrences",
+      "csv": "sources/Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "json_rows": 338,
+      "csv_rows": 338,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "index/Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "array": "ai_evidence_lifecycle",
+      "csv": "sources/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "json_rows": 18,
+      "csv_rows": 18,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "governance/Project-OI-BOK-CORR-002-Complete-Register-v0.1.json",
+      "array": "bibliography_verification",
+      "csv": "sources/Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "json_rows": 338,
+      "csv_rows": 338,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "governance/Project-OI-BOK-CORR-002-Complete-Register-v0.1.json",
+      "array": "ai_evidence_lifecycle",
+      "csv": "sources/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "json_rows": 18,
+      "csv_rows": 18,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "governance/Project-OI-BOK-CORR-002-Complete-Register-v0.1.json",
+      "array": "correction_status",
+      "csv": "governance/Project-OI-BOK-CORR-002-Correction-Status-v0.2.csv",
+      "json_rows": 21,
+      "csv_rows": 21,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "release/Project-OI-BOK-RELEASE-001-Complete-Register-v1.0.json",
+      "array": "claims_and_limitations",
+      "csv": "release/Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "json_rows": 30,
+      "csv_rows": 30,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "release/Project-OI-BOK-RELEASE-001-Complete-Register-v1.0.json",
+      "array": "validation_tests",
+      "csv": "release/Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "json_rows": 37,
+      "csv_rows": 37,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "release/Project-OI-BOK-RELEASE-001-Complete-Register-v1.0.json",
+      "array": "correction_closure",
+      "csv": "release/Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "json_rows": 21,
+      "csv_rows": 21,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "release/Project-OI-BOK-RELEASE-001-Complete-Register-v1.0.json",
+      "array": "review_finding_closure",
+      "csv": "release/Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "json_rows": 44,
+      "csv_rows": 44,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "release/Project-OI-BOK-RELEASE-001-Complete-Register-v1.0.json",
+      "array": "release_manifest",
+      "csv": "release/Project-OI-BOK-RELEASE-001-Release-Manifest-v1.0.csv",
+      "json_rows": 57,
+      "csv_rows": 57,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "governance/Project-OI-BOK-REVIEW-001-Complete-Register-v0.1.json",
+      "array": "findings",
+      "csv": "governance/Project-OI-BOK-REVIEW-001-Finding-Register-v0.1.csv",
+      "json_rows": 44,
+      "csv_rows": 44,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "governance/Project-OI-BOK-REVIEW-001-Complete-Register-v0.1.json",
+      "array": "corrections",
+      "csv": "governance/Project-OI-BOK-REVIEW-001-Correction-Plan-v0.1.csv",
+      "json_rows": 21,
+      "csv_rows": 21,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    },
+    {
+      "json": "registers/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.json",
+      "array": null,
+      "csv": "registers/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "json_rows": 182,
+      "csv_rows": 182,
+      "equal_after_scalar_string_normalisation": true,
+      "mismatches": []
+    }
+  ],
+  "matching_local_copies": [
+    {
+      "archive_member": "chapters/Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "sha256": "971c75d074017a21dcfcce938404489c67204ec5df8143784feda70fd2cbd243",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha256": "d8148eaebfbde0172b98a1fbb568fdc1724381aff252682b3e823db7b6509cb1",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "sha256": "11c42cac7b2b15349825a2320f04792ff2bbf3605e23b5080bbdfb762d8e1cad",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "sha256": "1453dc423f2b5a45b0101ac8dc53b47d72505957242002185576ad213ae53238",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha256": "5d9898b35bbcf24c65345b0336edaa7173920b13fdb7e0cd7c8b3bc464d33d91",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "sha256": "75bcc5576217b01f13b20c1a6359783625c1a5cb151f879cb337da65cb9e517c",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "sha256": "d665679292f54e25416551b4ca583767e3deb9a4808dd2407943a53aa83fea18",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "sha256": "2041b22ecc050e776d38791bdd349439f1277162db20f79156ab2fe3434e0d6d",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "sha256": "3cd7b22ce1c0b2fdeb0e531cdf6315066cfe33ffb44f10995c17aca10fbad3bd",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "chapters/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "local_path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "sha256": "2d2d57159a423780fdb184a7cafb593f8edf8fa59cd5e84c6b0e2e999c721c70",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "local_path": "downloads/research/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "sha256": "ef0e6a638cd06d8cdbf466b2741524f5569bcd6be7218ced02b29c4152d4ff17",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "local_path": "downloads/research/Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "sha256": "12fe880254bc0d6d990e4e45a3eb776de485341207c7bd979de4be84a730b41f",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "local_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "sha256": "12dade106216ea085f8b355442796f671e4c3758aea3c1cf74c4c3f83016faac",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "local_path": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha256": "ec314eddf94287be46b41feeaed4f4935238aed16dfd79f9adfd24494ac70c18",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "sha256": "2a7502373303d917afeb48abda832c06de1dc56191442dd7c884b4e870f0b2d1",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "index/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "local_path": "content/research/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "sha256": "d265b7b035bd9213b77866e846bf7b2f35d988a4c9890513d0cee93ebdc6d9ab",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "sha256": "bb2a510fbc9ef8dcb5975cd5f93ab3984610302cb796c3c9d85df8977ea7c27d",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "sources/Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "sha256": "95b2ea11c5f48f18f1e45a597fcf8382e70a10abbeefaec77b4abaef0ede4a98",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "local_path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "sha256": "545d91a3b0057407eb1f655cca3cdfbf125e852829c340f5a881fd9d671685de",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "sha256": "243f155d22fd44a58a91b8dfbcd92ba2ca294fd31213bba30c2ecc7097073a0d",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "local_path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "sha256": "c7f0ec9fb2172f13ae46771071e1bd9d2d4320b947ee9e7be19b0517978241b8",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "sha256": "a55e9e23ca21d900aa3ed410d698e93e1bd4f5cf6c8354f457be514d573f181f",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "local_path": "content/research/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "sha256": "dd8fe8e908d5b05375587b5e8a9e43684ab94ff616f651aafd63529b48c92366",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "local_path": "downloads/research/Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "sha256": "9a1803e7d5db6df8879adcaae18cb650692491e86265c89ba7c173d886f3e0f1",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "local_path": "downloads/research/Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "sha256": "02e2d180ed0a764148dc96d445d343f2573b0eb0394abd230a3c5df822645c20",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Release-Manifest-v1.0.csv",
+      "local_path": "downloads/research/Project-OI-BOK-RELEASE-001-Release-Manifest-v1.0.csv",
+      "sha256": "2238c5c2df9f8af3163808729743e7152c100f7865aadadb26272b622b2c4b39",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "local_path": "downloads/research/Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "sha256": "ff6076ee1a11cbb0db7c41e0d4d0bf544b3a3f12796cfa6d4ba7a0c312714375",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "local_path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "sha256": "a79cf005feddbefea7ce80f73f847049ada3727ccdab83411152e977f42341bd",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "registers/Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "local_path": "downloads/research/Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "sha256": "75d115e78a6b9c9c4d500884c56aa4bbe147ed83fc3e7a920aefa80559fde094",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-VALIDATION-001-Final-Source-to-Derived-Consistency-Proof-v1.0.md",
+      "local_path": "content/research/Project-OI-BOK-VALIDATION-001-Final-Source-to-Derived-Consistency-Proof-v1.0.md",
+      "sha256": "22e7ec7d8390f43717378521e0a81ffca1b5de325ee6287d083fbb1cf44b593e",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "local_path": "downloads/research/Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "sha256": "5ffd17583305cc40304ab1537930323bc5c1b433aa7788d08caf718e12f5507d",
+      "byte_identical": true
+    },
+    {
+      "archive_member": "release/Project-OI-BOK-RELEASE-001-SHA256SUMS-v1.0.txt",
+      "local_path": "downloads/research/Project-OI-BOK-RELEASE-001-SHA256SUMS-v1.0.txt",
+      "sha256": "0c617e01aa3db602f6c39497c1fd8ae829575d0cbeba3ca494f0e9b7f5767ec6",
+      "byte_identical": true
+    }
+  ],
+  "index_artefact_fingerprint_checks": [
+    {
+      "file_name": "Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "432"
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "182"
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Proposition-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "437"
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "205"
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "97"
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Indicator-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "253"
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "11"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "9"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "103"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "14"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "47"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "182"
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "28"
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "173"
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": ""
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "338"
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true,
+      "declared_row_count": "18"
+    }
+  ],
+  "input_fingerprints": {
+    "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.3.md": {
+      "sha256": "fe20febb41207223a32f6f481556174232d059247da8cdf31f1f0bafd5052229",
+      "bytes": 127315
+    },
+    "content/research/Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md": {
+      "sha256": "d265b7b035bd9213b77866e846bf7b2f35d988a4c9890513d0cee93ebdc6d9ab",
+      "bytes": 7549
+    },
+    "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md": {
+      "sha256": "545d91a3b0057407eb1f655cca3cdfbf125e852829c340f5a881fd9d671685de",
+      "bytes": 54611
+    },
+    "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md": {
+      "sha256": "12dade106216ea085f8b355442796f671e4c3758aea3c1cf74c4c3f83016faac",
+      "bytes": 108437
+    },
+    "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.3.md": {
+      "sha256": "c3bb1a39582c2e312eb6ebae70a90d3d0ca66c19d8b8aa41231dd7636cbd68d8",
+      "bytes": 57670
+    },
+    "content/research/Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md": {
+      "sha256": "dd8fe8e908d5b05375587b5e8a9e43684ab94ff616f651aafd63529b48c92366",
+      "bytes": 12965
+    },
+    "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md": {
+      "sha256": "a79cf005feddbefea7ce80f73f847049ada3727ccdab83411152e977f42341bd",
+      "bytes": 23024
+    },
+    "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md": {
+      "sha256": "c7f0ec9fb2172f13ae46771071e1bd9d2d4320b947ee9e7be19b0517978241b8",
+      "bytes": 121995
+    },
+    "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md": {
+      "sha256": "56bd67cf5f18f833e2978bb1ac93c7a0eaba14cb41cc9fbf4f3c21c1f55ea723",
+      "bytes": 110188
+    },
+    "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md": {
+      "sha256": "2d2d57159a423780fdb184a7cafb593f8edf8fa59cd5e84c6b0e2e999c721c70",
+      "bytes": 99259
+    },
+    "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.3.md": {
+      "sha256": "971c75d074017a21dcfcce938404489c67204ec5df8143784feda70fd2cbd243",
+      "bytes": 27832
+    }
+  },
+  "integrity_checks": {
+    "all_csv_identifiers_nonempty_unique": true,
+    "unknown_indicator_group_ids": [],
+    "indicator_group_count_mismatches": [],
+    "all_indicator_rows_reject_standalone_proof": true,
+    "trace_chapter_quality_count_mismatches": [],
+    "diag_appendix_b_quality_rows": 197,
+    "diag_appendix_b_missing_quality_ids": [
+      "OI-QUAL-SEN-001",
+      "OI-QUAL-SEN-002",
+      "OI-QUAL-SEN-003",
+      "OI-QUAL-SEN-004",
+      "OI-QUAL-SEN-005",
+      "OI-QUAL-SEN-006",
+      "OI-QUAL-SEN-007",
+      "OI-QUAL-SEN-008"
+    ],
+    "diag_appendix_b_extra_quality_ids": [],
+    "trace_quality_family_coverage_review": [
+      {
+        "chapter": "OI-BOK-001",
+        "quality_plus_indicator_union": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q07",
+          "Q08",
+          "Q12",
+          "Q13"
+        ],
+        "declared_trace_quality_families": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q07",
+          "Q08",
+          "Q13"
+        ],
+        "missing_from_union": [
+          "Q12"
+        ],
+        "extra_to_union": [],
+        "status": "Field-semantic clarification required; not an additional source quality dimension."
+      }
+    ],
+    "proposition_trace_id_sets_equal": true,
+    "proposition_trace_statement_mismatches": [],
+    "sense_quality_names_and_definitions_present_in_source": {
+      "OI-QUAL-SEN-001": true,
+      "OI-QUAL-SEN-002": true,
+      "OI-QUAL-SEN-003": true,
+      "OI-QUAL-SEN-004": true,
+      "OI-QUAL-SEN-005": true,
+      "OI-QUAL-SEN-006": true,
+      "OI-QUAL-SEN-007": true,
+      "OI-QUAL-SEN-008": true
+    },
+    "diag_quality_matrix_chapter_mismatches": [
+      {
+        "chapter": "OI-BOK-001",
+        "published": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "proposed_corrections": [
+    {
+      "id": "RI02-BC01",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "10 opening and 11 opening",
+      "status": "Confirmed current-summary mismatch",
+      "proposed_text": "The nine source chapters now contribute 205 quality dimensions: 197 from Chapters 2-9 and eight explicitly labelled Project OI Sense synthesis dimensions introduced in Chapter 1 v0.2 and retained in v0.3. They use 167 exact labels; 25 repeated labels occur across 63 source dimensions. These counts describe an inventory, not validated independent traits.",
+      "historic_disposition": "Retain 197/160/62 only when explicitly labelled as the earlier pre-Sense inventory."
+    },
+    {
+      "id": "RI02-BC02",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "10.1 Higher-Order Quality Families",
+      "status": "Confirmed malformed numeric cells",
+      "proposed_action": "Regenerate the 16-row table from quality CSV; count cells must contain integers only. Remove appended OI-BOK-001 from seven numeric cells; the chapter-membership column retains it. Counts and memberships are supplied in this manifest.",
+      "affected_families": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q07",
+        "Q08",
+        "Q13"
+      ]
+    },
+    {
+      "id": "RI02-BC03",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "10.2 Quality Family Matrix",
+      "status": "Confirmed stale Sense and total rows",
+      "proposed_action": "Replace Sense row with Q01..Q16 counts [1,1,1,2,0,0,1,1,0,0,0,0,1,0,0,0], total 8. Replace total row with [16,18,9,15,14,4,10,17,34,17,13,17,8,5,4,4], total 205. Retain all other chapter rows; they match the CSV."
+    },
+    {
+      "id": "RI02-BC04",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "10.3 and 18 Layer 4",
+      "status": "Confirmed stale current counts",
+      "proposed_action": "Replace current-inventory 197 with 205. Preserve the warning that these dimensions are not independent validated traits and the no-standalone-proof rule."
+    },
+    {
+      "id": "RI02-BC05",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "Appendix B / OI-BOK-001",
+      "status": "Confirmed omitted eight rows",
+      "proposed_action": "Replace the no-explicit-section statement with a transparent synthesis-status note; insert the eight existing quality CSV records OI-QUAL-SEN-001..008, exact names, families and definitions. No new quality ID or new dimension is created.",
+      "stable_ids": [
+        "OI-QUAL-SEN-001",
+        "OI-QUAL-SEN-002",
+        "OI-QUAL-SEN-003",
+        "OI-QUAL-SEN-004",
+        "OI-QUAL-SEN-005",
+        "OI-QUAL-SEN-006",
+        "OI-QUAL-SEN-007",
+        "OI-QUAL-SEN-008"
+      ]
+    },
+    {
+      "id": "RI02-BC06",
+      "source_path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "section": "11 / OI-QDC-024; accompanying quality CSV and DIAG complete JSON",
+      "status": "Confirmed collision metadata omission",
+      "proposed_action": "In a new working edition of the collision table, Timeliness has count 4, chapters OI-BOK-001/004/006/007 and IDs OI-QUAL-SEN-003, OI-QUAL-DEC-008, OI-QUAL-EXE-010, OI-QUAL-EVL-022. In new working CSV/JSON set OI-QUAL-SEN-003.exact_name_collision_id to existing OI-QDC-024. Preserve the four scoped meanings; do not merge or renumber."
+    },
+    {
+      "id": "RI02-BC07",
+      "source_path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "section": "Header; 4 Chapter Trace; 13.3 Known Source Gaps",
+      "status": "Confirmed stale prose versus current CSV/JSON",
+      "proposed_action": "Header total becomes 205; Chapter 1 table and bullet quality count become 8. Replace current zero/no-section wording with the original v0.1 gap and its labelled v0.2/v0.3 synthesis disposition, retaining empirical adequacy as open. TRACE chapter CSV/JSON counts need no change."
+    },
+    {
+      "id": "RI02-BC08",
+      "source_path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.3.md",
+      "section": "7 / OI-OPEN-IQ-012; 8 / OI-BOK-001; 12 / Sense quality",
+      "status": "Current disposition absent from Markdown summary; historical question is valid provenance",
+      "proposed_action": "Keep original question verbatim and label it historical. Add: Eight explicitly labelled Sense quality dimensions were introduced in Chapter 1 v0.2 and retained in v0.3. The source-section gap has a working synthesis disposition; content adequacy, interpretability, feasibility, reliability and validity remain open. Current research question: Do these eight candidate dimensions adequately represent Sense in the bounded contexts and uses under study, and can relevant evidence be elicited and interpreted consistently? Align sections 8 and 12. Do not close OI-OPEN-IQ-012. Existing CSV/JSON disposition fields already record the addition."
+    },
+    {
+      "id": "RI02-BC09",
+      "source_path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+      "section": "2.2 DIAG inventory; 20 Integrated Quality Architecture",
+      "status": "Confirmed stale current counts",
+      "proposed_action": "Replace the three current-inventory mentions of 197 with 205; specify 197 earlier non-Sense dimensions plus eight transparent Sense synthesis dimensions. Preserve 16 integrated quality families and six operational capabilities; neither becomes a validated factor structure. Do not edit released Chapter 10 v0.3."
+    },
+    {
+      "id": "RI02-BC10",
+      "source_path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+      "section": "26 open-question disposition table / Sense quality gap; 28.7 Sense Quality",
+      "status": "Disposition clarification; not a new gap or empirical closure",
+      "proposed_action": "Where the table still says Introduce a provisional Sense profile, label that action as an established working synthesis disposition. Clarify that it is now present in Chapter 1 v0.3, while source expansion and empirical testing remain open. Keep the accurate v0.1-to-v0.2 history in section 10.2."
+    },
+    {
+      "id": "RI02-BC11",
+      "source_path": "registers/Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.2.csv and TRACE complete JSON, within complete release ZIP",
+      "section": "OI-BOK-001.quality_families",
+      "status": "Review required: field semantics; not an established missing dimension",
+      "proposed_action": "Clarify whether chapter quality_families is a relevance crosswalk or exhaustive union of local dimensions and indicators. The other eight chapters equal that union; Sense omits Q12 although OI-IND-SEN-023 is classified Q12. If exhaustive coverage is intended, include Q12 in new working trace metadata and identify it as indicator-linked only. Do not invent a ninth Sense dimension or change the 205 count."
+    }
+  ],
+  "release_manifest_fingerprint_checks": [
+    {
+      "file_name": "Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-002-Organisational-Context-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-003-Knowledge-and-Expertise-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.3.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-001-Correction-Status-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-001-Final-Correction-Pass-Stage-1-v0.1.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-Bibliographic-AI-Evidence-and-Derived-Register-Regeneration-v0.1.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-Bibliographic-Verification-Register-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-Complete-Register-v0.1.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-CORR-002-Correction-Status-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Failure-Mode-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Indicator-Group-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Indicator-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-GLO-001-Term-Tier-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-Artefact-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-BOK-Index-and-Source-Manifest-v1.0.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-Chapter-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-Source-Occurrence-Crosswalk-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-INDEX-001-Unique-Source-Manifest-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Proposition-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-PROP-001-Proposition-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-RELEASE-001-Body-of-Knowledge-Completion-Record-v1.0.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-RELEASE-001-Claims-and-Limitations-Register-v1.0.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-RELEASE-001-Correction-Closure-Register-v1.0.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-RELEASE-001-Review-Finding-Closure-Register-v1.0.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-REVIEW-001-Complete-Register-v0.1.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-REVIEW-001-Construct-Validity-and-Adversarial-Review-v0.1.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-REVIEW-001-Correction-Plan-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-REVIEW-001-Finding-Register-v0.1.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-SYN-001-Chapters-1-5-Synthesis-and-Remaining-Chapter-Roadmap-v0.1.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Chapter-Trace-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Complete-Register-v0.2.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Construct-Trace-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.2.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Integrated-Stage-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Process-Stage-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-TRACE-001-Transition-Register-v0.2.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-VALIDATION-001-Final-Source-to-Derived-Consistency-Proof-v1.0.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "file_name": "Project-OI-BOK-VALIDATION-001-Test-Register-v1.0.csv",
+      "sha256_matches": true,
+      "bytes_match": true
+    }
+  ],
+  "preserve_as_history": [
+    {
+      "record": "OI-COR-011",
+      "reason": "Correction plan and status prove the original Sense source-section gap and its later implemented synthesis addition."
+    },
+    {
+      "record": "OI-VAL-018",
+      "reason": "Released check reports 205 unique IDs including eight Sense rows. It is an inventory consistency check, not empirical measurement validation."
+    },
+    {
+      "record": "OI-OPEN-GAP-01",
+      "reason": "Verbatim source extract explicitly points to TRACE v0.1. Preserve the extract; attach later disposition separately."
+    },
+    {
+      "record": "OI-OPEN-IQ-012 original question and why_open",
+      "reason": "Preserve original question as historical provenance; current CSV/JSON working disposition already records the addition."
+    },
+    {
+      "record": "Chapter 10 section 10.2",
+      "reason": "Accurately records v0.1 gap and synthesis introduced in Chapter 1 v0.2."
+    }
+  ],
+  "parent_repository_verification": {
+    "date": "2026-12-28",
+    "remote_main_sha": "496a9047466bd66bb144ff8f4a3cc351bc8220c2",
+    "status": "Confirmed using connected GitHub API; no remote mutation in this RI-02 phase."
+  }
+}

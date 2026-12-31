@@ -12,7 +12,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
-- [Read or download the OIBOK Guide (draft 0.7.6)](https://oibok.org/guide/).
+- [Read or download the OIBOK Guide (draft 0.7.7)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
 - [Explore practical tools and A3 canvases](https://oibok.org/tools/).
@@ -35,7 +35,7 @@ Agent guidance 0.1 is a website and practice addition. It does not change the OI
 
 ## Publication status
 
-**Guide 0.7.6, Working Companion 0.7.6, Silvergum case pack 0.7.6, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
+**Guide 0.7.7, Working Companion 0.7.7, Silvergum case pack 0.7.7, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
@@ -54,6 +54,8 @@ The **18 December 2026 capacity and outcomes update** publishes Guide, Companion
 The **26 December 2026 adaptive arrangements and knowledge representations update** publishes Guide, Companion and Silvergum 0.7.5, evidence notes 0.10 and [Intelligent organisations know when to reorganise](https://oibok.org/blog/intelligent-organisations-know-when-to-reorganise/). The [25 December Evidence Watch](https://oibok.org/research/evidence-watch-2026-12-25/), assessed and published on 26 December, appraises five primary sources and distinguishes technical findings, conceptual proposals and practices to evaluate locally. It adds bounded comparisons of working arrangements and representation components, while preserving the research baseline and previous fictional observations.
 
 The **28 December 2026 RI-01 update** publishes the [academic review](https://oibok.org/research/organisational-intelligence-ai-transformation/), working editions of Chapters 3, 7 and 10, two reconciled working registers, Guide/Companion/Silvergum 0.7.6, Outcome and Learning Record 0.2 and editorial evidence notes 0.11. The [publication record](https://oibok.org/research/ri01-publication-record/) distinguishes these changes from research release 1.0 and records the evidence limits.
+
+The **28 December 2026 RI-02 update** publishes the [measurement and assessment review](https://oibok.org/research/organisational-intelligence-measurement-assessment/), its candidate assessment specification, feasibility pilot plan and evidence register. Working Chapter 10 **0.5**, diagnostic and traceability registers **0.3**, open-question register **0.4** and Guide/Companion/Silvergum draft **0.7.7** apply the accepted corrections and bounded proposals. The [publication record](https://oibok.org/research/ri02-publication-record/) preserves the distinction between publication, independent review and empirical validation.
 
 ## One repository, one source of publication content
 

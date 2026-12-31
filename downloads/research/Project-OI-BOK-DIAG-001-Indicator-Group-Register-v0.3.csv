@@ -1,0 +1,393 @@
+id,chapter,chapter_title,capability_position,source_heading,group_name,indicator_count,source_body,exact_name_collision_id
+OI-INDG-SEN-001,OI-BOK-001,Signals and Attention,Sense,Signal Capture,Signal Capture,5,"- material events can enter the organisation from multiple legitimate sources;
+- frontline concerns can be raised;
+- system anomalies are retained;
+- weak signals can accumulate;
+- and relevant external changes are monitored.",
+OI-INDG-SEN-002,OI-BOK-001,Signals and Attention,Sense,Qualification,Qualification,4,"- priority reflects consequence and context;
+- confidence and uncertainty are visible;
+- novelty and recurrence are distinguished;
+- and false urgency can be challenged.",
+OI-INDG-SEN-003,OI-BOK-001,Signals and Attention,Sense,Routing,Routing,4,"- responsible owners are identifiable;
+- relevant expertise is locatable;
+- escalation pathways are clear;
+- and sensitive signals have protected channels.",
+OI-INDG-SEN-004,OI-BOK-001,Signals and Attention,Sense,Attention,Attention,4,"- high-priority signals receive timely review;
+- notification volume is controlled;
+- important signals are not repeatedly deferred;
+- and attention decisions are visible.",
+OI-INDG-SEN-005,OI-BOK-001,Signals and Attention,Sense,Contextualisation,Contextualisation,5,"- related evidence is linked;
+- prior episodes are retrievable;
+- assumptions are recorded;
+- dissent is preserved;
+- and source provenance is available.",
+OI-INDG-SEN-006,OI-BOK-001,Signals and Attention,Sense,Continuity,Continuity,4,"- unresolved signals retain ownership;
+- review dates are established;
+- escalation can increase or decrease;
+- and resolution is connected to downstream decisions and outcomes.",
+OI-INDG-CTX-001,OI-BOK-002,Organisational Context,Contextualise,Context Availability,Context Availability,3,"- relevant context can be located;
+- important relationships are represented;
+- and tacit expertise has a visible access path.",
+OI-INDG-CTX-002,OI-BOK-002,Organisational Context,Contextualise,Context Quality,Context Quality,4,"- sources are attributable;
+- temporal validity is visible;
+- authoritative and non-authoritative material can be distinguished;
+- and uncertainty is explicit.",
+OI-INDG-CTX-003,OI-BOK-002,Organisational Context,Contextualise,Context Fitness,Context Fitness,3,"- context is scoped to task, role and risk;
+- irrelevant material is limited;
+- and users can reach deeper evidence when required.",
+OI-INDG-CTX-004,OI-BOK-002,Organisational Context,Contextualise,Context Continuity,Context Continuity,3,"- rationale survives handoffs;
+- prior decisions and exceptions are retrievable;
+- and learning affects future context.",
+OI-INDG-CTX-005,OI-BOK-002,Organisational Context,Contextualise,Context Governance,Context Governance,4,"- permissions apply;
+- sensitive information remains bounded;
+- AI-generated inference is identified;
+- and context can be challenged or corrected.",
+OI-INDG-CTX-006,OI-BOK-002,Organisational Context,Contextualise,Context Use,Context Use,3,"- supplied context changes orientation or response;
+- missing context is identifiable;
+- and later reviewers can determine which context influenced an action.",
+OI-INDG-KNW-001,OI-BOK-003,Knowledge and Expertise,Know,Knowledge Visibility,Knowledge Visibility,3,"- employees can identify relevant sources;
+- expertise domains are discoverable;
+- and uncertainty about ownership is visible.",
+OI-INDG-KNW-002,OI-BOK-003,Knowledge and Expertise,Know,Expertise Access,Expertise Access,3,"- relevant experts can be reached in time;
+- access does not depend entirely on personal relationships;
+- and experts are not overwhelmed by routine requests.",
+OI-INDG-KNW-003,OI-BOK-003,Knowledge and Expertise,Know,Expertise Quality,Expertise Quality,4,"- domain fit is assessed;
+- currentness is visible;
+- judgement is evidence-bearing;
+- and expertise is distinguished from tenure and authority.",
+OI-INDG-KNW-004,OI-BOK-003,Knowledge and Expertise,Know,Integration,Integration,3,"- multiple perspectives can be combined;
+- disagreement remains visible;
+- and expert input influences decisions appropriately.",
+OI-INDG-KNW-005,OI-BOK-003,Knowledge and Expertise,Know,Organisational Resilience,Organisational Resilience,3,"- critical domains have overlap or succession;
+- capability survives absence;
+- and the organisation can operate without one permanent knowledge router.",
+OI-INDG-KNW-006,OI-BOK-003,Knowledge and Expertise,Know,Transfer,Transfer,3,"- knowledge can move across teams;
+- receiving context is considered;
+- and transferred practice is verified.",
+OI-INDG-KNW-007,OI-BOK-003,Knowledge and Expertise,Know,Retention,Retention,3,"- rationale and outcomes are preserved;
+- learning updates guidance and Workflows;
+- and later actors can benefit.",
+OI-INDG-KNW-008,OI-BOK-003,Knowledge and Expertise,Know,Human–AI Capability,Human–AI Capability,5,"- AI assistance has clear task boundaries;
+- source and inference remain distinguishable;
+- expert override and challenge are available;
+- deskilling is monitored;
+- and expert contributions continue to improve the system.",
+OI-INDG-DEC-001,OI-BOK-004,Decision and Authority,Choose,Decision Identification,Decision Identification,3,"- material decisions are explicitly recognised;
+- decision questions can be stated;
+- and deliberate non-action is distinguishable from delay.",
+OI-INDG-DEC-002,OI-BOK-004,Decision and Authority,Choose,Authority Clarity,Authority Clarity,4,"- Decision Owner is known;
+- decision rights are bounded;
+- review and approval are distinct;
+- and escalation is usable.",
+OI-INDG-DEC-003,OI-BOK-004,Decision and Authority,Choose,Evidence and Context,Evidence and Context,4,"- material sources are attributable;
+- decision-time context is retained;
+- uncertainty is visible;
+- and unique information is elicited.",
+OI-INDG-DEC-004,OI-BOK-004,Decision and Authority,Choose,Deliberation,Deliberation,3,"- alternatives include non-action or staged action;
+- dissent is preserved;
+- and affected expertise can contribute.",
+OI-INDG-DEC-005,OI-BOK-004,Decision and Authority,Choose,Timeliness,Timeliness,3,"- decisions occur within useful time;
+- emergency authority expires;
+- and approval delay is measurable.",
+OI-INDG-DEC-006,OI-BOK-004,Decision and Authority,Choose,Legitimacy and Commitment,Legitimacy and Commitment,3,"- affected actors understand authority and rationale;
+- implementation obligations are clear;
+- and disagreement does not prevent coordinated response.",
+OI-INDG-DEC-007,OI-BOK-004,Decision and Authority,Choose,Action,Action,4,"- action owner exists;
+- dependencies are visible;
+- decision drift is detectable;
+- and completion is connected to the decision.",
+OI-INDG-DEC-008,OI-BOK-004,Decision and Authority,Choose,Accountability,Accountability,3,"- actor and forum are identifiable;
+- rationale can be questioned;
+- and correction or consequence is possible.",
+OI-INDG-DEC-009,OI-BOK-004,Decision and Authority,Choose,Exceptions and Escalation,Exceptions and Escalation,3,"- exceptions have expiry;
+- repeated exceptions trigger policy review;
+- and escalations reach the right authority.",
+OI-INDG-DEC-010,OI-BOK-004,Decision and Authority,Choose,AI Participation,AI Participation,4,"- AI role is declared;
+- source, inference, recommendation and decision are distinct;
+- delegation is explicit;
+- and appeal or review exists where required.",OI-IGC-002
+OI-INDG-DEC-011,OI-BOK-004,Decision and Authority,Choose,Learning,Learning,3,"- process and outcome are reviewed separately;
+- assumptions are compared with evidence;
+- and future decision design changes.",
+OI-INDG-COO-001,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Commitment,Commitment,3,"- actors can state the effective decision;
+- obligations are visible;
+- and provisional versus final state is clear.",
+OI-INDG-COO-002,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Dependencies,Dependencies,3,"- material dependencies are represented;
+- blockers have owners;
+- and shared resources have allocation rules.",
+OI-INDG-COO-003,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Roles and Authority,Roles and Authority,3,"- contribution and authority are distinguishable;
+- role collision and vacuum are visible;
+- and escalation works.",
+OI-INDG-COO-004,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Shared State,Shared State,3,"- current state is accessible;
+- versions are aligned;
+- and drift is detectable.",
+OI-INDG-COO-005,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Handoffs,Handoffs,3,"- receiving acceptance is recorded;
+- context survives transfer;
+- and repeated handoff defects are measured.",
+OI-INDG-COO-006,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Timing,Timing,3,"- prerequisites are met;
+- delays are visible;
+- and synchronisation failures can be traced.",
+OI-INDG-COO-007,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Communication,Communication,3,"- interaction resolves dependencies;
+- problem-solving communication is timely;
+- and meeting output creates commitments.",
+OI-INDG-COO-008,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Boundaries,Boundaries,3,"- translation responsibility exists;
+- boundary objects are used;
+- and conflicts of interest are not disguised as data gaps.",
+OI-INDG-COO-009,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Adaptation,Adaptation,3,"- exception routes are available;
+- coordination mode can change;
+- and repairs update shared state.",OI-IGC-001
+OI-INDG-COO-010,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Coordination Load,Coordination Load,1,"- status chasing;
+- duplicate work;
+- manual repair;
+- and coordination meeting time
+
+are understood relative to dependency complexity.",
+OI-INDG-COO-011,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,AI Participation,AI Participation,3,"- AI role and authority are visible;
+- human and AI state remain compatible;
+- and multi-Agent conflicts are detectable.",OI-IGC-002
+OI-INDG-COO-012,OI-BOK-005,Coordination and Collective Action,Mobilise — coordination,Collective Outcome,Collective Outcome,3,"- distributed contributions can be integrated;
+- local completion connects to system outcome;
+- and consequences feed learning.",
+OI-INDG-EXE-001,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Intent and Authority,Intent and Authority,3,"- execution can be traced to an authorised commitment;
+- action scope is visible;
+- and override authority is bounded.",
+OI-INDG-EXE-002,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Readiness,Readiness,1,"- failed preconditions;
+- resource shortfall;
+- stale state;
+- and untested recovery
+
+are visible before initiation.",
+OI-INDG-EXE-003,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Execution Fidelity,Execution Fidelity,1,"- planned versus actual sequence;
+- unauthorised variation;
+- partial completion;
+- and scope drift
+
+can be observed.",
+OI-INDG-EXE-004,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Reliability,Reliability,1,"- service continuity;
+- correct completion;
+- failure frequency;
+- and repeatability
+
+are measured under stated conditions.",
+OI-INDG-EXE-005,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Observability,Observability,1,"- unknown state;
+- silent failure;
+- and ambiguous external effect
+
+rates are visible.",
+OI-INDG-EXE-006,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Capacity and Saturation,Capacity and Saturation,1,"- queue;
+- load;
+- resource pressure;
+- and graceful-degradation state
+
+are observable.",
+OI-INDG-EXE-007,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Exceptions and Workarounds,Exceptions and Workarounds,1,"- exception frequency;
+- workaround recurrence;
+- source condition;
+- and owner
+
+are known.",
+OI-INDG-EXE-008,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Incidents,Incidents,1,"- detection time;
+- containment time;
+- stabilisation time;
+- and incident ownership
+
+are visible.",
+OI-INDG-EXE-009,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Recovery,Recovery,1,"- restore success;
+- rollback success;
+- compensation completion;
+- recovery time;
+- and recovery integrity
+
+are evaluated.",
+OI-INDG-EXE-010,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Human Intervention,Human Intervention,1,"- manual takeover;
+- override;
+- pause;
+- and escalation
+
+are attributable.",
+OI-INDG-EXE-011,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Automation,Automation,1,"- duplicate actions;
+- retry amplification;
+- mode confusion;
+- and human-review load
+
+are detectable.",
+OI-INDG-EXE-012,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,AI and Agents,AI and Agents,1,"- Agent identity;
+- tool authority;
+- external effect;
+- context state;
+- verification;
+- human intervention;
+- and termination
+
+are traceable.",
+OI-INDG-EXE-013,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Completion,Completion,1,"- indeterminate state;
+- incomplete acceptance;
+- outstanding compensation;
+- and orphaned work
+
+are visible.",
+OI-INDG-EXE-014,OI-BOK-006,Execution and Operational Reliability,Mobilise — execution,Learning Readiness,Learning Readiness,1,"- operational evidence is available to Chapter 7’s evaluation process.
+
+Indicators remain candidate evidence categories.
+
+They should not be collapsed into one operational-reliability score without empirical validation.",
+OI-INDG-EVL-001,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Outcome Definition,Outcome Definition,3,"- material interventions have explicit outcome statements;
+- output and outcome are distinct;
+- and stakeholder and time horizon are named.",
+OI-INDG-EVL-002,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Theory and Assumptions,Theory and Assumptions,3,"- theory of change exists;
+- critical assumptions are visible;
+- and negative pathways are considered.",
+OI-INDG-EVL-003,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Implementation,Implementation,1,"- adoption;
+- fidelity;
+- adaptation;
+- feasibility;
+- and actual exposure
+
+are known.",
+OI-INDG-EVL-004,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Baseline and Comparison,Baseline and Comparison,3,"- baseline is preserved;
+- comparator is justified;
+- and definitions remain comparable.",
+OI-INDG-EVL-005,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Measurement Quality,Measurement Quality,4,"- validity and reliability are reviewed;
+- data provenance exists;
+- missingness is visible;
+- and metric definitions are stable.",
+OI-INDG-EVL-006,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Stakeholder Coverage,Stakeholder Coverage,3,"- outcomes are disaggregated where material;
+- affected groups can contribute evidence;
+- and externalities are considered.",
+OI-INDG-EVL-007,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Feedback Timing,Feedback Timing,2,"- delay from action to consequence and observation is understood;
+- and review cadence matches the mechanism.",
+OI-INDG-EVL-008,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Causal Discipline,Causal Discipline,3,"- descriptive, contribution and attribution claims are distinguished;
+- alternative explanations are documented;
+- and confidence is explicit.",
+OI-INDG-EVL-009,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Metric Behaviour,Metric Behaviour,1,"- gaming;
+- classification change;
+- target pressure;
+- and work displacement
+
+are monitored.",
+OI-INDG-EVL-010,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Evaluation Governance,Evaluation Governance,1,"- evaluator independence;
+- evaluation use;
+- decision deadline;
+- and contestability
+
+are visible.",
+OI-INDG-EVL-011,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,AI Evaluation,AI Evaluation,4,"- model and version are traceable;
+- workflow and human effects are measured;
+- subgroup outcomes are examined;
+- and post-deployment drift is monitored.",
+OI-INDG-EVL-012,OI-BOK-007,"Outcomes, Feedback and Evaluation",Outcome–feedback bridge,Learning Handoff,Learning Handoff,1,"- evaluation package includes:
+
+  - purpose;
+  - expectation;
+  - implementation;
+  - outcome;
+  - uncertainty;
+  - and unresolved question
+
+for Chapter 8.
+
+These remain candidate evidence categories.
+
+They should not be collapsed into one evaluation-maturity score without empirical validation.",
+OI-INDG-LRN-001,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Memory Availability,Memory Availability,3,"- material decisions and lessons are retained;
+- source links exist;
+- and critical memory is not person-dependent.",
+OI-INDG-LRN-002,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Memory Integrity,Memory Integrity,1,"- source;
+- time;
+- scope;
+- confidence;
+- and supersession
+
+are visible.",
+OI-INDG-LRN-003,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Retrieval,Retrieval,2,"- relevant prior experience can be located within the decision window;
+- and retrieval fit is reviewed.",
+OI-INDG-LRN-004,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Decision-Time Memory,Decision-Time Memory,1,- original evidence and expectations are preserved separately from later knowledge.,
+OI-INDG-LRN-005,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Reflection,Reflection,2,"- reviews compare intention, action, implementation and outcome;
+- and alternative explanations are considered.",
+OI-INDG-LRN-006,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Learning Breadth,Learning Breadth,1,"- success;
+- failure;
+- near miss;
+- and external experience
+
+are examined.",
+OI-INDG-LRN-007,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Inquiry Conditions,Inquiry Conditions,1,"- psychological safety;
+- evidence access;
+- and accountability
+
+are sufficient for challenge.",
+OI-INDG-LRN-008,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Lesson Quality,Lesson Quality,6,"- lessons include mechanism;
+- scope;
+- confidence;
+- exception;
+- owner;
+- and review.",
+OI-INDG-LRN-009,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Lesson Lifecycle,Lesson Lifecycle,1,"- identified;
+- recorded;
+- disseminated;
+- applied;
+- and retained
+
+states are distinguishable.",
+OI-INDG-LRN-010,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Forgetting and Supersession,Forgetting and Supersession,3,"- obsolete guidance is retired;
+- historical records remain traceable;
+- and retention is lawful.",
+OI-INDG-LRN-011,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Application,Application,1,"- later decisions, Workflows or actions link to prior learning.",
+OI-INDG-LRN-012,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Persistence,Persistence,3,"- learning survives turnover;
+- remains current;
+- and reduces repeated discovery or failure.",
+OI-INDG-LRN-013,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,AI Memory,AI Memory,3,"- source, user, permission, model and update are traceable;
+- correction is possible;
+- and poisoning or leakage is monitored.",
+OI-INDG-LRN-014,OI-BOK-008,"Organisational Memory, Reflection and Learning",Learn,Capability Handoff,Capability Handoff,1,"- learning creates an explicit candidate change for Chapter 9.
+
+These remain candidate evidence categories.
+
+They should not be collapsed into one organisational-learning score without empirical validation.",
+OI-INDG-ADP-001,OI-BOK-009,Capability Development and Adaptation,Adapt,Capability Definition,Capability Definition,3,"- material capabilities have explicit purpose and boundary;
+- capability claims identify evidence and conditions;
+- and resource ownership is not treated as capability automatically.",
+OI-INDG-ADP-002,OI-BOK-009,Capability Development and Adaptation,Adapt,Configuration,Configuration,3,"- critical people, knowledge, routines, authority, technology and resources are mapped;
+- missing complements are visible;
+- and dependencies are attributable.",
+OI-INDG-ADP-003,OI-BOK-009,Capability Development and Adaptation,Adapt,Institutionalisation,Institutionalisation,4,"- lessons change normal work;
+- practice occurs;
+- authority is updated;
+- and later use can be observed.",
+OI-INDG-ADP-004,OI-BOK-009,Capability Development and Adaptation,Adapt,Distribution,Distribution,3,"- critical capability survives ordinary absence;
+- backup paths exist;
+- and concentrated dependency is visible.",
+OI-INDG-ADP-005,OI-BOK-009,Capability Development and Adaptation,Adapt,Performance Evidence,Performance Evidence,3,"- capability is demonstrated repeatedly;
+- under varied conditions;
+- and beyond one expert-supported demonstration.",
+OI-INDG-ADP-006,OI-BOK-009,Capability Development and Adaptation,Adapt,Transfer and Scaling,Transfer and Scaling,3,"- receiving units demonstrate capability;
+- local adaptations are recorded;
+- and scaling effects on quality and governance are evaluated.",
+OI-INDG-ADP-007,OI-BOK-009,Capability Development and Adaptation,Adapt,Exploration and Exploitation,Exploration and Exploitation,3,"- protected exploration exists;
+- current capability is maintained;
+- and selection decisions close experiments.",
+OI-INDG-ADP-008,OI-BOK-009,Capability Development and Adaptation,Adapt,Absorptive Capacity,Absorptive Capacity,1,"- external knowledge is recognised;
+- assimilated;
+- and applied
+
+rather than merely acquired.",
+OI-INDG-ADP-009,OI-BOK-009,Capability Development and Adaptation,Adapt,Lifecycle,Lifecycle,1,"- capability owner, review date, debt and retirement conditions are visible.",
+OI-INDG-ADP-010,OI-BOK-009,Capability Development and Adaptation,Adapt,Decay and Obsolescence,Decay and Obsolescence,1,"- skill use;
+- procedure drift;
+- provider dependency;
+- and changing context
+
+are monitored.",
+OI-INDG-ADP-011,OI-BOK-009,Capability Development and Adaptation,Adapt,Adaptation,Adaptation,3,"- resource and authority move with declared priorities;
+- obsolete capability is retired;
+- and reconfiguration effects are evaluated.",OI-IGC-001
+OI-INDG-ADP-012,OI-BOK-009,Capability Development and Adaptation,Adapt,Coherence,Coherence,2,"- local adaptation does not create unresolved system conflict;
+- and identity and purpose changes are explicit.",
+OI-INDG-ADP-013,OI-BOK-009,Capability Development and Adaptation,Adapt,AI Capability,AI Capability,3,"- model and provider dependency are known;
+- human capability implications are assessed;
+- and alternate or exit paths are tested.",
+OI-INDG-ADP-014,OI-BOK-009,Capability Development and Adaptation,Adapt,OI Loop Closure,OI Loop Closure,2,"- validated learning can be traced to capability change;
+- and capability change can be traced to later organisational response.
+
+These are candidate evidence categories.
+
+They should not be collapsed into a single capability-maturity or adaptation score without empirical validation.",
