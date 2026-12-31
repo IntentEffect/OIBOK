@@ -4,13 +4,13 @@ Bring one real work problem. Choose a practical route, examine the available evi
 
 **[Start the 30-minute review](/practice/readiness/#the-30-minute-route)** to name the decision, examine one case and agree the next evidence check. For a prepared working session, [open the facilitator guide](/practice/readiness/facilitation/).
 
-**Practice Library draft 0.1, 1 January 2027.** The first complete playbook addresses readiness for a proposed change. The library also directs you to existing activities and tools. Practitioner review and field evaluation remain pending.
+**Practice Library draft 0.1, 1 January 2027. Readiness pack draft 0.2.** The first complete playbook addresses readiness for a proposed change. The library also directs you to existing activities and tools. Practitioner review and field evaluation remain pending.
 
-## Can we operate this change?
+## Can we put this change into practice?
 
-Use the [readiness playbook](/practice/readiness/) when a promising proposal is approaching a commitment, a pilot is being expanded, or everyday work raises questions about the proposed arrangement. It applies to changes involving people, processes and technology, with additional prompts where AI is involved.
+Use the [readiness playbook](/practice/readiness/) when your team is being asked to introduce or expand a change, but it is unclear whether the everyday work can support it. Staff may lack current instructions, another team may be unable to check the extra output, or nobody may own the exceptions. The review applies to changes in processes, services, responsibilities, handoffs, AI or other technology.
 
-Start with the decision your organisation actually needs to make. The playbook helps you identify the required conditions, inspect the supporting evidence, follow work to its recipients and describe what can happen next.
+Bring one proposal and examine it with the people doing and receiving the work. **Expect a short recommendation or decision record:** what can proceed and within what limits, which conditions remain unresolved, who owns each next action, and what evidence will return at the next review. Start with the 30-minute route; use a prepared working session when several roles or dependencies affect the decision. The relevant decision-maker retains authority to approve action.
 
 | What you need now | Open this resource |
 | --- | --- |
@@ -24,11 +24,11 @@ The Wattle example is fictional. Its records and figures show how to use the pla
 
 ### Take the pack into a session
 
-- [Readiness practice pack, editable Word](/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.docx).
-- [Readiness practice pack, PDF](/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.pdf).
-- [Readiness worksheet, editable Word](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.docx).
-- [Readiness worksheet, PDF](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.pdf).
-- [Readiness worksheet, Markdown](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.md).
+- [Readiness practice pack, editable Word](/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.docx).
+- [Readiness practice pack, PDF](/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.pdf).
+- [Readiness worksheet, editable Word](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.docx).
+- [Readiness worksheet, PDF](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.pdf).
+- [Readiness worksheet, Markdown](/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.md).
 
 The timings are planning suggestions. A short session can identify the next evidence check; it cannot replace work that has not been observed. Keep your completed organisational records in their authorised location.
 

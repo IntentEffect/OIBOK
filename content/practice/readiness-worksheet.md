@@ -1,8 +1,10 @@
 # Readiness discussion record
 
-**PA-02 editable record | Draft 0.1 | 1 January 2027, Australia/Sydney**
+**PA-02 editable record, Draft 0.2, 1 January 2027, Australia/Sydney**
 
-Use the smallest part of this record that helps your decision. Paste it into the existing case or proposal workspace, or link the information already held there. It is a view of the [Practice Review](/tools/practice-review/), relevant work-design record and [Outcome and Learning Record](/tools/outcome-and-learning/), not another required approval form.
+Use this record to capture **the next step, its scope, unresolved conditions, action owners and return evidence**. Start with the four-line quick note below. Expand into the fuller tables only when the decision needs more detail.
+
+Keep the note in the existing case or proposal workspace, or link information already held there. It is a view of the [Practice Review](/tools/practice-review/), relevant work-design record and [Outcome and Learning Record](/tools/outcome-and-learning/), not another required approval form.
 
 [Playbook](/practice/readiness/) · [Session guide](/practice/readiness/facilitation/) · [Completed fictional example](/practice/readiness/worked-example/)
 

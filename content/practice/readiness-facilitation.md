@@ -1,6 +1,6 @@
 # Run a readiness discussion
 
-**PA-02 facilitation guide | Draft 0.1 | 1 January 2027, Australia/Sydney**
+**PA-02 facilitation guide | Draft 0.2 | 1 January 2027, Australia/Sydney**
 
 Use this guide with [Assess readiness for a change](/practice/readiness/). It helps a facilitator turn a specific proposal and available evidence into a useful next decision. Suggested times are estimates for discussion, excluding preparation, observation and any specialist work.
 

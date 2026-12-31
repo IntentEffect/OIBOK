@@ -1,6 +1,6 @@
 # Worked example: appointment confirmations at Wattle Service Centre
 
-**PA-02 worked example | Draft 0.1 | 1 January 2027, Australia/Sydney**
+**PA-02 worked example | Draft 0.2 | 1 January 2027, Australia/Sydney**
 
 **Every organisation, person, record, quantity, observation and decision below is invented for teaching.** Wattle Service Centre is a new fictional case. It supplies no field evidence, expected saving or validation of the playbook, and adds no observations to earlier OIBOK examples.
 

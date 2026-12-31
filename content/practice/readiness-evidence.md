@@ -1,6 +1,6 @@
 # Readiness playbook: evidence and design choices
 
-Draft 0.1, 1 January 2027. For practitioner review.
+Draft 0.2, 1 January 2027. For practitioner review.
 
 The [readiness playbook](/practice/readiness/) brings existing OIBOK guidance into one practical route. The sequence, session timings, worksheet and Wattle Service Centre case are original practice proposals. They need testing with practitioners. The sources below support selected questions; they do not validate this package or establish a universal readiness threshold.
 

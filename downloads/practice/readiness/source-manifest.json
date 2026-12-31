@@ -1,5 +1,5 @@
 {
-  "edition": "0.1",
+  "edition": "0.2",
   "date": "2027-01-01",
   "status": "draft-for-practitioner-review",
   "sources": [
@@ -9,11 +9,11 @@
     },
     {
       "path": "content/practice/implementation-record.md",
-      "sha256": "6ce0bfb7e0a30829a0cf67993f27325468f8733e72fa1d9455e5367541e459b4"
+      "sha256": "b3929a3c18bc54cca448152e36b4881e6e2dd27b5aef09d6738fcf873334e92b"
     },
     {
       "path": "content/practice/index.md",
-      "sha256": "0aaf4eee71a69afffa61a3ee68b337431eb02b4d4c330d9354a7833de2596d2a"
+      "sha256": "690cf31cb5decb7db5c562fbf4b05ab396220c0daf64f10ee7c5ea7d5477ce12"
     },
     {
       "path": "content/practice/programme.md",
@@ -21,27 +21,41 @@
     },
     {
       "path": "content/practice/readiness-evidence.md",
-      "sha256": "0b33446a30d36854db4f444085f1fe55f655242dc1573d406b16c0806f8db1e2"
+      "sha256": "1abf768240416f46bb0d871020eb4b8867893019beb68a83264264916f30a076"
     },
     {
       "path": "content/practice/readiness-facilitation.md",
-      "sha256": "a4f2322684778554f0eddf9e443eb2d994324ccf290f545c97f9f67b1961a2e3"
+      "sha256": "9a9ed836a84dcdef81e4a6643101d5e1a0c014ca5a408084d366bab4249723d4"
+    },
+    {
+      "path": "content/practice/readiness-introduction.md",
+      "sha256": "953ddd9c2e6257799f5d681c4c7f61c185742aba3183919cfd81d18b2727a2d6"
     },
     {
       "path": "content/practice/readiness-worked-example.md",
-      "sha256": "f0ac29bc2b35a81f79e4cdf1f4f767b99c8fec8dc4e862f7219b1deec5a27e2c"
+      "sha256": "db25908fbfe6df033223c9dcbe00997af9fecff6a620a44b6cb5068c31b1db3c"
     },
     {
       "path": "content/practice/readiness-worksheet.md",
-      "sha256": "9d4d2c2cdddafdef861bd01721875ea879508fcc69bc955ed65e4de8b3875c80"
+      "sha256": "c99c52a604a6549a69f77b3e0e76481bff714dc7be9a7f3e50726f7c2c4f0a7b"
     },
     {
       "path": "content/practice/readiness.md",
-      "sha256": "8f046aa5d693a25cfaf48c9bb155bbb5d254db3c9b152fe50a35a6562402596b"
+      "sha256": "3521b14da4a544f33e747f60b997da799ccad41a27bb18ca2397aa1a7540fa0a"
     },
     {
       "path": "content/practice/review.md",
       "sha256": "3d32f5c4d0f203a0fd99c3645fc56f4128c5939371e70e8c7f38e2a78a1c4f40"
+    }
+  ],
+  "style_references": [
+    {
+      "path": "website/styles.css",
+      "sha256": "13cf00fe45607f18e8a8e9a509a5d016c45fed3fdf16cb3e6d66414d09def3c2"
+    },
+    {
+      "path": "scripts/build_brand_assets.py",
+      "sha256": "91440ba52f7087400b4fe8703d0c0d2cd85ad2ef7a02b1ce93b49f5429a0aae7"
     }
   ],
   "generated": [
@@ -62,6 +76,18 @@
       "sha256": "78e45ddab63c457536a9334c31d0a7f1e11fe2caf9515ccb222285ad0e217e7d"
     },
     {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.docx",
+      "sha256": "f931b7d636a9013ffaba6cfd68666088688b7eb3478e8d03c2bd9f2878935859"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.md",
+      "sha256": "214afea833d4b85032cf23d6e3c1cda2c941122eec400a46add41a4bdd7b6ecf"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.pdf",
+      "sha256": "1bafd0e6d9cd383bab7d6e76db7922f731589e84bc2f4b09cab3ebc54b537557"
+    },
+    {
       "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.docx",
       "sha256": "055122c8fae609102ad476436a8cd3c3b62d473cd8558ea6012558540fe24ec1"
     },
@@ -72,6 +98,18 @@
     {
       "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.pdf",
       "sha256": "f042e2c0192d73167c45176a1f7219997c793840db1e8b161f0cc45690383b3e"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.docx",
+      "sha256": "1cef545725157100d2a23cad35e69216a3d7f3be19700d72ace83d994532a92c"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.md",
+      "sha256": "eee2b26cb77e5a9b7f9355fc88af311a9aefba68c3dc47b2b16fc12ee2251625"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.pdf",
+      "sha256": "3c67905adc2dfd923f4550311be260f00591d4cda9082fe951885e763c8355d6"
     }
   ],
   "pdf": "PDFs are rendered separately from the final DOCX and visually inspected before release. This manifest records file identity, not a validation result.",

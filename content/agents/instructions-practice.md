@@ -56,7 +56,7 @@ The whole model has not been independently field validated. OIBOK does not curre
 
 Start at the [Practice Library](https://oibok.org/practice/) when the user needs a procedure for a specific work problem. The [readiness playbook](https://oibok.org/practice/readiness/) connects preparation, evidence, a facilitated review, an original fictional example and a reusable record. Read the [evidence and design notes](https://oibok.org/practice/readiness/evidence/) before attributing its recommendations to underlying research.
 
-The first practice pack is draft 0.1, dated 1 January 2027. Guide and Working Companion 0.7.15, Toolkit 0.1 and research release 1.0 retain their existing editions. The Wattle Service Centre case is invented teaching material; its records and numbers do not establish actual readiness or expected benefits.
+The Practice Library remains draft 0.1; the current readiness pack is draft 0.2, dated 1 January 2027. Guide and Working Companion 0.7.15, Toolkit 0.1 and research release 1.0 retain their existing editions. The Wattle Service Centre case is invented teaching material; its records and numbers do not establish actual readiness or expected benefits.
 
 Use one existing case identifier and evidence account. Select the questions that can change the current decision, distinguish unknown and unmet conditions, name the person responsible for the next check and preserve the actual action authority. Record what reviewers can see, judge, interrupt and correct under the relevant working conditions. A short review can identify further inquiry without establishing that the arrangement is ready.
 

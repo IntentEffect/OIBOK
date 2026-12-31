@@ -53,8 +53,8 @@
     "description": "Examine the work, evidence, responsibilities and capacity needed for a particular commitment.",
     "section": "Practice",
     "kind": "practice-playbook",
-    "version": "Practice draft 0.1, 1 January 2027",
-    "component_version": "0.1",
+    "version": "Practice draft 0.2, 1 January 2027",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review",
     "author": "OIBOK",
     "resource_links": [
@@ -65,7 +65,7 @@
       },
       {
         "label": "Download the practice pack",
-        "path": "/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.pdf",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.2.pdf",
         "download": true
       },
       {
@@ -81,8 +81,8 @@
     "description": "Prepare the people and records, guide the discussion and leave with specific evidence checks and accountable next actions.",
     "section": "Practice",
     "kind": "practice-facilitation",
-    "version": "Practice draft 0.1, 1 January 2027",
-    "component_version": "0.1",
+    "version": "Practice draft 0.2, 1 January 2027",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review",
     "author": "OIBOK",
     "resource_links": [
@@ -104,8 +104,8 @@
     "description": "Follow an original fictional evidence packet into a bounded recommendation and a conditional next decision.",
     "section": "Practice",
     "kind": "practice-example",
-    "version": "Practice draft 0.1, 1 January 2027",
-    "component_version": "0.1",
+    "version": "Practice draft 0.2, 1 January 2027",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review",
     "author": "OIBOK",
     "resource_links": [
@@ -127,19 +127,19 @@
     "description": "Record the decision, required conditions, evidence, unresolved questions, owners and follow-up within your existing case record.",
     "section": "Practice",
     "kind": "practice-worksheet",
-    "version": "Practice draft 0.1, 1 January 2027",
-    "component_version": "0.1",
+    "version": "Practice draft 0.2, 1 January 2027",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review",
     "author": "OIBOK",
     "resource_links": [
       {
         "label": "Download editable Word",
-        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.docx",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.docx",
         "download": true
       },
       {
         "label": "Download Markdown",
-        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.md",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.2.md",
         "download": true
       },
       {
@@ -155,8 +155,8 @@
     "description": "Inspect the primary sources, OIBOK connections and limits behind the proposed readiness practice.",
     "section": "Practice",
     "kind": "practice-reference",
-    "version": "Practice draft 0.1, 1 January 2027",
-    "component_version": "0.1",
+    "version": "Practice draft 0.2, 1 January 2027",
+    "component_version": "0.2",
     "status": "draft-for-practitioner-review",
     "author": "OIBOK"
   },

@@ -1,5 +1,15 @@
 # Versions and corrections
 
+## Readiness pack 0.2: clearer opening and OIBOK styling, prepared 1 January 2027
+
+- Respond to feedback that the readiness pack did not make its problem, expected result or connection to OIBOK immediately clear.
+- Add an opening question, **Can we put this change into practice?**, with recognisable work problems, four expected outputs and a direct route into a 30-minute review.
+- Explain who the pack is for, what to bring and when to use a fuller prepared discussion. Align the playbook, worksheet and Practice Library entry with that introduction.
+- Prepare Word and PDF layouts using the established OIBOK cream, charcoal and rust palette, serif headings, restrained rules and wordmark treatment.
+- Issue the readiness sources and download links as draft 0.2 while retaining the 0.1 downloads. Practice Library architecture and the practitioner review record remain 0.1; the fictional case facts and evidence appraisals remain unchanged.
+
+[PR #42](https://github.com/IntentEffect/OIBOK/pull/42) contains this feedback revision. The [implementation record](/practice/implementation-record/) separates earlier preparation checks from verification of this edition. Publication, practitioner review and field evaluation remain pending.
+
 ## Practice Library and readiness playbook, prepared 1 January 2027
 
 - Prepare [Practice Library draft 0.1](/practice/) as the practical entry point, linking the existing Companion, Toolkit and Guide.

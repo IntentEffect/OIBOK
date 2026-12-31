@@ -1,18 +1,20 @@
 # Assess readiness for a change
 
-**PA-02 | Draft 0.1 | 1 January 2027, Australia/Sydney**
+**PA-02, Draft 0.2, 1 January 2027, Australia/Sydney**
 
-**Use this playbook when you need to decide whether a particular change can proceed, what must be resolved first, and who will own the next action.** It applies to changes involving AI, other technology, responsibilities or working arrangements.
+**Use this playbook when a proposed change is approaching a decision, but the people involved cannot yet clearly show how the day-to-day work will be supported.** You may be introducing a new process, changing a handoff, expanding a service or putting AI or other technology into use.
 
-Start with one decision and one piece of work. You should leave with a short, evidence-linked recommendation or authorised decision, a list of material unresolved conditions and a practical next check. The depth depends on the consequences and uncertainty.
+Start with a specific question, such as: "Can both shifts begin using this arrangement next week?" Trace the work, inspect the evidence and identify the conditions that could change the answer.
+
+**Your output is a short recommendation or decision record:** the next step, its scope, the unresolved conditions, the people responsible and the evidence needed at the next review. If the relevant decision-maker is absent, prepare a recommendation for them. The review itself creates no authority to act.
+
+For an initial discussion, **start with the 30-minute route and four-line quick note**. Use the fuller steps when the decision needs more detail.
 
 [Start the 30-minute review](#the-30-minute-route) · [Run a session](/practice/readiness/facilitation/) · [See the worked example](/practice/readiness/worked-example/) · [Use the editable record](/practice/readiness/worksheet/) · [Inspect the evidence and limits](/practice/readiness/evidence/)
 
 ## What you are assessing
 
 Here, readiness means whether the proposed people, information, tools, authority and support are adequate for the **specified next commitment**, under the conditions being considered. Preparing an experiment, starting a limited operational trial and extending continuing use are different commitments.
-
-This is an original OIBOK practice proposal for practitioner review. The procedure, timings and worksheet have not been independently tested with users or validated against organisational outcomes. It supplies no overall readiness score, certification or universal pass mark. Its [evidence account](/practice/readiness/evidence/) distinguishes underlying sources from the proposed application.
 
 ### Use it when
 
@@ -153,10 +155,12 @@ A colleague who missed the meeting should be able to tell what may happen next, 
 
 The complete result may fit on one page with links. Use the [worksheet](/practice/readiness/worksheet/) for its structure and the [facilitation guide](/practice/readiness/facilitation/) to run the discussion. Record the effort and difficulties of using the playbook itself when returning practitioner feedback.
 
-## OIBOK foundations and status
+## About this draft
 
 The playbook applies the existing [Practice Review](/tools/practice-review/), [AI Canvas](/tools/ai-opportunity-and-work-design/) and [Outcome and Learning Record](/tools/outcome-and-learning/). It draws on [RI-05](/research/ri-05/comparison-specification/) for human-AI arrangements, [RI-08](/research/ri-08/specification/) for bounded capability claims and [RI-09](/research/ri-09/specification/) for decisions and acceptance. The [source account](/practice/readiness/evidence/) maps independent foundations and the limits of the original practical design.
 
-Draft 0.1 is part of the [Practice Library](/practice/) and follows its [editorial standard](/practice/editorial-standard/). It adds no capability category, research proposition or validated assessment instrument. Independent practitioner review, usability observations and field findings remain to be collected. Material AI assistance supported drafting and editorial checking; those checks are not independent human review.
+Draft 0.2 is an original OIBOK practice proposal in the [Practice Library](/practice/), following its [editorial standard](/practice/editorial-standard/). The procedure, timings and worksheet have not been independently tested with users or validated against organisational outcomes. It supplies no overall readiness score, certification or universal pass mark, and adds no capability category or research proposition. Independent practitioner review, usability observations and field findings remain pending.
+
+Material AI assistance supported drafting and editorial checking. Those checks are not independent human review. The source account distinguishes underlying research and guidance from the proposed application.
 
 Original OIBOK publication content is available under [CC BY-SA 4.0](/licensing/). Created by Clayton Read.

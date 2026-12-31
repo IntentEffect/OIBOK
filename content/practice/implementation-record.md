@@ -1,12 +1,22 @@
 # Practice Library: implementation record
 
-1 January 2027. Practice edition draft 0.1.
+1 January 2027. Practice Library draft 0.1; readiness pack draft 0.2.
 
 ## Scope
 
 This first increment prepares PA-01, the Practice Library structure and editorial standard, and PA-02, the readiness assessment playbook. It connects existing OIBOK resources through a problem-led route, a facilitation guide, an original fictional case and a reusable worksheet. Later programme items remain proposed work.
 
 The package is a practice draft for practitioner review. Its preparation and publication checks do not establish independent review, usable completion by intended users or better organisational outcomes.
+
+## Readiness pack 0.2: response to feedback
+
+Feedback on the 0.1 PDF identified two practical problems: its opening did not make the problem and expected result obvious, and its presentation did not follow OIBOK's established visual style.
+
+The 0.2 revision opens with **Can we put this change into practice?** It describes a team being asked to introduce or expand a change before it is clear that everyday work can support it. The introduction names four expected outputs: a next step and its limits, unresolved conditions, action owners, and the evidence and return point for reconsideration. It also identifies intended users, preparation and a 30-minute starting route.
+
+The playbook, worksheet and Practice Library entry carry the same practical explanation. The document layout uses the cream, charcoal and rust palette, serif headings, fine rules and wordmark treatment established in `website/styles.css` and `scripts/build_brand_assets.py`. These changes address the specific feedback; whether intended users can complete the review independently remains a question for practitioner use.
+
+The readiness sources and current download links move to draft 0.2. The earlier 0.1 downloads remain available as the previous revision. The Practice Library architecture and practitioner review record retain edition 0.1. The fictional Wattle case facts, quantities, decisions and evidence appraisals are unchanged.
 
 ## Included resources
 
@@ -30,13 +40,25 @@ The Wattle Service Centre case is a separate original fictional illustration. It
 
 ## Preparation and verification
 
-The [repository change](https://github.com/IntentEffect/OIBOK/compare/main...practice/pa01-pa02-readiness-2027-01-01) identifies the proposed source, navigation and download changes. The repository workflow records build checks and, after an authorised merge to main, deployment. This document does not substitute for that workflow evidence.
+The proposed source, navigation and download changes are in [PR #42](https://github.com/IntentEffect/OIBOK/pull/42). The repository workflow records build checks and, after an authorised merge to main, deployment. This document does not substitute for that workflow evidence.
 
-The baseline build and publication check completed successfully before this increment. The prepared change then passed the full build and check at the site root and under `/OIBOK`. Each check covered 500 HTML pages, their internal links and anchors, search entries and agent records, with 52 historical source files preserved byte for byte.
+### Earlier preparation: draft 0.1
 
-Internal editorial review led to a direct 30-minute entry, a four-line quick note, clearer effective-date and booking assumptions in the fictional case, and an opportunity to attempt the decision before reading the worked interpretation. All 21 pages of the final practice-pack PDF and all four pages of the worksheet PDF were visually inspected. The editable Word files and portable Markdown use the same canonical practice content. The download manifest records source and output file hashes.
+The baseline build and publication check completed successfully before the original practice increment. The prepared 0.1 change then passed the full build and check at the site root and under `/OIBOK`, including internal links and anchors, search entries, agent records and preservation of historical source files. These are historical checks of draft 0.1 and do not establish verification of the revised 0.2 files.
 
-Static checks confirmed all ten new routes in both website presentations, their draft metadata, direct links, resource actions and worksheet print controls. Browser screenshots, mobile visual inspection and browser-print pagination were not completed because a usable browser runtime was unavailable. Those checks remain outstanding; static checks do not establish visual quality or practitioner usability.
+Internal editorial review of 0.1 led to a direct 30-minute entry, a four-line quick note, clearer effective-date and booking assumptions in the fictional case, and an opportunity to attempt the decision before reading the worked interpretation. The prior implementation record also reported visual inspection of the 0.1 pack and worksheet PDFs and static checks of the practice routes, metadata, direct links, resource actions and worksheet print controls. Those checks concern the earlier files.
+
+Browser screenshots, mobile visual inspection and browser-print pagination were not completed for draft 0.1 because a usable browser runtime was unavailable. No browser verification is claimed for the revision here.
+
+### Current revision: draft 0.2
+
+The final 0.2 Word files were rendered to a 24-page practice pack and a four-page worksheet. Every page was visually inspected for clipping, table continuation, heading placement, readable typography and branded page furniture. A lightly filled continuation page was removed by adjusting the facilitation section's paragraph spacing. The opening now places the problem, expected record and first action on page 1, followed by route selection and an illustrative result on page 2.
+
+All 35 internal PDF links in the combined pack resolve to valid pages, and the Word links have matching bookmarks. The first-page quick-note link reaches the record on page 21. The standalone worksheet's first page contains the complete quick note. Existing 0.1 download bytes were compared with the previous PR revision and remain unchanged. The facilitation, fictional case and evidence-source bodies changed only their edition labels.
+
+The source manifest records the canonical text, visual references and generated-file hashes. Current automated build and publication checks are recorded on PR #42. No browser screenshots, mobile inspection or browser-print pagination are claimed for this revision. These document and source checks do not establish practitioner usability or field outcomes.
+
+The revision is prepared in PR #42. This record does not claim merge or publication of the revised files.
 
 Independent practitioner review and field evaluation remain pending. No invitations, participant sessions or pilot findings are represented as completed work.
 
