@@ -1,0 +1,272 @@
+{
+  "initiative": "RI-06",
+  "stream": "Empirical and technical ontology evidence",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "method": "Targeted web discovery, author/institutional copies and primary-source section inspection. Query batches below are the exact strings executed in this delegated stream, listed in execution order. This is not a database-complete search or a PRISMA-style count of every result.",
+  "search_batches": [
+    {
+      "id": "RI06-ES01",
+      "service": "web system2",
+      "queries": [
+        "Kharlamov Optique semantic access industrial data Siemens Statoil evaluation 2017 ontology",
+        "ontology competency questions SPARQL OWL queries Wisniewski Potoniec Lawrynowicz Keet 2019",
+        "Carlile 2002 pragmatic view knowledge boundaries boundary objects new product development pdf",
+        "large language models ontology engineering evaluation competency questions ontology construction 2024 2025 primary study"
+      ]
+    },
+    {
+      "id": "RI06-ES02",
+      "service": "web system1",
+      "queries": [
+        "\"ontology\" \"evaluation\" \"user study\" \"OptiqueVQS\"",
+        "\"ontology\" \"maintenance\" \"cost\" empirical enterprise study semantic"
+      ]
+    },
+    {
+      "id": "RI06-ES03",
+      "service": "web system2",
+      "queries": [
+        "\"Ontology Based Data Access in Statoil\" pdf",
+        "\"Semantic access to streaming and static data at Siemens\" pdf",
+        "\"Visual query interfaces for semantic datasets\" pdf",
+        "\"ONTOCOM\" \"reliable cost estimation\" pdf"
+      ]
+    },
+    {
+      "id": "RI06-ES04",
+      "service": "web system1",
+      "queries": [
+        "\"Visual query interfaces for semantic datasets\" \"pdf\" site:uio.no",
+        "\"ONTOCOM: A reliable\" site:ac.uk",
+        "\"Analysis of Ontology Competency Questions\" pdf"
+      ]
+    },
+    {
+      "id": "RI06-ES05",
+      "service": "web system2",
+      "queries": [
+        "\"ONTOCOM\" \"reliable\" \"Simperl\" pdf",
+        "\"visual query interfaces\" \"Vega-Gorgojo\" filetype:pdf",
+        "\"OptiqueVQS: a visual query system over ontologies for industry\" filetype:pdf"
+      ]
+    },
+    {
+      "id": "RI06-ES06",
+      "service": "web system1",
+      "queries": [
+        "\"Analysis of Ontology Competency Questions\" \"arxiv\"",
+        "\"ONTOCOM\" site:eprints.soton.ac.uk",
+        "\"Ontology competency questions\" \"keet\" pdf 2019"
+      ]
+    },
+    {
+      "id": "RI06-ES07",
+      "service": "web system2",
+      "queries": [
+        "\"10.3233/SW-180293\" \"2018\"",
+        "\"Semantic access to streaming and static data at Siemens\" \"44\" \"2017\"",
+        "\"Ontology Generation using Large Language Models\" \"2025\" doi",
+        "\"OntoChat\" \"2024\" doi Zhang"
+      ]
+    }
+  ],
+  "primary_access_events": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1570826817300276",
+      "status": "Full-text open failed; primary indexed excerpts discovered. Replaced by successful author-hosted PDF inspection."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1570826817300124",
+      "status": "Full-text open failed; author-hosted article-in-press PDF subsequently inspected."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1570826819300617",
+      "status": "Final journal full text failed. Author preprint and dataset metadata inspected; access status not upgraded to final text."
+    },
+    {
+      "url": "https://people.bu.edu/carlile/docs/Pragmatic%20View%20of%20Knowledge%20%28Carlile%29.pdf",
+      "status": "Author-hosted full text retrieved. Appraisal handed back to root to avoid duplicate work; excluded from this stream's eight source IDs."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.3233/SW-180293",
+      "status": "Open failed. Publisher-indexed excerpts and institutional bibliographic metadata used for discovery; public journal manuscript later inspected."
+    },
+    {
+      "url": "https://openaccess.city.ac.uk/id/eprint/22959/",
+      "status": "Access-denied page, not article content."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1570826816000159",
+      "status": "Full-text open failed; retained only as access-limited lead."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1570826812000753",
+      "status": "Full-text open failed; ONTOCOM retained only as access-limited lead."
+    },
+    {
+      "url": "https://arxiv.org/html/2403.05921v1",
+      "status": "Relevant full-text sections inspected, RI06-E06."
+    },
+    {
+      "url": "https://arxiv.org/html/2503.05388v1",
+      "status": "Relevant full-text sections inspected, RI06-E05."
+    },
+    {
+      "url": "https://pages.cs.aueb.gr/users/kotidis/Publications/JWS-statoil.pdf",
+      "status": "Relevant full-text sections inspected, RI06-E01."
+    },
+    {
+      "url": "https://pages.aueb.gr/users/kotidis/Publications/JWS-siemens.pdf",
+      "status": "Open failed at this hostname. The cs.aueb.gr author-hosted URL succeeded later."
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/jws-16_5_2.pdf?abstractid=3198977&mirid=1",
+      "status": "Open failed; no ONTOCOM full-text appraisal."
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid%3Ac077fe8d-7517-4a4c-b6a1-a87f517f91d6",
+      "status": "Open failed; Statoil author-hosted PDF already succeeded."
+    },
+    {
+      "url": "https://arxiv.org/html/2612.34915v1",
+      "status": "Referred by root from previous OIBOK evidence watch; primary metadata and relevant full-text sections inspected anew, RI06-E07."
+    },
+    {
+      "url": "https://arxiv.org/html/2612.34453v1",
+      "status": "Referred by root from previous OIBOK evidence watch; primary metadata and relevant full-text sections inspected anew, RI06-E08."
+    },
+    {
+      "url": "https://pages.cs.aueb.gr/users/kotidis/Publications/JWS-siemens.pdf",
+      "status": "Relevant full-text sections inspected, RI06-E02."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971340/",
+      "status": "Browser-check page rather than source content. A subsequent /pdf/ request also returned that page."
+    },
+    {
+      "url": "https://www.semantic-web-journal.org/system/files/swj1568.pdf",
+      "status": "Open failed at .org; corresponding .net journal-hosted manuscript succeeded."
+    },
+    {
+      "url": "https://www.semantic-web-journal.net/system/files/swj1568.pdf",
+      "status": "Public manuscript and relevant full-text sections inspected, RI06-E03; not relabelled as final publisher text."
+    },
+    {
+      "url": "https://openaccess.city.ac.uk/id/eprint/22928/1/swj1568%281%29.pdf",
+      "status": "Access-denied page. Journal-hosted manuscript used instead."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.09529v1",
+      "status": "Open failed for explicit-version PDF URL. Unversioned PDF later succeeded and identified v1 on first page."
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.09529",
+      "status": "Primary abstract and version metadata inspected."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.09529",
+      "status": "Author preprint v1 retrieved; relevant sections inspected, RI06-E04."
+    },
+    {
+      "url": "https://arxiv.org/html/1811.09529v2",
+      "status": "Exploratory HTML URL failed; no v2 exists in the inspected metadata and no claim is made about one."
+    },
+    {
+      "url": "https://data.mendeley.com/datasets/pp6hmfxgfg/1",
+      "status": "Version-1 dataset description and metadata inspected; dataset files not downloaded or executed."
+    }
+  ],
+  "section_find_audit": [
+    {
+      "source_id": "RI06-E01",
+      "patterns": [
+        "7. Evaluation",
+        "6.1.",
+        "participants",
+        "weeks",
+        "cost"
+      ],
+      "note": "First heading pattern did not match; requirements, pilot and cost passages retrieved with later patterns."
+    },
+    {
+      "source_id": "RI06-E02",
+      "patterns": [
+        "6. Evaluation",
+        "three",
+        "6.3.",
+        "7. Discussion",
+        "94"
+      ],
+      "note": "Discussion pattern did not match; §6.1–6.3 passages retrieved. Incidental number match was not used as evidence."
+    },
+    {
+      "source_id": "RI06-E03",
+      "patterns": [
+        "8. User",
+        "3 domain experts",
+        "Limitations",
+        "8.1.",
+        "Ex3 Ex4 Ex5",
+        "Four"
+      ],
+      "note": "Combined table label did not match; participant/design and discussion passages retrieved separately."
+    },
+    {
+      "source_id": "RI06-E04",
+      "patterns": [
+        "6. Discussion",
+        "5. Discussion",
+        "5.1.",
+        "cannot",
+        "131"
+      ],
+      "note": "§5 discussion heading did not match; §6 and §5.1 were located."
+    },
+    {
+      "source_id": "RI06-E05",
+      "patterns": [
+        "9.3 Limitations",
+        "GPT-4o",
+        "5 Evaluation Setup",
+        "adequate"
+      ],
+      "note": "GPT-4o did not match and is not listed among models in this appraisal."
+    },
+    {
+      "source_id": "RI06-E06",
+      "patterns": [
+        "4.1 Experimental",
+        "4.2 Preliminary results",
+        "68",
+        "accuracy"
+      ],
+      "note": "Evaluation and fallible classification passages inspected; incidental citation-number match not used as evidence."
+    },
+    {
+      "source_id": "RI06-E07",
+      "patterns": [
+        "6.3 Limitations",
+        "pre-registered",
+        "C1:"
+      ],
+      "note": "Core claim decisions, individual contrasts and limitations inspected."
+    },
+    {
+      "source_id": "RI06-E08",
+      "patterns": [
+        "7 Evaluation",
+        "not evaluate",
+        "consistency"
+      ],
+      "note": "No 'not evaluate' match; inference boundary is the appraiser's assessment of reported design, not a quotation from the authors."
+    }
+  ],
+  "coverage_limits": [
+    "English-language targeted web discovery only; Scopus, Web of Science and proprietary full-text databases were not searched.",
+    "Primary report claims were appraised without rerunning code, querying industrial databases or independently verifying underlying study data.",
+    "No full text, figures or copyrighted benchmark material is redistributed in these notes.",
+    "Some primary snippets were discoverable where direct opens failed. Only the eight specified successful full-text versions received core appraisals.",
+    "Earlier OIBOK coverage guided two source selections and is disclosed; it does not constitute independent corroboration."
+  ]
+}

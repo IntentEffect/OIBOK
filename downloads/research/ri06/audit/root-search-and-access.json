@@ -1,0 +1,66 @@
+{
+  "queries": [
+    {
+      "query": "Carlile 2002 pragmatic view knowledge boundaries boundary objects new product development pdf 3D representations",
+      "provider": "general-web system2",
+      "date": "2026-12-28",
+      "purpose": "Locate primary qualitative methods and boundary-objects account",
+      "retained_source_ids": [
+        "RI06-R02"
+      ]
+    },
+    {
+      "query": "Gruber 1993 translation approach portable ontology specifications knowledge acquisition pdf",
+      "provider": "general-web system2",
+      "date": "2026-12-28",
+      "purpose": "Locate primary definition and portability limits",
+      "retained_source_ids": [
+        "RI06-R01"
+      ]
+    }
+  ],
+  "coverage": "Selected primary results followed; not a complete search-result census. Direct W3C and Enterprise retrievals cross-check the foundation stream.",
+  "direct_retrievals": [
+    {
+      "url": "https://people.bu.edu/carlile/docs/Pragmatic%20View%20of%20Knowledge%20(Carlile).pdf",
+      "extent": "Introduction, methods pp446-447, boundary-object findings pp451-453; searched 65 and year"
+    },
+    {
+      "url": "https://tomgruber.org/writing/ontolingua-kaj-1993.pdf",
+      "extent": "Introduction, sections2 and4; searched consensus and guaranteed"
+    },
+    {
+      "url": "https://www.w3.org/TR/vocab-org/",
+      "extent": "Overview, scope, roles/posts/reporting; searched intended and does not"
+    },
+    {
+      "url": "https://www.w3.org/TR/shacl/",
+      "extent": "Abstract and document outline; no local validator run"
+    },
+    {
+      "url": "https://www.w3.org/TR/2013/NOTE-prov-implementations-20130430/",
+      "extent": "Introduction/exit criteria, initial implementation list; searched 280"
+    },
+    {
+      "url": "https://maxapress.com/data/article/ker/preview/pdf/S0269888998001088.pdf",
+      "extent": "Evaluation \u00a7\u00a79.3.3 and9.4.3; incidental appendix open not used for claims"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.34915v1",
+      "extent": "Primary version metadata, abstract, introduction; detailed methods/results appraised by delegated stream"
+    },
+    {
+      "url": "https://www.semantic-web-journal.net/system/files/swj1568.pdf",
+      "extent": "Public manuscript metadata, abstract, introduction; detailed studies appraised by delegated stream"
+    },
+    {
+      "url": "https://arxiv.org/html/2503.05388v1",
+      "extent": "Version metadata, abstract, introduction; subset limits appraised by delegated stream"
+    },
+    {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "extent": "Abstract, status and section structure; no exhaustive standard audit"
+    }
+  ],
+  "precision": "Actual query and selected retrieval sequence reconstructed from the session; no wall-clock timestamps or unseen result denominator invented."
+}

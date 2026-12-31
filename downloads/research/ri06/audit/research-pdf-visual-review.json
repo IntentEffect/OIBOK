@@ -1,0 +1,89 @@
+{
+  "review_date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "reviewer": "RI06 integration agent; AI-assisted editorial visual QA",
+  "status": "pass",
+  "scope": {
+    "documents": 3,
+    "total_pages": 18,
+    "method": "Every page was rendered with PyMuPDF at 144 dpi and individually opened for visual inspection at a readable scale. No contact-sheet-only pages.",
+    "render_size_pixels": [
+      1191,
+      1684
+    ],
+    "checks": [
+      "clipping and overflow",
+      "text overlap",
+      "table cell wrapping and continuation",
+      "headings kept with following content",
+      "headers, footers and page numbers",
+      "page orientation and unintended blank pages"
+    ]
+  },
+  "documents": [
+    {
+      "file": "OIBOK-RI06-Critical-Review-v0.1-2026-12-28.pdf",
+      "sha256": "d203cd7605e4c11d57bdcb50ff2eb6a875dfbc9c69099cc1948b1779299a4ef0",
+      "page_count": 8,
+      "status": "pass",
+      "individually_inspected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "observations": [
+        "The representation table continues across pages 2-3 with its header repeated and intact rows.",
+        "The six-question table on page 5 is readable within margins.",
+        "Bibliography entries on pages 7-8 wrap within the body area; the page 7-8 continuation is legible."
+      ],
+      "findings": []
+    },
+    {
+      "file": "OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.pdf",
+      "sha256": "2502614d0711c69806da9cfd76262f0e3550ec1ca8f4ae5d0c3e327a1918985f",
+      "page_count": 5,
+      "status": "pass",
+      "individually_inspected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observations": [
+        "The profile table continues across pages 1-2 with its header repeated and intact rows.",
+        "The dense candidate-concepts table on page 2 and evaluation table on page 4 have readable text and complete cells.",
+        "Long headings and linked phrases wrap cleanly; the last page is complete."
+      ],
+      "findings": []
+    },
+    {
+      "file": "OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.pdf",
+      "sha256": "01cbaeaf32e8d02b5a46599b49717653865f5711b6859dd6811f711735fa9b40",
+      "page_count": 5,
+      "status": "pass",
+      "individually_inspected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observations": [
+        "The hypothesis table on page 1 and integration table on page 4 fit within margins with intact rows.",
+        "Stage headings remain with subsequent text, including the two-line Stage C heading on page 2.",
+        "Page 5 is a short complete final section, with its heading and both paragraphs together."
+      ],
+      "findings": []
+    }
+  ],
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "source_or_pdf_edits_made": false,
+  "limits": "Visual publication QA only. This is not independent human methodological review, empirical validation or an audit of source accuracy."
+}

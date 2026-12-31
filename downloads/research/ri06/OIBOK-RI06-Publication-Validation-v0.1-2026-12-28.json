@@ -1,0 +1,76 @@
+{
+  "initiative": "RI-06",
+  "date": "2026-12-28",
+  "scope": "Publication integrity; not empirical validation or independent human review",
+  "baseline_files_verified": 32,
+  "frozen_protocol_sha256": "dea8f7e96c7220fd0f29e9cd3325452e5ec6e6d22968e9670ab64b884a989465",
+  "appraised_sources": 18,
+  "unresolved_leads": 2,
+  "claims": 12,
+  "optional_record_groups": 16,
+  "null_record_values": 105,
+  "blank_worksheet_rows": 1,
+  "unexecuted_scenarios": 10,
+  "search_log_counts": {
+    "foundation_query_strings": 13,
+    "foundation_search_calls": 5,
+    "empirical_query_strings": 23,
+    "empirical_search_calls": 7,
+    "empirical_access_events": 26,
+    "root_query_strings": 2,
+    "root_search_calls": 1
+  },
+  "search_count_scope": "38 query strings verified in three logs; 12 foundation/empirical calls derived from logged batches. The root log has two queries without batch IDs; its one call is recorded in search-counts.json, not independently derivable.",
+  "research_markdown_copies": [
+    "OIBOK-RI06-Critical-Review-v0.1-2026-12-28.md",
+    "OIBOK-RI06-Representation-Specification-v0.1-2026-12-28.md",
+    "OIBOK-RI06-Study-and-Integration-Plan-v0.1-2026-12-28.md"
+  ],
+  "practitioner_output_fingerprints": 12,
+  "practitioner_qa_sha256": "e5b0270b6e54889b946d1a2bbcdc7fccaa65fdf72bb702e48b7ee2504a52b29b",
+  "inherited_json_row_fields_verified": {
+    "OPEN:source_open_items": 173,
+    "OPEN:integrated_open_questions": 28,
+    "TRACE:integrated_stages": 11,
+    "TRACE:chapters": 9,
+    "TRACE:process_stages": 103,
+    "TRACE:transitions": 14,
+    "TRACE:constructs": 47,
+    "TRACE:propositions": 182,
+    "DIAG:failure_modes": 437,
+    "DIAG:quality_dimensions": 205,
+    "DIAG:indicator_groups": 97,
+    "DIAG:indicators": 253
+  },
+  "inherited_csv_files_verified": {
+    "OPEN": 2,
+    "TRACE": 6,
+    "DIAG": 4
+  },
+  "original_proposition_rows_verified": 182,
+  "final_review_artifact_fingerprints": 59,
+  "final_review_sha256": "b71a540fa262edbd66104af409489d98537208eb97824acfc174dc0241bc3913",
+  "research_pdf_qa": {
+    "documents": 3,
+    "recorded_pages_reviewed": 18,
+    "sha256": "9ccfac351829a0643879b1825ca31f10cde2d70d939ee8680b4592ec4ffbfc07",
+    "scope": "Current PDF fingerprints and recorded QA scope checked; visual inspection is not re-performed by this verifier."
+  },
+  "package": {
+    "status": "not checked",
+    "reason": "--skip-package requested"
+  },
+  "status": "pass",
+  "record_id": "RI06-PUBLICATION-VALIDATION-001",
+  "timezone": "Australia/Sydney",
+  "validation_scope": "Source, records and reviewed-document integrity before final archive assembly. Archive integrity is verified after assembly by the same script without --skip-package; website and deployed commit are checked separately.",
+  "website_gate": {
+    "commands": [
+      "npm run build",
+      "npm run check"
+    ],
+    "workflow": "https://github.com/IntentEffect/OIBOK/actions/workflows/pages.yml",
+    "deployment_manifest": "https://oibok.org/agents/manifest.json",
+    "scope": "Separate build, internal-link, preserved-source and deployment gates; consult the completed workflow for the published commit."
+  }
+}

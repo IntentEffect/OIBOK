@@ -110,5 +110,19 @@
     "kind": "blog-post",
     "version": "Article 1.0",
     "component_version": "1.0"
+  },
+  {
+    "source": "content/blog/when-an-organisational-ontology-helps.md",
+    "path": "/blog/when-an-organisational-ontology-helps/",
+    "title": "When an organisational ontology helps",
+    "description": "Give a representation a specific job, compare feasible alternatives and keep technical validity separate from useful organisational results.",
+    "section": "Blog",
+    "author": "OIBOK",
+    "published": "2026-12-28",
+    "published_at": "2026-12-28T12:00:00Z",
+    "category": "Research and practice",
+    "kind": "blog-post",
+    "version": "Article 1.0",
+    "component_version": "1.0"
   }
 ]

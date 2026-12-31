@@ -202,6 +202,14 @@ for (const page of pages) {
     readingSource = readingSource.replace('## 1. Purpose', `## 1. Purpose\n\n> **Practice implementation, 11 December 2026.** ${learningPractice[page.path]} The [dated implementation record](${learningImplementation}) links Guide 0.7.3, evidence notes 0.8 and workforce pilot 0.2 to the earlier recommendations. These are applications to evaluate; the research-release claims below remain unchanged.`);
   }
 
+  // RI-05 records keep their issued source bytes. Their reading pages link to
+  // the named historical practitioner downloads after the current Guide moves on.
+  if (page.path === '/research/ri-05/') {
+    readingSource = readingSource.replace('[Guide and Companion 0.7.10](/guide/)', '[Guide 0.7.10 PDF (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.10.pdf) and [Working Companion 0.7.10 PDF (archived)](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.pdf)');
+  }
+  if (page.path === '/research/ri-05/publication-record/') {
+    readingSource = readingSource.replace('[Draft 0.7.10](/guide/)', '[Guide 0.7.10 PDF (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.10.pdf), [Working Companion 0.7.10 PDF (archived)](/downloads/guide/OIBOK-Working-Companion-Draft-0.7.10.pdf) and [Silvergum Case Pack 0.7.10 PDF (archived)](/downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.10.pdf)');
+  }
   let content = renderMarkdown(readingSource);
   if (workingResearchRoutes.has(page.path)) {
     const working = workingResearchRoutes.get(page.path);
