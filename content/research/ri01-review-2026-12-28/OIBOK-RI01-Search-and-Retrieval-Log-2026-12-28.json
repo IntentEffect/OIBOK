@@ -1,0 +1,569 @@
+{
+  "review_date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "scope": "Retained exact searches and primary-source retrieval records. Partial historical query logging is explicit; no exhaustive screening flow is claimed.",
+  "foundations": {
+    "review_date": "2026-12-28",
+    "scope": "Targeted searches, plus source opening and selected passage inspection. No database-level exhaustiveness or deduplicated screening count claimed.",
+    "queries": [
+      {
+        "id": "FQ01",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Choo 1996 knowing organization sensemaking knowledge creation decision making full text"
+      },
+      {
+        "id": "FQ02",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Kolbjørnsrud 2024 Designing the Intelligent Organization Six Principles Human AI Collaboration full text"
+      },
+      {
+        "id": "FQ03",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Carlile 2004 transferring translating transforming integrative framework knowledge boundaries pdf"
+      },
+      {
+        "id": "FQ04",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Bechky 2003 Sharing Meaning Across Occupational Communities pdf"
+      },
+      {
+        "id": "FQ05",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "site.informs.org Weick Sutcliffe Obstfeld 2005 Organizing Process Sensemaking"
+      },
+      {
+        "id": "FQ06",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "Okhuysen Bechky 2009 Coordination organizations integrative perspective pdf"
+      },
+      {
+        "id": "FQ07",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "Star Griesemer 1989 Institutional Ecology Translations Boundary Objects journal sage"
+      },
+      {
+        "id": "FQ08",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "Cohen Levinthal 1990 Absorptive Capacity A New Perspective Learning Innovation pdf"
+      },
+      {
+        "id": "FQ09",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Choo Knowing Organization 1996 site:choo.ischool.utoronto.ca"
+      },
+      {
+        "id": "FQ10",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Feldman Pentland 2003 Reconceptualizing organizational routines source flexibility change pdf"
+      },
+      {
+        "id": "FQ11",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Teece 2007 explicating dynamic capabilities pdf microfoundations"
+      },
+      {
+        "id": "FQ12",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Grant 1996 Toward a knowledge based theory of the firm pdf"
+      },
+      {
+        "id": "FQ13",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Crossan Lane White 1999 organizational learning framework intuition institution publisher"
+      },
+      {
+        "id": "FQ14",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "March 1991 exploration exploitation organizational learning pdf Stanford"
+      },
+      {
+        "id": "FQ15",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Raisch Krakowski 2021 Artificial intelligence management automation augmentation paradox full text"
+      },
+      {
+        "id": "FQ16",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "Raisch Fomina Combining Human Artificial Intelligence Hybrid Problem Solving organizations 2024 2025"
+      },
+      {
+        "id": "FQ17",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "\"Choo\" \"1996\" \"knowing\" \"utoronto\" pdf"
+      },
+      {
+        "id": "FQ18",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "\"Coordination in Organizations\" \"Bechky\" filetype:pdf"
+      },
+      {
+        "id": "FQ19",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "\"Combining Human and Artificial Intelligence\" \"Fomina\" \"2025\""
+      },
+      {
+        "id": "FQ20",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "\"Organizational intelligence: A structuration view\""
+      },
+      {
+        "id": "FQ21",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "\"Combining Human and Artificial Intelligence\" \"50\" \"Fomina\""
+      },
+      {
+        "id": "FQ22",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "\"Raisch\" \"Fomina\" \"archive-ouverte\""
+      },
+      {
+        "id": "FQ23",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "\"Cohen\" \"Levinthal\" \"1990\" site:management.wharton.upenn.edu"
+      },
+      {
+        "id": "FQ24",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "\"Huber\" \"1991\" \"Organizational Learning\" \"Contributing\""
+      },
+      {
+        "id": "FQ25",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "site.journals.aom.org \"Combining Human and Artificial Intelligence\" \"50\" \"441\""
+      },
+      {
+        "id": "FQ26",
+        "date": "2026-12-28",
+        "engine": "system1",
+        "query": "site.journals.sagepub.com \"Absorptive Capacity\" \"2393553\""
+      },
+      {
+        "id": "FQ27",
+        "date": "2026-12-28",
+        "engine": "system2",
+        "query": "site.unige.ch \"Raisch\" \"Fomina\" \"2025\" \"441\""
+      }
+    ],
+    "retrieval_notes": [
+      {
+        "source": "Huber (1991)",
+        "doi": "10.1287/orsc.2.1.88",
+        "status": "Candidate not separately appraised",
+        "reason": "Overlapping existing learning foundation; targeted MIT reprint open failed. Not counted among included16."
+      },
+      {
+        "source": "Raisch & Fomina",
+        "status": "Deduplicated early-online and issue publication",
+        "note": "2023 proof header, 2024 online publication, 2025 issue publication are versions of one DOI; count once."
+      },
+      {
+        "source": "Publisher full text",
+        "status": "Some direct opens failed while indexed abstracts were accessible",
+        "note": "Access grades distinguish primary indexed abstract from full paper inspection; no reconstructed methods."
+      }
+    ]
+  },
+  "organisational_ai": {
+    "review_id": "RI-01",
+    "stream": "organisational AI readiness",
+    "date": "2026-12-28",
+    "timezone": "Australia/Sydney",
+    "method": "Targeted web-assisted critical review of named seed articles and complementary organisational studies, using official publisher pages/PDFs and author or institutional repositories. Not a complete database export or PRISMA review.",
+    "engines": "Available web search engines system1 and system2; official-source opens and within-document finds.",
+    "scope": "Organisational readiness, AI capability, AI implementation, value mechanisms and recent orchestration/agentic-workflow proposals.",
+    "inclusion_rules": [
+      "Academic primary publication or author/institution-hosted version; metadata verifiable against primary sources.",
+      "Direct organisational AI-readiness/capability/implementation/value relevance, or close work-practice evidence clarifying a proposed mechanism.",
+      "Reviews included as synthesis sources; their study counts are not treated as independent replications.",
+      "As-of date 28 December 2026; recent 2026 sources required independent primary verification.",
+      "Accessible abstract-only records retained with explicit restricted evidential use."
+    ],
+    "exclusion_rules": [
+      "Earlier chat assertions alone.",
+      "Non-research material used as evidence for academic hypotheses.",
+      "Third-party AI summaries, citation-count aggregators and unverified reposts as the basis of findings.",
+      "Technical benchmark performance alone as evidence of organisational transformation.",
+      "Metadata-only candidates without enough primary content for any claim.",
+      "Duplicate working papers, conference versions and dissertations not counted as separate independent studies without dataset-overlap checking."
+    ],
+    "seed_targets": [
+      {
+        "target": "Jöhnk et al. readiness",
+        "doi": "10.1007/s12599-020-00676-7",
+        "included_id": "ORG01"
+      },
+      {
+        "target": "Mikalef and Gupta organisational AI capability",
+        "doi": "10.1016/j.im.2021.103434",
+        "included_id": "ORG02"
+      },
+      {
+        "target": "Weber et al. inscrutability and data dependency",
+        "doi": "10.1007/s10796-022-10297-y",
+        "included_id": "ORG03"
+      },
+      {
+        "target": "Enholm et al. business value review",
+        "doi": "10.1007/s10796-021-10186-w",
+        "included_id": "ORG04"
+      },
+      {
+        "target": "Mikalef et al. municipalities",
+        "doi": "10.1016/j.giq.2022.101797",
+        "included_id": "ORG05"
+      },
+      {
+        "target": "Lee et al. implementation review",
+        "doi": "10.1016/j.im.2023.103816",
+        "included_id": "ORG06"
+      },
+      {
+        "target": "Ali and Khan readiness review",
+        "doi": "10.1016/j.dsm.2024.09.005",
+        "included_id": "ORG07"
+      },
+      {
+        "target": "Audit recent orchestration claim",
+        "doi": "10.1007/s44163-026-02019-z",
+        "included_id": "ORG08"
+      },
+      {
+        "target": "Audit recent agentic workflow claim",
+        "doi": "10.1016/j.ipm.2026.105410",
+        "included_id": "ORG09"
+      }
+    ],
+    "exact_recoverable_searches": [
+      {
+        "engine": "system1",
+        "query": "\"Examining how AI capabilities can foster\" \"data collection\"",
+        "result": "Authorised Tampere repository PDF found; data/limits verified.",
+        "refs": [
+          "turn633473730search6"
+        ]
+      },
+      {
+        "engine": "system1",
+        "query": "\"How AI capabilities enable business model innovation\" \"interviews\"",
+        "result": "Publisher PDF and 42-interview methods retrieved.",
+        "refs": [
+          "turn633473730search7"
+        ]
+      },
+      {
+        "engine": "system1",
+        "query": "\"Factors influencing readiness for artificial intelligence\" \"methodology\"",
+        "result": "Publisher-hosted SciEngine abstract found; full PDF retrieval did not succeed.",
+        "refs": [
+          "turn633473730search2"
+        ]
+      },
+      {
+        "engine": "system1",
+        "query": "\"When the Machine Meets the Expert\" pdf 16559",
+        "result": "AIS journal record and DOI leads; primary abstract retained.",
+        "refs": [
+          "turn633473730search5"
+        ]
+      },
+      {
+        "engine": "system2",
+        "query": "\"Factors influencing readiness for artificial intelligence\" \"pdf\" \"52\"",
+        "result": "Publisher-hosted abstract and full-text third-party leads; do not substitute unverified mirror.",
+        "refs": [
+          "turn426293024search0"
+        ]
+      },
+      {
+        "engine": "system2",
+        "query": "\"To Engage or Not to Engage\" \"Organization Science\" \"33\"",
+        "result": "Warwick institutional metadata confirms issue; NYU author-hosted full PDF retrieved.",
+        "refs": [
+          "turn426293024search3",
+          "turn426293024search39"
+        ]
+      },
+      {
+        "engine": "system2",
+        "query": "site.misq.umn.edu \"When the Machine Meets the Expert\" \"10.25300\"",
+        "result": "Primary VU metadata returned; DOI verified.",
+        "refs": [
+          "turn977452725search1"
+        ]
+      },
+      {
+        "engine": "system2",
+        "query": "site.sciencedirect.com/science/article/pii/S2666764924000511 \"2025\" \"224\"",
+        "result": "No useful additional result retained from this batch."
+      },
+      {
+        "engine": "system2",
+        "query": "site.sciencedirect.com/science/article/pii/S0306457326008009 \"2026\" \"Rahman\"",
+        "result": "No useful additional result retained from this batch; earlier official preview verifies article."
+      }
+    ],
+    "log_completeness": "This is a recoverable targeted-search/verification log, not a full search transcript. Earlier seed-title/DOI discovery queries preceded context compaction; their exact strings are not reconstructed. All included records retain primary URLs and source refs for verification. No numeric screened/excluded totals or exhaustive coverage are claimed.",
+    "retrieval_notes": [
+      "Springer article HTML repeatedly failed while official content/pdf routes worked for Weber, Enholm and Jonak/Wodecki.",
+      "ScienceDirect intermittently returned error or download-preparation pages. Official indexed PDF or authorised institutional copies were used where available.",
+      "AIS download for van den Broek et al. failed; abstract and VU DOI metadata verified.",
+      "Ali/Khan complete text and Lee complete text were not successfully retrieved.",
+      "Rahman complete article and review appendix not inspected; publisher previews verified."
+    ],
+    "candidate_dispositions": [
+      {
+        "candidate": "Babina et al., Artificial intelligence, firm growth, and product innovation, DOI10.1016/j.jfineco.2023.103745",
+        "decision": "Located primary publisher/university metadata; not fully appraised or included in this stream. Possible separate econometric evidence stream."
+      },
+      {
+        "candidate": "Related van den Broek conference papers and dissertation",
+        "decision": "Not counted separately; potential overlapping ethnographic data."
+      },
+      {
+        "candidate": "Third-party AI summaries, ResearchGate text where authorship/version not established, Scribd and citation aggregation",
+        "decision": "Discovery only; primary sources used for recorded findings."
+      }
+    ],
+    "unresolved": [
+      "Obtain complete texts for ORG06, ORG07, ORG09 and ORG11 before elevating their evidence role.",
+      "Independently audit included-study overlap across reviews before any study-count summary.",
+      "Check study-specific calendar data dates where recorded as not established.",
+      "Verify exact online date for ORG09 if publication-day precision is needed."
+    ]
+  },
+  "empirical": {
+    "review_date": "2026-12-28",
+    "timezone": "Australia/Sydney",
+    "method": "Purposive iterative primary-source discovery, author/publisher verification and targeted full-text appraisal.",
+    "completeness": "This is a retrieval ledger and partial query log. Early discovery-query strings were not exported verbatim before context compaction, so the coverage descriptions below are not asserted to be exact query transcripts. No database hit counts, deduplication totals or exhaustive screening flow are claimed.",
+    "recorded_exact_queries": [
+      {
+        "engine": "system2_search_query",
+        "query": "Shakked Noy Whitney Zhang 2023 adh2586 final pdf 453",
+        "purpose": "Locate final-compatible author full text and reject older n=444 working paper for final numerical claims.",
+        "retained_primary_results": [
+          "https://pubmed.ncbi.nlm.nih.gov/37440646/",
+          "https://economics.mit.edu/people/phd-students/whitney-zhang"
+        ]
+      }
+    ],
+    "earlier_discovery_coverage_not_verbatim_queries": [
+      {
+        "engine": "system2",
+        "topics": [
+          "Vaccaro human-AI meta-analysis",
+          "Brynjolfsson Li Raymond final QJE article",
+          "Dillon shifting work patterns"
+        ]
+      },
+      {
+        "engine": "system2",
+        "topics": [
+          "Dell'Acqua jagged frontier final publication",
+          "Cybernetic Teammate final publication",
+          "Noy Zhang Science"
+        ]
+      },
+      {
+        "engine": "system1",
+        "topics": [
+          "Vaccaro primary full text",
+          "Bucinca cognitive forcing functions",
+          "Doshi Hauser creativity",
+          "METR developer productivity and follow-up"
+        ]
+      },
+      {
+        "engine": "system2",
+        "topics": [
+          "Poursabzi-Sangdeh interpretability",
+          "Dietvorst algorithm aversion",
+          "Logg algorithm appreciation",
+          "Bastani AI learning guardrails"
+        ]
+      }
+    ],
+    "selection_rules": [
+      "Original empirical studies or primary academic reviews relevant to human-AI performance, reliance, diversity or learning.",
+      "Primary publisher, author or university-hosted sources for substantive claims.",
+      "Prefer final journal version; record older manuscript and version differences explicitly.",
+      "Retain negative, null and conditional findings; no selection by whether the source endorses OIBOK.",
+      "Separate professional task studies, student learning studies and older algorithmic-decision experiments.",
+      "Do not count multiple versions of the same study as independent replications."
+    ],
+    "primary_retrievals": [
+      {
+        "record": "EMP01",
+        "url": "https://arxiv.org/html/2405.06087v2",
+        "type": "Author full text",
+        "status": "Accessible; publisher/PMC routes were intermittently unavailable"
+      },
+      {
+        "record": "EMP02",
+        "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "type": "Publisher final article",
+        "status": "Accessible via publisher Silverchair redirect"
+      },
+      {
+        "record": "EMP03",
+        "url": "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf",
+        "type": "Final publisher PDF at university host",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP04",
+        "url": "https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf",
+        "type": "Final publisher PDF at author host",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP05",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20250275",
+        "type": "Publisher metadata and abstract",
+        "status": "Forthcoming; members-only preview not accessed"
+      },
+      {
+        "record": "EMP05",
+        "url": "https://arxiv.org/html/2504.11436v4",
+        "type": "Current author manuscript",
+        "status": "Accessible. Retrieved 2026-12-28: version banner 2025-11-13; displayed manuscript date 2026-08-24. Date discrepancy unresolved. Estimates and exposure inspected in displayed text; no immutable historical-snapshot claim."
+      },
+      {
+        "record": "EMP06",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/",
+        "type": "Published bibliographic record and abstract",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP06",
+        "url": "https://shakkednoy.com/Noy%20Zhang%20NBER%20SI.pdf",
+        "type": "Author manuscript linked by MIT author page",
+        "status": "Accessible; final-compatible n=453, dates and methods inspected"
+      },
+      {
+        "record": "EMP07",
+        "url": "https://www.science.org/doi/10.1126/sciadv.adn5290",
+        "type": "Publisher article",
+        "status": "Full text accessible through https://spj.science.org/doi/10.1126/sciadv.adn5290"
+      },
+      {
+        "record": "EMP08",
+        "url": "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca21trust.pdf",
+        "type": "Author-hosted publisher PDF",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP09",
+        "url": "https://arxiv.org/html/2507.09089v1",
+        "type": "Preprint",
+        "status": "Accessible; attempted v3 URL unavailable, no v3 content assumed"
+      },
+      {
+        "record": "EMP10",
+        "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+        "type": "Primary research-team update",
+        "status": "Accessible; not peer-reviewed or counted as independent academic paper"
+      },
+      {
+        "record": "EMP11",
+        "url": "https://arxiv.org/pdf/1802.07810",
+        "type": "Author v5 full text",
+        "status": "Accessible PDF; HTML version route unavailable"
+      },
+      {
+        "record": "EMP12",
+        "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/20-Dietvorst-Simmons-Massey-2015.pdf",
+        "type": "University-hosted final PDF",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP13",
+        "url": "https://www.jennlogg.com/uploads/2/8/9/2/2892148/algorithm_appreciation__logg_minson_moore_2019_.pdf",
+        "type": "Author-hosted final PDF",
+        "status": "Accessible"
+      },
+      {
+        "record": "EMP14",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+        "type": "Publisher full article",
+        "status": "Accessible; author affiliation correction also inspected"
+      },
+      {
+        "record": "EMP14",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2518204122",
+        "type": "Publisher correction",
+        "status": "Accessible; affiliation only"
+      }
+    ],
+    "version_exclusions": [
+      {
+        "study": "EMP02",
+        "excluded_for_final_numbers": "Early NBER working-paper 5,179 agents/+14%",
+        "reason": "Final QJE uses 5,172/+15%."
+      },
+      {
+        "study": "EMP04",
+        "excluded_for_final_numbers": "2025 working-paper n=776",
+        "reason": "Final 2026 journal paper analyses 791."
+      },
+      {
+        "study": "EMP05",
+        "excluded_for_current_numbers": "arXiv v3 July 2025 31%/3.6h summary",
+        "reason": "Different version/exposure specification; current v4 and forthcoming abstract give approximately two hours for induced users."
+      },
+      {
+        "study": "EMP06",
+        "excluded_for_final_numbers": "MIT March 2023 n=444 working paper",
+        "reason": "Final published record and linked later author manuscript use 453."
+      }
+    ]
+  },
+  "root_verifications": {
+    "exact_queries": [
+      {
+        "engine": "system1_search_query",
+        "query": "site.sciencedirect.com/science/article/pii/S0378720621000082 \"inter-departmental\" \"change\""
+      },
+      {
+        "engine": "system1_search_query",
+        "query": "site.link.springer.com \"Ready or Not, AI Comes\" \"18\""
+      }
+    ],
+    "key_direct_opens": [
+      "https://pubsonline.informs.org/doi/10.1287/orsc.2022.16738",
+      "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+      "https://www.aeaweb.org/articles?id=10.1257/aeri.20250275",
+      "https://www.shirishsundaresan.com/research",
+      "https://arxiv.org/html/2504.11436v4",
+      "https://arxiv.org/html/2405.06087v2",
+      "https://cmr.berkeley.edu/assets/documents/promo/kolbjornsrud-2023-designing-the-intelligent-organization-six-principles-for-human-ai-collaboration.pdf"
+    ],
+    "website_check": "https://oibok.org failed in web retrieval but loaded in the connected browser. Homepage showed Guide0.7.5 and validation caveats. GitHub pinned-source inspection supports detailed audit.",
+    "screening_note": "Direct title/DOI checks plus targeted discovery. These entries do not reconstruct every exploratory query or opened link."
+  }
+}

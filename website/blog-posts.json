@@ -96,5 +96,19 @@
     "kind": "blog-post",
     "version": "Article 1.0",
     "component_version": "1.0"
+  },
+  {
+    "source": "content/blog/organisational-intelligence-and-ai-transformation.md",
+    "path": "/blog/organisational-intelligence-and-ai-transformation/",
+    "title": "Organisational intelligence and the work of AI transformation",
+    "description": "What academic research supports about the organisational conditions for AI transformation, and what OIBOK still needs to test.",
+    "section": "Blog",
+    "author": "Clayton Read",
+    "published": "2026-12-28",
+    "published_at": "2026-12-28T03:48:08Z",
+    "category": "AI and organisations",
+    "kind": "blog-post",
+    "version": "Article 1.0",
+    "component_version": "1.0"
   }
 ]
