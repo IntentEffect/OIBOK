@@ -1,5 +1,15 @@
 # Versions and corrections
 
+## Practice Library and readiness playbook, prepared 1 January 2027
+
+- Prepare [Practice Library draft 0.1](/practice/) as the practical entry point, linking the existing Companion, Toolkit and Guide.
+- Prepare the complete [readiness playbook](/practice/readiness/), facilitation guidance, an original fictional Wattle Service Centre case and an editable worksheet. Reuse existing evidence, decision and outcome records.
+- Prepare the [editorial standard](/practice/editorial-standard/), development programme, evidence notes and [usability review](/practice/review/). Later playbooks remain proposed work.
+- Register the new resources in navigation, search, Markdown downloads and the agent source catalogue. Agent guide 0.5 adds the practical route.
+- Preserve Guide, Working Companion and Silvergum 0.7.15, research release 1.0, existing toolkit editions and earlier fictional observations.
+
+[Implementation scope, checks and current status](/practice/implementation-record/). These are prepared draft resources; this entry does not establish deployment, independent human review or field effectiveness.
+
 ## Connected readers, Companion activities and focused review | 31 December 2026
 
 - Refresh the reading path prepared in PR #27 against the current publication, with Guide, Companion, Evidence, Contribute and About navigation, responsive reader layouts and printable activity records.

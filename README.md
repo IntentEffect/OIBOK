@@ -10,6 +10,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 ## Read and use
 
+- [Start with a practical playbook](https://oibok.org/practice/).
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–5](https://oibok.org/knowledge/#reader-editions).
 - [Choose a practical Companion activity](https://oibok.org/companion/).
@@ -32,9 +33,11 @@ Give your assistant the [agent instructions](https://oibok.org/agents/instructio
 - [Discover the sources through llms.txt](https://oibok.org/llms.txt).
 - [Read the source catalogue](https://oibok.org/agents/manifest.json) for document URLs, versions, content hashes and deployment commit.
 
-Agent guidance 0.4 is a website and practice addition. It does not change the OIBOK 1.0 research release. Publishing these resources does not grant agents organisational authority or guarantee automatic discovery by every assistant.
+Agent guidance 0.5 is a website and practice addition. It does not change the OIBOK 1.0 research release. Publishing these resources does not grant agents organisational authority or guarantee automatic discovery by every assistant.
 
 ## Publication status
+
+**Practice Library and readiness pack draft 0.1, prepared 1 January 2027**, add a problem-led entry, a complete readiness playbook, facilitation guidance, an original fictional worked example, editable records and an exploratory usability review. The [implementation record](https://oibok.org/practice/implementation-record/) identifies actual checks and publication state. Independent human review and field evaluation remain pending. Guide and Working Companion 0.7.15 and the research baseline retain their versions.
 
 **Guide 0.7.15, Working Companion 0.7.15, Silvergum case pack 0.7.15, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
@@ -83,6 +86,7 @@ The **28 December 2026 RI-03 update** publishes the [decision effectiveness revi
 | `content/knowledge/` | Authoritative research chapters and reader introduction |
 | `content/research/` | Research registers, release records and reader guidance |
 | `content/tools/` | Practical toolkit guides and overview |
+| `content/practice/` | Problem-led playbooks, facilitation, worked examples and usability review |
 | `content/guide/` | Draft practitioner Guide, Working Companion and download introduction |
 | `content/model/` | Draft interactive model introduction and complete readable reference |
 | `content/diagrams/` | Draft diagram collection, readable explanations and source mappings |
@@ -116,7 +120,7 @@ python3 -m http.server 8000 --directory dist
 
 The check verifies internal page/download links and footnote anchors, one main heading per page, attribution, source-byte integrity, search-index destinations and agent source catalogue integrity.
 
-The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes the source registered at `/for-agents/` (currently `content/agents/instructions-opportunity-selection.md`) at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
+The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes the source registered at `/for-agents/` (currently `content/agents/instructions-practice.md`) at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
 
 Draft resources carry `draft-for-practitioner-review` in the source catalogue and a visible draft notice on their pages. The model's full readable reference provides the same practical detail without requiring JavaScript.
 

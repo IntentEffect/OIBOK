@@ -1,0 +1,79 @@
+{
+  "edition": "0.1",
+  "date": "2027-01-01",
+  "status": "draft-for-practitioner-review",
+  "sources": [
+    {
+      "path": "content/practice/editorial-standard.md",
+      "sha256": "6570d341a62eea8afe2d0de6b480f8fac70a0be4f81111784a337ed69b1e5ac7"
+    },
+    {
+      "path": "content/practice/implementation-record.md",
+      "sha256": "6ce0bfb7e0a30829a0cf67993f27325468f8733e72fa1d9455e5367541e459b4"
+    },
+    {
+      "path": "content/practice/index.md",
+      "sha256": "0aaf4eee71a69afffa61a3ee68b337431eb02b4d4c330d9354a7833de2596d2a"
+    },
+    {
+      "path": "content/practice/programme.md",
+      "sha256": "e7418f305e1f68d642995e4522e41bcbce5101b2e9c01f2db17901b4ed72062d"
+    },
+    {
+      "path": "content/practice/readiness-evidence.md",
+      "sha256": "0b33446a30d36854db4f444085f1fe55f655242dc1573d406b16c0806f8db1e2"
+    },
+    {
+      "path": "content/practice/readiness-facilitation.md",
+      "sha256": "a4f2322684778554f0eddf9e443eb2d994324ccf290f545c97f9f67b1961a2e3"
+    },
+    {
+      "path": "content/practice/readiness-worked-example.md",
+      "sha256": "f0ac29bc2b35a81f79e4cdf1f4f767b99c8fec8dc4e862f7219b1deec5a27e2c"
+    },
+    {
+      "path": "content/practice/readiness-worksheet.md",
+      "sha256": "9d4d2c2cdddafdef861bd01721875ea879508fcc69bc955ed65e4de8b3875c80"
+    },
+    {
+      "path": "content/practice/readiness.md",
+      "sha256": "8f046aa5d693a25cfaf48c9bb155bbb5d254db3c9b152fe50a35a6562402596b"
+    },
+    {
+      "path": "content/practice/review.md",
+      "sha256": "3d32f5c4d0f203a0fd99c3645fc56f4128c5939371e70e8c7f38e2a78a1c4f40"
+    }
+  ],
+  "generated": [
+    {
+      "path": "downloads/practice/readiness/OIBOK-Practice-Review-Record-v0.1.md",
+      "sha256": "6d6ff6bd51d66bbeb3cc6d21ed355f0f82cdd535682e226add109c9e10014794"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.docx",
+      "sha256": "7c5ba849d4136cc8e4dcea21d86d1d9d5035673d33a09015ab5c0d52ed536a98"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.md",
+      "sha256": "908f86c5d9bd557615c27013cad4faca593939d574c85c99fc11d45ba97552b8"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.pdf",
+      "sha256": "78e45ddab63c457536a9334c31d0a7f1e11fe2caf9515ccb222285ad0e217e7d"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.docx",
+      "sha256": "055122c8fae609102ad476436a8cd3c3b62d473cd8558ea6012558540fe24ec1"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.md",
+      "sha256": "7f191a9e0679e8fa01c7c04c613a78e509874062d32ab44819a9d67bad74bf98"
+    },
+    {
+      "path": "downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.pdf",
+      "sha256": "f042e2c0192d73167c45176a1f7219997c793840db1e8b161f0cc45690383b3e"
+    }
+  ],
+  "pdf": "PDFs are rendered separately from the final DOCX and visually inspected before release. This manifest records file identity, not a validation result.",
+  "limits": "Document generation is not independent practitioner review, usability evidence or field validation."
+}

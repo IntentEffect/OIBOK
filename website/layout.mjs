@@ -6,7 +6,7 @@ const escape = (value = '') => String(value).replace(/[&<>"']/g, (character) => 
 
 const links = [
   ['guide', 'Guide', '/guide/'],
-  ['companion', 'Companion', '/companion/'],
+  ['practice', 'Practice', '/practice/'],
   ['evidence', 'Evidence', '/research/'],
   ['contribute', 'Contribute', '/contribute/'],
   ['about', 'About', '/about/'],
@@ -31,12 +31,13 @@ export function renderLayout({ title, description = '', content, basePath = '', 
   const isModel = kind === 'interactive-model';
   const isDiagram = kind === 'practice-diagram' || kind === 'diagram-index';
   const isReader = kind === 'reader-chapter';
-  const isPractice = kind === 'companion-practice';
-  const isReviewWorksheet = kind === 'review-worksheet';
-  const isWorksheet = kind === 'companion-worksheet' || isReviewWorksheet;
+  const isPlaybook = ['practice-index', 'practice-playbook', 'practice-facilitation', 'practice-example'].includes(kind);
+  const isPractice = kind === 'companion-practice' || isPlaybook;
+  const isReviewWorksheet = kind === 'review-worksheet' || kind === 'practice-review-worksheet';
+  const isWorksheet = kind === 'companion-worksheet' || kind === 'practice-worksheet' || isReviewWorksheet;
   const isDraft = status === 'draft-for-practitioner-review';
   const sectionKey = String(section).toLowerCase().replace(/\s+/g, '-');
-  const navigationKey = kind === 'working-companion' ? 'companion' : ({knowledge:'guide', tools:'companion', research:'evidence', blog:'evidence'})[sectionKey] || sectionKey;
+  const navigationKey = kind === 'working-companion' ? 'practice' : ({knowledge:'guide', companion:'practice', tools:'practice', research:'evidence', blog:'evidence'})[sectionKey] || sectionKey;
   const sectionLabel = links.find(([key]) => key === sectionKey)?.[1] || ({methodology:'Research methodology', governance:'Governance', licensing:'Licensing', releases:'Versions and corrections', search:'Search', agents:'For agents', 'for-agents':'For agents'})[sectionKey] || section;
   const markdownPath = String(markdown);
   const markdownHref = /^https?:\/\//.test(markdownPath) || (basePath && markdownPath.startsWith(`${basePath}/`)) ? markdownPath : url(markdownPath.startsWith('/') ? markdownPath : `/${markdownPath}`);
@@ -54,7 +55,7 @@ export function renderLayout({ title, description = '', content, basePath = '', 
   const editorialByline = (isReader || isPractice || isWorksheet) && author ? `<span>By ${escape(author)}</span>` : '';
   const configuredActions = resource_links.map(({path, label, primary = false, download = false}) => `<a${primary ? ' class="button"' : ''} href="${escape(url(path))}"${download ? ' download' : ''}>${escape(label)}</a>`).join('');
   const resourceActions = isReader ? `<nav class="resource-actions" aria-label="Read and apply this chapter"><a href="${url('/knowledge/#reader-editions')}">All reader chapters</a>${configuredActions}</nav>` : isPractice && configuredActions ? `<nav class="resource-actions" aria-label="Activity resources">${configuredActions}</nav>` : isWorksheet ? `<div class="resource-actions"><button type="button" class="button" data-print-worksheet hidden>${isReviewWorksheet ? 'Print record' : 'Print worksheet'}</button>${configuredActions}</div>` : '';
-  const kindLabel = isReader ? 'Research chapter · Reader edition' : isPractice ? 'Companion · Practical activity' : isReviewWorksheet ? 'Research · Blank review record' : isWorksheet ? 'Companion · Blank worksheet' : '';
+  const kindLabel = isReader ? 'Research chapter · Reader edition' : isPlaybook ? 'Practice Library' : isPractice ? 'Companion · Practical activity' : isReviewWorksheet ? (sectionKey === 'practice' ? 'Practice Library · Blank review record' : 'Research · Blank review record') : isWorksheet ? (sectionKey === 'practice' ? 'Practice Library · Blank worksheet' : 'Companion · Blank worksheet') : '';
   const metadata = (!isBlogPost && version) || sourceUrl || blogMetadata ? `<div class="page-meta${isBlogPost ? ' blog-post-meta' : ''}">${blogMetadata}${editorialByline}${!isBlogPost && version ? `<span>${escape(version)}</span>` : ''}${sourceUrl ? `<a href="${escape(sourceUrl)}">View source ${arrow}</a>` : ''}</div>` : '';
   const breadcrumb = isBlogPost ? `<a href="${url('/')}">OIBOK</a><span aria-hidden="true">/</span><a href="${url('/blog/')}">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Article</span>` : `<a href="${url('/')}">OIBOK</a><span aria-hidden="true">/</span><span>${escape(sectionLabel || 'Publication')}</span>`;
   const blogFooter = isBlogPost ? `<nav class="blog-post-footer" aria-label="More from OIBOK"><a class="blog-all-link" href="${url('/blog/')}">All articles</a><div><a href="${url('/methodology/')}">Research methodology</a><a href="${url('/licensing/')}">Licensing and attribution</a></div></nav>` : '';
@@ -105,7 +106,7 @@ export function renderLayout({ title, description = '', content, basePath = '', 
     ${isHome ? content : `<div class="page-header"><nav class="breadcrumb" aria-label="Breadcrumb">${breadcrumb}</nav>${kindLabel ? `<p class="page-kind-label">${kindLabel}</p>` : ''}<h1>${escape(title)}</h1>${description ? `<p class="page-introduction">${escape(description)}</p>` : ''}${metadata}${resourceActions}</div><div class="reading-layout${tocHtml ? ' has-toc' : ''}">${tocHtml}<article class="prose">${draftNote}${searchPanel}${content}${blogFooter}${citation}</article></div>`}
   </main>
   <footer class="site-footer">
-    <div class="footer-top"><div><a class="brand footer-brand" href="${url('/')}">OIBOK<span class="brand-dot" aria-hidden="true">.</span></a><p class="footer-title">Organisation Intelligence<br>Body of Knowledge<br><a href="mailto:info@oibok.org">info@oibok.org</a></p></div><nav aria-label="Publication information"><a href="${url('/about/')}">About OIBOK</a><a href="${url('/knowledge/')}">Research chapters</a><a href="${url('/tools/')}">Tools and downloads</a><a href="${url('/blog/')}">Blog</a><a href="${url('/methodology/#how-ai-was-used-to-develop-oibok')}">Research methods and AI use</a><a href="${url('/governance/')}">Governance</a><a href="${url('/releases/')}">Versions and corrections</a><a href="${url('/licensing/')}">Licensing and attribution</a><a href="${url('/for-agents/')}">For agents</a>${isHome ? '' : `<a class="github-link footer-github-link" href="${repositoryUrl}">${githubIcon}<span>GitHub</span> ${arrow}</a>`}</nav></div>
+    <div class="footer-top"><div><a class="brand footer-brand" href="${url('/')}">OIBOK<span class="brand-dot" aria-hidden="true">.</span></a><p class="footer-title">Organisation Intelligence<br>Body of Knowledge<br><a href="mailto:info@oibok.org">info@oibok.org</a></p></div><nav aria-label="Publication information"><a href="${url('/about/')}">About OIBOK</a><a href="${url('/knowledge/')}">Research chapters</a><a href="${url('/practice/')}">Practice Library</a><a href="${url('/companion/')}">Companion activities</a><a href="${url('/tools/')}">Tools and downloads</a><a href="${url('/blog/')}">Blog</a><a href="${url('/methodology/#how-ai-was-used-to-develop-oibok')}">Research methods and AI use</a><a href="${url('/governance/')}">Governance</a><a href="${url('/releases/')}">Versions and corrections</a><a href="${url('/licensing/')}">Licensing and attribution</a><a href="${url('/for-agents/')}">For agents</a>${isHome ? '' : `<a class="github-link footer-github-link" href="${repositoryUrl}">${githubIcon}<span>GitHub</span> ${arrow}</a>`}</nav></div>
     <div class="footer-bottom">
       <div class="community-credit"><p>Created by ${publicationCreatorLink}. <a href="${url('/contribute/')}">Contributions welcome.</a></p></div>
       <div class="licence-credit"><a class="licence-badge" rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/" title="Creative Commons Attribution-ShareAlike 4.0 International"><img src="${url('/assets/cc-by-sa.svg')}" alt="Creative Commons Attribution-ShareAlike 4.0" width="88" height="31"></a></div>

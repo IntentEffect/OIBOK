@@ -1,5 +1,201 @@
 [
   {
+    "source": "content/practice/index.md",
+    "path": "/practice/",
+    "title": "OIBOK Practice Library",
+    "description": "Choose a practical route for a real work problem, with preparation, worked examples and a decision to take forward.",
+    "section": "Practice",
+    "kind": "practice-index",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Start the readiness playbook",
+        "path": "/practice/readiness/",
+        "primary": true
+      },
+      {
+        "label": "Browse Companion activities",
+        "path": "/companion/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/editorial-standard.md",
+    "path": "/practice/editorial-standard/",
+    "title": "How OIBOK playbooks are prepared",
+    "description": "The practical structure, evidence boundaries and usability checks expected of an OIBOK playbook.",
+    "section": "Practice",
+    "kind": "practice-reference",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "content/practice/programme.md",
+    "path": "/practice/programme/",
+    "title": "Practical application programme",
+    "description": "The first practice release and the proposed sequence for later playbooks, diagnostics and learning resources.",
+    "section": "Practice",
+    "kind": "practice-reference",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "content/practice/readiness.md",
+    "path": "/practice/readiness/",
+    "title": "Assess readiness for a proposed change",
+    "description": "Examine the work, evidence, responsibilities and capacity needed for a particular commitment.",
+    "section": "Practice",
+    "kind": "practice-playbook",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Open the worksheet",
+        "path": "/practice/readiness/worksheet/",
+        "primary": true
+      },
+      {
+        "label": "Download the practice pack",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Practice-Pack-v0.1.pdf",
+        "download": true
+      },
+      {
+        "label": "Worked example",
+        "path": "/practice/readiness/worked-example/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/readiness-facilitation.md",
+    "path": "/practice/readiness/facilitation/",
+    "title": "Facilitate a readiness review",
+    "description": "Prepare the people and records, guide the discussion and leave with specific evidence checks and accountable next actions.",
+    "section": "Practice",
+    "kind": "practice-facilitation",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Open the worksheet",
+        "path": "/practice/readiness/worksheet/",
+        "primary": true
+      },
+      {
+        "label": "Read the playbook",
+        "path": "/practice/readiness/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/readiness-worked-example.md",
+    "path": "/practice/readiness/worked-example/",
+    "title": "Readiness review: Wattle Service Centre",
+    "description": "Follow an original fictional evidence packet into a bounded recommendation and a conditional next decision.",
+    "section": "Practice",
+    "kind": "practice-example",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Read the playbook",
+        "path": "/practice/readiness/",
+        "primary": true
+      },
+      {
+        "label": "Try the blank worksheet",
+        "path": "/practice/readiness/worksheet/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/readiness-worksheet.md",
+    "path": "/practice/readiness/worksheet/",
+    "title": "Readiness worksheet",
+    "description": "Record the decision, required conditions, evidence, unresolved questions, owners and follow-up within your existing case record.",
+    "section": "Practice",
+    "kind": "practice-worksheet",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Download editable Word",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.docx",
+        "download": true
+      },
+      {
+        "label": "Download Markdown",
+        "path": "/downloads/practice/readiness/OIBOK-Readiness-Worksheet-v0.1.md",
+        "download": true
+      },
+      {
+        "label": "Facilitator guide",
+        "path": "/practice/readiness/facilitation/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/readiness-evidence.md",
+    "path": "/practice/readiness/evidence/",
+    "title": "Readiness practice: evidence and design notes",
+    "description": "Inspect the primary sources, OIBOK connections and limits behind the proposed readiness practice.",
+    "section": "Practice",
+    "kind": "practice-reference",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "content/practice/review.md",
+    "path": "/practice/review/",
+    "title": "Review the readiness playbook",
+    "description": "Record independent use, points of difficulty, decision interpretation and the effort added by the practice resource.",
+    "section": "Practice",
+    "kind": "practice-review-worksheet",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Download editable Markdown",
+        "path": "/downloads/practice/readiness/OIBOK-Practice-Review-Record-v0.1.md",
+        "download": true
+      },
+      {
+        "label": "Read the playbook",
+        "path": "/practice/readiness/"
+      }
+    ]
+  },
+  {
+    "source": "content/practice/implementation-record.md",
+    "path": "/practice/implementation-record/",
+    "title": "Practice Library: implementation record",
+    "description": "The prepared scope, integration decisions, actual checks and outstanding review for the first practice edition.",
+    "section": "Practice",
+    "kind": "practice-reference",
+    "version": "Practice draft 0.1, 1 January 2027",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
     "source": "content/guide/index.md",
     "path": "/guide/",
     "title": "OIBOK Guide (draft 0.7.15)",
@@ -216,13 +412,13 @@
     "kind": "blog-index"
   },
   {
-    "source": "content/agents/instructions-opportunity-selection.md",
+    "source": "content/agents/instructions-practice.md",
     "path": "/for-agents/",
     "title": "Use the OIBOK with your AI assistant or agent",
     "description": "Apply the OIBOK to an organisational question with a starter prompt, source guidance and a practical working method.",
     "section": "Agents",
-    "version": "Agent guide 0.4",
-    "component_version": "0.4"
+    "version": "Agent guide 0.5",
+    "component_version": "0.5"
   },
   {
     "source": "CHANGELOG.md",
@@ -1842,7 +2038,7 @@
     "description": "Practical activities, editable records and worked examples for examining one piece of work.",
     "section": "Companion",
     "kind": "companion-index",
-    "version": "Editorial collection · 31 December 2026"
+    "version": "Editorial collection, 1 January 2027"
   },
   {
     "source": "content/knowledge/decision-and-authority-reader.md",

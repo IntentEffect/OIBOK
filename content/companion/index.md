@@ -4,6 +4,12 @@ Use a practical activity to examine one piece of work, record what you find and 
 
 The Companion brings together facilitated activities, editable records and worked examples. These are proposed practices for local evaluation. A completed worksheet records your thinking; it does not establish that a change will help.
 
+## Follow a complete playbook
+
+The [Practice Library](/practice/) provides a problem-led route through preparation, evidence, a worked example and a usable decision record. Start with the [readiness playbook](/practice/readiness/) when you need to examine whether a proposed change can operate under specified conditions. Its [facilitator guide](/practice/readiness/facilitation/) and [worksheet](/practice/readiness/worksheet/) reuse existing OIBOK records.
+
+The readiness pack is **draft 0.1, dated 1 January 2027**, for practitioner review. The focused activities below remain available when they better fit your question.
+
 ## Start with one decision
 
 **Who can make the commitment, and what still needs to be resolved?**
