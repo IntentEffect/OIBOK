@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "amendments": [
+    {
+      "amendment_id": "RI07-B01",
+      "title": "Chapter 1: qualify the arrowed process",
+      "baseline_filename": "Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "original": "Project OI currently represents the process as:",
+      "replacement": "Project OI currently uses the following analytic representation. The arrowed diagrams in this chapter distinguish functions to inspect; their ordering is a working representation of dependencies. Existing interpretations also shape what is noticed, while action and outcome evidence can redirect attention. Orientation may already be embedded in routines, roles and experience, so an episode need not involve separate, explicit deliberation at every step.\n\nThe representation is:",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B02",
+      "title": "Chapter 1: bound the practical treatment of dissent",
+      "baseline_filename": "Project-OI-BOK-001-Signals-and-Attention-v0.3.md",
+      "original": "The system should provide pathways for challenging suppression, priority and interpretation.",
+      "replacement": "The system should provide pathways for challenging suppression, priority and interpretation.\n\nMaterial alternatives should retain their supporting evidence, assumptions and implications for action. Participation and speaking opportunities require attention to role, status and access. Preserving disagreement does not assign equal evidential weight to every account or require indefinite deliberation; decisions still need proportionate review, explicit authority and conditions for reopening the interpretation.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B03",
+      "title": "Chapter 2: identify diagrams as recursive analytic views",
+      "baseline_filename": "Project-OI-BOK-002-Organisational-Context-v0.4.md",
+      "original": "Context is the layer through which a signal becomes part of organisational orientation.",
+      "replacement": "Context contributes to how a signal becomes part of organisational orientation. The diagrams in §§1 and 16 distinguish activities for analysis and design. Interpretation can change what context is sought, and action can generate evidence that changes both context and orientation. Activities may therefore recur, overlap or draw on previously established understanding.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B04",
+      "title": "Chapter 2: separate plausible interpretation from evidential adequacy",
+      "baseline_filename": "Project-OI-BOK-002-Organisational-Context-v0.4.md",
+      "original": "It should preserve both:\n\n- the conditions and evidence available;\n- and the account formed from them.",
+      "replacement": "It should preserve both:\n\n- the conditions and evidence available;\n- and the account formed from them.\n\nAn account can be coherent, widely accepted and capable of guiding action while remaining wrong or incomplete. Its adequacy should therefore be examined against task-relevant evidence and subsequent observations, with the reference standard, uncertainties and unresolved disagreements made visible. In contested organisational situations, expert judgement and outcome criteria may themselves require challenge; neither consensus nor a plausible narrative establishes accuracy by itself.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B05",
+      "title": "Chapter 5: make compatible and complementary understanding explicit",
+      "baseline_filename": "Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "original": "It does not require identical beliefs or complete consensus.",
+      "replacement": "It does not require identical beliefs or complete consensus.\n\nRelevant understanding may be compatible and complementary across roles. Contributors can retain different expertise and local interpretations while understanding critical dependencies and knowing whose expertise to seek. Assessment should distinguish agreement, the adequacy of the underlying account and the ability to coordinate. A common description can conceal a shared mistake; different descriptions can still support effective interdependent work.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B06",
+      "title": "Chapter 5: qualify the implicit-coordination claim",
+      "baseline_filename": "Project-OI-BOK-005-Coordination-and-Collective-Action-v0.3.md",
+      "original": "Implicit coordination can reduce communication overhead.\n\nIt depends on sufficient accuracy and shared experience.",
+      "replacement": "Implicit coordination may reduce the need for explicit requests where members can anticipate relevant needs and actions. Its usefulness depends on the task and the adequacy of those expectations, and changes in circumstances may require explicit checking and repair.\n\nRelated team cognition research distinguishes similarity, accuracy and access to complementary expertise. Associations with team performance do not establish that one common mental model or shared experience is necessary for every coordination setting, or that a team-level result demonstrates organisational intelligence.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B07",
+      "title": "Chapter 10: add an adequacy boundary to orientation",
+      "baseline_filename": "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+      "original": "It is sufficient alignment concerning:\n\n- the situation;\n- its significance;\n- uncertainty;\n- constraints;\n- and response conditions.",
+      "replacement": "It is sufficient alignment concerning:\n\n- the situation;\n- its significance;\n- uncertainty;\n- constraints;\n- and response conditions.\n\nSufficiency is relative to a bounded response and its consequences. Roles may require compatible or complementary understandings while retaining material disagreement. Agreement, interpretive adequacy and coordination should be examined separately: a coherent shared account can still be wrong. Any assessment should state its evidence, reference criteria, time horizon and unresolved challenges; no universal orientation score follows from this working definition.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B08",
+      "title": "Chapter 10: correct comparator boundaries",
+      "baseline_filename": "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+      "original": "| Sensemaking | Construction of meaning under ambiguity | Sensemaking contributes to Orient but does not include the complete response and improvement loop |\n| Knowing Organisation | Sensemaking, knowledge creation and decision | OI extends through coordination, execution, outcome feedback and capability change |",
+      "replacement": "| Sensemaking | Recursive construction of meaning in relation to action, identity, interaction and circumstances | Contributes across orientation, action and subsequent reinterpretation. Its relationship with learning and change is established territory; Project OI's proposed transition evidence and operationalisation require comparative testing. |\n| Knowing Organisation | Integration of sensemaking, knowledge creation and decision-making | A close established integrative alternative. Project OI's proposed treatment of authority, coordination and outcome-to-capability traceability must demonstrate useful additional explanation or practical value. |\n| Organisations as interpretation systems | Organisational interpretation shaped by beliefs about the environment and the organisation's engagement with it | Offers an alternative explanation of differences in scanning and interpretation. The breadth of an OI map does not establish superiority over this account. |",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    },
+    {
+      "amendment_id": "RI07-B09",
+      "title": "Chapter 10: remove an established-gap implication",
+      "baseline_filename": "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+      "original": "### 17.3 Distinctive Integrative Gap\n\nThe potential Project OI contribution is not one novel component.",
+      "replacement": "### 17.3 Proposed Integrative Contribution\n\nThe potential Project OI contribution is a particular operationalisation for research and practice. Existing sensemaking and Knowing Organisation scholarship already connects meaning, knowledge and action. Project OI's proposed contribution depends on whether its explicit treatment of transitions improves explanation, traceability or practical decisions beyond suitable established accounts.",
+      "status": "Accepted for additive working edition; baseline file preserved"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "title": "RI-07 standalone research PDF checks",
+  "date": "31 December 2026",
+  "timezone": "Australia/Sydney",
+  "edition": "Working publication edition 0.1",
+  "status": "Generated and checked locally, awaiting parent integration/publication",
+  "renderer": "scripts/research/render_ri07_reports.py",
+  "renderer_sha256": "57651869b5f5bfe23d2f8d113a8d68ee6b451778f3bd912873b6694090bde39c",
+  "reports_checked": 5,
+  "total_final_pages": 22,
+  "total_source_fragments_checked": 422,
+  "checks": [
+    "Every page examined for text bounding boxes beyond A4 page bounds.",
+    "Every text-span pair screened for intersections wider than 2 points and higher than 2 points.",
+    "Every source paragraph, list paragraph, table-cell paragraph and heading fragment compared with PDF text after normalising case and non-alphanumeric characters. All fragments present.",
+    "RI-07 header, 31 December 2026 footer and sequential page numbers checked on every page.",
+    "All final pages reviewed visually; important tables inspected full size as listed.",
+    "Source and PDF SHA-256 hashes recorded and rechecked after rendering."
+  ],
+  "renderer_layout_correction": {
+    "issue": "Initial blank template ended with a 30-word note on an otherwise empty third page.",
+    "change": "For the blank template only, reduced top/bottom table-cell padding from 6 points to 5 points and space following each table from 9 points to 6 points. Font size, line spacing and manuscript text were retained.",
+    "result": "Final template is two pages. Closing note fits beneath the final table, with no geometry issue or observed clipping."
+  },
+  "manuscript_changes_by_this_render_task": false,
+  "routing_changes_by_this_render_task": false,
+  "publication_or_library_upload_by_this_render_task": false,
+  "limits": [
+    "This is editorial and rendering QA, not independent academic review, accessibility certification, instrument validation or field evaluation.",
+    "The blank PDF is a readable template; it has no interactive PDF form fields. Editable source and CSV remain separate deliverables."
+  ],
+  "reports": [
+    {
+      "name": "Critical-Review",
+      "pages": 10,
+      "source_fragments_checked": 188,
+      "missing_source_fragments": 0,
+      "out_of_bounds_text_spans": 0,
+      "possible_text_overlap_pairs": 0,
+      "header_footer_and_page_numbers_checked": true,
+      "visual_review": {
+        "all_pages_reviewed": true,
+        "method": "All final pages at contact-sheet scale, supplemented by listed full-size pages.",
+        "full_size_pages": [
+          2,
+          3,
+          7
+        ],
+        "issues_remaining": []
+      },
+      "files": [
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Critical-Review-v0.1-2026-12-31.md",
+          "bytes": 36540,
+          "sha256": "ad3d9d4278f43abbac7ce406a467e654e7b04d5ebc2bd7f5d44f197b8b4fd8b4"
+        },
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Critical-Review-v0.1-2026-12-31.pdf",
+          "bytes": 106375,
+          "sha256": "b840a349c0bfcbe48b6f3bb2966e11ae0dd420f19f8951c0d9dbbb65845157a0"
+        }
+      ]
+    },
+    {
+      "name": "Sensemaking-Review-Specification",
+      "pages": 4,
+      "source_fragments_checked": 72,
+      "missing_source_fragments": 0,
+      "out_of_bounds_text_spans": 0,
+      "possible_text_overlap_pairs": 0,
+      "header_footer_and_page_numbers_checked": true,
+      "visual_review": {
+        "all_pages_reviewed": true,
+        "method": "All final pages at contact-sheet scale, supplemented by listed full-size pages.",
+        "full_size_pages": [
+          2
+        ],
+        "issues_remaining": []
+      },
+      "files": [
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Sensemaking-Review-Specification-v0.1-2026-12-31.md",
+          "bytes": 12476,
+          "sha256": "be814ea0ab702e4612fdcc69437ba634d0777f823d2a9c4617dbb20289869a8b"
+        },
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Sensemaking-Review-Specification-v0.1-2026-12-31.pdf",
+          "bytes": 56581,
+          "sha256": "28768ea4f715a4c7715d3bd8a228638f78736e4005f25b1b28dcafd7cc19378c"
+        }
+      ]
+    },
+    {
+      "name": "Study-and-Integration-Plan",
+      "pages": 4,
+      "source_fragments_checked": 79,
+      "missing_source_fragments": 0,
+      "out_of_bounds_text_spans": 0,
+      "possible_text_overlap_pairs": 0,
+      "header_footer_and_page_numbers_checked": true,
+      "visual_review": {
+        "all_pages_reviewed": true,
+        "method": "All final pages at contact-sheet scale, supplemented by listed full-size pages.",
+        "full_size_pages": [
+          1,
+          4
+        ],
+        "issues_remaining": []
+      },
+      "files": [
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Study-and-Integration-Plan-v0.1-2026-12-31.md",
+          "bytes": 13636,
+          "sha256": "8bda39cb53f64eeab9ec8dda431a2acfd012bc4b450913b07276f7d7dec355e2"
+        },
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Study-and-Integration-Plan-v0.1-2026-12-31.pdf",
+          "bytes": 57635,
+          "sha256": "ae1ba31aff887e1dd338099006bdfca26316011c5c11e31bf53a29e705f394e2"
+        }
+      ]
+    },
+    {
+      "name": "Research-Protocol",
+      "pages": 2,
+      "source_fragments_checked": 25,
+      "missing_source_fragments": 0,
+      "out_of_bounds_text_spans": 0,
+      "possible_text_overlap_pairs": 0,
+      "header_footer_and_page_numbers_checked": true,
+      "visual_review": {
+        "all_pages_reviewed": true,
+        "method": "All final pages at contact-sheet scale, supplemented by listed full-size pages.",
+        "full_size_pages": [
+          1
+        ],
+        "issues_remaining": []
+      },
+      "files": [
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Research-Protocol-v0.1-2026-12-31.md",
+          "bytes": 6126,
+          "sha256": "26f96c0c79b85e5b304df1e3a551b7cab850513400745254ec4824cab91e7de3"
+        },
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Research-Protocol-v0.1-2026-12-31.pdf",
+          "bytes": 50095,
+          "sha256": "2224996a813976139d0608fa45cc714759d03b4da397a22e7153517b7d6342d4"
+        }
+      ]
+    },
+    {
+      "name": "Sensemaking-Review-Template",
+      "pages": 2,
+      "source_fragments_checked": 58,
+      "missing_source_fragments": 0,
+      "out_of_bounds_text_spans": 0,
+      "possible_text_overlap_pairs": 0,
+      "header_footer_and_page_numbers_checked": true,
+      "visual_review": {
+        "all_pages_reviewed": true,
+        "method": "Both final pages inspected full size. Initial three-page render also reviewed before spacing correction.",
+        "full_size_pages": [
+          1,
+          2
+        ],
+        "issues_remaining": []
+      },
+      "files": [
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Sensemaking-Review-Template-v0.1-2026-12-31.md",
+          "bytes": 3194,
+          "sha256": "26ea35bd6110d7d6720c404fa270a2f4dc38d58eb821ff662ec020a01486cd48"
+        },
+        {
+          "path": "downloads/research/ri07/OIBOK-RI07-Sensemaking-Review-Template-v0.1-2026-12-31.pdf",
+          "bytes": 47693,
+          "sha256": "1d82be68177ff7909dd8a60cba09d35fec8bbc15fe4c520da2f812923a902bf9"
+        }
+      ]
+    }
+  ]
+}

@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.11)",
+    "title": "OIBOK Guide (draft 0.7.12)",
     "description": "Draft 0.7.10: compare human-AI work arrangements, oversight, effort and later required capability.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.11 · Organisational representations and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.11",
+    "version": "Draft 0.7.12 · Organisational representations and evaluation · For practitioner review · 31 December 2026",
+    "component_version": "0.7.12",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.11.md",
+    "source": "content/guide/guide-draft-0.7.12.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.11)",
-    "description": "Optional human-AI comparison prompts within the existing illustrated working method.",
+    "title": "Read the OIBOK Guide (draft 0.7.12)",
+    "description": "Optional interpretation review within existing work, separating evidence, agreement and action.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.11 · Organisational representations and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.11",
+    "version": "Draft 0.7.12 · Sensemaking and defensible orientation · For practitioner review · 31 December 2026",
+    "component_version": "0.7.12",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.11.md",
+    "source": "content/guide/working-companion-draft-0.7.12.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.11)",
-    "description": "Selected comparison and oversight observations using existing case and evaluation records.",
+    "title": "OIBOK Working Companion (draft 0.7.12)",
+    "description": "Seven optional blank prompts for a consequential interpretation and its review.",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.11 · Organisational representations and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.11",
+    "version": "Draft 0.7.12 · Sensemaking and defensible orientation · For practitioner review · 31 December 2026",
+    "component_version": "0.7.12",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.11.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.12.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.11)",
-    "description": "Preservation edition 0.7.10. Fictional observations and pending checks retained with current edition references.",
+    "title": "Silvergum worked case pack (draft 0.7.12)",
+    "description": "Preserved fictional cases with a separate ambiguous-signal illustration and unknown outcomes.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.11 · Organisational representations and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.11",
+    "version": "Draft 0.7.12 · Sensemaking and defensible orientation · For practitioner review · 31 December 2026",
+    "component_version": "0.7.12",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -165,7 +165,7 @@
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/model/reference-ri06.md",
+    "source": "content/model/reference-ri07.md",
     "path": "/model/reference/",
     "title": "OIBOK model reference",
     "description": "The complete readable draft reference for the interactive model, including activities, evidence, examples, boundaries and chapter mapping.",
@@ -184,12 +184,13 @@
     "kind": "blog-index"
   },
   {
-    "source": "content/agents/instructions-ri06.md",
+    "source": "content/agents/instructions-ri07.md",
     "path": "/for-agents/",
     "title": "Use the OIBOK with your AI assistant or agent",
     "description": "Apply the OIBOK to an organisational question with a starter prompt, source guidance and a practical working method.",
     "section": "Agents",
-    "version": "Agent guide 0.1"
+    "version": "Agent guide 0.2",
+    "component_version": "0.2"
   },
   {
     "source": "CHANGELOG.md",
@@ -464,43 +465,43 @@
     "publication_record": "/research/ri-04/publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.9.md",
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.10.md",
     "path": "/knowledge/integrated-and-responsible-organisational-intelligence/working/",
     "title": "10. Integrated and Responsible Organisational Intelligence: working edition",
-    "description": "Bounded representation evaluation and responsible integration without a new organisational score.",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.9 · RI-06 · 28 December 2026",
-    "component_version": "0.9",
+    "version": "Working research edition 0.10 · RI-07 · 31 December 2026",
+    "component_version": "0.10",
     "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
   },
   {
-    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.7.md",
+    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.8.md",
     "path": "/research/propositions/working/",
     "title": "Propositions and evidence: working register",
-    "description": "Sixteen supplementary RI-06 qualifications with original proposition wording and evidence grades retained.",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
     "section": "Research",
     "kind": "working-research-register",
-    "version": "Working research edition 0.7 · RI-06 · 28 December 2026",
-    "component_version": "0.7",
-    "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
-  },
-  {
-    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.8.md",
-    "path": "/research/open-questions/working/",
-    "title": "Open questions and limitations: working register",
-    "description": "Nine RI-06 research dispositions on representation, meaning, authority and evaluation; all questions remain open.",
-    "section": "Research",
-    "kind": "working-research-register",
-    "version": "Working research edition 0.8 · RI-06 · 28 December 2026",
+    "version": "Working research edition 0.8 · RI-07 · 31 December 2026",
     "component_version": "0.8",
     "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.9.md",
+    "path": "/research/open-questions/working/",
+    "title": "Open questions and limitations: working register",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.9 · RI-07 · 31 December 2026",
+    "component_version": "0.9",
+    "status": "working-research-edition",
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
   },
   {
     "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
@@ -529,30 +530,30 @@
     "publication_record": "/research/ri01-publication-record/"
   },
   {
-    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.6.md",
+    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.7.md",
     "path": "/research/diagnostic-index/working/",
     "title": "Diagnostic and indicator index: working edition",
-    "description": "RI-06 interpretation notes separating technical checks from organisational effects; original counts and identifiers retained.",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
     "section": "Research",
     "kind": "working-research-register",
-    "version": "Working research edition 0.6 · RI-06 · 28 December 2026",
-    "component_version": "0.6",
-    "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
-  },
-  {
-    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.7.md",
-    "path": "/research/traceability/working/",
-    "title": "Cross-chapter traceability: working edition",
-    "description": "RI-06 source and claim links for sixteen existing propositions; stable inventory identifiers.",
-    "section": "Research",
-    "kind": "working-research-register",
-    "version": "Working research edition 0.7 · RI-06 · 28 December 2026",
+    "version": "Working research edition 0.7 · RI-07 · 31 December 2026",
     "component_version": "0.7",
     "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.8.md",
+    "path": "/research/traceability/working/",
+    "title": "Cross-chapter traceability: working edition",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.8 · RI-07 · 31 December 2026",
+    "component_version": "0.8",
+    "status": "working-research-edition",
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
   },
   {
     "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Review-v0.2-2026-12-28.md",
@@ -1206,17 +1207,17 @@
     "publication_record": "/research/ri-05/publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.4.md",
+    "source": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.5.md",
     "path": "/knowledge/organisational-context/working/",
     "title": "2. Organisational Context",
-    "description": "Purpose-bound representations, claims in context, authority, time and uncertainty.",
+    "description": "RI-07 sensemaking qualifications with original evidence grades and empirical boundaries retained.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.4 · RI-06 · 28 December 2026",
-    "component_version": "0.4",
+    "version": "Working research edition 0.5 · RI-07 · 31 December 2026",
+    "component_version": "0.5",
     "status": "working-research-edition",
-    "research_initiative": "RI-06",
-    "publication_record": "/research/ri-06/publication-record/"
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
   },
   {
     "source": "content/research/Project-OI-BOK-GLO-001-Consolidated-Project-OI-Glossary-v0.3.md",
@@ -1232,7 +1233,7 @@
     "publication_record": "/research/ri-06/publication-record/"
   },
   {
-    "source": "content/research/ri06-organisational-ontologies.md",
+    "source": "content/research/ri06-organisational-ontologies-navigation-2026-12-31.md",
     "path": "/research/ri-06/",
     "title": "RI-06: Organisational Intelligence and Organisational Ontologies",
     "description": "Review, candidate specification, evaluation pathway and accepted working integration.",
@@ -1292,7 +1293,7 @@
     "component_version": "0.1"
   },
   {
-    "source": "content/research/ri06-publication-record.md",
+    "source": "content/research/ri06-publication-record-navigation-2026-12-31.md",
     "path": "/research/ri-06/publication-record/",
     "title": "RI-06: publication decisions",
     "description": "Accepted editorial changes, current working versions, preservation and empirical boundaries.",
@@ -1309,6 +1310,122 @@
     "section": "Research",
     "kind": "editorial-evidence-update",
     "version": "RI-06 working publication edition 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.4.md",
+    "path": "/knowledge/signals-and-attention/working/",
+    "title": "1. Signals and Attention: working edition",
+    "description": "RI-07 interpretation, compatibility and evidence boundaries.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-07 · 31 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition",
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.4.md",
+    "path": "/knowledge/coordination-and-collective-action/working/",
+    "title": "5. Coordination and Collective Action: working edition",
+    "description": "RI-07 interpretation, compatibility and evidence boundaries.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-07 · 31 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition",
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
+  },
+  {
+    "source": "content/research/ri07-organisational-sensemaking.md",
+    "path": "/research/ri-07/",
+    "title": "RI-07: Organisational sensemaking and defensible orientation",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-review-2026-12-31/OIBOK-RI07-Critical-Review-v0.1-2026-12-31.md",
+    "path": "/research/ri-07/review/",
+    "title": "RI-07: critical review",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-review-2026-12-31/OIBOK-RI07-Sensemaking-Review-Specification-v0.1-2026-12-31.md",
+    "path": "/research/ri-07/specification/",
+    "title": "RI-07: candidate sensemaking review specification",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-review-2026-12-31/OIBOK-RI07-Study-and-Integration-Plan-v0.1-2026-12-31.md",
+    "path": "/research/ri-07/study-design/",
+    "title": "RI-07: study and integration plan",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-review-2026-12-31/OIBOK-RI07-Research-Protocol-v0.1-2026-12-31.md",
+    "path": "/research/ri-07/protocol/",
+    "title": "RI-07: bounded research protocol",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-sources.md",
+    "path": "/research/ri-07/sources/",
+    "title": "RI-07: source appraisals",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-claims.md",
+    "path": "/research/ri-07/claims/",
+    "title": "RI-07: qualified claim ledger",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-audit.md",
+    "path": "/research/ri-07/audit/",
+    "title": "RI-07: executed research audit",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri07-publication-record.md",
+    "path": "/research/ri-07/publication-record/",
+    "title": "RI-07: publication decisions",
+    "description": "Bounded research, qualified interpretation and candidate practice with empirical questions open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-07 working publication edition 0.1 · 31 December 2026",
     "component_version": "0.1"
   }
 ]
