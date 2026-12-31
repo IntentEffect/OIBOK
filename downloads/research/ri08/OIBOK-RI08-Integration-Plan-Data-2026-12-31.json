@@ -1,0 +1,239 @@
+{
+  "initiative": "RI-08",
+  "date": "2026-12-31",
+  "proposition_notes": {
+    "OI-PROP-KNW-001": [
+      "Document or tool availability differs from the ability to use it in the specified work. Preserve what was reported, observed or tested and what support was needed.",
+      [
+        "01",
+        "03"
+      ]
+    ],
+    "OI-PROP-KNW-005": [
+      "Knowing-in-practice helps examine actual contribution. It does not imply that unused or reserve capacity is absent, nor that an account of enactment was directly observed.",
+      [
+        "02",
+        "03"
+      ]
+    ],
+    "OI-PROP-EXE-006": [
+      "A readiness judgement needs the intended change, unit, time and evidence type. Survey confidence, resources and an operational check should not be treated as interchangeable.",
+      [
+        "05"
+      ]
+    ],
+    "OI-PROP-EXE-014": [
+      "Manual repair can constitute part of the actual configuration while hiding upstream problems or burden. Investigate its purpose, effect, authority and support before diagnosing absence of capability.",
+      [
+        "03",
+        "06"
+      ]
+    ],
+    "OI-PROP-EXE-015": [
+      "Recovery evidence is bounded by the conditions and configuration tested. Specify the required claim and relevant untested cases rather than infer universal resilience.",
+      [
+        "08",
+        "11"
+      ]
+    ],
+    "OI-PROP-EXE-023": [
+      "Model tests and deployed-work evaluation supply different evidence. Include consequential input, infrastructure, support and recipient conditions in the intended-work claim.",
+      [
+        "08"
+      ]
+    ],
+    "OI-PROP-ADP-002": [
+      "Describe actual people, routines, technology, relationships and support. Inventory items and capability claims can relate many-to-many; counts require a defined purpose and unit.",
+      [
+        "01",
+        "03",
+        "04"
+      ]
+    ],
+    "OI-PROP-ADP-003": [
+      "Keep ability, capacity, observed performance, evidence confidence, authority, sustainability and benefit separate. A missed observation or ineffective use does not alone establish inability.",
+      [
+        "01",
+        "02"
+      ]
+    ],
+    "OI-PROP-ADP-004": [
+      "Specify task, unit, conditions, criterion and horizon. Readiness for a different change and transfer to another setting are additional claims.",
+      [
+        "04",
+        "05",
+        "11"
+      ]
+    ],
+    "OI-PROP-ADP-009": [
+      "Dependence on a specialist or supplier may create fragility while still supporting real work. Test additional independence only where the broader claim requires it.",
+      [
+        "02",
+        "11"
+      ]
+    ],
+    "OI-PROP-ADP-014": [
+      "The step from an experiment to continuing capability requires evidence of the actual work and support over the claimed conditions and horizon. A record or demonstration is insufficient for broader persistence claims.",
+      [
+        "08",
+        "09"
+      ]
+    ],
+    "OI-PROP-ADP-015": [
+      "Short-run pressure and delayed improvement returns are plausible contextual mechanisms. The retained theory-building cases do not establish that every shortfall is a capability trap or select its remedy.",
+      [
+        "06",
+        "07"
+      ]
+    ],
+    "OI-PROP-ADP-017": [
+      "Inspect maintenance obligations, response, dependencies and changing conditions. Named ownership and monitoring fields do not themselves demonstrate continued support.",
+      [
+        "09"
+      ]
+    ],
+    "OI-PROP-ADP-019": [
+      "Define the retired entity and work boundary. Stopping a tool, withdrawing a method and ending dependence on a capability require different evidence.",
+      [
+        "12"
+      ]
+    ],
+    "OI-PROP-ADP-024": [
+      "Provider-supported work can be a real configuration; availability, tested scope, retained understanding and exit consequences require explicit evidence.",
+      [
+        "03",
+        "11",
+        "12"
+      ]
+    ],
+    "OI-PROP-ADP-025": [
+      "Investigate interacting constraints before choosing an AI, training or platform remedy. Compare feasible work arrangements and examine benefit, burden and continuing support.",
+      [
+        "06",
+        "07",
+        "08",
+        "09"
+      ]
+    ]
+  },
+  "open_question_notes": {
+    "001": [
+      "Established capability, routine and work-system approaches already address connected organisational work.",
+      "Compare incremental information and practical value against competent existing practice, including effort and adverse effects.",
+      [
+        "14"
+      ]
+    ],
+    "005": [
+      "Capability claims, inventory entities, individual perceptions, work episodes and organisations are different units.",
+      "Specify counting, allocation, observation and analysis units and justify relationships and aggregation.",
+      [
+        "04",
+        "05"
+      ]
+    ],
+    "009": [
+      "Definitions differ in performance threshold; outcome-based definitions can become circular.",
+      "Specify the ability criterion separately from superiority or benefit and test evidence beyond successful examples.",
+      [
+        "01",
+        "02"
+      ]
+    ],
+    "011": [
+      "Resources, licences, training and completed records are incomplete proxies for the claimed work.",
+      "Examine evidence adequacy against an explicit work criterion, including unknown and adverse cases.",
+      [
+        "01",
+        "03",
+        "13"
+      ]
+    ],
+    "013": [
+      "The proposed records distinguish observations, unknowns, explanations and remedies without a total score.",
+      "Obtain independent review and intended-user testing; assess interpretation, missingness, reproducibility and criterion independence.",
+      [
+        "05",
+        "06",
+        "13"
+      ]
+    ],
+    "014": [
+      "A remedy can reflect better resources, attention, time or support rather than an OIBOK-specific mechanism.",
+      "Use credible active comparison, record implementation differences and observe later consequences as well as record quality.",
+      [
+        "07",
+        "14"
+      ]
+    ],
+    "019": [
+      "Formal maps can omit practical adjustments and embodied support; source access differs from observed enactment.",
+      "Combine appropriate documents, accounts, traces and bounded observations while preserving access and interpretation limits.",
+      [
+        "03"
+      ]
+    ],
+    "022": [
+      "Transfer, persistence, retirement and adaptation are scope-dependent claims rather than automatic lifecycle stages.",
+      "Observe specified conditions over a justified horizon and distinguish component withdrawal from retained work capability.",
+      [
+        "10",
+        "11",
+        "12"
+      ]
+    ],
+    "023": [
+      "Supplier-dependent capability may be real yet fragile. A record of exit intent is not a demonstrated exit.",
+      "Test feasible fallback, retained knowledge, residual obligations and dependent work under the intended withdrawal conditions.",
+      [
+        "11",
+        "12"
+      ]
+    ],
+    "028": [
+      "RI-08 provides a literature-grounded candidate and future evaluation plan, with no field observations or validated instrument.",
+      "Complete independent methodological/domain review, pretesting, credible comparisons and later observations before claiming effectiveness or persistence.",
+      [
+        "13",
+        "14"
+      ]
+    ]
+  },
+  "evidence_role_guidance": {
+    "DCE": "Describe the bounded work claim and evidence of enactment; keep unknown conditions and observed inability distinct.",
+    "PCE": "Observe the actual sequence and support, including informal work; a documented procedure is only one evidence source.",
+    "TCE": "Inspect consequential handoffs and recipient requirements within the claimed configuration, including downstream burden.",
+    "ENC": "Record data, tools, people, time and supplier dependencies as conditions; do not count their availability as the whole capability.",
+    "GVE": "Assess authority, challenge and response arrangements separately from ability. Permission and acceptable use require their own basis.",
+    "OCE": "Use stated quality and outcome criteria with a feasible comparison; include support effort, delay and recipient consequences.",
+    "RSE": "Record counterevidence, fragile support, untested conditions and possible remedy harms without treating missing data as zero capability.",
+    "LAE": "Check whether an investigated change addresses the constraint and persists under the claimed conditions; a completed review is not demonstrated learning."
+  },
+  "chapters": [
+    {
+      "stem": "003-Knowledge-and-Expertise",
+      "old": "0.6",
+      "new": "0.7",
+      "addition": "This full v0.7 working edition connects the existing knowledge and enactment account with bounded capability evidence. It preserves all original propositions and earlier representation qualifications.\n\n### Knowledge in the claimed work\n\nAn expertise directory, document repository or tool entitlement can support work without establishing that the required configuration can perform it. Ask which knowledge contributes, how it is accessed and interpreted, and what an observation actually shows. A participant account, a written procedure and a directly observed episode have different limits. RI08-CL01 to RI08-CL03 preserve those distinctions.\n\nPractical adjustments and expert assistance can be real parts of the work. Their omission may overstate autonomous performance or conceal burden. Conversely, the absence of recent use does not settle whether a reserve ability exists. Keep the claim, evidence and unknown conditions separate, with a proportionate way to examine consequential uncertainty. The optional RI-08 record is a candidate design, not a measure of all organisational knowing."
+    },
+    {
+      "stem": "006-Execution-and-Operational-Reliability",
+      "old": "0.4",
+      "new": "0.5",
+      "addition": "This full v0.5 working edition adds scope and measurement qualifications to readiness, workarounds and recovery. Earlier execution, authority and outcome boundaries remain intact.\n\n### Readiness and actual operating conditions\n\nState the intended change or work episode, affected unit, operating conditions and assessment time. Available resources, reported confidence and demonstrated execution answer different questions. A readiness survey cannot be promoted to an organisation-wide capability judgement without checking its referent and measurement basis. RI08-CL05 preserves the limitations of the retained measurement studies.\n\nInspect the work as performed, including manual checks, expert assistance, infrastructure and downstream recipients. A benchmark supplies evidence about its tested task; it does not establish the wider operational arrangement. Workarounds can protect delivery and can hide problems or burden. Separate observation from causal diagnosis and compare feasible remedies. RI08-CL03 and RI08-CL06 to RI08-CL08 support these bounded inquiries.\n\nMonitoring and recovery arrangements need workable response and continuing support. Rehearsals should test the conditions material to the claim and leave other conditions explicitly untested. These qualifications supply no universal reliability score or prescribed test frequency."
+    },
+    {
+      "stem": "009-Capability-Development-and-Adaptation",
+      "old": "0.4",
+      "new": "0.5",
+      "addition": "This full v0.5 working edition sharpens existing capability configuration, assessment, maintenance and retirement content. It does not introduce those subjects for the first time. The substantive correction concerns §18.8: manual repair and expert assistance can constitute a real configuration, with separate fragility, authority and burden questions.\n\nReferences below to capability extending beyond an individual or episode concern organisational embedding and the intended direction of development. They do not require every specialist to be replaceable before a bounded organisational ability can exist. Distribution, continuity after turnover and independent operation are additional requirements where the claim or decision calls for them. Apply this qualification to the preserved P1 wording as well as the developmental guidance; RI08-CL02, RI08-CL03 and RI08-CL11.\n\n### Capability claims, evidence and gaps\n\nSpecify what work is claimed, for which unit and conditions, against which criterion. Keep ability, observed use, evidence adequacy, authority and benefit distinct. An inventory represents selected entities and claims; its purpose, counting unit, boundary and date determine what its totals mean. Related models, tools, deployments, workflows and capabilities should not be counted as the same object. RI08-CL01 to RI08-CL05 frame these qualifications.\n\nSeveral shortfalls can coexist. Record the observed problem, suspected explanations, evidence gaps and proposed response separately. Training, platform acquisition and an AI implementation are possible interventions whose fit must be investigated. The optional records make comparison and later revision explicit; their categories are not validated or exhaustive. RI08-CL06 and RI08-CL07 are bounded synthesis and design inferences.\n\nReview maintenance, transfer, recovery, provider changes and retirement against the actual claim. Different theories offer different accounts of capability change and its costs. No compulsory lifecycle, universal repetition count or general capability score is inferred. Independent review and comparative field evidence remain necessary to assess whether the proposed records add value."
+    },
+    {
+      "stem": "010-Integrated-and-Responsible-Organisational-Intelligence",
+      "old": "0.10",
+      "new": "0.11",
+      "addition": "This full v0.11 working edition integrates capability awareness and gap classification with the existing research programme. It retains Orient, Coordinate and Improve; Sense, Know, Choose, Mobilise, Learn and Adapt; Contextualise's connective status; and the original normative ownership and OI-IP statements.\n\n### Capability awareness within existing work\n\nCapability awareness is an inquiry into a bounded work claim and its evidence, not an additional operational capability or organisation-wide score. Describe the actual configuration and the conditions under which it is expected to function. Keep observed performance, authority, sustainability and benefit separate. Unknown conditions and contested explanations remain visible. RI08-CL01 to RI08-CL06 qualify the inquiry.\n\nThe optional candidate connects inventory relations, observed constraints, remedy comparison and subsequent review. It should reuse existing case identifiers and the Outcome and Learning Record 0.4, selecting only fields relevant to the decision. A completed form is neither a capability demonstration nor proof that the classification is correct. No empirical status is closed by publication.\n\n### Established alternatives and future comparison\n\nCapability theory, routine dynamics, work-system approaches and established assurance guidance already connect important elements of organisational work. OIBOK's added practical value requires comparison with credible existing arrangements, with comparable information and support and actual effort measured. Look for useful decisions, later work, unsupported conclusions and displaced burden. A simpler approach performing as well would narrow the OIBOK claim. RI08-CL13 and RI08-CL14 support a future study, not a completed effectiveness result."
+    }
+  ],
+  "proposition_interpretation_note": "For preserved Chapter 9 P1 (OI-PROP-ADP-001), extending beyond an individual or episode concerns organisational embedding and development. It does not require every specialist to be replaceable before a bounded organisational ability can exist. Distribution, continuity after turnover and independent operation are additional requirements where the claim or decision calls for them. RI08-CL02, RI08-CL03 and RI08-CL11 qualify this interpretation; the original proposition and sixteen dated row qualifications remain unchanged."
+}

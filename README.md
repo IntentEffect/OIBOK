@@ -12,7 +12,7 @@ It began with a practical question: **how can organisations improve their abilit
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
 - [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
-- [Read or download the OIBOK Guide (draft 0.7.12)](https://oibok.org/guide/).
+- [Read or download the OIBOK Guide (draft 0.7.13)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
 - [Explore practical tools and A3 canvases](https://oibok.org/tools/).
@@ -31,11 +31,11 @@ Give your assistant the [agent instructions](https://oibok.org/agents/instructio
 - [Discover the sources through llms.txt](https://oibok.org/llms.txt).
 - [Read the source catalogue](https://oibok.org/agents/manifest.json) for document URLs, versions, content hashes and deployment commit.
 
-Agent guidance 0.1 is a website and practice addition. It does not change the OIBOK 1.0 research release. Publishing these resources does not grant agents organisational authority or guarantee automatic discovery by every assistant.
+Agent guidance 0.3 is a website and practice addition. It does not change the OIBOK 1.0 research release. Publishing these resources does not grant agents organisational authority or guarantee automatic discovery by every assistant.
 
 ## Publication status
 
-**Guide 0.7.12, Working Companion 0.7.12, Silvergum case pack 0.7.12, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
+**Guide 0.7.13, Working Companion 0.7.13, Silvergum case pack 0.7.13, Visual Model 0.2 and Visual set 0.1 are drafts for practitioner review.** The illustrated Guide and Companion, fictional case pack, interactive model, readable reference and nine diagrams are published with explicit draft notices. External practitioner review and field validation remain pending. They provide guidance based on OIBOK 1.0 and do not amend the research release.
 
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
@@ -56,6 +56,8 @@ The **26 December 2026 adaptive arrangements and knowledge representations updat
 The **28 December 2026 RI-01 update** publishes the [academic review](https://oibok.org/research/organisational-intelligence-ai-transformation/), working editions of Chapters 3, 7 and 10, two reconciled working registers, Guide/Companion/Silvergum 0.7.6, Outcome and Learning Record 0.2 and editorial evidence notes 0.11. The [publication record](https://oibok.org/research/ri01-publication-record/) distinguishes these changes from research release 1.0 and records the evidence limits.
 
 The **28 December 2026 RI-02 update** publishes the [measurement and assessment review](https://oibok.org/research/organisational-intelligence-measurement-assessment/), its candidate assessment specification, feasibility pilot plan and evidence register. Working Chapter 10 **0.5**, diagnostic and traceability registers **0.3**, open-question register **0.4** and Guide/Companion/Silvergum draft **0.7.7** apply the accepted corrections and bounded proposals. The [publication record](https://oibok.org/research/ri02-publication-record/) preserves the distinction between publication, independent review and empirical validation.
+
+The **31 December 2026 RI-08 update** adds the [capability awareness review](https://oibok.org/research/ri-08/), 27 source appraisals, 14 qualified claims, optional capability evidence records and a proposed study. Chapters 3 **0.7**, 6 and 9 **0.5**, 10 **0.11**, PROP/TRACE **0.9**, OPEN **0.10**, DIAG **0.8** and Guide/Companion/Silvergum **0.7.13** contain the working integration. Eighteen exact editorial amendments preserve all original proposition statements and evidence grades. Independent human review and field validation remain outstanding.
 
 The **31 December 2026 RI-07 update** publishes the [sensemaking review](https://oibok.org/research/ri-07/), 34 source records, 14 qualified claims, an optional practical review and a proposed study. Chapters 1 **0.4**, 2 **0.5**, 5 **0.4**, 10 **0.10**, PROP/TRACE **0.8**, OPEN **0.9**, DIAG **0.7** and Guide/Companion/Silvergum **0.7.12** contain the working integration. Original statements and grades remain preserved; independent review and field validation remain outstanding.
 
@@ -107,7 +109,7 @@ python3 -m http.server 8000 --directory dist
 
 The check verifies internal page/download links and footnote anchors, one main heading per page, attribution, source-byte integrity, search-index destinations and agent source catalogue integrity.
 
-The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes the source registered at `/for-agents/` (currently `content/agents/instructions-ri07.md`) at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
+The build generates `llms.txt` and `agents/manifest.json` from the same registered pages, and publishes the source registered at `/for-agents/` (currently `content/agents/instructions-ri08.md`) at `agents/instructions.md`, updating legacy website URLs to the configured site URL. The catalogue records separate hashes for the served instructions and the original Markdown source; original source downloads remain unchanged. The catalogue covers published Markdown documents; their linked pages provide archives, PDFs and CSV registers. It records `GITHUB_SHA` on deployment. A local build with uncommitted changes records a null source commit rather than claiming those changes belong to an existing commit.
 
 Draft resources carry `draft-for-practitioner-review` in the source catalogue and a visible draft notice on their pages. The model's full readable reference provides the same practical detail without requiring JavaScript.
 

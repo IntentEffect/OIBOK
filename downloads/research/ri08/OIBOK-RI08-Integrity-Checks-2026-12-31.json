@@ -1,0 +1,84 @@
+{
+  "initiative": "RI-08",
+  "date": "2026-12-31",
+  "baseline_commit": "c8aac46c8c5a44c92379551879fc0aef0867847e",
+  "baseline_files": 1006,
+  "baseline_files_unchanged": 985,
+  "permitted_current_updates": [
+    "CHANGELOG.md",
+    "README.md",
+    "content/diagrams/accepted-handoff.md",
+    "content/diagrams/applying-oibok.md",
+    "content/diagrams/connected-records.md",
+    "content/diagrams/evaluating-change.md",
+    "content/diagrams/index.md",
+    "content/diagrams/lasting-capability.md",
+    "content/diagrams/overview.md",
+    "content/diagrams/people-and-ai.md",
+    "content/diagrams/resource-comparison.md",
+    "content/diagrams/shared-vocabulary.md",
+    "content/guide/index.md",
+    "content/knowledge/index.md",
+    "content/model/index.md",
+    "content/research/index.md",
+    "content/tools/index.md",
+    "website/agents.mjs",
+    "website/blog-posts.json",
+    "website/build.mjs",
+    "website/extra-pages.json"
+  ],
+  "evidence": {
+    "source_records": 27,
+    "body_sections": 25,
+    "limited_access": 2,
+    "qualified_claims": 14,
+    "background_only": [
+      "RI08-F02",
+      "RI08-F06"
+    ],
+    "exact_queries": 56,
+    "csv_json_agree": true
+  },
+  "register_preservation": {
+    "original_json_rows": 1559,
+    "csv_exports": 12,
+    "prior_values_unchanged": true,
+    "dated_proposition_qualifications": 16,
+    "open_question_dispositions": 10
+  },
+  "chapter_preservation": {
+    "chapters": [
+      "Project-OI-BOK-003-Knowledge-and-Expertise-v0.7.md",
+      "Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.5.md",
+      "Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.5.md",
+      "Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.11.md"
+    ],
+    "exact_amendments": 18,
+    "all_other_body_text_and_permanent_propositions_preserved": true
+  },
+  "blank_templates": [
+    {
+      "filename": "OIBOK-RI08-Capability-Inventory-Relation-Template-v0.1-2026-12-31.csv",
+      "fields": 27,
+      "observation_rows": 0
+    },
+    {
+      "filename": "OIBOK-RI08-Evaluation-Maintenance-Exit-Template-v0.1-2026-12-31.csv",
+      "fields": 26,
+      "observation_rows": 0
+    },
+    {
+      "filename": "OIBOK-RI08-Gap-Remedy-Evidence-Template-v0.1-2026-12-31.csv",
+      "fields": 27,
+      "observation_rows": 0
+    }
+  ],
+  "routing": {
+    "new_research_routes": 9,
+    "registered_sources_exist": true,
+    "unique_routes": true,
+    "guide_edition": "0.7.13",
+    "agent_guide": "0.3"
+  },
+  "status": "pass"
+}
