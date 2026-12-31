@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'downloads/research/ri07'
-MUTABLE={'README.md','CHANGELOG.md','content/guide/index.md','content/knowledge/index.md','content/research/index.md','website/blog-posts.json','website/extra-pages.json'}
+MUTABLE={'README.md','CHANGELOG.md','content/guide/index.md','content/knowledge/index.md','content/research/index.md','website/blog-posts.json','website/extra-pages.json','website/agents.mjs'}
 NAVIGATION={p.relative_to(ROOT).as_posix() for p in (ROOT/'content/diagrams').glob('*.md')}|{'content/tools/index.md','content/model/index.md'}
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()

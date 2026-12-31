@@ -46,13 +46,13 @@
     },
     {
       "path": "OIBOK-RI07-Integrity-Checks-2026-12-31.json",
-      "bytes": 1403,
-      "sha256": "cffb53e020381a40251a3564a34b59439033908d524fb6c94202e81cf1879acd"
+      "bytes": 1429,
+      "sha256": "6d3a6271e3c43feafa27e46574610f23b37b062f03dd99d57383f9dcd23b6810"
     },
     {
       "path": "OIBOK-RI07-Internal-Review-Record-2026-12-31.md",
-      "bytes": 17932,
-      "sha256": "e7e6c71994c38957c0c90a03895bfbff0675932b303275d239211b492aefface"
+      "bytes": 18712,
+      "sha256": "3231516c8004d998555281279b4fd7a8715f306b646d6020dc61e88071294320"
     },
     {
       "path": "OIBOK-RI07-Practitioner-Checks-2026-12-31.json",
@@ -116,8 +116,8 @@
     },
     {
       "path": "OIBOK-RI07-Site-Checks-2026-12-31.json",
-      "bytes": 982,
-      "sha256": "393016736fc83bde5d410dfd2b2e530b135ef42418fd32363646e937bef5bb3f"
+      "bytes": 1254,
+      "sha256": "ad6fe2e3a5e4c09c413bb3a3707ffdf060438ec8817af8f9a575a33215f6ec5b"
     },
     {
       "path": "OIBOK-RI07-Source-Appraisals-v0.1-2026-12-31.csv",
