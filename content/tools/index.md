@@ -14,6 +14,8 @@ Start with one recurring decision or workflow. Use the OIBOK toolkit to investig
 
 ## Choose a starting point
 
+[Browse the Companion activities](/companion/) for a question-led route into the tools. The [decision-authority activity](/companion/clarify-decision-authority/) and [claim-tracing activity](/companion/trace-a-claim/) include printable, editable worksheets. These are separate draft 0.1 supplements to the existing practice resources.
+
 For a small, reversible change, [review two cases with the one-page A4 worksheet](/tools/two-case-review/). You can fill it in on screen, print it or copy the prompts into your work notes.
 
 The [OIBOK Guide (draft 0.7.15)](/guide/read/) connects the chapters and tools into a practical working method. [Explore the interactive model](/model/) for the six capabilities, their connections, evidence questions and chapter mapping. [Browse the diagrams](/diagrams/) for practical figures and A3 downloads. These drafts welcome feedback and remain open to review and field evaluation.
@@ -41,7 +43,7 @@ Use the [blank templates](/tools/opportunity-selection/templates/) within the ex
 
 ## Test workforce development as work changes
 
-Use the [workforce development review records](/tools/workforce-development-review/) with the [prepared field pilot](/research/workforce-development-pilot/). These draft 0.1 records connect changes to entry roles and practice opportunities with supervision, workflow outcomes and a comparison of OIBOK with usual review. They are a separate pilot supplement; the five Toolkit 0.1 canvases retain their existing editions.
+Use the [workforce development review records](/tools/workforce-development-review/) with the [prepared field pilot](/research/workforce-development-pilot/). These draft 0.2 records connect changes to entry roles and practice opportunities with supervision, workflow outcomes and a comparison of OIBOK with usual review. They are a separate pilot supplement; the five Toolkit 0.1 canvases retain their existing editions.
 
 ## Download the A3 canvases
 

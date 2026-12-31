@@ -11,7 +11,8 @@ It began with a practical question: **how can organisations improve their abilit
 ## Read and use
 
 - [Read the body of knowledge](https://oibok.org/knowledge/).
-- [Read the connected reader editions for Chapters 1–3](https://oibok.org/knowledge/#reader-editions).
+- [Read the connected reader editions for Chapters 1–5](https://oibok.org/knowledge/#reader-editions).
+- [Choose a practical Companion activity](https://oibok.org/companion/).
 - [Read or download the OIBOK Guide (draft 0.7.15)](https://oibok.org/guide/).
 - [Explore the nine draft diagrams and download SVGs or A3 PDFs](https://oibok.org/diagrams/).
 - [Explore the interactive model, draft 0.2](https://oibok.org/model/).
@@ -40,6 +41,8 @@ Agent guidance 0.4 is a website and practice addition. It does not change the OI
 **OIBOK 1.0**, released 15 August 2026, is a literature-grounded working synthesis. Its ten chapter files preserve component version 0.3, as promoted by the release completion record. The whole model has not been independently field validated.
 
 The **Chapter 2 and 3 reader editions, draft 0.1**, dated 2 December 2026, join the Chapter 1 reader draft. They provide connected fictional examples and focused source checks, with matching web and Markdown copies. The [paired source-check record](https://oibok.org/research/context-expertise-source-checks/) states the inspected passages and access limits. Reader editions are editorial presentations based on research release 1.0.
+
+The **Chapter 4 and 5 reader editions, draft 0.1**, dated 31 December 2026, continue the same unresolved booking through decision authority and coordination. The refreshed reading path connects them to separate decision-authority and claim-tracing activities and editable worksheets. A [focused review brief](https://oibok.org/research/focused-review/) and blank return record support independent critique and the return of existing pilot findings. The [publication record](https://oibok.org/research/readers-publication-record/) records the reconciliation of PRs #27 and #24, current-version corrections and evidence limits. Independent review and field findings remain separate from editorial publication.
 
 **Practical toolkit 0.1**, dated 22 November 2026, provides methods for piloting in real work. It does not provide a validated OI scale or maturity score. The proposed 1.1 editorial revision has not been applied to the research release.
 

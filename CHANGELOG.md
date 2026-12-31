@@ -1,5 +1,15 @@
 # Versions and corrections
 
+## Connected readers, Companion activities and focused review | 31 December 2026
+
+- Refresh the reading path prepared in PR #27 against the current publication, with Guide, Companion, Evidence, Contribute and About navigation, responsive reader layouts and printable activity records.
+- Publish Chapter 4 **Decision and authority** and Chapter 5 **Coordination and collective action**, reader drafts **0.1**, with a dated source-check record. Both continue the existing fictional booking without adding observed results.
+- Publish separate **0.1** decision-authority and claim-tracing activities and blank worksheets. Resolve PR #24 by retaining its focused exercise in a current supplement and preserving the issued book editions and historical evidence notes.
+- Correct the workforce-records overview label, recruitment-status wording and stale current-version prose in OPEN **0.11** and TRACE **0.10**. Original table rows, identifiers, proposition statements and evidence statuses remain intact.
+- Prepare a [focused independent review brief](/research/focused-review/) and blank pilot/review return record. Preparing these resources does not establish a reviewer commitment, completed review or field result.
+
+[Publication scope, reconciliation decisions and checks](/research/readers-publication-record/). Guide, Working Companion and Silvergum remain **0.7.15**; the new reader and activity supplements have their own draft versions.
+
 ## 31 December 2026: selecting and sequencing improvement opportunities
 
 - Add the optional [application draft 0.1](/tools/opportunity-selection/), its original fictional Banksia Field Services example and [blank comparison and decision templates](/tools/opportunity-selection/templates/), with matching web, Markdown, Word and PDF resources.

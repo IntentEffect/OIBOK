@@ -1834,5 +1834,197 @@
     "kind": "editorial-evidence-update",
     "version": "RI-09 working publication edition 0.1 · 31 December 2026",
     "component_version": "0.1"
+  },
+  {
+    "source": "content/companion/index.md",
+    "path": "/companion/",
+    "title": "The OIBOK Companion",
+    "description": "Practical activities, editable records and worked examples for examining one piece of work.",
+    "section": "Companion",
+    "kind": "companion-index",
+    "version": "Editorial collection · 31 December 2026"
+  },
+  {
+    "source": "content/knowledge/decision-and-authority-reader.md",
+    "path": "/knowledge/decision-and-authority/reader/",
+    "title": "Decision and Authority",
+    "description": "Follow one booking from a recommendation towards an authorised commitment, with its conditions, responsibilities and unresolved questions visible.",
+    "section": "Knowledge",
+    "kind": "reader-chapter",
+    "version": "Reader draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Try the Companion activity",
+        "path": "/companion/clarify-decision-authority/"
+      }
+    ]
+  },
+  {
+    "source": "content/tools/clarify-decision-authority.md",
+    "path": "/companion/clarify-decision-authority/",
+    "title": "Clarify authority around a decision",
+    "description": "A proposed 40-minute activity to identify who may make a commitment, what must be resolved and who will carry the next action forward.",
+    "section": "Companion",
+    "kind": "companion-practice",
+    "version": "Activity draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Open the worksheet",
+        "path": "/companion/clarify-decision-authority/worksheet/",
+        "primary": true
+      },
+      {
+        "label": "Read the explanation",
+        "path": "/knowledge/decision-and-authority/reader/"
+      }
+    ]
+  },
+  {
+    "source": "downloads/toolkit/decision-authority-worksheet.md",
+    "path": "/companion/clarify-decision-authority/worksheet/",
+    "title": "Decision authority worksheet",
+    "description": "A blank working record for the commitment, authority, evidence, conditions, next action and later review. Print it or download an editable copy.",
+    "section": "Companion",
+    "kind": "companion-worksheet",
+    "version": "Worksheet draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Download editable Markdown",
+        "path": "/downloads/toolkit/decision-authority-worksheet.md",
+        "download": true
+      },
+      {
+        "label": "Activity instructions",
+        "path": "/companion/clarify-decision-authority/"
+      }
+    ]
+  },
+  {
+    "source": "content/knowledge/coordination-and-collective-action-reader.md",
+    "path": "/knowledge/coordination-and-collective-action/reader/",
+    "title": "Coordination and Collective Action",
+    "description": "Follow a proposed booking through dependencies, handoffs and shared work, keeping unresolved conditions and responsibility visible.",
+    "section": "Knowledge",
+    "kind": "reader-chapter",
+    "version": "Reader draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Use the handoff worksheet",
+        "path": "/tools/practice-review/#improvement-and-handoff-worksheet"
+      }
+    ]
+  },
+  {
+    "source": "content/tools/trace-a-claim.md",
+    "path": "/companion/trace-a-claim/",
+    "title": "Trace one claim before acting",
+    "description": "A focused activity to trace a consequential claim to its evidence, inference, current conditions and permitted next action.",
+    "section": "Companion",
+    "kind": "companion-practice",
+    "version": "Activity draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Open the worksheet",
+        "path": "/companion/trace-a-claim/worksheet/",
+        "primary": true
+      },
+      {
+        "label": "Read the context chapter",
+        "path": "/knowledge/organisational-context/reader/"
+      }
+    ]
+  },
+  {
+    "source": "downloads/toolkit/claim-tracing-worksheet.md",
+    "path": "/companion/trace-a-claim/worksheet/",
+    "title": "Claim-tracing worksheet",
+    "description": "A blank record for a claim, its source and inference, unresolved conditions, next action and later review.",
+    "section": "Companion",
+    "kind": "companion-worksheet",
+    "version": "Worksheet draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Download editable Markdown",
+        "path": "/downloads/toolkit/claim-tracing-worksheet.md",
+        "download": true
+      },
+      {
+        "label": "Activity instructions",
+        "path": "/companion/trace-a-claim/"
+      }
+    ]
+  },
+  {
+    "source": "content/research/focused-review-brief-2026-12-31.md",
+    "path": "/research/focused-review/",
+    "title": "Focused independent review brief",
+    "description": "A bounded brief for independent critique of selected OIBOK claims, practitioner guidance and evidence limits.",
+    "section": "Research",
+    "kind": "review-brief",
+    "version": "Review brief draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK"
+  },
+  {
+    "source": "content/research/decision-coordination-source-checks.md",
+    "path": "/research/decision-coordination-source-checks/",
+    "title": "Decision and coordination: reader source checks",
+    "description": "Dated primary-source appraisals for the Chapter 4 and 5 reader adaptations, distinguishing source findings, OIBOK interpretation and proposed practice.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "Editorial source check 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "downloads/review/OIBOK-Focused-Review-and-Pilot-Return-Record-v0.1.md",
+    "path": "/research/focused-review/return-record/",
+    "title": "Focused review and pilot-return record",
+    "description": "A blank record for source judgements, practical observations, existing pilot findings, editorial responses and publication permission.",
+    "section": "Research",
+    "kind": "review-worksheet",
+    "version": "Blank record draft 0.1 · 31 December 2026",
+    "component_version": "0.1",
+    "status": "draft-for-practitioner-review",
+    "author": "OIBOK",
+    "resource_links": [
+      {
+        "label": "Download editable Markdown",
+        "path": "/downloads/review/OIBOK-Focused-Review-and-Pilot-Return-Record-v0.1.md",
+        "download": true
+      },
+      {
+        "label": "Read the review brief",
+        "path": "/research/focused-review/"
+      }
+    ]
+  },
+  {
+    "source": "content/research/readers-publication-record-2026-12-31.md",
+    "path": "/research/readers-publication-record/",
+    "title": "Readers and practical activities: publication decisions",
+    "description": "Publication scope, version decisions, source checks and pending independent review for the refreshed reading experience and Chapter 4 and 5 adaptations.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "Reader publication record 0.1 · 31 December 2026",
+    "component_version": "0.1"
   }
 ]

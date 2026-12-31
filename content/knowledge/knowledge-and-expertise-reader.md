@@ -62,7 +62,7 @@ Look for evidence that distinguishes them. A dated technical response would weak
 
 If the gap is access to expertise, a small change might be to identify who receives access-related questions and how the scheduler records the response. Assess the extra demand that this places on the technician. A faster answer to one booking could come at the cost of interruptions elsewhere. The value of the arrangement remains a question for observation in actual work.
 
-For now, the fictional case ends with clearer questions. The team still needs relevant advice, current access information and a legitimate decision before it can confirm the appointment. [Chapter 4, Decision and authority](/knowledge/decision-and-authority/) takes up how an informed judgement becomes an authorised commitment.
+For now, the fictional case ends with clearer questions. The team still needs relevant advice, current access information and a legitimate decision before it can confirm the appointment. [Chapter 4, Decision and authority](/knowledge/decision-and-authority/reader/) takes up how an informed judgement becomes an authorised commitment.
 
 ## Where the evidence ends
 

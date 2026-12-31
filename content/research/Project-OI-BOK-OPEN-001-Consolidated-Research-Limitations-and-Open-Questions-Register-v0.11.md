@@ -371,7 +371,7 @@ Each question is now classified as:
 - **working disposition established** for the first BOK release;
 - **post-release validation open** for empirical, causal, measurement, cultural, legal, power or technology-sensitive research.
 
-The preserved baseline working dispositions are in `Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv`. Current working directions are in the v0.8 CSV/JSON inventories (§18), which retain original fields and add dated RI-01 through RI-06 dispositions. All empirical questions remain open. See [RI-01 editorial disposition](/research/ri01-publication-record/) and [RI-02 editorial disposition](/research/ri02-publication-record/) for their respective update scopes.
+The preserved baseline working dispositions are in `Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.2.csv`. Current working directions are in the v0.11 CSV/JSON inventories (§18), which retain original fields and dated RI-01 through RI-09 dispositions. All empirical questions remain open. The working-edition records above and their linked publication records identify each update's scope; the latest is the [RI-09 editorial disposition](/research/ri-09/publication-record/).
 
 ---
 
@@ -1704,7 +1704,7 @@ The review should have authority to:
 
 ## 18. Machine-Readable Artefacts
 
-The current v0.8 working inventories contain 173 original source open items and 28 integrated questions. Every earlier row field and value is preserved. Nine additive RI-06 dispositions carry local claim IDs, source records and remaining questions. Earlier RI-01 through RI-05 fields remain intact. Original wording, status and minimum-evidence requirements are unchanged. Blank RI-06 fields mean no note in this stream, not empirical resolution.
+The current v0.11 working inventories contain 173 original source open items and 28 integrated questions. Every earlier row field and value is preserved. Dated RI-01 through RI-09 fields retain the applicable dispositions, claim and source links, and remaining questions. The latest RI-09 update adds eight documentary dispositions. Original wording, status and minimum-evidence requirements are unchanged. A blank update field means no dated addition in that stream, not empirical resolution.
 
 - [Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.11.csv](/downloads/research/Project-OI-BOK-OPEN-001-Source-Open-Item-Register-v0.11.csv)
 - [Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.11.csv](/downloads/research/Project-OI-BOK-OPEN-001-Integrated-Open-Question-Register-v0.11.csv)
