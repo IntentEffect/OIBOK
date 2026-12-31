@@ -1,0 +1,57 @@
+{
+  "version": "0.2",
+  "date": "2026-12-28",
+  "status": "Publication artifacts checked; repository integration and live release verification are recorded separately",
+  "publication_record": "https://oibok.org/research/ri03-publication-record/",
+  "prepared_from": "RI-03 preparation edition0.1",
+  "checks": {
+    "preparation_files_unchanged": true,
+    "executed_audit_files_byte_identical": 17,
+    "protocol_baseline_byte_identical": true,
+    "criteria_body_unchanged": true,
+    "study_design_body_unchanged": true,
+    "review_methods_evidence_research_answers_unchanged": true,
+    "source_guide_unchanged": true,
+    "core_queries": 20,
+    "core_url_occurrences": 206,
+    "structured_appraisals": 52,
+    "original_source_bodies_excluded": true,
+    "narrative_status_and_versions_consistent": true,
+    "pdf_layout_visually_inspected": true,
+    "pdf_text_within_page_bounds": true
+  },
+  "pdf_documents": [
+    {
+      "file": "OIBOK-RI03-Decision-Effectiveness-Specification-v0.2-2026-12-28.pdf",
+      "pages": 9,
+      "clickable_links": 23,
+      "out_of_page_text": [],
+      "text_characters": 21972
+    },
+    {
+      "file": "OIBOK-RI03-Evidence-Review-v0.2-2026-12-28.pdf",
+      "pages": 12,
+      "clickable_links": 55,
+      "out_of_page_text": [],
+      "text_characters": 33598
+    },
+    {
+      "file": "OIBOK-RI03-Integration-Decisions-v0.2-2026-12-28.pdf",
+      "pages": 6,
+      "clickable_links": 15,
+      "out_of_page_text": [],
+      "text_characters": 11560
+    },
+    {
+      "file": "OIBOK-RI03-Proposed-Study-Design-v0.2-2026-12-28.pdf",
+      "pages": 7,
+      "clickable_links": 24,
+      "out_of_page_text": [],
+      "text_characters": 16288
+    }
+  ],
+  "independent_human_review_completed": false,
+  "field_data_collected": false,
+  "validated_organisational_score_claimed": false,
+  "change_scope": "Publication status, edition navigation and accepted integration presentation only; no new research findings."
+}

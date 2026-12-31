@@ -1,0 +1,63 @@
+[
+  {
+    "record_id": "M098",
+    "field": "title",
+    "reason": "The returned apparent title was a body-text excerpt. Replaced with the document name identified in its source URL; original retained in scratch.",
+    "original_value_sha256": "04a9115f636325319bf8b198014f4a021990d91eb6c591bc617ea17e03140faf",
+    "replacement": "Principles of Management (secondary textbook)"
+  },
+  {
+    "record_id": "M109",
+    "field": "title",
+    "reason": "Restored complete original title from inspected PDF first page; source ref turn497986746view4.",
+    "original_value_sha256": "74412081988b3b332b83536301ccaaf6e714fae0ba662d991eb92bf9d39b2e79",
+    "replacement": "Pooling of Unshared Information in Group Decision Making: Biased Information Sampling During Discussion"
+  },
+  {
+    "record_id": "ROOT-S06-FWD8",
+    "field": "title",
+    "reason": "Apparent title was a textbook excerpt. Neutral document label substituted; original retained in scratch.",
+    "original_value_sha256": "836a617f10e76a4cf72fa0a63b4d75df555b0b2e78be24ccff9fc5166ea53f45",
+    "replacement": "Social psychology textbook (secondary teaching summary; title unverified)"
+  },
+  {
+    "event_id": "M-CHECK-NEWFULL",
+    "field": "exposure.title",
+    "record_id": null,
+    "reason": "Source excerpt incorrectly occupied a metadata title field; source URL/ref retained and excerpt omitted.",
+    "original_value_sha256": "18fc26cb7127e426d307199a157feb33ad33fbb9016721f17ac773ce1cf847bd",
+    "replacement": "Source record; title not verified"
+  },
+  {
+    "event_id": "M-CITE-S03-FALLBACK",
+    "field": "exposure.title",
+    "record_id": "M098",
+    "reason": "Source excerpt incorrectly occupied a metadata title field; source URL/ref retained and excerpt omitted.",
+    "original_value_sha256": "04a9115f636325319bf8b198014f4a021990d91eb6c591bc617ea17e03140faf",
+    "replacement": "Principles of Management (secondary textbook)"
+  },
+  {
+    "event_id": "M-RETRIEVE-S02",
+    "field": "exposure.title",
+    "record_id": null,
+    "reason": "Source excerpt incorrectly occupied a metadata title field; source URL/ref retained and excerpt omitted.",
+    "original_value_sha256": "6c2a88b6feece5221f2419f061eec0e8f9eef2fe2054cf68f9e6b7c81c1c1633",
+    "replacement": "Source record; title not verified"
+  },
+  {
+    "event_id": "CORR-KLEINBERG",
+    "field": "exposure.title",
+    "record_id": "BA074",
+    "reason": "Source excerpt incorrectly occupied a metadata title field; source URL/ref retained and excerpt omitted.",
+    "original_value_sha256": "e866b295222648820385a9f0d4f7158eb15994808ebe847cf5cba2ef2e144853",
+    "replacement": "Human Decisions and Machine Predictions"
+  },
+  {
+    "event_id": "ROOT-S06-FALLBACK-DASHBOARD-01",
+    "field": "exposure.title",
+    "record_id": "ROOT-S06-FWD8",
+    "reason": "Source excerpt incorrectly occupied a metadata title field; source URL/ref retained and excerpt omitted.",
+    "original_value_sha256": "836a617f10e76a4cf72fa0a63b4d75df555b0b2e78be24ccff9fc5166ea53f45",
+    "replacement": "Social psychology textbook (secondary teaching summary; title unverified)"
+  }
+]

@@ -1,0 +1,1018 @@
+[
+  {
+    "seed_id": "S10",
+    "seed_record_id": "DIRECT-R044",
+    "seed_title": "The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making",
+    "seed_recovery": "Recovered through core-exposed Bujar review and designated-seed original-source retrieval; not counted as an additional core hit.",
+    "generation": 1,
+    "backward": {
+      "provider": "Frontiers original publisher reference list",
+      "source_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00180/full",
+      "source_ref_ids": [
+        "turn287325112view2",
+        "turn567311324view0",
+        "turn694885654view0"
+      ],
+      "accessible_list_extent": 21,
+      "bound": 40,
+      "selected_count": 21,
+      "entries": [
+        {
+          "original_reference_position": 1,
+          "record_id": "DIRECT-C01",
+          "title": "The development and validation of the major life changing decision profile (MLCDP)",
+          "doi": "10.1186/1477-7525-11-78",
+          "decision": "excluded out of scope",
+          "reason": "Health/personal life-change instrument, not organisational decision effectiveness.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 2,
+          "record_id": "DIRECT-C02",
+          "title": "Administering, analysing and reporting your questionnaire",
+          "doi": "10.1136/bmj.328.7452.1372",
+          "decision": "context-only methods",
+          "reason": "Generic questionnaire administration guidance; no primary organisational effect.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 3,
+          "record_id": "DIRECT-C03",
+          "title": "Evolution of regulatory frameworks",
+          "doi": "10.1038/nrd3348",
+          "decision": "context-only sector background",
+          "reason": "Regulatory framework background; no primary independent decision criterion.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 4,
+          "record_id": "DIRECT-C04",
+          "title": "Medicines regulation and the pharmaceutical industry",
+          "doi": "10.1136/bmj.331.7520.834",
+          "decision": "context-only sector background",
+          "reason": "Sector background, not instrument outcome validation.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 5,
+          "record_id": "DIRECT-C05",
+          "title": "The Scientific Use of Factor Analysis",
+          "doi": null,
+          "decision": "context-only methods",
+          "reason": "Factor-analysis monograph.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 6,
+          "record_id": "DIRECT-C06",
+          "title": "A quantitative approach for making go/no-go decisions in drug development",
+          "doi": "10.1177/009286151104500213",
+          "decision": "awaiting access",
+          "reason": "DOI retrieval failed; potentially useful decision-method comparator, no substantive inference.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "reference metadata; DOI open failed"
+        },
+        {
+          "original_reference_position": 7,
+          "record_id": "DIRECT-C07",
+          "title": "The Handbook of Qualitative Research",
+          "doi": null,
+          "decision": "context-only methods",
+          "reason": "General qualitative-methods handbook.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 8,
+          "record_id": "DIRECT-C08",
+          "title": "A Step-by-Step Guide to Developing Effective Questionnaires and Survey Procedures for Program Evaluation and Research",
+          "doi": null,
+          "decision": "context-only methods",
+          "reason": "Questionnaire guide.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 9,
+          "record_id": "DIRECT-R047",
+          "title": "Factors influencing quality decision-making: regulatory and pharmaceutical industry perspectives",
+          "doi": "10.1002/pds.3752",
+          "decision": "context-only companion",
+          "reason": "Original formative phase shares29 interviewees with QoDoS 2016.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "publisher abstract/current metadata"
+        },
+        {
+          "original_reference_position": 10,
+          "record_id": "DIRECT-C10",
+          "title": "Balancing early market access to new drugs with the need for benefit/risk data: a mounting dilemma",
+          "doi": "10.1038/nrd2664",
+          "decision": "context-only sector background",
+          "reason": "Regulatory trade-off context.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 11,
+          "record_id": "DIRECT-C11",
+          "title": "Factor analysis in the development and refinement of clinical assessment instruments",
+          "doi": "10.1037/1040-3590.7.3.286",
+          "decision": "context-only methods",
+          "reason": "Psychometric methods background.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 12,
+          "record_id": "DIRECT-C12",
+          "title": "Mixed methods research designs in counseling psychology",
+          "doi": "10.1037/0022-0167.52.2.224",
+          "decision": "context-only methods",
+          "reason": "Mixed-methods guidance.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 13,
+          "record_id": "DIRECT-C13",
+          "title": "SPSS Statistics20 Brief Guide",
+          "doi": null,
+          "decision": "excluded software documentation",
+          "reason": "Software manual, no primary decision study.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 14,
+          "record_id": "DIRECT-C14",
+          "title": "Thinking Fast and Slow",
+          "doi": null,
+          "decision": "context-only secondary background",
+          "reason": "Book, not a new primary study.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 15,
+          "record_id": "DIRECT-C15",
+          "title": "Determination and quantification of content validity",
+          "doi": "10.1097/00006199-198611000-00017",
+          "decision": "context-only methods",
+          "reason": "Content-validity methods.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 16,
+          "record_id": "DIRECT-C16",
+          "title": "SPSS Survival Manual",
+          "doi": null,
+          "decision": "context-only methods",
+          "reason": "Statistical manual.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 17,
+          "record_id": "DIRECT-C17",
+          "title": "The content validity index: are you sure you know what's being reported? Critique and recommendations",
+          "doi": "10.1002/nur.20147",
+          "decision": "context-only methods",
+          "reason": "Content-validity methods.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 18,
+          "record_id": "DIRECT-C18",
+          "title": "Making Better Drugs: Decision Gates in Non-Clinical Drug Development",
+          "doi": "10.1038/nrd1131",
+          "decision": "context-only sector review",
+          "reason": "Publisher explicitly labels review; abstract gives guidance on non-clinical studies, not a new effectiveness test.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "publisher review abstract/current record"
+        },
+        {
+          "original_reference_position": 19,
+          "record_id": "DIRECT-C19",
+          "title": "SurveyMonkey Official Website",
+          "doi": null,
+          "decision": "excluded software resource",
+          "reason": "Survey software website.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 20,
+          "record_id": "DIRECT-C20",
+          "title": "Construct Validation, Research Methods Knowledge Base",
+          "doi": null,
+          "decision": "context-only methods",
+          "reason": "General construct-validation webpage.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        },
+        {
+          "original_reference_position": 21,
+          "record_id": "DIRECT-C21",
+          "title": "Quantifying construct validity: two simple measures",
+          "doi": "10.1037/0022-3514.84.3.608",
+          "decision": "context-only methods",
+          "reason": "General construct-validity method, not organisational criterion evidence.",
+          "reference_metadata_source": "QoDoS 2016 publisher original list",
+          "access_class": "seed reference metadata only"
+        }
+      ],
+      "deferred": []
+    },
+    "forward": {
+      "provider_attempt": "OpenAlex DOI endpoint",
+      "provider_url": "https://api.openalex.org/works/doi:10.3389/fphar.2016.00180",
+      "provider_status": "Tool retrieval unavailable; no usable cited-by list",
+      "provider_failure_ref": "turn567311324view1",
+      "fallback_used": true,
+      "fallback_event": "DIRECT-S10-CITATION-FALLBACK",
+      "fallback_exact_query": "\"The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making\"",
+      "bound": 20,
+      "exposed_url_count": 6,
+      "unique_report_count": 2,
+      "new_report_count": 0,
+      "entries": [
+        {
+          "exposed_order": 1,
+          "title": "The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27468267/",
+          "ref_id": "turn731728614search0",
+          "record_id": "DIRECT-R044",
+          "decision": "included as comparator",
+          "reason": "Seed report/copy; not a new citing study."
+        },
+        {
+          "exposed_order": 2,
+          "title": "The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4942854/pdf/#page=1",
+          "ref_id": "turn731728614search5",
+          "record_id": "DIRECT-R044",
+          "decision": "included as comparator",
+          "reason": "Seed report/copy; not a new citing study."
+        },
+        {
+          "exposed_order": 3,
+          "title": "The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making",
+          "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00180/full",
+          "ref_id": "turn731728614search1",
+          "record_id": "DIRECT-R044",
+          "decision": "included as comparator",
+          "reason": "Seed report/copy; not a new citing study."
+        },
+        {
+          "exposed_order": 4,
+          "title": "The Development and Validation of a Generic Instrument, QoDoS, for Assessing the Quality of Decision Making",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4942854/",
+          "ref_id": "turn731728614search2",
+          "record_id": "DIRECT-R044",
+          "decision": "included as comparator",
+          "reason": "Seed report/copy; not a new citing study."
+        },
+        {
+          "exposed_order": 5,
+          "title": "Evaluating Quality of Decision-Making Processes in Medicines' Development, Regulatory Review, and Health Technology Assessment: A Systematic Review of the Literature",
+          "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2017.00189/full",
+          "ref_id": "turn731728614search3",
+          "record_id": "DIRECT-R001",
+          "decision": "context-only",
+          "reason": "Same seed report/copy, or Bujar review; relation confirmed in publisher original references for review."
+        },
+        {
+          "exposed_order": 6,
+          "title": "Evaluating Quality of Decision-Making Processes in Medicines' Development, Regulatory Review, and Health Technology Assessment: A Systematic Review of the Literature",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385334/",
+          "ref_id": "turn731728614search4",
+          "record_id": "DIRECT-R001",
+          "decision": "context-only",
+          "reason": "Same seed report/copy, or Bujar review; relation confirmed in publisher original references for review."
+        }
+      ],
+      "deferred": [],
+      "limitation": "Exact-title fallback is not a cited-by census. It cannot establish citation coverage."
+    },
+    "second_generation_followed": false,
+    "review_lane": "direct"
+  },
+  {
+    "seed_id": "S01",
+    "report_id": "M001",
+    "generation": 1,
+    "backward_list_source": "Original publisher/full text sought; ordered original reference list unavailable",
+    "backward_accessible_extent": 0,
+    "backward_first40_screened": 0,
+    "backward_items": [],
+    "backward_deferred": null,
+    "backward_limit_note": "Could not apply first40bound without an accessible ordered list; failure is reported, not replaced by secondary references.",
+    "forward_provider": "OpenAlex DOI lookup via search-service open",
+    "forward_provider_event": "M-CITATION-PROVIDER-01",
+    "forward_accessible_citing_records": 0,
+    "forward_status": "provider lookup unavailable; no cited-by census",
+    "fallback_used": true,
+    "fallback_event": "M-CITE-S01-FALLBACK",
+    "fallback_exact_query": "\"Does Decision Process Matter? A Study of Strategic Decision-Making Effectiveness\"",
+    "fallback_exposed": 8,
+    "fallback_screened": 8,
+    "fallback_results": [
+      {
+        "original_exposed_order": 1,
+        "url": "https://journals.aom.org/doi/full/10.5465/256784",
+        "ref_id": "turn317029334search0",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 2,
+        "url": "https://journals.aom.org/doi/pdf/10.5465/256784",
+        "ref_id": "turn317029334search1",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 3,
+        "url": "https://www.scienceopen.com/document?vid=37e23945-beb5-4af1-88c8-0e0929fc28b6",
+        "ref_id": "turn317029334search2",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 4,
+        "url": "https://www.scribd.com/document/629503106/Does-Decision-Process-Matter",
+        "ref_id": "turn317029334search3",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 5,
+        "url": "https://www.wellesu.com/10.2307/256784",
+        "ref_id": "turn317029334search4",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 6,
+        "url": "https://eurekamag.com/research/083/217/083217511.php",
+        "ref_id": "turn317029334search5",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 7,
+        "url": "https://www.gapset.net/does-decision-process-matter/",
+        "ref_id": "turn317029334search6",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 8,
+        "url": "https://scispace.com/papers/does-decision-process-matter-a-study-of-strategic-decision-fvil5roi1z",
+        "ref_id": "turn317029334search7",
+        "record_id": "M001",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      }
+    ],
+    "deferred_exposed_excess": [],
+    "second_generation_executed": false,
+    "interpretation": "Exact-title search results are not a list of citing studies; citations absent from this bounded fallback may be missed.",
+    "review_lane": "mechanisms"
+  },
+  {
+    "seed_id": "S02",
+    "report_id": "M016",
+    "generation": 1,
+    "backward_list_source": "Original publisher/full text sought; ordered original reference list unavailable",
+    "backward_accessible_extent": 0,
+    "backward_first40_screened": 0,
+    "backward_items": [],
+    "backward_deferred": null,
+    "backward_limit_note": "Could not apply first40bound without an accessible ordered list; failure is reported, not replaced by secondary references.",
+    "forward_provider": "OpenAlex DOI lookup via search-service open",
+    "forward_provider_event": "M-CITATION-PROVIDER-01",
+    "forward_accessible_citing_records": 0,
+    "forward_status": "provider lookup unavailable; no cited-by census",
+    "fallback_used": true,
+    "fallback_event": "M-CITE-S02-FALLBACK",
+    "fallback_exact_query": "\"Strategic Decision Processes: Comprehensiveness and Performance in an Industry with an Unstable Environment\"",
+    "fallback_exposed": 10,
+    "fallback_screened": 10,
+    "fallback_results": [
+      {
+        "original_exposed_order": 1,
+        "url": "https://journals.aom.org/doi/10.5465/255932",
+        "ref_id": "turn773972732search0",
+        "record_id": "M016",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 2,
+        "url": "https://openurl.ebsco.com/contentitem/doi%3A10.2307%2F255932?id=ebsco%3Adoi%3A10.2307%2F255932&sid=ebsco%3Aplink%3Acrawler",
+        "ref_id": "turn773972732search1",
+        "record_id": "M016",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 3,
+        "url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902051427739576",
+        "ref_id": "turn773972732search2",
+        "record_id": "M016",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 4,
+        "url": "https://www.sciencedirect.com/science/article/pii/014920639390057T",
+        "ref_id": "turn773972732search3",
+        "record_id": "M089",
+        "disposition": "context_only",
+        "route_disposition": "context_only"
+      },
+      {
+        "original_exposed_order": 5,
+        "url": "https://journals.aom.org/doi/pdf/10.5465/255932",
+        "ref_id": "turn773972732search4",
+        "record_id": "M016",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 6,
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/577d17a6-e629-47de-b77f-5a42746adb3b/content#page=59",
+        "ref_id": "turn773972732search9",
+        "record_id": "M090",
+        "disposition": "context_only",
+        "route_disposition": "context_only"
+      },
+      {
+        "original_exposed_order": 7,
+        "url": "https://journals.aom.org/doi/full/10.5465/256433",
+        "ref_id": "turn773972732search5",
+        "record_id": "M021",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 8,
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/bdm.607",
+        "ref_id": "turn773972732search6",
+        "record_id": "M012",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 9,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296315006906",
+        "ref_id": "turn773972732search7",
+        "record_id": "M091",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 10,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0024630115000515",
+        "ref_id": "turn773972732search8",
+        "record_id": "M092",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      }
+    ],
+    "deferred_exposed_excess": [],
+    "second_generation_executed": false,
+    "interpretation": "Exact-title search results are not a list of citing studies; citations absent from this bounded fallback may be missed.",
+    "review_lane": "mechanisms"
+  },
+  {
+    "seed_id": "S03",
+    "report_id": "M093",
+    "generation": 1,
+    "backward_list_source": "Original publisher/full text sought; ordered original reference list unavailable",
+    "backward_accessible_extent": 0,
+    "backward_first40_screened": 0,
+    "backward_items": [],
+    "backward_deferred": null,
+    "backward_limit_note": "Could not apply first40bound without an accessible ordered list; failure is reported, not replaced by secondary references.",
+    "forward_provider": "OpenAlex DOI lookup via search-service open",
+    "forward_provider_event": "M-CITATION-PROVIDER-01",
+    "forward_accessible_citing_records": 0,
+    "forward_status": "provider lookup unavailable; no cited-by census",
+    "fallback_used": true,
+    "fallback_event": "M-CITE-S03-FALLBACK",
+    "fallback_exact_query": "\"Surprising but true: Half the decisions in organizations fail\"",
+    "fallback_exposed": 10,
+    "fallback_screened": 10,
+    "fallback_results": [
+      {
+        "original_exposed_order": 1,
+        "url": "https://journals.aom.org/doi/full/10.5465/ame.1999.2570556",
+        "ref_id": "turn859694556search0",
+        "record_id": "M093",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 2,
+        "url": "https://d10.nrfirescience.org/resource/16240",
+        "ref_id": "turn859694556search1",
+        "record_id": "M093",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 3,
+        "url": "https://www.cebma.org/resources/recommended-reading-for-students-and-practitioners/general",
+        "ref_id": "turn859694556search2",
+        "record_id": "M095",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 4,
+        "url": "https://irc.queensu.ca/decision-making-and-the-limits-of-rationality/",
+        "ref_id": "turn859694556search3",
+        "record_id": "M096",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 5,
+        "url": "https://paperzz.com/doc/9095251/good-judgment---paul-barrett",
+        "ref_id": "turn859694556search4",
+        "record_id": "M097",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 6,
+        "url": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2013/06/Principles%20of%20ManagementNEW.pdf#page=584",
+        "ref_id": "turn859694556search7",
+        "record_id": "M098",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 7,
+        "url": "https://www.pearson.com/content/dam/global-store/en-gb/book-club/Chevallier-solvable.pdf#page=47",
+        "ref_id": "turn859694556search8",
+        "record_id": "M099",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 8,
+        "url": "https://www.researchgate.net/publication/264558450_Evaluating_the_impact_of_systems_thinking_workshops_on_strategy_implementation_in_a_government_department",
+        "ref_id": "turn859694556search5",
+        "record_id": "M100",
+        "disposition": "awaiting_access",
+        "route_disposition": "awaiting_access"
+      },
+      {
+        "original_exposed_order": 9,
+        "url": "https://www.theway.org.uk/back/452Benefiel.pdf#page=1",
+        "ref_id": "turn859694556search9",
+        "record_id": "M101",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      },
+      {
+        "original_exposed_order": 10,
+        "url": "https://openurl.ebsco.com/results?bquery=AU+Nutt%2C+Paul+C.&link_origin=&searchDescription=Nutt%2C+Paul+C.&sid=ebsco%3Aocu%3Arecord",
+        "ref_id": "turn859694556search6",
+        "record_id": "M102",
+        "disposition": "excluded",
+        "route_disposition": "excluded"
+      }
+    ],
+    "deferred_exposed_excess": [],
+    "second_generation_executed": false,
+    "interpretation": "Exact-title search results are not a list of citing studies; citations absent from this bounded fallback may be missed.",
+    "review_lane": "mechanisms"
+  },
+  {
+    "seed": "S05",
+    "seed_record_id": "BA023",
+    "amendment": "AM02",
+    "backward_source": "Original S05 references pp578–579; two-column page579 visually checked",
+    "backward_source_refs": [
+      "turn336338099view0",
+      "turn882876979view0"
+    ],
+    "accessible_backward_extent": 26,
+    "backward_cap": 40,
+    "backward_records": [
+      {
+        "original_reference_position": 1,
+        "citation": "Arnauld,1964[1662],The Art of Thinking",
+        "decision": "context_only",
+        "reason": "historical decision theory",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 2,
+        "citation": "Baron,1985,Rationality and Intelligence",
+        "decision": "context_only",
+        "reason": "book methods context",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 3,
+        "citation": "Baron,Beattie,Hershey,in press,Heuristics and biases in diagnostic reasoning II",
+        "decision": "awaiting_date_access",
+        "reason": "potential methods lead; publication version/date unresolved",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 4,
+        "citation": "Baron,Hershey,in press,Heuristics and biases in diagnostic reasoning I",
+        "decision": "awaiting_date_access",
+        "reason": "potential methods lead; publication version/date unresolved",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 5,
+        "citation": "Bell,1982,Regret in decision making under uncertainty",
+        "decision": "context_only",
+        "reason": "decision theory",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 6,
+        "citation": "Berg-Cross,1975,Intentionality and degree of damage in moral judgments",
+        "decision": "excluded_scope",
+        "reason": "child moral development outside bounded organisational analogue",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 7,
+        "citation": "Berlin,1984,Excess capacity,plant abandonments and prudent management",
+        "decision": "context_only",
+        "reason": "practitioner context",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 8,
+        "citation": "Brown,Kahr,Peterson,1974,Decision Analysis for the Manager",
+        "decision": "context_only",
+        "reason": "book methods",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 9,
+        "citation": "Bursztajn,Hamm,Gutheil,Brodsky,1984,The Decision-Analytic Approach to Medical Malpractice Law",
+        "decision": "context_only",
+        "reason": "conceptual methods author copy",
+        "record_id": "BA078"
+      },
+      {
+        "original_reference_position": 10,
+        "citation": "Edwards,1984,How to make good decisions",
+        "decision": "context_only",
+        "reason": "methods context",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 11,
+        "citation": "Fischhoff,1975,Hindsight is not equal to foresight",
+        "decision": "awaiting_access",
+        "reason": "institutional PDF redirect; original not inspected",
+        "record_id": "BA080"
+      },
+      {
+        "original_reference_position": 12,
+        "citation": "Forst,1974,Decision Analysis and Medical Malpractice",
+        "decision": "awaiting_access",
+        "reason": "publisher blocked",
+        "record_id": "BA079"
+      },
+      {
+        "original_reference_position": 13,
+        "citation": "Kahneman,Tversky,1979,Prospect Theory",
+        "decision": "context_only",
+        "reason": "general risk model; no organisational validation",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 14,
+        "citation": "Langer,1975,The illusion of control",
+        "decision": "excluded_scope",
+        "reason": "control belief construct outside selected outcome-evaluation boundary",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 15,
+        "citation": "Leon,1982,Rules used by children to evaluate moral acts",
+        "decision": "excluded_scope",
+        "reason": "child moral development",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 16,
+        "citation": "Lerner,Matthews,1967,Reactions to the suffering of others",
+        "decision": "excluded_scope",
+        "reason": "indirect responsibility/attribution outside criterion focus",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 17,
+        "citation": "Loomes,Sugden,1982,Regret theory",
+        "decision": "context_only",
+        "reason": "decision theory",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 18,
+        "citation": "Mitchell,Kalb,1981,Effects of outcome knowledge and outcome valence on supervisors evaluations",
+        "decision": "awaiting_access",
+        "reason": "original methods unavailable",
+        "record_id": "BA081"
+      },
+      {
+        "original_reference_position": 19,
+        "citation": "Nichols,1985,Ratesetters new tool:The prudence test",
+        "decision": "context_only",
+        "reason": "practitioner context",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 20,
+        "citation": "Pallak,Sogin,Van Zante,1974,Bad decisions",
+        "decision": "excluded_scope",
+        "reason": "attitude change rather than decision-effectiveness criterion",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 21,
+        "citation": "Sherman,1970,Attitudinal effects of unforeseen consequences",
+        "decision": "excluded_scope",
+        "reason": "attitude change focus",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 22,
+        "citation": "Stokes,Leary,1984,Evaluation of others decisions by children",
+        "decision": "excluded_scope",
+        "reason": "child development",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 23,
+        "citation": "Surber,1977,Developmental processes in social inference",
+        "decision": "excluded_scope",
+        "reason": "developmental moral judgement",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 24,
+        "citation": "Toda,1984,Good decisions:A tantalizing issue for psychologists",
+        "decision": "context_only",
+        "reason": "conceptual methods",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 25,
+        "citation": "Walster,1966,Assignment of responsibility for an accident",
+        "decision": "excluded_scope",
+        "reason": "general attribution outside bounded criterion focus",
+        "record_id": null
+      },
+      {
+        "original_reference_position": 26,
+        "citation": "Zakay,1984,The evaluation of managerial decisions quality by managers",
+        "decision": "awaiting_access",
+        "reason": "publisher/institutional source blocked",
+        "record_id": "BA082"
+      }
+    ],
+    "deferred_backward": [],
+    "forward_provider_attempt": "OpenAlex API by DOI; failed to expose a citing list",
+    "provider_event": "OPEN-BA-08",
+    "forward_list_extent": 0,
+    "fallback_used": true,
+    "fallback_event": "CITE-S05-FALLBACK",
+    "fallback_query": "\"Outcome Bias in Decision Evaluation\"",
+    "fallback_candidates": [
+      {
+        "exposed_order": 1,
+        "title": "Outcome bias in decision evaluation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3367280/",
+        "ref_id": "turn581399158search0",
+        "record_id": "BA024",
+        "disposition": "duplicate"
+      },
+      {
+        "exposed_order": 2,
+        "title": "Journal of Personality and Social Psychology",
+        "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf#page=1",
+        "ref_id": "turn581399158search7",
+        "record_id": "BA023",
+        "disposition": "included_substantive"
+      },
+      {
+        "exposed_order": 3,
+        "title": "Outcome Bias in Decision Evaluation",
+        "url": "https://journal.psych.ac.cn/xlkxjz/EN/Y2013/V21/I8/1473",
+        "ref_id": "turn581399158search1",
+        "record_id": "BA-A001",
+        "disposition": "context_only"
+      },
+      {
+        "exposed_order": 4,
+        "title": "Microsoft Word - KPPT_outcomebias_21dec2017",
+        "url": "https://www.uni-heidelberg.de/md/awi/professuren/behfin/kppt_outcomebias_21dec2017.pdf#page=2",
+        "ref_id": "turn581399158search8",
+        "record_id": "BA076",
+        "disposition": "awaiting_access"
+      },
+      {
+        "exposed_order": 5,
+        "title": "# Colorado Probation Research in Brief",
+        "url": "https://www.coloradojudicial.gov/sites/default/files/2023-08/RIB_OutcomeBias.pdf#page=1",
+        "ref_id": "turn581399158search9",
+        "record_id": "BA033",
+        "disposition": "excluded_nonresearch"
+      },
+      {
+        "exposed_order": 6,
+        "title": "Good decision vs. good results: Outcome bias in the evaluation of financial agents | Theory and Decision | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s11238-020-09773-1",
+        "ref_id": "turn581399158search2",
+        "record_id": "BA031",
+        "disposition": "awaiting_access"
+      },
+      {
+        "exposed_order": 7,
+        "title": "Outcome bias in decision evaluation.",
+        "url": "https://openalex.org/W4242732483",
+        "ref_id": "turn581399158search3",
+        "record_id": "BA023",
+        "disposition": "included_substantive"
+      },
+      {
+        "exposed_order": 8,
+        "title": "Outcomes Affect Evaluations of Decision Quality: Replication and Extensions of Baron and Hershey’s (1988) Outcome Bias Experiment 1",
+        "url": "https://reference-global.com/article/10.5334/irsp.751",
+        "ref_id": "turn581399158search4",
+        "record_id": "BA025",
+        "disposition": "included_substantive"
+      },
+      {
+        "exposed_order": 9,
+        "title": "Frontiers | Prediction and Explanation in a Postmodern World",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.597706/full",
+        "ref_id": "turn581399158search5",
+        "record_id": "BA-A002",
+        "disposition": "context_only"
+      },
+      {
+        "exposed_order": 10,
+        "title": "Outcome bias in decision evaluation. · Retested",
+        "url": "https://leosammallahti.github.io/retested/finding/10-1037-0022-3514-54-4-569-e35b/",
+        "ref_id": "turn581399158search6",
+        "record_id": "BA-A003",
+        "disposition": "context_only"
+      }
+    ],
+    "fallback_exposed": 10,
+    "forward_cap": 20,
+    "deferred_forward": [],
+    "interpretation": "Exact-title fallback discovery is not a citation census; many results are the seed itself or secondary summaries. No second-generation expansion.",
+    "review_lane": "bias_ai"
+  },
+  {
+    "seed_id": "S06",
+    "seed_doi": "10.1037/0022-3514.48.6.1467",
+    "backward_provider": "Original article reference list, institutional PDF",
+    "backward_reference_total_exposed": 16,
+    "backward_screened": 16,
+    "backward_cap": 40,
+    "backward_deferred": 0,
+    "backward_records": [
+      {
+        "reference_position": 1,
+        "record_id": "ROOT-S06-B01",
+        "title": "An information integration analysis of attitude change in group discussion",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 2,
+        "record_id": "ROOT-S06-B02",
+        "title": "Persuasive argumentation and social comparison as determinants of attitude polarization",
+        "disposition": "context_only"
+      },
+      {
+        "reference_position": 3,
+        "record_id": "ROOT-S06-B03",
+        "title": "Group decision and social interaction: A theory of social decision schemes",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 4,
+        "record_id": "ROOT-S06-B04",
+        "title": "Belief, attitude, intention and behavior: An introduction to theory and research",
+        "disposition": "context_only"
+      },
+      {
+        "reference_position": 5,
+        "record_id": "ROOT-S06-B05",
+        "title": "Small group decision making: Communication and the group process",
+        "disposition": "context_only"
+      },
+      {
+        "reference_position": 6,
+        "record_id": "ROOT-S06-B06",
+        "title": "Valence in the adoption of solutions by problem-solving groups: Concept, method, and results",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 7,
+        "record_id": "ROOT-S06-B07",
+        "title": "Victims of groupthink",
+        "disposition": "context_only"
+      },
+      {
+        "reference_position": 8,
+        "record_id": "ROOT-S06-B08",
+        "title": "Discussion polarization effects in a modified jury paradigm: Informational influences",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 9,
+        "record_id": "ROOT-S06-B09",
+        "title": "Social combination processes of cooperative problem-solving groups on verbal intellective tasks",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 10,
+        "record_id": "ROOT-S06-B10",
+        "title": "Social combination models, persuasive arguments theory, social comparison theory, and choice shift",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 11,
+        "record_id": "ROOT-S06-B11",
+        "title": "The group polarization phenomenon",
+        "disposition": "context_only"
+      },
+      {
+        "reference_position": 12,
+        "record_id": "ROOT-S06-B12",
+        "title": "Group dynamics and individual performances: Pseudogroup and quasi-F analyses",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 13,
+        "record_id": "ROOT-S06-B13",
+        "title": "Toward a general model of small group productivity",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 14,
+        "record_id": "ROOT-S06-B14",
+        "title": "Group decision making and social influence: A social interaction sequence model",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 15,
+        "record_id": "ROOT-S06-B15",
+        "title": "Influence processes in decision-making groups: A modeling approach",
+        "disposition": "awaiting_access"
+      },
+      {
+        "reference_position": 16,
+        "record_id": "ROOT-S06-B16",
+        "title": "Group process and productivity",
+        "disposition": "context_only"
+      }
+    ],
+    "forward_provider_attempt": "OpenAlex public work endpoint via available web interface",
+    "forward_list_available": false,
+    "forward_failure_events": [
+      "ROOT-S06-OPEN-01",
+      "ROOT-S06-CITATION-02"
+    ],
+    "fallback_used": true,
+    "fallback_event": "ROOT-S06-FALLBACK-DASHBOARD-01",
+    "fallback_exposed_urls": 9,
+    "forward_census_claimed": false,
+    "second_generation_executed": false,
+    "review_lane": "root"
+  }
+]

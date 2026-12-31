@@ -1,0 +1,56 @@
+{
+  "calibration_id": "FC01",
+  "form_version": "0.1-execution",
+  "status": "complete_internal_AI_form_calibration",
+  "selection": "First five potentially eligible distinct reports in Q01 exposed order, excluding a marketing page and merging the duplicate institutional copy of the first review.",
+  "reviewer_type": "AI-assisted single-lane calibration, not human reliability assessment",
+  "reports": [
+    {
+      "calibration_order": 1,
+      "report_id": "DIRECT-R001",
+      "title": "Evaluating Quality of Decision-Making Processes in Medicines' Development, Regulatory Review, and Health Technology Assessment: A Systematic Review of the Literature",
+      "role": "review context and citation aid",
+      "pilot_access": "publisher methods and abstract inspected",
+      "finding": "Must distinguish reviewed techniques from independent primary samples; no empirical-effect row assigned to this review."
+    },
+    {
+      "calibration_order": 2,
+      "report_id": "DIRECT-R002",
+      "title": "When Smarter Tools Do Not Make Smarter Organizations: Diagnosing Organizational Intelligence in the Age of AI",
+      "role": "conceptual essay with practitioner cases, pending access/version checks",
+      "pilot_access": "publisher-indexed metadata, abstract and section snippets; original open failed",
+      "finding": "Author indexed as Sean M. Cooper; no demonstrated author identity overlap with Clayton Read. Two indexed DOI variants require version verification; confidential/missing underlying case records preclude independent causal validation."
+    },
+    {
+      "calibration_order": 3,
+      "report_id": "DIRECT-R003",
+      "title": "Designing the Intelligent Organization: Six Principles for Human-AI Collaboration",
+      "role": "original conceptual model",
+      "pilot_access": "publisher abstract and conceptual sections inspected",
+      "finding": "Record 2023 online publication separately from 2024 issue year; no original experimental denominator inferred from conceptual propositions."
+    },
+    {
+      "calibration_order": 4,
+      "report_id": "DIRECT-R005",
+      "title": "A Narrative Inquiry into Organizational Intelligence Pedagogy",
+      "role": "direct OI qualitative pedagogy study",
+      "pilot_access": "publisher abstract and introduction inspected; methods appraisal follows",
+      "finding": "Perceived pedagogical value needs a separate outcome type from independently measured organisational decision effectiveness."
+    },
+    {
+      "calibration_order": 5,
+      "report_id": "DIRECT-R006",
+      "title": "Quality Decision-Making Practices book",
+      "role": "practitioner instrument/context source",
+      "pilot_access": "indexed chapter snippet; PDF open unavailable",
+      "finding": "Availability and particular chapter identity must be recorded; the book cannot be treated as an independently validated measure on this access."
+    }
+  ],
+  "form_adjustments": [
+    "Make report role, actual inspected sections, online date versus issue year and DOI/version conflict explicit in all extraction records.",
+    "Use null/not applicable for empirical denominators in original theory and secondary review sources.",
+    "Preserve access/version pending status rather than completing unavailable methods by inference."
+  ],
+  "eligibility_or_synthesis_rule_changed": false,
+  "reassessment_required": "None; all five pilot records retained for ordinary screening and claim-appropriate appraisal."
+}

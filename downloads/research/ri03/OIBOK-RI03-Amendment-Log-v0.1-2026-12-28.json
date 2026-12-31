@@ -1,0 +1,48 @@
+{
+  "initiative": "RI-03",
+  "review_version": "0.1",
+  "baseline_protocol_version": "0.1",
+  "cutoff": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "publication_authorised_this_turn": false,
+  "deliverables": [
+    "bounded critical evidence review",
+    "candidate decision-effectiveness specification",
+    "proposed later study design",
+    "proposed OIBOK integration map",
+    "audit records"
+  ],
+  "amendments": [
+    {
+      "amendment_id": "AM01",
+      "recorded_at": "2026-12-28T17:31:37.580276+11:00",
+      "stage": "before main-review searches",
+      "old_rule": "Execute twenty core queries on each of system1 and system2.",
+      "new_rule": "Execute all twenty exact core queries on system1 only. Retain twenty explicit system2 not-executed records. Completion of this bounded version requires disposition of the single-engine core and disclosure of reduced coverage.",
+      "reason": "The active search tool's operational instructions prohibit using both search engines within the same turn. System1 is selected for primary academic-source coverage. A second-engine pass remains available for a separately executed later version.",
+      "evidence_seen": "Published RI-02 baseline and disclosed protocol preparatory sources only; no main-review search results.",
+      "affected_records": "Q01-Q20 for both planned engines",
+      "corrective_action": "Do not describe system2 as executed or genuinely inaccessible. Report it as not executed due to operational constraint; preserve cross-engine coverage limitation.",
+      "original_manually_entered_timestamp": "2026-12-28T17:33:00+11:00",
+      "timestamp_basis": "Original charter filesystem write time. The tool sequence wrote this charter before the first core-search clock read and search call."
+    },
+    {
+      "amendment_id": "AM02",
+      "recorded_at": "2026-12-28T17:31:37.580276+11:00",
+      "stage": "before main-review searches",
+      "old_rule": "One citation-following generation from S01, S02, S03, S05, S06 and S10, with a checkpoint at two hundred newly linked candidates.",
+      "new_rule": "For each of the six fixed seeds, inspect up to the first forty references in an accessible original reference list in source order, and up to twenty exposed citing records from a named provider. Preserve any exposed excess in a deferred queue. If a cited-by list is unavailable, execute one labelled exact-title follow-up search, screen up to twenty unique exposed URLs and report it as a fallback rather than a citation census. Do not expand a second generation.",
+      "reason": "Fix an inspectable workload boundary before results are known, so the citation phase can be completed and deviations cannot be selected according to findings.",
+      "evidence_seen": "Published RI-02 baseline and disclosed protocol preparatory sources only; no main-review search results.",
+      "affected_records": "Citation routes for S01, S02, S03, S05, S06 and S10",
+      "corrective_action": "Retain provider, source order, list coverage and deferred records; explicitly qualify coverage.",
+      "original_manually_entered_timestamp": "2026-12-28T17:33:00+11:00",
+      "timestamp_basis": "Original charter filesystem write time. The tool sequence wrote this charter before the first core-search clock read and search call."
+    }
+  ],
+  "administrative_timestamp_correction": {
+    "reason": "The manually entered 17:33 timestamp was inaccurate. It has been replaced with the observed original write time, retaining the original value. No scientific rule changed.",
+    "first_core_clock_utc": "2026-12-28 06:31:37 UTC",
+    "tool_order": "write execution charter; read clock; execute CORE-Q01-S1"
+  }
+}

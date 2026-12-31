@@ -1,0 +1,56 @@
+{
+  "review_date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "passed for working research release",
+  "checks": {
+    "exact_core_queries_matched": true,
+    "core_exposures_have_dispositions": true,
+    "allowed_eight_domain_appraisals": true,
+    "count_totals_reconciled": true,
+    "known_sample_lineage_retained": true,
+    "unresolved_canonical_transfers": 0,
+    "known_source_prose_title_leaks_removed": true,
+    "source_body_text_excluded_from_archive": true,
+    "authors_years_and_key_source_claims_cross_checked": true,
+    "narrative_em_dash_count": 0,
+    "pdf_page_bounds_checked": true,
+    "visual_contact_sheets_reviewed": true
+  },
+  "pdf_documents": [
+    {
+      "filename": "OIBOK-RI03-Decision-Effectiveness-Specification-v0.1-2026-12-28.pdf",
+      "pages": 9,
+      "clickable_links": 22,
+      "text_within_page_bounds": true,
+      "text_characters": 21744
+    },
+    {
+      "filename": "OIBOK-RI03-Evidence-Review-v0.1-2026-12-28.pdf",
+      "pages": 12,
+      "clickable_links": 53,
+      "text_within_page_bounds": true,
+      "text_characters": 33333
+    },
+    {
+      "filename": "OIBOK-RI03-Integration-Proposal-v0.1-2026-12-28.pdf",
+      "pages": 6,
+      "clickable_links": 12,
+      "text_within_page_bounds": true,
+      "text_characters": 10900
+    },
+    {
+      "filename": "OIBOK-RI03-Proposed-Study-Design-v0.1-2026-12-28.pdf",
+      "pages": 7,
+      "clickable_links": 23,
+      "text_within_page_bounds": true,
+      "text_characters": 16060
+    }
+  ],
+  "reviewer_type": "AI-assisted cross-lane critique and root reconciliation; not independent human review",
+  "remaining_limits": [
+    "Bounded single-engine discovery and citation fallback coverage",
+    "Important original reports inaccessible or version-unresolved",
+    "Claims remain setting-specific; no field data or OIBOK outcome validation",
+    "No website or repository changes in this package"
+  ]
+}

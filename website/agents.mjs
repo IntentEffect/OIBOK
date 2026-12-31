@@ -171,6 +171,8 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     '',
     `RI-01, published 28 December 2026, adds working Chapters 3, 7 and 10 at component 0.4 and working proposition/open-question registers at 0.3. These have distinct document IDs and do not replace research release 1.0. Outcome and Learning Record 0.2 is a separate practice update based on Toolkit 0.1. Read the editorial dispositions at ${absolute('/research/ri01-publication-record/')}.`,
     '',
+    `RI-02 and RI-03, published 28 December 2026, add bounded assessment and decision-effectiveness research. Current working editions include Chapter 4 at 0.4, Chapter 10 at 0.6, proposition and traceability registers at 0.4, and open questions at 0.5. RI-03 supplies five candidate criteria and a comparative study proposal. Added predictive value and causal contribution remain open; read ${absolute('/research/ri03-publication-record/')}.`,
+    '',
     'The research is a working synthesis; the whole model has not been independently field validated. Tools do not provide a validated maturity score or certification. Search results help locate sources; retrieve the relevant Markdown before making evidence claims. Keep organisational evidence separate from OIBOK propositions and agent inference. Access to OIBOK grants no organisational action authority.',
     '',
     'Blog articles provide editorial commentary and practical interpretation. They do not amend the research release or establish new empirical findings.',
