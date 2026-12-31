@@ -1,0 +1,283 @@
+{
+  "publication": "Opportunity selection application draft 0.1",
+  "date": "2026-12-31",
+  "baseline_commit": "da0900bc1c1f93e0452a647a14367b15b0e62ab1",
+  "scope": "Files added or changed by this publication; the manifest excludes itself",
+  "artifacts": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 54001,
+      "sha256": "fc6a2de9b563ee6c64d6dc159eaf7178f37330e59cee7418fa3152468470f1dd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20624,
+      "sha256": "424e90b24aa6752cac65d92527b7a9330478748055d0dbc7ebf7744f60a8fd43"
+    },
+    {
+      "path": "content/agents/instructions-opportunity-selection.md",
+      "bytes": 21194,
+      "sha256": "2a6ab62922935237d7f7622f42c6ffef8282e4910f8d7f0abf3c95a9349242d5"
+    },
+    {
+      "path": "content/diagrams/accepted-handoff.md",
+      "bytes": 3240,
+      "sha256": "e4686fe8171d67ffa3736c7466469e4b52150ada17d9690f4aace22b4c4accfd"
+    },
+    {
+      "path": "content/diagrams/applying-oibok.md",
+      "bytes": 3251,
+      "sha256": "f40a2b987b9695479084fa516e0f2012c9d6dffe2d631cc92eabbe5750eeedd0"
+    },
+    {
+      "path": "content/diagrams/connected-records.md",
+      "bytes": 3526,
+      "sha256": "17b603159631a1f323c0237ef8226e8398bbc787cc33265c326cf761ad3d94fe"
+    },
+    {
+      "path": "content/diagrams/evaluating-change.md",
+      "bytes": 3032,
+      "sha256": "f4d2403a06aae956a1e8a0bdca47a6c7666e91d710cdcfc1ec725e60956f13c5"
+    },
+    {
+      "path": "content/diagrams/index.md",
+      "bytes": 2976,
+      "sha256": "1615dbe9b5ad0da41c03bd138fe87fe4e0b1631d103857b4d309f541439d54e0"
+    },
+    {
+      "path": "content/diagrams/lasting-capability.md",
+      "bytes": 3223,
+      "sha256": "2ac5c3866846adf6ef7ae3fab6e9b44a03fd927d2cb156673702d142e4570ea2"
+    },
+    {
+      "path": "content/diagrams/overview.md",
+      "bytes": 2795,
+      "sha256": "4b4262dccc0113eab2485197590a22dc70f8ceaebf1076dcebb2a88ecc796c98"
+    },
+    {
+      "path": "content/diagrams/people-and-ai.md",
+      "bytes": 3497,
+      "sha256": "0b2f2e5bf66db097bf4974460f9cf89eee8bddb5e48702a87ee1809fd8a8c07d"
+    },
+    {
+      "path": "content/diagrams/resource-comparison.md",
+      "bytes": 3777,
+      "sha256": "9c35dbd64ca6d0ba637da249edfe843b0725827d43e02954b35cac552dea801a"
+    },
+    {
+      "path": "content/diagrams/shared-vocabulary.md",
+      "bytes": 3008,
+      "sha256": "5c13621005c903ad07c07744b4e31f946298a0e63ffed40aaf47f3a61cd17ed2"
+    },
+    {
+      "path": "content/guide/guide-draft-0.7.15.md",
+      "bytes": 238374,
+      "sha256": "3e5de4f6f7481dcdbb7eee19685949310c714511e7a3ecfbf0d7d87a39defb7d"
+    },
+    {
+      "path": "content/guide/index.md",
+      "bytes": 20792,
+      "sha256": "956cbcf671e3ab4f79435188b1415ee846e80a3f1f4c5d9bf00d61306eaea36b"
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.15.md",
+      "bytes": 54747,
+      "sha256": "6bb1ed400f0c665dc1da3c55ee63a42ad4c4daf91630a6281ad9ddecb6d47395"
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.15.md",
+      "bytes": 68515,
+      "sha256": "97ee7fd825bf1b5fc308a3d5edc2db0d1f6550ef3cfe2c02e46e6f6303e0ca91"
+    },
+    {
+      "path": "content/knowledge/index.md",
+      "bytes": 20270,
+      "sha256": "3ba1fb4af5a1a56f4a381c483fa40f4e00a338879c44fa372e5bb4b53ca15c56"
+    },
+    {
+      "path": "content/model/index.md",
+      "bytes": 1828,
+      "sha256": "d40c886c4fd9e69eff4debaffe524e6d0be1fff471c97026a0c5d6e956e5b682"
+    },
+    {
+      "path": "content/model/reference-opportunity-selection.md",
+      "bytes": 24476,
+      "sha256": "854733af7c34f86a26c6de981a59fe98fe8a54020288435198c122d33d1e624d"
+    },
+    {
+      "path": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.md",
+      "bytes": 12953,
+      "sha256": "4eb704e8466ebb0639f3c10464725f621114516877be4542b8015a9c2268b94b"
+    },
+    {
+      "path": "content/tools/index.md",
+      "bytes": 9547,
+      "sha256": "5e9d8cbdb6d11c75832586901179d32a7cb2cd2be2a712b383455d32db37c325"
+    },
+    {
+      "path": "content/tools/opportunity-selection-application-v0.1.md",
+      "bytes": 35211,
+      "sha256": "dac84b4d45e4e54238702bb295316523602c3a5e21fee54b4b4029752f714331"
+    },
+    {
+      "path": "content/tools/opportunity-selection-publication-record.md",
+      "bytes": 6916,
+      "sha256": "cfc471aa74f141b454b48b07d62deaf48e3118fbba851f7a6bc22fa0dc9857e1"
+    },
+    {
+      "path": "content/tools/opportunity-selection-templates-v0.1.md",
+      "bytes": 8250,
+      "sha256": "f2395707d11f4aa58048d7c78aaf115e71fe25b1957ee6f4b9595e86afacf834"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.15.docx",
+      "bytes": 2912674,
+      "sha256": "d43a92d2f4585acc363f60f74de04fe69f99d4b6f19b583a312556da6ef18aa4"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.15.md",
+      "bytes": 238374,
+      "sha256": "3e5de4f6f7481dcdbb7eee19685949310c714511e7a3ecfbf0d7d87a39defb7d"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Guide-Draft-0.7.15.pdf",
+      "bytes": 3436004,
+      "sha256": "21ec51d4b27cb1a4237d15a0bea4de4b32582eb8c61c3070da12c5b77c0b9983"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.15.docx",
+      "bytes": 1050587,
+      "sha256": "4d881e017c42d4f250246db086132e47da914df973eb7e3f6c977fa30e79e705"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.15.md",
+      "bytes": 54747,
+      "sha256": "6bb1ed400f0c665dc1da3c55ee63a42ad4c4daf91630a6281ad9ddecb6d47395"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.15.pdf",
+      "bytes": 318348,
+      "sha256": "4bc09018a203708f77e97078c62c64e7a5e612450f2bc4112a077f08059baa81"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.15.docx",
+      "bytes": 1081649,
+      "sha256": "cd77b3826a7239796a7444d57d43e4a1713c2d66d000eeec9a8eed6d19da8586"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.15.md",
+      "bytes": 68515,
+      "sha256": "97ee7fd825bf1b5fc308a3d5edc2db0d1f6550ef3cfe2c02e46e6f6303e0ca91"
+    },
+    {
+      "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.15.pdf",
+      "bytes": 1360536,
+      "sha256": "e4309a7b71d0315e881cd5974dcb450d149de4f4ef820f2c2df2e8d42303b1a3"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.docx",
+      "bytes": 55032,
+      "sha256": "46f5959daf666ccca65dae59f75fd4c32c85ee6c5a5deb706cc94131d585e494"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.md",
+      "bytes": 35211,
+      "sha256": "dac84b4d45e4e54238702bb295316523602c3a5e21fee54b4b4029752f714331"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.pdf",
+      "bytes": 242282,
+      "sha256": "6ea36d39501a8e297d910557bd830bff2cc944b14716c2df110859163a591ceb"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.docx",
+      "bytes": 42851,
+      "sha256": "f0c56af062691d1ec109f507c94c03ffbafea917f140f561a8da06bcd7b1af46"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.md",
+      "bytes": 8250,
+      "sha256": "f2395707d11f4aa58048d7c78aaf115e71fe25b1957ee6f4b9595e86afacf834"
+    },
+    {
+      "path": "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.pdf",
+      "bytes": 134880,
+      "sha256": "34f408ab54568162e0d92784db6d354160344cdc2a5b4780b32ac6991f36111d"
+    },
+    {
+      "path": "downloads/practice/archive/OIBOK-Opportunity-Selection-Review-Pack-v0.1-2026-12-31.docx",
+      "bytes": 55990,
+      "sha256": "54efeee3ab2b7871e11c6dac79f70aa60bc7d8ef34ef114c233703557dffe7da"
+    },
+    {
+      "path": "downloads/practice/archive/OIBOK-Opportunity-Selection-Review-Pack-v0.1-2026-12-31.md",
+      "bytes": 37535,
+      "sha256": "485041c4728c3e253ef5e89e0aa709ad909b6a42eae399e4e87c97ce22379454"
+    },
+    {
+      "path": "downloads/practice/archive/OIBOK-Opportunity-Selection-Templates-v0.1-2026-12-31.docx",
+      "bytes": 42479,
+      "sha256": "cf7700ebd5c0de5b98e1ede4223343ecaa899baac138163d2b32807673b5c0a8"
+    },
+    {
+      "path": "downloads/practice/archive/OIBOK-Opportunity-Selection-Templates-v0.1-2026-12-31.md",
+      "bytes": 7530,
+      "sha256": "1507f43b10ee9f82fcdfd0065b096135f2d07f53aafd2e428c60f599b9a16207"
+    },
+    {
+      "path": "downloads/practice/opportunity-selection-publication-validation.json",
+      "bytes": 5996,
+      "sha256": "39558bb56357777f4db3d0dd9bf8870870574cdbb799af2b0d75d5dc279b7888"
+    },
+    {
+      "path": "downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.docx",
+      "bytes": 68002,
+      "sha256": "9a7de2f633ac3a3282dcf4b75cbb489c0a9c0e9217afeee3d0e5d1fe86a6b92e"
+    },
+    {
+      "path": "downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.md",
+      "bytes": 12953,
+      "sha256": "4eb704e8466ebb0639f3c10464725f621114516877be4542b8015a9c2268b94b"
+    },
+    {
+      "path": "downloads/toolkit/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.pdf",
+      "bytes": 187065,
+      "sha256": "d2e096777a7313d0e269807b7d1c144e7d871c64fb267e691df1cd06b3ba0dc0"
+    },
+    {
+      "path": "scripts/guide/build_opportunity_selection_update.py",
+      "bytes": 15637,
+      "sha256": "7ac9229b1ff64f8e737b72ca4f54c0e42a8b834695f90868fb2a1ee62af83b40"
+    },
+    {
+      "path": "scripts/toolkit/build_canvas_02.py",
+      "bytes": 9665,
+      "sha256": "0c5b8ead89d23579e409d6fd0929574baa0fd0dd7b5d1283469394e1544ccdd0"
+    },
+    {
+      "path": "scripts/toolkit/build_opportunity_selection_application.py",
+      "bytes": 10111,
+      "sha256": "b63540d68cbe4418e73cff938d1f433f50cb1959a2b29af3722e5d80ca10f24d"
+    },
+    {
+      "path": "website/build.mjs",
+      "bytes": 33699,
+      "sha256": "a1063212e2a91dddf1599c0f3f778ffbf94e9e803225fbff109a8513c4115cf9"
+    },
+    {
+      "path": "website/check.mjs",
+      "bytes": 41610,
+      "sha256": "e50913600b3a4d8b6aba3897e10a644bd4d4d4e7491bef14d6a0f728940719a5"
+    },
+    {
+      "path": "website/extra-pages.json",
+      "bytes": 92664,
+      "sha256": "662e93a75e40f390d2ab9bd5660b03b2691dd652ecd78ca1976226ebcba61bb3"
+    },
+    {
+      "path": "website/imported-pages.json",
+      "bytes": 11706,
+      "sha256": "e512e5d4e0efe409281dbb0cafe1334c9989f9f3d7a5a18a4d6f8845698f6bd8"
+    }
+  ]
+}

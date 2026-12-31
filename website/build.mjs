@@ -222,7 +222,9 @@ for (const page of pages) {
     content = `<aside class="publication-note" aria-label="Review publication status"><strong>RI-01 review 0.1, published 28 December 2026.</strong> This page preserves the original review text and its preparation-stage labels. Read the <a href="${basePath}/research/ri01-publication-record/">editorial decisions and applied working updates</a> for subsequent implementation. Independent academic peer review remains pending.</aside>` + content;
   }
   if (page.kind === 'practice-tool-update') {
-    content = `<aside class="publication-note" aria-label="Practice resource edition"><strong>Outcome and Learning Record ${escape(page.component_version)}.</strong> This versioned practice resource complements Toolkit 0.1. The <a href="${basePath}/tools/outcome-and-learning/archive/0-1/">archived record 0.1</a> and earlier issued downloads retain their original content. The record is not a validated assessment instrument.</aside>` + content;
+    const resourceTitle = page.title.replace(/: archived [\d.]+$/, '');
+    const originalArchive = `${page.path.split('/archive/')[0].replace(/\/$/, '')}/archive/0-1/`;
+    content = `<aside class="publication-note" aria-label="Practice resource edition"><strong>${escape(resourceTitle)} ${escape(page.component_version)}.</strong> This versioned practice resource complements Toolkit 0.1. The <a href="${basePath}${originalArchive}">archived version 0.1</a> and earlier issued downloads retain their original content. The resource has not been independently field-validated.</aside>` + content;
   }
   if (page.path === '/guide/chapter-six-review/') {
     content = `<p class="publication-note"><strong>Historical review copy.</strong> On 28 November 2026 this draft was accepted with editorial changes for <a href="${basePath}/downloads/guide/OIBOK-Guide-Draft-0.7.pdf">Guide 0.7 Chapter 6 (archived)</a>. The text and original review downloads below preserve the 25 November draft. This decision records no independent reviewer verdict or field result.</p>` + content;

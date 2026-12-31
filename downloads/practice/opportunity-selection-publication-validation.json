@@ -1,0 +1,157 @@
+{
+  "publication": "Opportunity selection application draft 0.1",
+  "date": "2026-12-31",
+  "baseline_commit": "da0900bc1c1f93e0452a647a14367b15b0e62ab1",
+  "scope": "Source, document and local website checks before publication",
+  "status": "passed",
+  "website": {
+    "build": "passed",
+    "integrity_check": "passed",
+    "html_pages": 458,
+    "internal_links_and_anchors": 100062,
+    "unchanged_protected_source_files": 52,
+    "searchable_sections": 17099,
+    "agent_source_records": 212,
+    "existing_blog_posts": 12
+  },
+  "content": {
+    "banksia_example_text": "exact match",
+    "evidence_account_text": "exact match",
+    "scenario_arithmetic": "passed",
+    "new_capability_or_research_initiative": false
+  },
+  "practitioner_editions": [
+    {
+      "resource": "Guide 0.7.15",
+      "pages": 100,
+      "all_pages_visually_inspected": true,
+      "contents_entries_checked": 16,
+      "source_and_markdown_download_identical": true,
+      "original_tables_preserved": 24,
+      "original_figures_preserved": 9,
+      "original_sections_preserved": 19,
+      "original_markdown_recoverable": true,
+      "original_styles_theme_and_media_preserved": true,
+      "pdf_sha256": "21ec51d4b27cb1a4237d15a0bea4de4b32582eb8c61c3070da12c5b77c0b9983"
+    },
+    {
+      "resource": "Working-Companion 0.7.15",
+      "pages": 43,
+      "all_pages_visually_inspected": true,
+      "contents_entries_checked": 7,
+      "source_and_markdown_download_identical": true,
+      "original_tables_preserved": 26,
+      "original_figures_preserved": 3,
+      "original_sections_preserved": 7,
+      "original_markdown_recoverable": true,
+      "original_styles_theme_and_media_preserved": true,
+      "pdf_sha256": "e4309a7b71d0315e881cd5974dcb450d149de4f4ef820f2c2df2e8d42303b1a3"
+    },
+    {
+      "resource": "Silvergum-Case-Pack 0.7.15",
+      "pages": 26,
+      "all_pages_visually_inspected": true,
+      "contents_entries_checked": 14,
+      "source_and_markdown_download_identical": true,
+      "original_tables_preserved": 10,
+      "original_figures_preserved": 0,
+      "original_sections_preserved": 1,
+      "original_markdown_recoverable": true,
+      "original_styles_theme_and_media_preserved": true,
+      "pdf_sha256": "4bc09018a203708f77e97078c62c64e7a5e612450f2bc4112a077f08059baa81"
+    }
+  ],
+  "application_and_templates": [
+    {
+      "kind": "application",
+      "pages": 14,
+      "visually_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "visual_findings": "All pages inspected at rendered resolution. Readable type and tables; repeated table headers; no clipping, overlap, missing glyphs, isolated headings or blank pages. Blank template response cells are intentional.",
+      "source_markdown_matches_download": true,
+      "all_markdown_links_have_native_pdf_links": true,
+      "files": {
+        "content/tools/opportunity-selection-application-v0.1.md": {
+          "bytes": 35211,
+          "sha256": "dac84b4d45e4e54238702bb295316523602c3a5e21fee54b4b4029752f714331"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.md": {
+          "bytes": 35211,
+          "sha256": "dac84b4d45e4e54238702bb295316523602c3a5e21fee54b4b4029752f714331"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.pdf": {
+          "bytes": 242282,
+          "sha256": "6ea36d39501a8e297d910557bd830bff2cc944b14716c2df110859163a591ceb"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Application-v0.1.docx": {
+          "bytes": 55032,
+          "sha256": "46f5959daf666ccca65dae59f75fd4c32c85ee6c5a5deb706cc94131d585e494"
+        }
+      }
+    },
+    {
+      "kind": "templates",
+      "pages": 5,
+      "visually_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visual_findings": "All pages inspected at rendered resolution. Readable type and tables; repeated table headers; no clipping, overlap, missing glyphs, isolated headings or blank pages. Blank template response cells are intentional.",
+      "source_markdown_matches_download": true,
+      "all_markdown_links_have_native_pdf_links": true,
+      "files": {
+        "content/tools/opportunity-selection-templates-v0.1.md": {
+          "bytes": 8250,
+          "sha256": "f2395707d11f4aa58048d7c78aaf115e71fe25b1957ee6f4b9595e86afacf834"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.md": {
+          "bytes": 8250,
+          "sha256": "f2395707d11f4aa58048d7c78aaf115e71fe25b1957ee6f4b9595e86afacf834"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.pdf": {
+          "bytes": 134880,
+          "sha256": "34f408ab54568162e0d92784db6d354160344cdc2a5b4780b32ac6991f36111d"
+        },
+        "downloads/practice/OIBOK-Opportunity-Selection-Templates-v0.1.docx": {
+          "bytes": 42851,
+          "sha256": "f0c56af062691d1ec109f507c94c03ffbafea917f140f561a8da06bcd7b1af46"
+        }
+      }
+    }
+  ],
+  "canvas": {
+    "resource": "AI Opportunity and Work Design Canvas 0.2",
+    "pages": 7,
+    "all_pages_visually_inspected": true,
+    "layout_defects": 0,
+    "original_example_xml_preserved": true,
+    "original_tables_preserved": 3,
+    "styles_theme_sections_preserved": true,
+    "footer_hyperlinks_valid": true,
+    "pdf_sha256": "d2e096777a7313d0e269807b7d1c144e7d871c64fb267e691df1cd06b3ba0dc0"
+  },
+  "total_final_pdf_pages_reviewed": 195,
+  "review_method": "AI-assisted source, structural and visual checks; not independent practitioner review",
+  "research_chapters_and_registers": "unchanged",
+  "original_review_pack_and_templates": "archived byte-identically",
+  "hosted_build_and_deployment": "Recorded separately in the GitHub Actions workflow and live source catalogue",
+  "independent_human_review": "not completed",
+  "field_validation": "not completed"
+}

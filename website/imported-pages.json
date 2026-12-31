@@ -180,13 +180,15 @@
     "preserve": true
   },
   {
-    "source": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.md",
+    "source": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.2.md",
     "path": "/tools/ai-opportunity-and-work-design/",
     "title": "AI Opportunity and Work Design Canvas",
-    "description": "Compare options and design a bounded intervention, including context, controls, roles and pilot conditions.",
+    "description": "Design a bounded intervention, including method-appropriate data evidence and a conditional labelled-outcome prompt.",
     "section": "Tools",
-    "version": "Toolkit 0.1",
-    "preserve": true
+    "version": "AI Opportunity and Work Design Canvas 0.2 · 31 December 2026",
+    "preserve": false,
+    "component_version": "0.2",
+    "kind": "practice-tool-update"
   },
   {
     "source": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
@@ -256,5 +258,14 @@
     "preserve": false,
     "component_version": "0.3",
     "kind": "practice-tool-update"
+  },
+  {
+    "source": "content/tools/02-OIBOK-AI-Opportunity-and-Work-Design-Canvas-v0.1.md",
+    "path": "/tools/ai-opportunity-and-work-design/archive/0-1/",
+    "title": "AI Opportunity and Work Design Canvas: archived 0.1",
+    "description": "Original Toolkit 0.1 canvas guidance and fictional example, retained with the issued source bytes.",
+    "section": "Tools",
+    "version": "Toolkit 0.1",
+    "preserve": true
   }
 ]
