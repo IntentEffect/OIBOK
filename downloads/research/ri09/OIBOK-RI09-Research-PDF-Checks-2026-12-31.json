@@ -1,0 +1,265 @@
+{
+  "initiative": "RI-09",
+  "date": "2026-12-31",
+  "status": "pass",
+  "review_type": "Internal AI visual and structural publication checks; not independent human review or user testing",
+  "method": "Every final page inspected individually as a full-page PNG at 1.4x PDF point dimensions; readable text, tables, page transitions, headers and footers checked. Final PDF and image hashes recorded.",
+  "documents": [
+    {
+      "file": "downloads/research/ri09/OIBOK-RI09-Decision-Artefact-Specification-v0.1-2026-12-31.pdf",
+      "sha256": "5bd369a5efc93ecfcbae3d416e28ec3f096cb4742e3f3e0154490bf16d0ccc03",
+      "pages": 4,
+      "out_of_bounds_text": [],
+      "visual_review": {
+        "all_pages_individually_inspected": true,
+        "result": "pass",
+        "pages": [
+          {
+            "page": 1,
+            "image_sha256": "3b01bba5606f6b88ebc2e87c8a4d155c0ba3d309a8987c2b2e656a54b752a90b",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 2,
+            "image_sha256": "4ac92e6ddcf31c2dcd9e7e11883db7be5ea93d0f58d573f99513dfabae1ede46",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 3,
+            "image_sha256": "23c93e3089c8123623b23646589df3e4dc1cd4dad0645d8dbba10383a294a574",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 4,
+            "image_sha256": "52c3d1caf14c13ac23e7e002bfc7b162c4464bb20633843deede2436cd89f864",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          }
+        ]
+      },
+      "text_characters": 10741
+    },
+    {
+      "file": "downloads/research/ri09/OIBOK-RI09-Decision-Artefact-Template-v0.1-2026-12-31.pdf",
+      "sha256": "316ad3bdf22c6c942892220219f996d0478b6beeab1cc9b3ec503e13a10f71b5",
+      "pages": 2,
+      "out_of_bounds_text": [],
+      "visual_review": {
+        "all_pages_individually_inspected": true,
+        "result": "pass",
+        "pages": [
+          {
+            "page": 1,
+            "image_sha256": "33f3984d15dc99f6a5489245ccc98af9b9707d4eab6abd05ca248f3c810644d4",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 2,
+            "image_sha256": "4f3d9f6d5716e7dd0049a78164fe9454765e501b08debee3ee53e986a3c0bbf5",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          }
+        ]
+      },
+      "text_characters": 3715
+    },
+    {
+      "file": "downloads/research/ri09/OIBOK-RI09-Research-Protocol-v0.1-2026-12-31.pdf",
+      "sha256": "5e833865dba257d366fb5ad8332ad300351b291067b934de6a12dc86300ebc49",
+      "pages": 1,
+      "out_of_bounds_text": [],
+      "visual_review": {
+        "all_pages_individually_inspected": true,
+        "result": "pass",
+        "pages": [
+          {
+            "page": 1,
+            "image_sha256": "83f9a9820d9f7766a22a67fc9c5c2dd687d4a478126f2b245a609dc28adc07df",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          }
+        ]
+      },
+      "text_characters": 3526
+    },
+    {
+      "file": "downloads/research/ri09/OIBOK-RI09-Review-v0.1-2026-12-31.pdf",
+      "sha256": "986d42278016a0cbb3d288d48a11ff313a4613ad6a04b0a9ed43927284bd3477",
+      "pages": 6,
+      "out_of_bounds_text": [],
+      "visual_review": {
+        "all_pages_individually_inspected": true,
+        "result": "pass",
+        "pages": [
+          {
+            "page": 1,
+            "image_sha256": "571084fff3e636c45368341c3309ce2bb9beba82074a236b13478ad99a1242ff",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 2,
+            "image_sha256": "ad4b3ace017b41984e073fa6942e62f69315044cff685ba0c792abd3bbe299e1",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 3,
+            "image_sha256": "7453ab1671f7bc8b9dd5c7b447b0286fc8d70a9e51b651377fc51803155e61d3",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 4,
+            "image_sha256": "c681d8e2751f77d5d3be30070c8c97f8da5f707b4862031781ab53cc617ba113",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 5,
+            "image_sha256": "0f6d4b0160b8d96af088f3cae00cd3101c5ecfb4a97e7f03cfdd2efcc8b995cc",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 6,
+            "image_sha256": "ca9225374477121b6521472afde92d8e28f52ac620b8553c311b77519bf4c207",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          }
+        ]
+      },
+      "text_characters": 20283
+    },
+    {
+      "file": "downloads/research/ri09/OIBOK-RI09-Study-and-Integration-Plan-v0.1-2026-12-31.pdf",
+      "sha256": "9d901dd9070a4ba3e71901826927df97981d55ae56b1c1f5698514926e04be84",
+      "pages": 4,
+      "out_of_bounds_text": [],
+      "visual_review": {
+        "all_pages_individually_inspected": true,
+        "result": "pass",
+        "pages": [
+          {
+            "page": 1,
+            "image_sha256": "ea7bd21a724369835f456430763a648dbd0276055e5b0543d65529459a502ca4",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 2,
+            "image_sha256": "e1efc74c817b04ca724b3354093423f7a13e592f835b71caa10e3e3b7840277c",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 3,
+            "image_sha256": "2cf0f422c5db417aa2d321cc7e82191618d509663a3115f4aa520a683d907320",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          },
+          {
+            "page": 4,
+            "image_sha256": "8ef8937c76cee0fc4e242e3963656cdc08cb19a855984bf22411df8daab6ddc8",
+            "dimensions_pixels": [
+              834,
+              1179
+            ],
+            "visual_result": "pass"
+          }
+        ]
+      },
+      "text_characters": 11659
+    }
+  ],
+  "total_documents": 5,
+  "total_pages": 17,
+  "root_visual_coverage": {
+    "Specification": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Template": [
+      1,
+      2
+    ],
+    "Protocol": [
+      1
+    ],
+    "Review": [
+      1
+    ]
+  },
+  "delegated_visual_reports": [
+    {
+      "file": "review-pages-002-006-visual-review.json",
+      "sha256": "3692440f56b50b99cddcbd7df4b463bc40912093f450860a1d4b1bc9cc5c264f"
+    },
+    {
+      "file": "study-integration-visual-review.json",
+      "sha256": "38e994c198f46091e5dd71cee93a6b3bf10c28c7b0cf3d87d632ba8c0869c50c"
+    }
+  ],
+  "corrections": [
+    "Removed an unnecessary forced template page break; final template is two pages.",
+    "Tightened protocol line and paragraph spacing without changing its text; final protocol is one page."
+  ],
+  "limitations": [
+    "Structural and visual checks do not validate the proposed practice, certify accessibility or establish intended-user usability.",
+    "Primary source full texts are not included in the package."
+  ]
+}

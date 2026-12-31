@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.13)",
-    "description": "Investigate a bounded work claim, its evidence, constraints and continuing support.",
+    "title": "OIBOK Guide (draft 0.7.14)",
+    "description": "Connect an artefact's stated purpose to its actual use, decision authority and receiving work.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.13 · Capability awareness and gap classification · For practitioner review · 31 December 2026",
-    "component_version": "0.7.13",
+    "version": "Draft 0.7.14 · Decision-enabling artefacts and acceptance · For practitioner review · 31 December 2026",
+    "component_version": "0.7.14",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.13.md",
+    "source": "content/guide/guide-draft-0.7.14.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.13)",
-    "description": "Optional capability evidence questions within existing work.",
+    "title": "Read the OIBOK Guide (draft 0.7.14)",
+    "description": "Proportionate questions about evidence, criteria, decisions, acceptance and continuing ownership.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.13 · Capability awareness and gap classification · For practitioner review · 31 December 2026",
-    "component_version": "0.7.13",
+    "version": "Draft 0.7.14 · Decision-enabling artefacts and acceptance · For practitioner review · 31 December 2026",
+    "component_version": "0.7.14",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.13.md",
+    "source": "content/guide/working-companion-draft-0.7.14.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.13)",
-    "description": "A compact blank capability record with unknowns, overlapping constraints and later review.",
+    "title": "OIBOK Working Companion (draft 0.7.14)",
+    "description": "An optional blank decision-artefact record with conditions, refusal, revision and later review.",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.13 · Capability awareness and gap classification · For practitioner review · 31 December 2026",
-    "component_version": "0.7.13",
+    "version": "Draft 0.7.14 · Decision-enabling artefacts and acceptance · For practitioner review · 31 December 2026",
+    "component_version": "0.7.14",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.13.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.14.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.13)",
-    "description": "Preserved fictional cases with a separate proposed capability inquiry and unknown outcomes.",
+    "title": "Silvergum worked case pack (draft 0.7.14)",
+    "description": "Preserved fictional cases with a separate proposed decision-artefact inquiry and unknown outcomes.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.13 · Capability awareness and gap classification · For practitioner review · 31 December 2026",
-    "component_version": "0.7.13",
+    "version": "Draft 0.7.14 · Decision-enabling artefacts and acceptance · For practitioner review · 31 December 2026",
+    "component_version": "0.7.14",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -165,7 +165,7 @@
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/model/reference-ri08.md",
+    "source": "content/model/reference-ri09.md",
     "path": "/model/reference/",
     "title": "OIBOK model reference",
     "description": "The complete readable draft reference for the interactive model, including activities, evidence, examples, boundaries and chapter mapping.",
@@ -184,13 +184,13 @@
     "kind": "blog-index"
   },
   {
-    "source": "content/agents/instructions-ri08.md",
+    "source": "content/agents/instructions-ri09.md",
     "path": "/for-agents/",
     "title": "Use the OIBOK with your AI assistant or agent",
     "description": "Apply the OIBOK to an organisational question with a starter prompt, source guidance and a practical working method.",
     "section": "Agents",
-    "version": "Agent guide 0.3",
-    "component_version": "0.3"
+    "version": "Agent guide 0.4",
+    "component_version": "0.4"
   },
   {
     "source": "CHANGELOG.md",
@@ -465,43 +465,43 @@
     "publication_record": "/research/ri-04/publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.11.md",
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.12.md",
     "path": "/knowledge/integrated-and-responsible-organisational-intelligence/working/",
     "title": "10. Integrated and Responsible Organisational Intelligence: working edition",
-    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.11 · RI-08 · 31 December 2026",
-    "component_version": "0.11",
+    "version": "Working research edition 0.12 · RI-09 · 31 December 2026",
+    "component_version": "0.12",
     "status": "working-research-edition",
-    "research_initiative": "RI-08",
-    "publication_record": "/research/ri-08/publication-record/"
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
   },
   {
-    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.9.md",
+    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.10.md",
     "path": "/research/propositions/working/",
     "title": "Propositions and evidence: working register",
-    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
     "section": "Research",
     "kind": "working-research-register",
-    "version": "Working research edition 0.9 · RI-08 · 31 December 2026",
-    "component_version": "0.9",
-    "status": "working-research-edition",
-    "research_initiative": "RI-08",
-    "publication_record": "/research/ri-08/publication-record/"
-  },
-  {
-    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.10.md",
-    "path": "/research/open-questions/working/",
-    "title": "Open questions and limitations: working register",
-    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
-    "section": "Research",
-    "kind": "working-research-register",
-    "version": "Working research edition 0.10 · RI-08 · 31 December 2026",
+    "version": "Working research edition 0.10 · RI-09 · 31 December 2026",
     "component_version": "0.10",
     "status": "working-research-edition",
-    "research_initiative": "RI-08",
-    "publication_record": "/research/ri-08/publication-record/"
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.11.md",
+    "path": "/research/open-questions/working/",
+    "title": "Open questions and limitations: working register",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.11 · RI-09 · 31 December 2026",
+    "component_version": "0.11",
+    "status": "working-research-edition",
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
   },
   {
     "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
@@ -530,30 +530,30 @@
     "publication_record": "/research/ri01-publication-record/"
   },
   {
-    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.8.md",
+    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.9.md",
     "path": "/research/diagnostic-index/working/",
     "title": "Diagnostic and indicator index: working edition",
-    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
     "section": "Research",
     "kind": "working-research-register",
-    "version": "Working research edition 0.8 · RI-08 · 31 December 2026",
-    "component_version": "0.8",
-    "status": "working-research-edition",
-    "research_initiative": "RI-08",
-    "publication_record": "/research/ri-08/publication-record/"
-  },
-  {
-    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.9.md",
-    "path": "/research/traceability/working/",
-    "title": "Cross-chapter traceability: working edition",
-    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
-    "section": "Research",
-    "kind": "working-research-register",
-    "version": "Working research edition 0.9 · RI-08 · 31 December 2026",
+    "version": "Working research edition 0.9 · RI-09 · 31 December 2026",
     "component_version": "0.9",
     "status": "working-research-edition",
-    "research_initiative": "RI-08",
-    "publication_record": "/research/ri-08/publication-record/"
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.10.md",
+    "path": "/research/traceability/working/",
+    "title": "Cross-chapter traceability: working edition",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.10 · RI-09 · 31 December 2026",
+    "component_version": "0.10",
+    "status": "working-research-edition",
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
   },
   {
     "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Review-v0.2-2026-12-28.md",
@@ -668,17 +668,17 @@
     "publication_record": "/research/ri02-publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.5.md",
+    "source": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.6.md",
     "path": "/knowledge/decision-and-authority/working/",
     "title": "4. Decision and Authority: working edition",
-    "description": "Independent decision-time evidence and subsequent performance, with documented pathways and explicit inference limits.",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.5 · RI-04 · 28 December 2026",
-    "component_version": "0.5",
+    "version": "Working research edition 0.6 · RI-09 · 31 December 2026",
+    "component_version": "0.6",
     "status": "working-research-edition",
-    "research_initiative": "RI-04",
-    "publication_record": "/research/ri-04/publication-record/"
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
   },
   {
     "source": "content/research/ri03-review-2026-12-28/OIBOK-RI03-Evidence-Review-v0.2-2026-12-28.md",
@@ -1326,17 +1326,17 @@
     "publication_record": "/research/ri-07/publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.4.md",
+    "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.5.md",
     "path": "/knowledge/coordination-and-collective-action/working/",
     "title": "5. Coordination and Collective Action: working edition",
-    "description": "RI-07 interpretation, compatibility and evidence boundaries.",
+    "description": "Decision-artefact use, authority, acceptance and revision qualifications; original propositions and empirical limits preserved.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.4 · RI-07 · 31 December 2026",
-    "component_version": "0.4",
+    "version": "Working research edition 0.5 · RI-09 · 31 December 2026",
+    "component_version": "0.5",
     "status": "working-research-edition",
-    "research_initiative": "RI-07",
-    "publication_record": "/research/ri-07/publication-record/"
+    "research_initiative": "RI-09",
+    "publication_record": "/research/ri-09/publication-record/"
   },
   {
     "source": "content/research/ri07-organisational-sensemaking-navigation-ri08.md",
@@ -1620,6 +1620,187 @@
     "section": "Research",
     "kind": "editorial-evidence-update",
     "version": "RI-08 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.11.md",
+    "path": "/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-11/",
+    "title": "10. Integrated and Responsible Organisational Intelligence: working edition (archived 0.11)",
+    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.11 · RI-08 · 31 December 2026",
+    "component_version": "0.11",
+    "status": "working-research-edition",
+    "research_initiative": "RI-08",
+    "publication_record": "/research/ri-08/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.9.md",
+    "path": "/research/propositions/archive/0-9/",
+    "title": "Propositions and evidence: working register (archived 0.9)",
+    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.9 · RI-08 · 31 December 2026",
+    "component_version": "0.9",
+    "status": "working-research-edition",
+    "research_initiative": "RI-08",
+    "publication_record": "/research/ri-08/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.10.md",
+    "path": "/research/open-questions/archive/0-10/",
+    "title": "Open questions and limitations: working register (archived 0.10)",
+    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.10 · RI-08 · 31 December 2026",
+    "component_version": "0.10",
+    "status": "working-research-edition",
+    "research_initiative": "RI-08",
+    "publication_record": "/research/ri-08/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.8.md",
+    "path": "/research/diagnostic-index/archive/0-8/",
+    "title": "Diagnostic and indicator index: working edition (archived 0.8)",
+    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.8 · RI-08 · 31 December 2026",
+    "component_version": "0.8",
+    "status": "working-research-edition",
+    "research_initiative": "RI-08",
+    "publication_record": "/research/ri-08/publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.9.md",
+    "path": "/research/traceability/archive/0-9/",
+    "title": "Cross-chapter traceability: working edition (archived 0.9)",
+    "description": "Capability evidence, inventory units and remedy qualifications; original propositions and empirical limits preserved.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.9 · RI-08 · 31 December 2026",
+    "component_version": "0.9",
+    "status": "working-research-edition",
+    "research_initiative": "RI-08",
+    "publication_record": "/research/ri-08/publication-record/"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.5.md",
+    "path": "/knowledge/decision-and-authority/archive/0-5/",
+    "title": "4. Decision and Authority: working edition (archived 0.5)",
+    "description": "Independent decision-time evidence and subsequent performance, with documented pathways and explicit inference limits.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.5 · RI-04 · 28 December 2026",
+    "component_version": "0.5",
+    "status": "working-research-edition",
+    "research_initiative": "RI-04",
+    "publication_record": "/research/ri-04/publication-record/"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.4.md",
+    "path": "/knowledge/coordination-and-collective-action/archive/0-4/",
+    "title": "5. Coordination and Collective Action: working edition (archived 0.4)",
+    "description": "RI-07 interpretation, compatibility and evidence boundaries.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-07 · 31 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition",
+    "research_initiative": "RI-07",
+    "publication_record": "/research/ri-07/publication-record/"
+  },
+  {
+    "source": "content/research/ri09-decision-artefacts.md",
+    "path": "/research/ri-09/",
+    "title": "RI-09: Decision-enabling artefacts and acceptance",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-review-2026-12-31/OIBOK-RI09-Review-v0.1-2026-12-31.md",
+    "path": "/research/ri-09/review/",
+    "title": "RI-09: critical review",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-review-2026-12-31/OIBOK-RI09-Decision-Artefact-Specification-v0.1-2026-12-31.md",
+    "path": "/research/ri-09/specification/",
+    "title": "RI-09: candidate decision-artefact specification",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-review-2026-12-31/OIBOK-RI09-Study-and-Integration-Plan-v0.1-2026-12-31.md",
+    "path": "/research/ri-09/study-design/",
+    "title": "RI-09: study and integration plan",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-review-2026-12-31/OIBOK-RI09-Research-Protocol-v0.1-2026-12-31.md",
+    "path": "/research/ri-09/protocol/",
+    "title": "RI-09: bounded research protocol",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-sources.md",
+    "path": "/research/ri-09/sources/",
+    "title": "RI-09: source appraisals",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-claims.md",
+    "path": "/research/ri-09/claims/",
+    "title": "RI-09: qualified claim ledger",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-audit.md",
+    "path": "/research/ri-09/audit/",
+    "title": "RI-09: executed research audit",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri09-publication-record.md",
+    "path": "/research/ri-09/publication-record/",
+    "title": "RI-09: publication decisions",
+    "description": "Bounded review, qualified claims and optional decision-artefact records; independent review and empirical validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-09 working publication edition 0.1 · 31 December 2026",
     "component_version": "0.1"
   }
 ]

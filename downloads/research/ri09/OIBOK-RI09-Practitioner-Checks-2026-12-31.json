@@ -1,0 +1,1022 @@
+{
+  "schema_version": "1.1",
+  "title": "OIBOK RI-09 Practitioner Edition Preservation and Render Checks",
+  "research_id": "RI-09",
+  "edition": "Decision-Enabling Artefacts and Receiving Acceptance",
+  "version": "0.7.14",
+  "date": "2026-12-31",
+  "timezone": "Australia/Sydney",
+  "status": "Candidate practitioner editions; local preparation and document checks complete",
+  "review_type": "AI-assisted editorial and document checks; no independent practitioner review or field evaluation is claimed",
+  "builder": {
+    "path": "scripts/guide/build_ri09_update.py",
+    "sha256": "bf49d988518fcbb0aed3bd7d3b8dcd53f7d4908e8042089b09fbc831b4d2f81d",
+    "command": "$CODEX_PRIMARY_RUNTIME_PYTHON scripts/guide/build_ri09_update.py --render",
+    "method": "Additive native DOCX update from 0.7.13, followed by two-pass rendering and verified static contents refresh."
+  },
+  "research_integration": {
+    "guide_location": "Chapter 4, Connect the artefact to the decision, pages 34–35",
+    "companion_location": "Section 3, Link an artefact to the next decision, page 13",
+    "silvergum_location": "Section 12, Illustrative review: a scheduling pack at a decision, page 23",
+    "existing_records_reused": [
+      "Decision and Coordination Canvas",
+      "Existing decision and handoff records",
+      "Outcome and Learning Record 0.4 for later results"
+    ],
+    "boundaries": [
+      "Not every document needs an immediate decision link. Exploration, reference and learning are legitimate purposes. Artefact-to-decision links may be many-to-many.",
+      "A decision-enabling claim identifies the decision, holder, authority, artefact version, material sources, uncertainty and expected contribution.",
+      "Applicable criteria are agreed before the relevant judgement where feasible. Urgent or retrospective records retain actual timing; criterion revisions retain reason, authority, effective time and affected decisions.",
+      "Receipt, understanding, agreement, acceptance and permission to act answer distinct questions; they are not a mandatory sequence or universal readback requirement.",
+      "Accepting responsibility for future work differs from accepting an already delivered output against a criterion. Actual event time is distinct from later record time.",
+      "Bounded acceptance records scope and conditions; refused or returned work retains an owner, unresolved dependency and next check. Acceptance alone does not establish wider authority or later results.",
+      "Review, expiry and supersession preserve relevant history and continuing commitments. Preparation, receiving, checking and maintenance effort remain part of evaluation.",
+      "The additions require no mandatory new form, score, new OIBOK capability or universal threshold, and claim no validated method or demonstrated effect.",
+      "The Silvergum addition is a separate fictional proposed inquiry with unknown outcomes; SG-E01 to SG-E08, OL-SG-01 and the earlier decision to defer AI design are preserved."
+    ],
+    "private_course_content_in_added_text": false
+  },
+  "totals": {
+    "books": 3,
+    "final_pdf_pages": 166,
+    "baseline_pdf_pages": 161,
+    "pages_individually_visually_reviewed": 166,
+    "unchanged_original_paragraphs_xml": 1070,
+    "allowlisted_edition_update_paragraphs": 18,
+    "baseline_tables_preserved_xml": 59,
+    "final_tables": 60,
+    "figures_preserved": 12,
+    "sections_preserved_xml": 27,
+    "baseline_files_with_unchanged_sha256": 12,
+    "pdf_source_fragments_present": 1829,
+    "pdf_source_fragments_missing": 0,
+    "contents_entries_and_destinations_verified": 37,
+    "optional_blank_response_cells": 7
+  },
+  "layout_corrections": [
+    "Reduced paragraph spacing only inside the new Companion table, from 3 points before/after to 1 point, and set the new heading's following space to 4 points. The new check and seven blank response rows fit on one page without reducing the font size.",
+    "Shortened only the new Guide and Silvergum version-history notes. Preserved original paragraphs, paragraph formatting and historical notes."
+  ],
+  "retained_layout_notes": [
+    "Guide page 99 contains the preserved 40-word contribution/contact paragraph alone under native pagination. It is complete, legible and unclipped.",
+    "Silvergum page 26 contains the preserved 42-word licence paragraph alone under native pagination. It is complete, legible and unclipped.",
+    "Companion page 34 contains the same short body continuation as baseline page 33. Its original paragraph XML and pagination instructions are retained."
+  ],
+  "source_text_check_method": "Normalised alphanumeric source fragments compared with extracted PDF body text between running header and footer regions; source-to-DOCX preservation and every-page visual checks also passed.",
+  "books": [
+    {
+      "book": "Guide",
+      "version": "0.7.14",
+      "baseline_version": "0.7.13",
+      "baseline_pages": 97,
+      "final_pages": 99,
+      "outputs": [
+        {
+          "path": "content/guide/guide-draft-0.7.14.md",
+          "bytes": 237530,
+          "sha256": "9830ad70979879780767c8468e606d9493f536d1480ad1ffd72a87d2749e005d"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.14.md",
+          "bytes": 237530,
+          "sha256": "9830ad70979879780767c8468e606d9493f536d1480ad1ffd72a87d2749e005d"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.14.docx",
+          "bytes": 2912021,
+          "sha256": "feec3625cb163e2df574628e3a526959bc08db060cce5c08a0243b83632ca3da"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Guide-Draft-0.7.14.pdf",
+          "bytes": 3431069,
+          "sha256": "30a1df2b3100b51cdd7f41f50f055848c311e831cb9fa92fcd98fade49ff503d"
+        }
+      ],
+      "preservation": {
+        "markdown_reversal": "exact baseline recovered",
+        "unchanged_original_paragraphs_xml": 755,
+        "paragraphs_with_allowlisted_edition_updates": 8,
+        "original_tables_preserved_xml": 24,
+        "final_tables": 24,
+        "sections_preserved_xml": 19,
+        "figures_preserved": 9,
+        "media_theme_styles": "byte-identical",
+        "exact_source_edit_allowlist": [
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Guide 0.7.13 | DRAFT · For practitioner review",
+            "after": "Guide 0.7.14 | DRAFT · For practitioner review"
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "**Publication status.** Guide 0.7.13 is based on OIBOK release 1.0 and Practical Toolkit 0.1. OIBOK is a literature-grounded working synthesis. External practitioner review, field application and independent validation of the complete model and Guide remain pending. The Guide provides no certification, validated intelligence score or assurance of compliance with another standard. [Release record](https://oibok.org/research/release-record/) · [Research methodology](https://oibok.org/methodology/).",
+            "after": "**Publication status.** Guide 0.7.14 is based on OIBOK release 1.0 and Practical Toolkit 0.1. OIBOK is a literature-grounded working synthesis. External practitioner review, field application and independent validation of the complete model and Guide remain pending. The Guide provides no certification, validated intelligence score or assurance of compliance with another standard. [Release record](https://oibok.org/research/release-record/) · [Research methodology](https://oibok.org/methodology/)."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Use Working Companion 0.7.13's reviewer instructions and editable feedback record. Say whether the finding comes from reading, an observed walkthrough, live use, an outcome review or later evidence of persistence. Each supports a different claim. No completed independent practitioner review is recorded for this edition.",
+            "after": "Use Working Companion 0.7.14's reviewer instructions and editable feedback record. Say whether the finding comes from reading, an observed walkthrough, live use, an outcome review or later evidence of persistence. Each supports a different claim. No completed independent practitioner review is recorded for this edition."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Working Companion 0.7.13 provides a case index, record handoff checks, annotated Harbour Services excerpts, supplementary blank records and a feedback record. The separate [Silvergum worked case pack](https://oibok.org/guide/silvergum/) completes the connected records for one fictional inquiry. The connected-records illustration shows how the fictional case fits the existing tools. Start real work from the separate blank canvases.",
+            "after": "Working Companion 0.7.14 provides a case index, record handoff checks, annotated Harbour Services excerpts, supplementary blank records and a feedback record. The separate [Silvergum worked case pack](https://oibok.org/guide/silvergum/) completes the connected records for one fictional inquiry. The connected-records illustration shows how the fictional case fits the existing tools. Start real work from the separate blank canvases."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Guide 0.7.13, Working Companion 0.7.13 and draft Visual set 0.1 are available from the [Guide page](https://oibok.org/guide/) and [diagrams collection](https://oibok.org/diagrams/). The five blank fillable A3 canvases remain Practical Toolkit 0.1. The illustrations explain existing methods and fictional cases; they do not create a new research or toolkit release.",
+            "after": "Guide 0.7.14, Working Companion 0.7.14 and draft Visual set 0.1 are available from the [Guide page](https://oibok.org/guide/) and [diagrams collection](https://oibok.org/diagrams/). The five blank fillable A3 canvases remain Practical Toolkit 0.1. The illustrations explain existing methods and fictional cases; they do not create a new research or toolkit release."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "**Preparation.** AI tools assisted with research, writing, editing and source comparison. This edition adds optional capability evidence prompts and a fictional vignette, informed by the [RI-08 review](https://oibok.org/research/ri-08/review/) and [candidate specification](https://oibok.org/research/ri-08/specification/). These are proposals for review and testing, with no validated effect. Earlier representation checks remain, with their sources in Appendix D. An earlier edition added optional human-AI comparison prompts in Chapters 5 and 6, informed by the [RI-05 review](https://oibok.org/research/ri-05/review/) and [candidate comparison specification](https://oibok.org/research/ri-05/comparison-specification/). The prompts are proposals for independent review, intended-user testing and field evaluation. They add no validated instrument or field result. The [RI-04 performance prompts](https://oibok.org/research/ri-04/performance-specification/) remain available. The retained decision-time references, independent criteria and explicit uncertainty are informed by the [RI-03 review](https://oibok.org/research/ri03-review/) and [candidate decision-effectiveness specification](https://oibok.org/research/ri03-criteria/). The five proposed criteria require domain review and pretesting. The bounded assessment explanation in Chapter 2 remains, informed by the [RI-02 review](https://oibok.org/research/organisational-intelligence-measurement-assessment/) and its [candidate assessment specification](https://oibok.org/research/ri02-assessment/). The profile is unvalidated and supplies no overall intelligence score. The retained RI-01 guidance clarifies the difference between offering access to a change and actually using it, with matching observations in the Working Companion and Outcome and Learning Record 0.2. The [RI-01 review](https://oibok.org/research/organisational-intelligence-ai-transformation/) records the academic sources, access limits and interpretation, and the [publication record](https://oibok.org/research/ri01-publication-record/) identifies the accepted amendments. Earlier practice additions and fictional results are retained. Independent specialist review, practitioner testing and field validation remain pending. [Research methods and AI use](https://oibok.org/methodology/).",
+            "after": "**Preparation.** AI tools assisted with research, writing, editing and source comparison. This edition adds optional artefact and decision prompts and a fictional vignette, informed by the [RI-09 source appraisals](https://oibok.org/research/ri-09/sources/) and [candidate specification](https://oibok.org/research/ri-09/specification/). These are proposals for review and testing, with no validated effect. Earlier representation checks remain, with their sources in Appendix D. An earlier edition added optional human-AI comparison prompts in Chapters 5 and 6, informed by the [RI-05 review](https://oibok.org/research/ri-05/review/) and [candidate comparison specification](https://oibok.org/research/ri-05/comparison-specification/). The prompts are proposals for independent review, intended-user testing and field evaluation. They add no validated instrument or field result. The [RI-04 performance prompts](https://oibok.org/research/ri-04/performance-specification/) remain available. The retained decision-time references, independent criteria and explicit uncertainty are informed by the [RI-03 review](https://oibok.org/research/ri03-review/) and [candidate decision-effectiveness specification](https://oibok.org/research/ri03-criteria/). The five proposed criteria require domain review and pretesting. The bounded assessment explanation in Chapter 2 remains, informed by the [RI-02 review](https://oibok.org/research/organisational-intelligence-measurement-assessment/) and its [candidate assessment specification](https://oibok.org/research/ri02-assessment/). The profile is unvalidated and supplies no overall intelligence score. The retained RI-01 guidance clarifies the difference between offering access to a change and actually using it, with matching observations in the Working Companion and Outcome and Learning Record 0.2. The [RI-01 review](https://oibok.org/research/organisational-intelligence-ai-transformation/) records the academic sources, access limits and interpretation, and the [publication record](https://oibok.org/research/ri01-publication-record/) identifies the accepted amendments. Earlier practice additions and fictional results are retained. Independent specialist review, practitioner testing and field validation remain pending. [Research methods and AI use](https://oibok.org/methodology/)."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Guide 0.7.13 adds a short capability evidence review in Chapter 7. It connects a bounded work claim, the support actually used, overlapping constraints and a proportionate remedy. The Companion provides an optional case-linked record using Outcome and Learning Record 0.4. Silvergum adds a separate fictional vignette with unknown results. Earlier guidance and fictional records remain. The web and download editions contain the same Guide text.",
+            "after": "Guide 0.7.14 adds a concise check in Chapter 4 for artefacts intended to support a decision. It connects relevant versions, criteria, authority, receiving scope and unresolved work. The Companion provides optional prompts within existing records. Silvergum adds a separate fictional vignette with unknown results. Earlier guidance and fictional records remain. The web and download editions contain the same Guide text."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Suggested credit: Organisation Intelligence Body of Knowledge, The OIBOK Guide, version 0.7.13, Capability Awareness and Gap Classification, 31 December 2026, oibok.org. CC BY-SA 4.0. Retain any additional supplied attribution and describe changes when sharing an adaptation.",
+            "after": "Suggested credit: Organisation Intelligence Body of Knowledge, The OIBOK Guide, version 0.7.14, Decision-Enabling Artefacts and Receiving Acceptance, 31 December 2026, oibok.org. CC BY-SA 4.0. Retain any additional supplied attribution and describe changes when sharing an adaptation."
+          },
+          {
+            "kind": "addition",
+            "reason": "Add one concise Chapter 4 inquiry within existing decision and handoff guidance",
+            "before": "### Return delegated work safely\n\n",
+            "after": "### Connect the artefact to the decision\n\nUse the [RI-09 specification](https://oibok.org/research/ri-09/specification/) when a brief, map or evidence pack is meant to support a decision. Exploration, reference and learning are also legitimate purposes; not every document needs an immediate decision link. One artefact may inform several decisions, and a decision may use several artefacts. Reuse existing links and records.\n\nName the decision, the person or body authorised to make it, and the limits of that authority. Identify the artefact version, material sources, uncertainty and contribution expected from it. Authorship, expertise and a completed document do not by themselves confer authority to commit the organisation.\n\nWhere feasible, agree the applicable criterion before the relevant judgement. Specify who judges it and what happens if evidence is missing or conditions are unmet. For urgent work, record the actual timing; do not present a later criterion as prospective. New information can justify revision; retain the original, the reason, authority for change, effective time and affected decisions. Keep acceptance conditions separate from the later outcome used to evaluate the arrangement.\n\nReceipt, understanding, agreement, acceptance and permission to act answer different questions. Where relevant, distinguish accepting responsibility for future work from accepting an already delivered output against a criterion. These observations are not a required sequence, and not every case needs every observation or a formal readback. Distinguish the event time from any later record time. State the scope and conditions of any acceptance. For refused or returned work, retain an owner, the unresolved dependency and the next check. Acceptance of a bounded task does not prove that wider work is authorised or that the intended result occurred.\n\nUse the existing Decision and Coordination Canvas or handoff record. Identify who updates the supporting material and which change, expiry or supersession requires reconsideration. Withdrawing a document does not discharge an earlier commitment. Compare preparation, checking, receiving and maintenance effort with the current arrangement. The [source appraisals](https://oibok.org/research/ri-09/sources/) and [study design](https://oibok.org/research/ri-09/study-design/) explain the proposed inquiry and its limits; these optional prompts are unvalidated.\n\n### Return delegated work safely\n\n"
+          },
+          {
+            "kind": "addition",
+            "reason": "Prepend current edition history; retain earlier histories",
+            "before": "### Guide version and contributions\n\n",
+            "after": "### Guide version and contributions\n\n**Guide 0.7.14, 31 December 2026.** Adds optional [RI-09](https://oibok.org/research/ri-09/) decision and handoff prompts in Chapter 4. Proposed practice remains unvalidated.\n\n"
+          }
+        ],
+        "other_allowed_updates": [
+          "Running header/footer edition label",
+          "Core document edition metadata",
+          "Linked contents page numbers"
+        ],
+        "baseline_input_sha256_unchanged": {
+          "content/guide/guide-draft-0.7.13.md": "656e445f4f4d60f700ed24b5d74a899ac03a601e73c09478b43193882fe71407",
+          "downloads/guide/OIBOK-Guide-Draft-0.7.13.docx": "445e3096a719ad5cdacdf33576268bfbc4f4e3aee914a69595249a6a2c3007f7",
+          "downloads/guide/OIBOK-Guide-Draft-0.7.13.pdf": "b8e685a0bd43e4e48b1a31a403566ce3403dc79200d016bbca9141a4a3f30e5f",
+          "downloads/guide/OIBOK-Guide-Draft-0.7.13.md": "656e445f4f4d60f700ed24b5d74a899ac03a601e73c09478b43193882fe71407"
+        }
+      },
+      "pdf_checks": {
+        "source_fragments_present": 1114,
+        "source_fragments_missing": 0,
+        "geometry_pages_checked": 99,
+        "page_sizes_points": [
+          [
+            612.0,
+            792.0
+          ],
+          [
+            792.0,
+            612.0
+          ]
+        ],
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "contents_entries_and_pdf_destinations_verified": 16,
+        "contents_targets": [
+          {
+            "heading": "Quick start",
+            "page": 5
+          },
+          {
+            "heading": "How to use this guide",
+            "page": 9
+          },
+          {
+            "heading": "Choose the depth of the review",
+            "page": 10
+          },
+          {
+            "heading": "1 Understand organisational intelligence",
+            "page": 12
+          },
+          {
+            "heading": "2 Start with a worthwhile problem",
+            "page": 16
+          },
+          {
+            "heading": "2A Diagnose what is breaking down",
+            "page": 20
+          },
+          {
+            "heading": "3 Understand the work and its knowledge",
+            "page": 23
+          },
+          {
+            "heading": "4 Clarify decisions coordination and execution",
+            "page": 32
+          },
+          {
+            "heading": "5 Design how people and AI work together",
+            "page": 39
+          },
+          {
+            "heading": "6 Evaluate the change",
+            "page": 46
+          },
+          {
+            "heading": "7 Turn experience into lasting capability",
+            "page": 58
+          },
+          {
+            "heading": "8 Tailor and extend the approach",
+            "page": 65
+          },
+          {
+            "heading": "Appendix A Worked examples",
+            "page": 69
+          },
+          {
+            "heading": "Appendix B Facilitating the work",
+            "page": 81
+          },
+          {
+            "heading": "Appendix C Research chapters and practical tools",
+            "page": 87
+          },
+          {
+            "heading": "Appendix D Sources and version record",
+            "page": 89
+          }
+        ],
+        "ri09_uri_annotations_present": [
+          "https://oibok.org/research/ri-09/",
+          "https://oibok.org/research/ri-09/sources/",
+          "https://oibok.org/research/ri-09/specification/",
+          "https://oibok.org/research/ri-09/study-design/"
+        ],
+        "uri_scope": "PDF URI annotations checked; live site responses are outside this local document check.",
+        "rendered_and_download_pdf_sha256_equal": true
+      },
+      "visual_review": {
+        "method": "Every final page was inspected individually as a full-page PNG at native readable resolution. Reviews were checked against the final image, PDF and DOCX hashes. No coverage claim relies on contact sheets.",
+        "review_type": "Internal AI visual layout review; no independent human review",
+        "all_pages_individually_reviewed": true,
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "reports": [
+          {
+            "report": "guide-pages-001-050-visual-review.json",
+            "sha256": "e8905ce37f8028fa811b1e83c5c7496bb4f030d16f8a441ec783d0e448611a69",
+            "reviewer": "Internal AI research and editorial agent /root/ri09_acceptance",
+            "method": "Each final PNG page 1–50 was opened individually at native readable full-page resolution with view_image and inspected at 100% scale. No coverage claim relies on contact sheets.",
+            "pages_inspected": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "final_page_image_sha256_verified": true,
+            "result": "pass"
+          },
+          {
+            "report": "guide-pages-051-099-visual-review.json",
+            "sha256": "d63bfcfcd564232e8c9f29862f82d803d2e8e09a41c3f8cd0d009ee1fd027692",
+            "reviewer": "Internal AI editorial agent /root/ri08_release_audit",
+            "method": "Each listed final PNG page opened and visually inspected individually at native readable full-page resolution with view_image. No coverage claim relies on contact sheets.",
+            "pages_inspected": [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99
+            ],
+            "final_page_image_sha256_verified": true,
+            "result": "pass"
+          }
+        ],
+        "result": "pass",
+        "material_defects": []
+      },
+      "optional_record_response_cells_blank": null
+    },
+    {
+      "book": "Working-Companion",
+      "version": "0.7.14",
+      "baseline_version": "0.7.13",
+      "baseline_pages": 40,
+      "final_pages": 41,
+      "outputs": [
+        {
+          "path": "content/guide/working-companion-draft-0.7.14.md",
+          "bytes": 66413,
+          "sha256": "0a55e1f4304f92843aafe442bcd0ebfcf873532ee31352fb2da8201ec2f322eb"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.14.md",
+          "bytes": 66413,
+          "sha256": "0a55e1f4304f92843aafe442bcd0ebfcf873532ee31352fb2da8201ec2f322eb"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.14.docx",
+          "bytes": 1080366,
+          "sha256": "fe13bea7dfe13f71b352446b03ee1dfbc58b6bf69582b96656b6f13b1fe13b10"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Working-Companion-Draft-0.7.14.pdf",
+          "bytes": 1354121,
+          "sha256": "50ef7bebe625c6f6a4e5be3668237856d2add673dadf3c69b874ccdadccb5a15"
+        }
+      ],
+      "preservation": {
+        "markdown_reversal": "exact baseline recovered",
+        "unchanged_original_paragraphs_xml": 185,
+        "paragraphs_with_allowlisted_edition_updates": 5,
+        "original_tables_preserved_xml": 25,
+        "final_tables": 26,
+        "sections_preserved_xml": 7,
+        "figures_preserved": 3,
+        "media_theme_styles": "byte-identical",
+        "exact_source_edit_allowlist": [
+          {
+            "kind": "edition_metadata",
+            "reason": "Current cover version",
+            "before": "\nCompanion 0.7.13\n",
+            "after": "\nCompanion 0.7.14\n"
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Use this companion with Guide 0.7.13 to prepare a review, connect the working records and return useful feedback. It provides a route selector, preparation prompts, annotated fictional excerpts, a diagnostic sheet, a record for exceptions and changes of owner, a cross-team decision sheet and an editable practitioner feedback record. It does not replace the five Practical Toolkit canvases.",
+            "after": "Use this companion with Guide 0.7.14 to prepare a review, connect the working records and return useful feedback. It provides a route selector, preparation prompts, annotated fictional excerpts, a diagnostic sheet, a record for exceptions and changes of owner, a cross-team decision sheet and an editable practitioner feedback record. It does not replace the five Practical Toolkit canvases."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "The illustrated guide and companion are edition 0.7.13. Their figures are draft Visual set 0.1. The five blank fillable A3 canvases remain **Practical Toolkit 0.1**, unchanged. The research baseline remains **OIBOK release 1.0**. Sources are recorded in section 7.",
+            "after": "The illustrated guide and companion are edition 0.7.14. Their figures are draft Visual set 0.1. The five blank fillable A3 canvases remain **Practical Toolkit 0.1**, unchanged. The research baseline remains **OIBOK release 1.0**. Sources are recorded in section 7."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "**Candidate assessment cross-reference (RI-02).** Guide 0.7.13 explains how to examine a bounded piece of work through observable actions and handoffs. For a separate assessment inquiry, consult the [RI-02 candidate assessment specification](https://oibok.org/research/ri02-assessment/) and [instrument review](https://oibok.org/research/organisational-intelligence-measurement-assessment/). The candidate profile is unvalidated and supplies no overall intelligence score, organisation ranking or certification threshold. This link adds no worksheet fields or completed assessment results to the Companion.",
+            "after": "**Candidate assessment cross-reference (RI-02).** Guide 0.7.14 explains how to examine a bounded piece of work through observable actions and handoffs. For a separate assessment inquiry, consult the [RI-02 candidate assessment specification](https://oibok.org/research/ri02-assessment/) and [instrument review](https://oibok.org/research/organisational-intelligence-measurement-assessment/). The candidate profile is unvalidated and supplies no overall intelligence score, organisation ranking or certification threshold. This link adds no worksheet fields or completed assessment results to the Companion."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Suggested credit: Organisation Intelligence Body of Knowledge, OIBOK Working Companion 0.7.13, Capability Awareness and Gap Classification, 31 December 2026, oibok.org, CC BY-SA 4.0. Retain any additional attribution supplied with the source material.",
+            "after": "Suggested credit: Organisation Intelligence Body of Knowledge, OIBOK Working Companion 0.7.14, Decision-Enabling Artefacts and Receiving Acceptance, 31 December 2026, oibok.org, CC BY-SA 4.0. Retain any additional attribution supplied with the source material."
+          },
+          {
+            "kind": "addition",
+            "reason": "Add seven optional prompts within existing case-linked records",
+            "before": "### Record an optional capability evidence review\n\n",
+            "after": "### Link an artefact to the next decision\n\nUse only the prompts that clarify a decision-enabling claim. Extend the existing Decision and Coordination Canvas or handoff record, keeping the case identifier and links to evidence. Several artefacts may support a decision, and one artefact may serve several decisions. Other records may support exploration, reference or learning without an immediate decision link.\n\n| Optional artefact and decision check | Case evidence, owner and next check |\n| --- | --- |\n| Specific decision and authorised holder; scope, limits and unresolved authority | |\n| Linked artefact versions, sources, uncertainty and expected contribution | |\n| Criterion and actual timing; owner, applicable version and reasons for revision | |\n| Relevant receipt, understanding, agreement, work acceptance and permission observations | |\n| Accepted scope and conditions, or return/refusal; continuing owner and next check | |\n| Later action and recipient result; separate observations, pending or missing evidence | |\n| Review, expiry or supersession; affected commitments; preparation, receiving and upkeep effort | |\n\nThese distinctions are questions, not a required sequence or universal readback rule. Where relevant, distinguish accepting responsibility for future work from accepting an already delivered output against a criterion. Record only what matters, preserve unknowns, and distinguish the event time from any later record time. Acceptance covers the specified dependency; it does not establish permission for wider work or an improved outcome. A refusal or return does not remove the need to resolve continuing obligations.\n\nRetain the earlier criterion and identify the authority, effective time and affected decisions for any revision. Record actual timing for urgent or iterative work; do not present a later criterion as prospective.\n\nThe [candidate specification](https://oibok.org/research/ri-09/specification/) links this optional check to existing records. Carry later observations and decisions into [Outcome and Learning Record 0.4](https://oibok.org/tools/outcome-and-learning/). The [source appraisals](https://oibok.org/research/ri-09/sources/) and [study design](https://oibok.org/research/ri-09/study-design/) retain the need to test usefulness and burden. No validated score or completed result is supplied.\n\n### Record an optional capability evidence review\n\n"
+          },
+          {
+            "kind": "addition",
+            "reason": "Prepend current edition history; retain earlier histories",
+            "before": "## 7 Sources and rights\n\n",
+            "after": "## 7 Sources and rights\n\nCompanion 0.7.14, 31 December 2026, accompanies Decision-Enabling Artefacts and Receiving Acceptance. Section 3 adds an optional check within existing decision and handoff records. The [candidate specification](https://oibok.org/research/ri-09/specification/), [source appraisals](https://oibok.org/research/ri-09/sources/) and [study design](https://oibok.org/research/ri-09/study-design/) distinguish acceptance, authority and later results. Earlier records remain. Independent review and empirical evaluation are still required.\n\n"
+          }
+        ],
+        "other_allowed_updates": [
+          "Running header/footer edition label",
+          "Core document edition metadata",
+          "Linked contents page numbers"
+        ],
+        "baseline_input_sha256_unchanged": {
+          "content/guide/working-companion-draft-0.7.13.md": "a79b3f7fa4e7ff521dc8f58c735b6f58f4d71fb929326c8a39db1111995609c6",
+          "downloads/guide/OIBOK-Working-Companion-Draft-0.7.13.docx": "5369fb3557c5da47fe96d40cb807b08d1e7c78b1e1068e4e9a12012a9ac22a5d",
+          "downloads/guide/OIBOK-Working-Companion-Draft-0.7.13.pdf": "b071e0b8a69306f313c4802634805dc4fae591d6769a9ba8d3486f92555f6c55",
+          "downloads/guide/OIBOK-Working-Companion-Draft-0.7.13.md": "a79b3f7fa4e7ff521dc8f58c735b6f58f4d71fb929326c8a39db1111995609c6"
+        }
+      },
+      "pdf_checks": {
+        "source_fragments_present": 436,
+        "source_fragments_missing": 0,
+        "geometry_pages_checked": 41,
+        "page_sizes_points": [
+          [
+            612.0,
+            792.0
+          ],
+          [
+            792.0,
+            612.0
+          ]
+        ],
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "contents_entries_and_pdf_destinations_verified": 7,
+        "contents_targets": [
+          {
+            "heading": "1 Choose the depth of the review",
+            "page": 4
+          },
+          {
+            "heading": "2 Prepare one connected inquiry",
+            "page": 7
+          },
+          {
+            "heading": "3 Carry the records forward",
+            "page": 10
+          },
+          {
+            "heading": "4 Read the worked examples",
+            "page": 25
+          },
+          {
+            "heading": "5 Review the guide in practice",
+            "page": 33
+          },
+          {
+            "heading": "6 Blank practitioner feedback record",
+            "page": 35
+          },
+          {
+            "heading": "7 Sources and rights",
+            "page": 39
+          }
+        ],
+        "ri09_uri_annotations_present": [
+          "https://oibok.org/research/ri-09/sources/",
+          "https://oibok.org/research/ri-09/specification/",
+          "https://oibok.org/research/ri-09/study-design/"
+        ],
+        "uri_scope": "PDF URI annotations checked; live site responses are outside this local document check.",
+        "rendered_and_download_pdf_sha256_equal": true
+      },
+      "visual_review": {
+        "method": "Every final page was inspected individually as a full-page PNG at native readable resolution. Reviews were checked against the final image, PDF and DOCX hashes. No coverage claim relies on contact sheets.",
+        "review_type": "Internal AI visual layout review; no independent human review",
+        "all_pages_individually_reviewed": true,
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "reports": [
+          {
+            "report": "working-companion-visual-review.json",
+            "sha256": "bc2ffbe6e2a2c33590e064bb32f21e73a128570070113fd8b603c31b645236aa",
+            "reviewer": "Internal AI editorial agent /root/ri08_release_audit",
+            "method": "Each listed final PNG page opened and visually inspected individually at native readable full-page resolution with view_image. No coverage claim relies on contact sheets.",
+            "pages_inspected": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41
+            ],
+            "final_page_image_sha256_verified": true,
+            "result": "pass"
+          }
+        ],
+        "result": "pass",
+        "material_defects": []
+      },
+      "optional_record_response_cells_blank": true
+    },
+    {
+      "book": "Silvergum-Case-Pack",
+      "version": "0.7.14",
+      "baseline_version": "0.7.13",
+      "baseline_pages": 24,
+      "final_pages": 26,
+      "outputs": [
+        {
+          "path": "content/guide/silvergum-case-pack-draft-0.7.14.md",
+          "bytes": 54504,
+          "sha256": "175f399821cc189e3ebf9daf0f5155a7f08318286b0f9d47b80bbe8195b46c2a"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.14.md",
+          "bytes": 54504,
+          "sha256": "175f399821cc189e3ebf9daf0f5155a7f08318286b0f9d47b80bbe8195b46c2a"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.14.docx",
+          "bytes": 1050475,
+          "sha256": "f5551832dbaed35ad606a13c6fdac707ae5037a00381d89b1616cec998659d02"
+        },
+        {
+          "path": "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.14.pdf",
+          "bytes": 318050,
+          "sha256": "30c9f651d31b8a152870f8b773b8f7af27ca385358783b0d0fe73ef3ee9688f5"
+        }
+      ],
+      "preservation": {
+        "markdown_reversal": "exact baseline recovered",
+        "unchanged_original_paragraphs_xml": 130,
+        "paragraphs_with_allowlisted_edition_updates": 5,
+        "original_tables_preserved_xml": 10,
+        "final_tables": 10,
+        "sections_preserved_xml": 1,
+        "figures_preserved": 0,
+        "media_theme_styles": "byte-identical",
+        "exact_source_edit_allowlist": [
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Case pack 0.7.13 | 31 December 2026",
+            "after": "Case pack 0.7.14 | 31 December 2026"
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Follow one inquiry through completed records, then use the separate blank worksheets for your own work. This pack accompanies the [OIBOK Guide (draft 0.7.13)](https://oibok.org/guide/read/) and [Working Companion (draft 0.7.13)](https://oibok.org/guide/companion/). The Guide tells the story in Appendix A4 and examines the cross-team decision in Chapter 8. The records below make the reasoning, handoffs and unresolved questions inspectable.",
+            "after": "Follow one inquiry through completed records, then use the separate blank worksheets for your own work. This pack accompanies the [OIBOK Guide (draft 0.7.14)](https://oibok.org/guide/read/) and [Working Companion (draft 0.7.14)](https://oibok.org/guide/companion/). The Guide tells the story in Appendix A4 and examines the cross-team decision in Chapter 8. The records below make the reasoning, handoffs and unresolved questions inspectable."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Open the [blank Practice Review](https://oibok.org/tools/practice-review/), [Outcome and Learning Record](https://oibok.org/tools/outcome-and-learning/) and [Working Companion (draft 0.7.13)](https://oibok.org/guide/companion/). Add the [AI Opportunity and Work Design Canvas](https://oibok.org/tools/ai-opportunity-and-work-design/) if an AI option proceeds into design or a pilot.",
+            "after": "Open the [blank Practice Review](https://oibok.org/tools/practice-review/), [Outcome and Learning Record](https://oibok.org/tools/outcome-and-learning/) and [Working Companion (draft 0.7.14)](https://oibok.org/guide/companion/). Add the [AI Opportunity and Work Design Canvas](https://oibok.org/tools/ai-opportunity-and-work-design/) if an AI option proceeds into design or a pilot."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "This teaching pack expands Guide 0.4 Appendix A4 and Chapter 8, and accompanies Guide 0.7.13. Its worksheet structure comes from Practical Toolkit 0.1 and the Working Companion. Research remains OIBOK release 1.0; Toolkit remains 0.1. No new empirical evidence or independent validation is supplied. This draft was prepared with AI assistance and checked for consistency with the published case and worksheet fields. Independent editorial and practitioner review remain pending.",
+            "after": "This teaching pack expands Guide 0.4 Appendix A4 and Chapter 8, and accompanies Guide 0.7.14. Its worksheet structure comes from Practical Toolkit 0.1 and the Working Companion. Research remains OIBOK release 1.0; Toolkit remains 0.1. No new empirical evidence or independent validation is supplied. This draft was prepared with AI assistance and checked for consistency with the published case and worksheet fields. Independent editorial and practitioner review remain pending."
+          },
+          {
+            "kind": "edition_metadata",
+            "reason": "Current edition label or current resource reference",
+            "before": "Original publication content is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [licence scope and exceptions](https://oibok.org/licensing/). Suggested credit: Organisation Intelligence Body of Knowledge, Silvergum worked case pack, draft 0.7.13, 31 December 2026, oibok.org. Preserve the fictional-case notice in adaptations used for teaching.",
+            "after": "Original publication content is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [licence scope and exceptions](https://oibok.org/licensing/). Suggested credit: Organisation Intelligence Body of Knowledge, Silvergum worked case pack, draft 0.7.14, 31 December 2026, oibok.org. Preserve the fictional-case notice in adaptations used for teaching."
+          },
+          {
+            "kind": "addition",
+            "reason": "Add a separate fictional prospective inquiry; preserve completed case history",
+            "before": "## Sources version and rights\n\n",
+            "after": "## 12 Illustrative review: a scheduling pack at a decision\n\n**Separate fictional vignette.** Imagine a further inquiry under SG-01, outside the completed trial history. The situation and proposed checks below supply no new observations. SG-E01 to SG-E08, OL-SG-01 and the earlier decision to defer AI design remain unchanged.\n\n**The proposed handoff.** Suppose a coordinator prepares scheduling pack version 1, then receives revised customer scope version 2 before scheduling considers the pack. The question is whether scheduling can accept responsibility for a specified booking task, using the applicable authorised scope. The inquiry would identify who may accept that task and who may authorise a scope change. Neither right follows from preparing the pack or agreeing with the customer.\n\n**Before assessment.** For this exercise, the service owner and receiving lead would agree which scope confirmation, inputs and unresolved exceptions matter to that acceptance. These would be local criteria, recorded before the review, not a universal gate. If new information warrants a changed criterion, record its reason, owner and effective time while retaining the earlier version. Several records may inform this decision, and the same scope record may inform a later decision.\n\n**Possible response.** The lead could acknowledge receiving pack 1 while returning it because its relationship to scope 2 remains unresolved. Receipt would not establish agreement, acceptance or permission to proceed. The group would name who retains the outstanding work and when it will be checked again. A later acceptance might cover preparing a revised schedule, subject to confirmed availability. That bounded commitment would not establish acceptance of the full service or successful delivery to the customer.\n\n**Continuing obligations.** Replacing the pack would not itself revise an earlier customer promise or cancel accepted work. The responsible owner would reconcile those obligations and the authority for any change. Keep version 1 as historical where needed, identify which version now applies, and name the person who maintains the links. A common status label alone would not settle the scope or permission question.\n\n**What to observe later.** Compare the proposed check with competent current practice using relevant cases and comparable information. Record the decision, unresolved work, actual follow-through and recipient result separately, alongside preparation, clarification, waiting and receiving effort. Leave outcomes unknown until work is performed and assessed. Use the existing decision and outcome records under SG-01; no compulsory additional form or readback sequence is proposed.\n\nThe [candidate specification](https://oibok.org/research/ri-09/specification/), [source appraisals](https://oibok.org/research/ri-09/sources/) and [study design](https://oibok.org/research/ri-09/study-design/) explain this proposed inquiry. It adds no validated method or completed Silvergum result.\n\n## Sources version and rights\n\n"
+          },
+          {
+            "kind": "addition",
+            "reason": "Prepend current edition history; retain earlier histories",
+            "before": "## Sources version and rights\n\n",
+            "after": "## Sources version and rights\n\nCase pack 0.7.14, 31 December 2026. Section 12 adds a separate fictional [RI-09](https://oibok.org/research/ri-09/) inquiry with unknown outcomes.\n\n"
+          }
+        ],
+        "other_allowed_updates": [
+          "Running header/footer edition label",
+          "Core document edition metadata",
+          "Linked contents page numbers",
+          "One additional Silvergum contents entry"
+        ],
+        "baseline_input_sha256_unchanged": {
+          "content/guide/silvergum-case-pack-draft-0.7.13.md": "614aaf26acba24d84e28193681b11d66b316db6bc9f2a5984d75dad2e228b204",
+          "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.13.docx": "57a8ab0da4c9648fbd900fdc11be774ed22d597aefb154698bceef4ce2326802",
+          "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.13.pdf": "bdaa7b42dd096bdcf71f0f26c2394154e7b985cffbe684828f6acebb999e3157",
+          "downloads/guide/OIBOK-Silvergum-Case-Pack-Draft-0.7.13.md": "614aaf26acba24d84e28193681b11d66b316db6bc9f2a5984d75dad2e228b204"
+        }
+      },
+      "pdf_checks": {
+        "source_fragments_present": 279,
+        "source_fragments_missing": 0,
+        "geometry_pages_checked": 26,
+        "page_sizes_points": [
+          [
+            612.0,
+            792.0
+          ]
+        ],
+        "out_of_bounds_text_spans": 0,
+        "out_of_bounds_images": 0,
+        "possible_text_overlap_pairs": 0,
+        "contents_entries_and_pdf_destinations_verified": 14,
+        "contents_targets": [
+          {
+            "heading": "How to use this case pack",
+            "page": 2
+          },
+          {
+            "heading": "1 Case index and sequence",
+            "page": 4
+          },
+          {
+            "heading": "2 Completed Practice Review SG-01",
+            "page": 6
+          },
+          {
+            "heading": "3 Completed diagnostic record DG-SG-01",
+            "page": 9
+          },
+          {
+            "heading": "4 Completed Outcome and Learning Record OL-SG-01",
+            "page": 10
+          },
+          {
+            "heading": "5 Completed exception and ownership records",
+            "page": 14
+          },
+          {
+            "heading": "6 Completed cross-team decision CT-SG-01",
+            "page": 15
+          },
+          {
+            "heading": "7 What to transfer into your own review",
+            "page": 16
+          },
+          {
+            "heading": "8 Proposed follow-up exercise: return work and check its representation",
+            "page": 17
+          },
+          {
+            "heading": "9 Proposed follow-up exercise: change the working arrangement",
+            "page": 20
+          },
+          {
+            "heading": "10 Illustrative review: an ambiguous booking signal",
+            "page": 21
+          },
+          {
+            "heading": "11 Illustrative review: capability and its support",
+            "page": 22
+          },
+          {
+            "heading": "12 Illustrative review: a scheduling pack at a decision",
+            "page": 23
+          },
+          {
+            "heading": "Sources version and rights",
+            "page": 24
+          }
+        ],
+        "ri09_uri_annotations_present": [
+          "https://oibok.org/research/ri-09/",
+          "https://oibok.org/research/ri-09/sources/",
+          "https://oibok.org/research/ri-09/specification/",
+          "https://oibok.org/research/ri-09/study-design/"
+        ],
+        "uri_scope": "PDF URI annotations checked; live site responses are outside this local document check.",
+        "rendered_and_download_pdf_sha256_equal": true
+      },
+      "visual_review": {
+        "method": "Every final page was inspected individually as a full-page PNG at native readable resolution. Reviews were checked against the final image, PDF and DOCX hashes. No coverage claim relies on contact sheets.",
+        "review_type": "Internal AI visual layout review; no independent human review",
+        "all_pages_individually_reviewed": true,
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "reports": [
+          {
+            "report": "silvergum-visual-review.json",
+            "sha256": "b5f5f7efcdcd11c52f7e6136d19000f9f2bed68be7732e4fc55519a9cfced07d",
+            "reviewer": "Internal AI visual review by /root/ri09_acceptance; not independent human review",
+            "method": "Each final page inspected as an individual full-page 1547 x 2002 PNG at native readable resolution. No contact-sheet-only or text-extraction substitute. Pages 1-23 inspected before owner final rerender and verified byte-identical afterwards; pages 24-26 inspected after final rerender.",
+            "pages_inspected": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "final_page_image_sha256_verified": true,
+            "result": "pass"
+          }
+        ],
+        "result": "pass",
+        "material_defects": []
+      },
+      "optional_record_response_cells_blank": null
+    }
+  ],
+  "scope": {
+    "owned_repository_files": 13,
+    "content_markdown_files": 3,
+    "download_markdown_mirrors": 3,
+    "download_docx_files": 3,
+    "download_pdf_files": 3,
+    "builder_files": 1,
+    "baseline_files_edited": 0,
+    "publication_library_and_git_actions": "Not performed by this document integration task."
+  },
+  "limitations": [
+    "These checks establish local preservation, source coverage and rendered layout, not practitioner usability, accessibility certification or empirical validity.",
+    "The document builder and visual reviewer are AI agents in the same editorial workflow; their checks are not independent methodological or practitioner review.",
+    "New research route annotations are present in the PDFs; deployment and live route checks remain separate publication work."
+  ]
+}

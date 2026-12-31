@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "initiative": "RI-09",
+    "title": "Decision-enabling artefacts, authority and acceptance",
+    "version": "0.1",
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "method": "AI-assisted bounded critical integrative review; purposive primary-source retrieval, no exhaustive screening denominator or independent human double screening",
+    "access_counts": {
+      "selected_primary_body_sections": 18,
+      "abstract_limited": 4
+    },
+    "status": "Working research publication; independent human review, intended-user testing and empirical validation remain open"
+  },
+  "claims": [
+    {
+      "claim_id": "RI09-CL01",
+      "title": "Purpose, use and effect",
+      "claim_type": "Conceptual qualification and original design inference",
+      "qualified_claim": "An artefact can serve exploration, reference, monitoring or learning. When decision-enabling use is claimed, identify its contribution to a specified decision. Availability, use, effort and later effectiveness remain separate observations.",
+      "source_ids": [
+        "RI09-A05",
+        "RI09-A06",
+        "RI09-A08"
+      ],
+      "boundary": "An immediate one-document/one-decision rule is not warranted; relations can be many-to-many. Intended function does not establish enacted use.",
+      "integration_target": "Chapter 4 decision record; optional relation record",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL02",
+      "title": "Representations across work boundaries",
+      "claim_type": "Bounded empirical and conceptual synthesis",
+      "qualified_claim": "Shared representations can help parties express concerns and coordinate while retaining different local interpretations. Their usefulness depends on work arrangements and the ability to identify or change material differences.",
+      "source_ids": [
+        "RI09-A01",
+        "RI09-A02",
+        "RI09-A03",
+        "RI09-A09"
+      ],
+      "boundary": "No object type or common vocabulary guarantees agreement, usable work or improvement. The later Star reflection is abstract limited and not independent replication.",
+      "integration_target": "Chapter 5 shared state and boundary objects",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL03",
+      "title": "Understanding, agreement and acceptance",
+      "claim_type": "Conceptual synthesis and original terminology clarification",
+      "qualified_claim": "Receipt, sufficient understanding, agreement, accepting future responsibility, accepting delivered work and authorising action answer different questions. State which claim is made and its scope. Agreement alone does not establish that contrary information was considered.",
+      "source_ids": [
+        "RI09-B01",
+        "RI09-B02",
+        "RI09-A07"
+      ],
+      "boundary": "These distinctions are not a validated ladder or mandatory sequence. Conversational acceptance is not permission or acceptance of organisational work.",
+      "integration_target": "Chapters 4 and 5; candidate specification",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL04",
+      "title": "Prospective criteria and actual authority",
+      "claim_type": "Normative and qualitative synthesis with design inference",
+      "qualified_claim": "Identify the decision holder, authority, applicable criterion and version before the relevant judgement where feasible. Preserve legitimate criterion changes and their reason, authority, effective time and consequences. Record urgent retrospective timing honestly.",
+      "source_ids": [
+        "RI09-C02",
+        "RI09-B06",
+        "RI09-B02"
+      ],
+      "boundary": "Official guidance and one aerospace case do not validate a universal gate or numerical threshold. A recommendation, completed artefact or expertise does not itself confer organisational authority.",
+      "integration_target": "Chapter 4 criteria and decision output",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL05",
+      "title": "Disposition is not fulfilment",
+      "claim_type": "Conceptual and observational synthesis with design inference",
+      "qualified_claim": "A refused, returned or deferred handoff can have a recorded disposition while its dependency remains unmet. Record the accepted scope or unresolved work, responsible owner and next check under the actual arrangement.",
+      "source_ids": [
+        "RI09-B02",
+        "RI09-B03",
+        "RI09-B08"
+      ],
+      "boundary": "Neither transmission nor recorded failure is successful acceptance. No universal rule assigns every returned task to the sender; no mandatory readback follows.",
+      "integration_target": "Chapter 5 handoff completion and repair; COO-009 qualification",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL06",
+      "title": "Artefacts within interventions",
+      "claim_type": "Bounded empirical qualification",
+      "qualified_claim": "Evaluate the surrounding conversation, training, roles and implementation alongside a form or checklist. Selected positive and null before-and-after findings concern different bundled interventions and contexts.",
+      "source_ids": [
+        "RI09-B04",
+        "RI09-B05",
+        "RI09-B07",
+        "RI09-B08"
+      ],
+      "boundary": "Clinical effect sizes are not transferred or pooled. B04/B05 remain abstract limited; the Michigan explanation is retrospective theory, not an independent causal test. A null significance result is not equivalence.",
+      "integration_target": "Review, study design and publication limits",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL07",
+      "title": "Provenance, versions and continuing obligations",
+      "claim_type": "Normative and exploratory synthesis with design inference",
+      "qualified_claim": "Link material decisions to relevant source versions, uses and changes. Consider the cost of maintaining those links. Supersession of an artefact and reconsideration of a decision or obligation are different events.",
+      "source_ids": [
+        "RI09-C01",
+        "RI09-C03",
+        "RI09-C05"
+      ],
+      "boundary": "Provenance records claimed history, not guaranteed truth or authority. Model-card documentation and requirements traceability do not validate the proposed OIBOK record.",
+      "integration_target": "Chapter 4 decision record; Chapter 8 cross-reference; follow-up record",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL08",
+      "title": "Adequacy for the intended user",
+      "claim_type": "Exploratory empirical synthesis",
+      "qualified_claim": "Examine whether recipients can access, interpret and use the material for their task, as well as whether its content is accurate. Test the questions the artefact is expected to answer in the relevant work.",
+      "source_ids": [
+        "RI09-A04",
+        "RI09-C04",
+        "RI09-A03"
+      ],
+      "boundary": "Perceived quality dimensions and single-company designer accounts are not outcome validation. No universal adequacy score or fixed document content follows.",
+      "integration_target": "Candidate specification and intended-user study",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL09",
+      "title": "Challenge and constraints",
+      "claim_type": "Bounded conceptual and qualitative synthesis",
+      "qualified_claim": "Investigate whether the affected actors can question, refuse or seek revision in practice, and whether authority, capacity or conflicting interests constrain the response. A response field does not create that ability.",
+      "source_ids": [
+        "RI09-A02",
+        "RI09-A03",
+        "RI09-B02",
+        "RI09-B06",
+        "RI09-B07"
+      ],
+      "boundary": "The reviewed accounts do not establish a universal mechanism or guarantee that more participation improves the result. Appropriate obligations cannot be inferred from grammar alone.",
+      "integration_target": "Chapter 5 handoff repair; authority open questions",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL10",
+      "title": "Burden and maintenance",
+      "claim_type": "Experimental and exploratory synthesis with design inference",
+      "qualified_claim": "Assess preparation, discussion, receiving, correction and maintenance effort across roles. Lower effort, more completed fields and more accepted items are not interchangeable with better decisions or useful delivery.",
+      "source_ids": [
+        "RI09-A06",
+        "RI09-C05",
+        "RI09-B08"
+      ],
+      "boundary": "Small laboratory and historical field studies do not give a general burden estimate. A useful local shortcut may also conceal unresolved work.",
+      "integration_target": "Coordination load; candidate follow-up and comparison",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL11",
+      "title": "Optional connected records",
+      "claim_type": "Original OIBOK design proposal",
+      "qualified_claim": "Use selected prompts within existing case, decision and handoff records, linking artefact versions, criteria, responses, remaining responsibility and later observations. Keep blanks and unknowns explicit and use existing outcome-record identifiers.",
+      "source_ids": [
+        "RI09-A04",
+        "RI09-B01",
+        "RI09-B02",
+        "RI09-C01",
+        "RI09-C02",
+        "RI09-C05"
+      ],
+      "boundary": "The specification, templates and Guide additions are unvalidated candidates. They add no permanent capability, mandatory stage, permission system or completed observation.",
+      "integration_target": "Specification, templates, DIAG and practitioner editions",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    },
+    {
+      "claim_id": "RI09-CL12",
+      "title": "Test incremental usefulness",
+      "claim_type": "Critical synthesis and future study proposal",
+      "qualified_claim": "Compare the addition with competent existing practice using an independent decision or recipient criterion, relevant follow-up, eligible-case denominators and total burden. Freeze comparative outcomes and reference rubrics before their data are collected.",
+      "source_ids": [
+        "RI09-A06",
+        "RI09-B04",
+        "RI09-B05",
+        "RI09-B08",
+        "RI09-C05"
+      ],
+      "boundary": "Record completion or the same acceptance indicator cannot independently validate itself. No OIBOK effect, causal necessity or distinctiveness is established by this review.",
+      "integration_target": "Study plan; Chapter 10; OPEN dispositions",
+      "empirical_status": "Independent human review and prospective validation remain open"
+    }
+  ]
+}
