@@ -1,0 +1,21 @@
+{
+  "case_id": null,
+  "record_id": null,
+  "related_record_ids": [],
+  "change_or_review_trigger": null,
+  "previous_version": null,
+  "current_version": null,
+  "affected_decision_ids": [],
+  "authority_or_obligation_change": null,
+  "responsible_owner": null,
+  "event_time": null,
+  "recorded_time": null,
+  "action_observation": null,
+  "recipient_result": null,
+  "evidence_refs": [],
+  "uncertainty_and_missingness": null,
+  "preparation_effort": null,
+  "receiving_effort": null,
+  "maintenance_effort": null,
+  "next_review": null
+}

@@ -1,0 +1,441 @@
+{
+  "metadata": {
+    "initiative": "RI-09",
+    "title": "Decision-enabling artefacts, authority and acceptance",
+    "version": "0.1",
+    "date": "2026-12-31",
+    "timezone": "Australia/Sydney",
+    "method": "AI-assisted bounded critical integrative review; purposive primary-source retrieval, no exhaustive screening denominator or independent human double screening",
+    "access_counts": {
+      "selected_primary_body_sections": 18,
+      "abstract_limited": 4
+    },
+    "status": "Working research publication; independent human review, intended-user testing and empirical validation remain open"
+  },
+  "exact_query_counts": {
+    "representations": 24,
+    "acceptance": 21,
+    "root": 9
+  },
+  "total_exact_queries": 54,
+  "counting_note": "Counts include executed query strings, including targeted access searches. Opens and within-document finds are excluded. No exhaustive hit or screened-record denominator was recorded. Date is the research date, not a fabricated per-request timestamp.",
+  "streams": {
+    "representations": {
+      "stream": "A",
+      "date": "2026-12-31",
+      "method": "Targeted primary-source discovery and access follow-up, with theory lineage and competing mechanisms. No exhaustive database search or screened-record denominator is claimed.",
+      "queries": [
+        {
+          "sequence": 1,
+          "engine": "system2",
+          "query": "Star Griesemer 1989 institutional ecology translations boundary objects pdf university"
+        },
+        {
+          "sequence": 2,
+          "engine": "system2",
+          "query": "Paul Carlile 2002 pragmatic view knowledge boundaries boundary objects pdf"
+        },
+        {
+          "sequence": 3,
+          "engine": "system2",
+          "query": "Beth Bechky 2003 sharing meaning across occupational communities objects engineering assemblers pdf"
+        },
+        {
+          "sequence": 4,
+          "engine": "system2",
+          "query": "Feldman March 1981 information organizations signal symbol pdf"
+        },
+        {
+          "sequence": 5,
+          "engine": "system1",
+          "query": "Bechky Sharing Meaning Across Occupational Communities pdf stern nyu"
+        },
+        {
+          "sequence": 6,
+          "engine": "system1",
+          "query": "Star Griesemer 1989 boundary objects pdf berkeley"
+        },
+        {
+          "sequence": 7,
+          "engine": "system1",
+          "query": "Feldman March Information Organizations Signal Symbol 1981 pdf stanford"
+        },
+        {
+          "sequence": 8,
+          "engine": "system1",
+          "query": "Wang Strong 1996 Beyond Accuracy What Data Quality Means to Data Consumers pdf MIT"
+        },
+        {
+          "sequence": 9,
+          "engine": "system2",
+          "query": "Todd Benbasat 1991 experimental investigation impact computer based decision aids cognitive effort pdf"
+        },
+        {
+          "sequence": 10,
+          "engine": "system2",
+          "query": "Feldman March 1981 information organizations signal symbol filetype:pdf"
+        },
+        {
+          "sequence": 11,
+          "engine": "system2",
+          "query": "Stasser Titus 1985 unshared information group decision making biased information sampling pdf university"
+        },
+        {
+          "sequence": 12,
+          "engine": "system2",
+          "query": "Star 2010 this is not a boundary object reflections origin concept pdf"
+        },
+        {
+          "sequence": 13,
+          "engine": "system1",
+          "query": "\"Information in Organizations as Signal and Symbol\" pdf Feldman"
+        },
+        {
+          "sequence": 14,
+          "engine": "system1",
+          "query": "\"This is Not a Boundary Object\" pdf university Star"
+        },
+        {
+          "sequence": 15,
+          "engine": "system1",
+          "query": "\"Sharing Meaning\" \"Bechky\" \"stern.nyu.edu\""
+        },
+        {
+          "sequence": 16,
+          "engine": "system1",
+          "query": "\"Todd\" \"Benbasat\" \"1991\" \"subjects\" \"experiment\""
+        },
+        {
+          "sequence": 17,
+          "engine": "system2",
+          "query": "\"Feldman\" \"March\" \"1981\" site:uci.edu pdf"
+        },
+        {
+          "sequence": 18,
+          "engine": "system2",
+          "query": "\"Information in Organizations\" \"pdf\" -site:researchgate.net -site:scispace.com"
+        },
+        {
+          "sequence": 19,
+          "engine": "system2",
+          "query": "\"This is Not a Boundary Object\" site:edu pdf"
+        },
+        {
+          "sequence": 20,
+          "engine": "system2",
+          "query": "\"Levina\" \"Vaast\" \"2005\" \"Boundary\" pdf nyu"
+        },
+        {
+          "sequence": 21,
+          "engine": "system2",
+          "query": "\"Levina\" \"Vaast\" \"Emergence\" \"filetype:pdf\""
+        },
+        {
+          "sequence": 22,
+          "engine": "system2",
+          "query": "\"This is Not a Boundary Object\" \"pdf\" \"Star\" -site:researchgate.net -site:academia.edu -site:scribd.com -site:scispace.com"
+        },
+        {
+          "sequence": 23,
+          "engine": "system1",
+          "query": "\"The Emergence of Boundary Spanning Competence\" \"pdf\""
+        },
+        {
+          "sequence": 24,
+          "engine": "system1",
+          "query": "\"This is Not a Boundary Object\" \"star\" \"pdf\" -site:researchgate.net -site:academia.edu -site:worldpece.org"
+        }
+      ],
+      "access_decisions": [
+        {
+          "source_id": "RI09-A01",
+          "decision": "Author-hosted scanned PDF inspected through selected screenshots; publisher page unavailable via open."
+        },
+        {
+          "source_id": "RI09-A02",
+          "decision": "Author-hosted body retrieved; relevant methods, findings and limitations inspected."
+        },
+        {
+          "source_id": "RI09-A03",
+          "decision": "University researcher's teaching copy inspected through web text and PDF images. A subsequent direct download returned 406, which does not undo prior successful body access."
+        },
+        {
+          "source_id": "RI09-A04",
+          "decision": "MIT full-text HTML read; exact survey denominators and authors' anecdotal-use limitation checked."
+        },
+        {
+          "source_id": "RI09-A05",
+          "decision": "UCI reading-list link resolved to scanned primary essay; selected body screenshots inspected. JSTOR page did not expose body."
+        },
+        {
+          "source_id": "RI09-A06",
+          "decision": "University-hosted primary PDF inspected through selected screenshots; all three participant samples and limitations checked."
+        },
+        {
+          "source_id": "RI09-A07",
+          "decision": "University-hosted primary PDF inspected. Table 2 verifies 72, 84 and 72 participants across three conditions, not 156 in total."
+        },
+        {
+          "source_id": "RI09-A08",
+          "decision": "NYU PDF returned 503 on direct retrieval and failed web open; SSRN returned 403. Retain only broad abstract-level interpretation, with working-paper/publication overlap recorded."
+        },
+        {
+          "source_id": "RI09-A09",
+          "decision": "Publisher abstract retrieved via search. Publisher PDF open failed and WorldPECE PDF returned 403. Retain abstract-limited conceptual caution."
+        }
+      ],
+      "material_exclusions": [
+        {
+          "candidate": "Bechky 2003 Object Lessons",
+          "reason": "Relevant occupational-authority extension, but same field setting as the included study and unnecessary for the bounded claim; not counted as independent evidence."
+        },
+        {
+          "candidate": "Later Todd and Benbasat papers",
+          "reason": "Potential experimental overlap; no additional independently appraised study claimed."
+        },
+        {
+          "candidate": "Secondary summaries and teaching slides surfaced in search",
+          "reason": "Used only for discovery; not evidence for numerical or causal claims."
+        },
+        {
+          "candidate": "Eppler and Mengis information-overload review",
+          "reason": "Not retrieved in this pass; no claim of inspection or inclusion. Primary effort experiment used for narrower burden mechanism."
+        }
+      ]
+    },
+    "acceptance": {
+      "initiative": "RI-09",
+      "stream": "B",
+      "date": "2026-12-31",
+      "queries": [
+        {
+          "query_id": "RI09-BQ01",
+          "engine": "system2",
+          "query": "Starmer 2014 Changes medical errors implementation handoff program full text pdf I-PASS"
+        },
+        {
+          "query_id": "RI09-BQ02",
+          "engine": "system2",
+          "query": "Urbach 2014 Introduction surgical safety checklists Ontario full text pdf"
+        },
+        {
+          "query_id": "RI09-BQ03",
+          "engine": "system2",
+          "query": "Dixon Woods 2011 Explaining Michigan ex post theory quality improvement program full text"
+        },
+        {
+          "query_id": "RI09-BQ04",
+          "engine": "system2",
+          "query": "Clark Brennan grounding communication 1991 acceptance criterion understanding pdf"
+        },
+        {
+          "query_id": "RI09-BQ05",
+          "engine": "system1",
+          "query": "\"Changes in Medical Errors\" \"Starmer\" pdf"
+        },
+        {
+          "query_id": "RI09-BQ06",
+          "engine": "system1",
+          "query": "\"Introduction of Surgical Safety Checklists in Ontario\" pdf"
+        },
+        {
+          "query_id": "RI09-BQ07",
+          "engine": "system1",
+          "query": "\"surgical safety checklist\" \"ritual\" ethnographic implementation primary study"
+        },
+        {
+          "query_id": "RI09-BQ08",
+          "engine": "system1",
+          "query": "\"stage gate\" criteria decision making empirical study gates uncertainty Cooper pdf"
+        },
+        {
+          "query_id": "RI09-BQ09",
+          "engine": "system2",
+          "query": "\"A qualitative study comparing experiences\" \"PMC\""
+        },
+        {
+          "query_id": "RI09-BQ10",
+          "engine": "system2",
+          "query": "\"How does the WHO Surgical Safety Checklist fit\" \"PMC\""
+        },
+        {
+          "query_id": "RI09-BQ11",
+          "engine": "system2",
+          "query": "\"Managing uncertainty and ambiguity in gates\" authors 2014"
+        },
+        {
+          "query_id": "RI09-BQ12",
+          "engine": "system2",
+          "query": "\"Starmer\" \"NEJMsa1405556\" pdf hospital"
+        },
+        {
+          "query_id": "RI09-BQ13",
+          "engine": "system2",
+          "query": "\"Urbach\" \"NEJMsa1308261\" pdf hospital"
+        },
+        {
+          "query_id": "RI09-BQ14",
+          "engine": "system2",
+          "query": "\"Managing uncertainty and ambiguity in gates\" \"pdf\" Christian Johansson"
+        },
+        {
+          "query_id": "RI09-BQ15",
+          "engine": "system2",
+          "query": "\"Explaining Michigan\" europepmc fulltext"
+        },
+        {
+          "query_id": "RI09-BQ16",
+          "engine": "system2",
+          "query": "\"A qualitative study comparing experiences\" full text pdf aveling mcculloch dixon woods"
+        },
+        {
+          "query_id": "RI09-BQ17",
+          "engine": "system2",
+          "query": "\"How does the WHO Surgical Safety Checklist fit\" full text pdf Wæhle"
+        },
+        {
+          "query_id": "RI09-BQ18",
+          "engine": "system2",
+          "query": "\"Explaining Michigan\" full text pdf 2011 Milbank"
+        },
+        {
+          "query_id": "RI09-BQ19",
+          "engine": "system2",
+          "query": "Patterson Roth Woods Chow Gomes 2004 Handoff strategies settings high consequences failure full text pdf"
+        },
+        {
+          "query_id": "RI09-BQ20",
+          "engine": "system2",
+          "query": "Patterson Woods 2001 shift changes updates common ground pdf"
+        },
+        {
+          "query_id": "RI09-BQ21",
+          "engine": "system2",
+          "query": "Winograd 1986 language action perspective design cooperative work conversation action acceptance conditions satisfaction pdf"
+        }
+      ],
+      "selection_note": "Purposive explanatory coverage, not a systematic retrieval denominator. Query totals count exact query strings, not unique studies or screened records.",
+      "access_notes": [
+        "Primary PDF bodies inspected from Stanford, Paris-Saclay, Milbank, German National Library and a research literature archive. Primary author-uploaded Johansson manuscript inspected via ResearchGate.",
+        "Publisher NEJM opens/downloads failed. Washington University Starmer PDF returned 403. UCL Urbach PDF redirected to a faculty homepage. Those two records remain abstract-limited.",
+        "PMC article pages presented browser challenges; PDF route did not yield Aveling full text. Europe PMC article opens and public fullTextXML requests failed. No authenticated access was claimed.",
+        "Local raw access receipts are retained in sources/access-log.json, sources/epmc-access-log.json and sources/alternate-access-log.json. Downloaded third-party PDFs are scratch-only and excluded from public packages."
+      ],
+      "material_exclusions": [
+        {
+          "source": "Aveling, McCulloch & Dixon-Woods (2013), DOI 10.1136/bmjopen-2013-003039",
+          "reason": "Relevant abstract located, but body retrieval unsuccessful and implementation-context coverage supplied by inspected Wæhle and Dixon-Woods texts. Not used for detailed findings."
+        },
+        {
+          "source": "Facey et al. (2024), DOI 10.1111/1467-9566.13746",
+          "reason": "Relevant ritualisation abstract found; not body-appraised or included as an additional empirical claim."
+        },
+        {
+          "source": "Navigating the new product development process, publisher result S0019850103001378",
+          "reason": "Potential gate-criteria source, not body-appraised; Johansson supplied a directly inspected bounded case."
+        },
+        {
+          "source": "Winograd conference version (1986)",
+          "reason": "Expanded 1987 HCI paper used; versions not counted independently."
+        },
+        {
+          "source": "Patterson & Woods earlier mission-control work",
+          "reason": "Data family underlies Patterson et al. (2004); not separately appraised or counted as replication."
+        },
+        {
+          "source": "AHRQ PSNet summaries and publisher/news summaries",
+          "reason": "Discovery aids only. Do not substitute for primary methods or treat summaries as independent evidence."
+        },
+        {
+          "source": "Clinical outcome studies cited by Wæhle et al. (2020)",
+          "reason": "References encountered but not individually appraised; their effects are not treated as findings of the 2020 ethnography."
+        }
+      ]
+    },
+    "root": {
+      "date": "2026-12-31",
+      "searches": [
+        {
+          "stream": "C",
+          "query_tool": "system2_search_query",
+          "queries": [
+            "site.w3.org TR prov-overview provenance information assess quality reliability trustworthiness",
+            "site.nasa.gov systems engineering handbook verification validation decision analysis technical data management",
+            "site.arxiv.org \"Model Cards for Model Reporting\"",
+            "site.microsoft.com \"Questioning the AI\" \"Informing Design\""
+          ]
+        },
+        {
+          "stream": "C",
+          "query_tool": "system1_search_query",
+          "queries": [
+            "site.nasa.gov \"Systems Engineering Handbook\" \"6.8\" \"Decision Analysis\"",
+            "site.microsoft.com \"Questioning the AI\" \"2020\""
+          ]
+        },
+        {
+          "stream": "C",
+          "query_tool": "system2_search_query",
+          "queries": [
+            "\"Questioning the AI\" \"Informing Design Practices\" arxiv",
+            "\"model cards\" \"user study\" documentation usability primary"
+          ]
+        },
+        {
+          "stream": "C",
+          "query_tool": "system2_search_query",
+          "queries": [
+            "Gotel Finkelstein 1994 \"An analysis of the requirements traceability problem\" pdf UCL"
+          ]
+        }
+      ],
+      "access_note": "Primary body retrieval and targeted section inspection followed these searches. Search results were discovery aids, not the sole basis for empirical findings.",
+      "material_exclusions": [
+        {
+          "record": "Hugging Face Model Card User Studies",
+          "reason": "Context-only platform documentation lead; not appraised or used as outcome evidence."
+        },
+        {
+          "record": "Secondary mirrors, commentary and automated summaries of Gotel, Liao and PROV",
+          "reason": "Preferred author, institutional and official primary text."
+        }
+      ],
+      "access_decisions": [
+        {
+          "source_id": "RI09-C01",
+          "access": "Selected primary body sections inspected",
+          "locations": "Introduction; §§2.1–2.2, 5.1.3–5.1.8 and 5.2.2, including generation, usage, invalidation and revision.",
+          "url": "https://www.w3.org/TR/prov-dm/"
+        },
+        {
+          "source_id": "RI09-C02",
+          "access": "Selected primary body sections inspected",
+          "locations": "§6.8 introduction; §§6.8.1.1–6.8.1.3, particularly criteria, decision body, proportionality and captured work products.",
+          "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/"
+        },
+        {
+          "source_id": "RI09-C03",
+          "access": "Selected primary body sections inspected",
+          "locations": "§§3–4, section-summary figure and model-details discussion; abstract for the two illustrative examples.",
+          "url": "https://arxiv.org/pdf/1810.03993"
+        },
+        {
+          "source_id": "RI09-C04",
+          "access": "Selected primary body sections inspected",
+          "locations": "Study Design and Table 2; findings on motivations and output; discussion of downstream tasks (PDF pp.4–8).",
+          "url": "https://arxiv.org/pdf/2001.02478"
+        },
+        {
+          "source_id": "RI09-C05",
+          "access": "Selected primary body sections inspected",
+          "locations": "§2 research method; §3 support; §§5–6, particularly provider/end-user conflict, documentation and maintenance (PDF pp.1–5).",
+          "url": "https://csis.pace.edu/~ogotel/research/GOTEL94%20An%20Analysis%20of%20the%20Requirements%20Traceability%20Problem.pdf"
+        }
+      ],
+      "additional_checks": [
+        "Repeated primary accesses and within-document reads checked NASA criteria, PROV revision/invalidation, model-card fields, Liao methods and output use, and Gotel methods/provider-user conflict.",
+        "Root re-opened Carlile and the Ontario abstract after delegated appraisal. I-PASS root PubMed open encountered a browser challenge; the delegated abstract appraisal remains access limited."
+      ]
+    }
+  }
+}

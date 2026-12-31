@@ -7,7 +7,7 @@ import { publicationCreator, publicationCreatorCredit } from './publication-cred
 
 const researchRelease = { version: '1.0', date: '2026-08-15' };
 const toolkitRelease = { version: '0.1', date: '2026-11-22' };
-const agentGuide = { version: '0.3', date: '2026-12-31' };
+const agentGuide = { version: '0.4', date: '2026-12-31' };
 
 // Adapt publication links in served copies without changing the authored or imported sources.
 export function rewritePublicationLinks(text, siteUrl, legacySiteUrls = []) {
@@ -173,7 +173,8 @@ export function buildAgentResources({ root, dist, pages, config, siteUrl }) {
     '',
     `RI-02 and RI-03, published 28 December 2026, added bounded assessment and decision-effectiveness research. The historical working editions introduced at that publication included Chapter 4 at 0.4, Chapter 10 at 0.6, proposition and traceability registers at 0.4, and open questions at 0.5. RI-03 supplies five candidate criteria and a comparative study proposal. Added predictive value and causal contribution remain open; read ${absolute('/research/ri03-publication-record/')}.`,
     '',
-    `Current RI-08 working editions, dated 31 December 2026: Chapter 3 at 0.7, Chapters 6 and 9 at 0.5 and Chapter 10 at 0.11; PROP and TRACE at 0.9, OPEN at 0.10 and DIAG at 0.8; Guide, Working Companion and Silvergum at 0.7.13. Capability evidence and gap records are optional and unvalidated. Outcome and Learning Record 0.4 is reused. Independent human review and empirical evaluation remain open. Read the publication record at ${absolute('/research/ri-08/publication-record/')}.`,
+    `Current RI-09 working editions, dated 31 December 2026: Chapter 4 at 0.6, Chapter 5 at 0.5 and Chapter 10 at 0.12; PROP and TRACE at 0.10, OPEN at 0.11 and DIAG at 0.9; Guide, Working Companion and Silvergum at 0.7.14. Decision-artefact records are optional and unvalidated. Distinguish claimed use, actual evidence and versions, criteria, authority, acceptance, continuing ownership and later outcomes. These distinctions are not a mandatory sequence or maturity ladder. Outcome and Learning Record 0.4 is reused. Independent human review and empirical evaluation remain open. Read the publication record at ${absolute('/research/ri-09/publication-record/')}.`,
+    `Earlier RI-08 working editions, dated 31 December 2026: Chapter 3 at 0.7, Chapters 6 and 9 at 0.5 and Chapter 10 at 0.11; PROP and TRACE at 0.9, OPEN at 0.10 and DIAG at 0.8; Guide, Working Companion and Silvergum at 0.7.13. Capability evidence and gap records are optional and unvalidated. Outcome and Learning Record 0.4 is reused. Independent human review and empirical evaluation remain open. Read the publication record at ${absolute('/research/ri-08/publication-record/')}.`,
     `Earlier RI-07 working editions, dated 31 December 2026: Chapter 1 at 0.4, Chapter 2 at 0.5, Chapter 5 at 0.4 and Chapter 10 at 0.10; PROP and TRACE registers at 0.8, OPEN at 0.9 and DIAG at 0.7; Guide, Working Companion and Silvergum at 0.7.12. Outcome and Learning Record 0.4 is reused. Independent human review and empirical evaluation remain open. Read the publication record at ${absolute('/research/ri-07/publication-record/')}.`,
     '',
     'The research is a working synthesis; the whole model has not been independently field validated. Tools do not provide a validated maturity score or certification. Search results help locate sources; retrieve the relevant Markdown before making evidence claims. Keep organisational evidence separate from OIBOK propositions and agent inference. Access to OIBOK grants no organisational action authority.',

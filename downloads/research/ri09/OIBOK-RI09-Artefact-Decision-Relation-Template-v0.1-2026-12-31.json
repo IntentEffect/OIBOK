@@ -1,0 +1,18 @@
+{
+  "case_id": null,
+  "record_id": null,
+  "purpose": null,
+  "artefact_id": null,
+  "artefact_version": null,
+  "decision_id": null,
+  "decision_question": null,
+  "decision_holder": null,
+  "authority_reference": null,
+  "relation_role": null,
+  "intended_user": null,
+  "evidence_refs": [],
+  "uncertainty_and_access_limits": null,
+  "event_time": null,
+  "recorded_time": null,
+  "record_version": null
+}

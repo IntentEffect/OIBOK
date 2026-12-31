@@ -1,5 +1,14 @@
 # Versions and corrections
 
+## 31 December 2026: RI-09 decision-enabling artefacts and acceptance
+
+- Added a bounded 22-source review, 12 qualified claims, source/access audit, optional decision-artefact records and prospective study plan.
+- Integrated decision, authority, acceptance and lifecycle qualifications in Chapters 4 (0.6), 5 (0.5) and 10 (0.12).
+- Updated PROP/TRACE to 0.10, OPEN to 0.11 and DIAG to 0.9 while retaining original rows, wording and evidence grades.
+- Updated Guide, Companion and Silvergum to 0.7.14 and agent guidance to 0.4; retained earlier fictional observations and research release 1.0.
+- Added the article [The decision your document is supposed to enable](https://oibok.org/blog/the-decision-your-document-is-supposed-to-enable/).
+- Publication receipt separately records merge, hosted build and live-site verification. Independent human review and field validation remain open.
+
 ## 31 December 2026: RI-08 capability awareness and gap classification
 
 - Added a bounded 27-source review, 14 qualified claims, source/access audit, optional capability records and prospective study plan.

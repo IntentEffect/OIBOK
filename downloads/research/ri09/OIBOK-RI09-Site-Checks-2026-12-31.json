@@ -1,0 +1,38 @@
+{
+  "initiative": "RI-09",
+  "date": "2026-12-31",
+  "observed_at_utc": "2026-12-31T00:18:59.866587+00:00",
+  "commands": [
+    {
+      "command": "npm run build",
+      "exit_code": 0,
+      "stdout": "\n> oibok-publication@1.0.0 build\n> node website/build.mjs\n\nBuilt 226 pages and 17029 search sections at /.\nAdded 224 brutalist preview pages at /brutalist/; preserved 1313 existing files.\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    },
+    {
+      "command": "npm run check",
+      "exit_code": 0,
+      "stdout": "\n> oibok-publication@1.0.0 check\n> node website/check.mjs\n\nVerified 450 HTML pages, 99322 internal links and anchors, 52 unchanged source files, 17029 searchable sections, 208 agent source records, and 12 blog posts with RSS.\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    }
+  ],
+  "status": "pass",
+  "verification_boundary": "Executed full local build and link/source checks before final package assembly. The final package is then assembled and checked again. Hosted workflow completion and live downloads are recorded separately in the final publication receipt.",
+  "build_info": {
+    "basePath": "",
+    "siteUrl": "https://oibok.org",
+    "pages": 226,
+    "searchEntries": 17029,
+    "sourceCommit": null,
+    "agentDocuments": 208,
+    "blogPosts": 12
+  },
+  "verified_counts": {
+    "html_pages": 450,
+    "internal_links_and_anchors": 99322,
+    "unchanged_original_source_files": 52,
+    "search_sections": 17029,
+    "agent_source_records": 208,
+    "blog_posts": 12
+  }
+}

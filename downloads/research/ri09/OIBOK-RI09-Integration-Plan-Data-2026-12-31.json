@@ -1,0 +1,214 @@
+{
+  "initiative": "RI-09",
+  "date": "2026-12-31",
+  "baseline_commit": "2dbaa61c74ba673922e2b6168e4b9812f5ab66c1",
+  "chapters": [
+    {
+      "stem": "004-Decision-and-Authority",
+      "old": "0.5",
+      "new": "0.6",
+      "addition": "RI-09 links claimed decision-enabling use to the relevant artefact version, decision holder, criteria and attributable disposition. It preserves other legitimate documentary purposes, many-to-many links, honest timing and continued obligations. Original decision propositions and their evidential status remain unchanged."
+    },
+    {
+      "stem": "005-Coordination-and-Collective-Action",
+      "old": "0.4",
+      "new": "0.5",
+      "addition": "RI-09 clarifies the meaning and scope of acceptance, corrects the ambiguity between a recorded failed handoff and a fulfilled receiving dependency, and retains actual authority, constraints, ownership and repair. Common records and status labels do not independently establish understanding or useful work. No mandatory acceptance sequence is added."
+    },
+    {
+      "stem": "010-Integrated-and-Responsible-Organisational-Intelligence",
+      "old": "0.11",
+      "new": "0.12",
+      "addition": "RI-09 connects artefact use, criteria, authority and receiving responses within the existing transition hypotheses. Candidate records remain optional and unvalidated. Compare independent decision and recipient criteria with competent existing practice, including unresolved work and burden. The existing capability architecture and higher-order propositions are retained."
+    }
+  ],
+  "proposition_notes": {
+    "OI-PROP-DEC-001": [
+      "A produced answer or artefact can inform a decision; identify its actual contribution and the attributable commitment. An exploratory or reference purpose need not have an immediate decision link.",
+      [
+        "01",
+        "04"
+      ]
+    ],
+    "OI-PROP-DEC-002": [
+      "Authorship, expertise, acknowledgement and recommendation do not by themselves identify the authorised decision holder. Retain actual scope and attribution.",
+      [
+        "03",
+        "04"
+      ]
+    ],
+    "OI-PROP-DEC-005": [
+      "State the applicable criterion, authority and conditions; preserve material revisions and actual event/record timing. An approval covers its specified scope.",
+      [
+        "04",
+        "07"
+      ]
+    ],
+    "OI-PROP-DEC-019": [
+      "Link material artefact versions to the actual decision and source evidence. Traceability supports inspection but does not establish truth, authority or effectiveness.",
+      [
+        "07",
+        "08"
+      ]
+    ],
+    "OI-PROP-COO-005": [
+      "Translate a decision into a specified receiving contribution and conditions. Acceptance of future responsibility, delivered output and wider authorisation are different judgements.",
+      [
+        "03",
+        "05"
+      ]
+    ],
+    "OI-PROP-COO-008": [
+      "Record the version and criterion that apply to the receiving use. Different views can remain compatible; replacing a source does not automatically revise an obligation.",
+      [
+        "02",
+        "07"
+      ]
+    ],
+    "OI-PROP-COO-009": [
+      "A recorded failed, returned or refused attempt is not successful acceptance or dependency fulfilment. State scope, remaining owner and next check; apply the actual arrangement.",
+      [
+        "03",
+        "05",
+        "09"
+      ]
+    ],
+    "OI-PROP-COO-015": [
+      "Evaluate preparation, clarification, receiving, correction and maintenance across roles. Lower effort or more completed records does not establish a better result.",
+      [
+        "10",
+        "12"
+      ]
+    ]
+  },
+  "open_question_notes": {
+    "004": [
+      "Connected artefact/decision prompts make a bounded candidate transition inspectable.",
+      "Does the addition improve independent decision or recipient results beyond competent existing practice, at acceptable burden?",
+      [
+        "11",
+        "12"
+      ]
+    ],
+    "007": [
+      "Receipt, understanding, commitment, acceptance, authority and action are distinguished without a universal sequence.",
+      "Which relationships and temporal patterns occur in different work systems, and which have useful effects?",
+      [
+        "03",
+        "05"
+      ]
+    ],
+    "011": [
+      "Document counts, completed fields, acknowledgements and acceptance rates remain insufficient proxies.",
+      "Can independent criteria and eligible-case denominators distinguish genuine utility from administrative completion?",
+      [
+        "01",
+        "06",
+        "12"
+      ]
+    ],
+    "013": [
+      "A context-specific evidence portfolio includes versions, applicable criteria, actual use and later observations.",
+      "Which evidence is sufficient and proportionate for particular decisions, including rare events and missing access?",
+      [
+        "07",
+        "08",
+        "11"
+      ]
+    ],
+    "017": [
+      "The record identifies actual authority and the opportunity to challenge, refuse or revise.",
+      "When do roles and power permit those responses in practice, and what are their consequences?",
+      [
+        "04",
+        "09"
+      ]
+    ],
+    "020": [
+      "Decision-time material and later recording are explicitly distinguished.",
+      "Can a proportionate record improve accurate reconstruction without retrospective success narratives or excessive burden?",
+      [
+        "04",
+        "07",
+        "10"
+      ]
+    ],
+    "021": [
+      "Artefact supersession and continued decisions/obligations require separate review.",
+      "How should organisations preserve useful history, update affected commitments and retire unnecessary records appropriately?",
+      [
+        "07",
+        "10"
+      ]
+    ],
+    "028": [
+      "The proposed study compares optional additions with competent current practice and retains small-business feasibility questions.",
+      "Independent human critique, intended-user pretesting, prospective comparison and longer-term observation remain to be conducted.",
+      [
+        "11",
+        "12"
+      ]
+    ]
+  },
+  "indicator_notes": {
+    "OI-IND-DEC-009": [
+      "Inspect the evidence and criterion actually available to the decision holder; a complete pack is not independent evidence of decision quality.",
+      [
+        "04",
+        "08",
+        "12"
+      ]
+    ],
+    "OI-IND-COO-007": [
+      "Identify who can accept a contribution and who can authorise action; an author or message recipient is not necessarily either.",
+      [
+        "03",
+        "04"
+      ]
+    ],
+    "OI-IND-COO-011": [
+      "Examine whether relevant people can access, interpret and challenge the material in their work, including actual constraints.",
+      [
+        "02",
+        "08",
+        "09"
+      ]
+    ],
+    "OI-IND-COO-013": [
+      "Distinguish successful receiving acceptance from an attempt recorded as returned, refused or failed; retain unresolved ownership.",
+      [
+        "03",
+        "05"
+      ]
+    ],
+    "OI-IND-COO-015": [
+      "A difference between recorded status and actual responsibility is a signal to investigate, not proof of its cause.",
+      [
+        "05",
+        "09"
+      ]
+    ],
+    "OI-IND-EXE-015": [
+      "Check actual completion and recipient evidence separately from a document or approval status, with unresolved cases retained.",
+      [
+        "05",
+        "12"
+      ]
+    ],
+    "OI-IND-LRN-018": [
+      "Inspect whether later review can recover the applicable artefact, criterion and event timing; record limits and effort.",
+      [
+        "07",
+        "10"
+      ]
+    ],
+    "OI-IND-LRN-020": [
+      "Examine whether material revisions reached affected decisions and obligations; a superseded file does not prove completed adaptation.",
+      [
+        "07",
+        "12"
+      ]
+    ]
+  },
+  "proposition_interpretation_note": "These are dated working qualifications. Original proposition statements, source evidence grades and permanent identifiers remain intact; no empirical question is closed."
+}

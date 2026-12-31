@@ -1,5 +1,7 @@
 # Body of knowledge
 
+**31 December 2026: decision-enabling artefacts and acceptance.** [RI-09](/research/ri-09/) examines an artefact's stated purpose, actual use, decision authority, criteria, acceptance and revision through 22 source appraisals and 12 qualified claims. Working Chapters 4, 5 and 10, research registers and Guide/Companion 0.7.14 carry the bounded integration. [Publication record](/research/ri-09/publication-record/). Independent human review and empirical validation remain open.
+
 **31 December 2026: capability awareness and gap classification.** [RI-08](/research/ri-08/) examines capability claims, inventory units, overlapping constraints and remedies through 27 source records and 14 qualified claims. Working Chapters 3, 6, 9 and 10, research registers and Guide/Companion 0.7.13 carry the bounded integration. [Publication record](/research/ri-08/publication-record/). Independent human review and empirical validation remain open.
 
 **31 December 2026: organisational sensemaking and defensible orientation.** [RI-07](/research/ri-07/) consolidates existing sensemaking material through 34 source records and 14 qualified claims. Working Chapters 1, 2, 5 and 10, the research registers and Guide/Companion 0.7.12 add optional review guidance while preserving original propositions and evidence grades. [Publication record](/research/ri-07/publication-record/). Independent human review and empirical validation remain open.
@@ -62,7 +64,7 @@ A customer accepts a quote on Monday. By Thursday she still has no booking. In t
 
 **Improve.** The team checks subsequent bookings for delays, repeat calls and extra checking work. A shorter wait might also reflect a quieter week. They compare similar jobs and return to the question when another colleague covers sales. That later case helps them judge whether the change has become part of everyday practice.
 
-These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.13)](/guide/read/) explains how to investigate a case.
+These activities can overlap. A returned booking can send the team back to its original explanation. The model names six capabilities involved in this work: **Sense, Know, Choose, Mobilise, Learn and Adapt**. The [interactive model](/model/) shows how they connect. The [OIBOK Guide (draft 0.7.14)](/guide/read/) explains how to investigate a case.
 
 ### Where the ideas come from
 

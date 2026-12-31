@@ -1,0 +1,35 @@
+{
+  "initiative": "RI-09",
+  "date": "2026-12-31",
+  "registers": {
+    "proposition_qualifications": 8,
+    "open_question_dispositions": 8,
+    "selected_indicator_guidance": 8
+  },
+  "chapters": [
+    {
+      "source": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.6.md",
+      "prior_version": "0.5",
+      "version": "0.6"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.5.md",
+      "prior_version": "0.4",
+      "version": "0.5"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.12.md",
+      "prior_version": "0.11",
+      "version": "0.12"
+    }
+  ],
+  "accepted_exact_amendments": [
+    "RI09-ED01",
+    "RI09-ED02",
+    "RI09-ED03",
+    "RI09-ED04",
+    "RI09-ED05",
+    "RI09-ED06",
+    "RI09-ED07"
+  ]
+}
