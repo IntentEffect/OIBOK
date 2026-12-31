@@ -1,0 +1,51 @@
+{
+  "initiative": "RI-07",
+  "date": "2026-12-31",
+  "baseline_commit": "aedf3b1ac8458f365d5ff22324f3913825b8ee21",
+  "baseline_files_unchanged": 903,
+  "permitted_current_index_updates": [
+    "README.md",
+    "CHANGELOG.md",
+    "website/extra-pages.json",
+    "website/blog-posts.json",
+    "content/research/index.md",
+    "content/tools/index.md",
+    "content/guide/index.md",
+    "content/knowledge/index.md",
+    "content/diagrams/resource-comparison.md",
+    "content/diagrams/lasting-capability.md",
+    "content/diagrams/shared-vocabulary.md",
+    "content/diagrams/people-and-ai.md",
+    "content/diagrams/connected-records.md",
+    "content/diagrams/applying-oibok.md",
+    "content/diagrams/accepted-handoff.md",
+    "content/diagrams/evaluating-change.md",
+    "content/diagrams/index.md",
+    "content/diagrams/overview.md",
+    "content/model/index.md"
+  ],
+  "evidence": {
+    "unique_sources": 34,
+    "body_sections": 27,
+    "limited_access": 7,
+    "qualified_claims": 14,
+    "all_sources_linked": true,
+    "csv_json_agree": true
+  },
+  "preservation": {
+    "original_json_rows": 1559,
+    "csv_exports": 12,
+    "prior_values_unchanged": true
+  },
+  "template": {
+    "fields": 43,
+    "observation_rows": 0,
+    "status": "blank"
+  },
+  "routing": {
+    "new_research_routes": 9,
+    "registered_sources_exist": true,
+    "no_duplicate_routes": true
+  },
+  "status": "pass"
+}

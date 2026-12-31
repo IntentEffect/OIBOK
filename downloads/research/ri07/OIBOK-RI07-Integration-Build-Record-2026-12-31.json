@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-31",
+  "registers": {
+    "proposition_qualifications": 12,
+    "open_dispositions": 10,
+    "trace_counts": {
+      "integrated_stages": 11,
+      "chapters": 9,
+      "process_stages": 103,
+      "transitions": 14,
+      "constructs": 47,
+      "propositions": 182
+    },
+    "diagnostic_counts": {
+      "failure_modes": 437,
+      "quality_dimensions": 205,
+      "indicator_groups": 97,
+      "indicators": 253
+    }
+  },
+  "chapters": [
+    {
+      "source": "content/knowledge/Project-OI-BOK-001-Signals-and-Attention-v0.4.md",
+      "prior_version": "0.3",
+      "version": "0.4"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-002-Organisational-Context-v0.5.md",
+      "prior_version": "0.4",
+      "version": "0.5"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.4.md",
+      "prior_version": "0.3",
+      "version": "0.4"
+    },
+    {
+      "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.10.md",
+      "prior_version": "0.9",
+      "version": "0.10"
+    }
+  ],
+  "accepted_exact_amendments": [
+    "RI07-B01",
+    "RI07-B02",
+    "RI07-B03",
+    "RI07-B04",
+    "RI07-B05",
+    "RI07-B06",
+    "RI07-B07",
+    "RI07-B08",
+    "RI07-B09"
+  ]
+}

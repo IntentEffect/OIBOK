@@ -1,0 +1,28 @@
+{
+  "initiative": "RI-07",
+  "date": "2026-12-31",
+  "scope": "Local publication consistency; not empirical or independent human validation",
+  "commands": [
+    {
+      "command": "npm run build",
+      "status": "pass",
+      "pages": 191,
+      "search_sections": 13690
+    },
+    {
+      "command": "npm run check",
+      "status": "pass",
+      "html_pages": 380,
+      "internal_links_and_anchors": 80358,
+      "unchanged_sources": 52,
+      "agent_records": 173,
+      "blog_posts": 10
+    },
+    {
+      "command": "python3 scripts/research/verify_ri06_publication.py",
+      "status": "pass",
+      "scope": "Previous RI-06 reports, registers, practitioner files and package retained"
+    }
+  ],
+  "correction": "An initial check exposed stale current-edition navigation labels. Updated current navigation labels, regenerated the readable model reference, and used preserved-edition PDF links in RI-06 navigation copies. The complete subsequent build and check passed."
+}
