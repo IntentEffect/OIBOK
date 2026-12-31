@@ -1,0 +1,26 @@
+[
+  {
+    "old_path": "content/guide/guide-draft-0.7.9.md",
+    "new_path": "content/guide/guide-draft-0.7.10.md",
+    "section_start": "## Appendix A Worked examples",
+    "section_end": "## Appendix B Facilitating the work",
+    "byte_equal": true,
+    "section_sha256": "9c6f5963d47eabe1b06df3f7294fcb9b81975a492efa014d2a8b004bd73916c1"
+  },
+  {
+    "old_path": "content/guide/silvergum-case-pack-draft-0.7.9.md",
+    "new_path": "content/guide/silvergum-case-pack-draft-0.7.10.md",
+    "section_start": "## 1 Case index and sequence",
+    "section_end": "## 7 What to transfer into your own review",
+    "byte_equal": true,
+    "section_sha256": "d8a66441b90652bfaa8a8c691beaad5c39b0d75a532d6ca02a3b61d45ff991dd"
+  },
+  {
+    "old_path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+    "new_path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.4.md",
+    "section_start": "## Harbour Services plan and results",
+    "section_end": "## Source and edition notes",
+    "byte_equal": true,
+    "section_sha256": "5bf4b2de815123b586ee0c2599c01ab09dff96f6311980e639cdb2491698d877"
+  }
+]

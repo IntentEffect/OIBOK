@@ -1,0 +1,1262 @@
+{
+  "note": "Access failure or deferred appraisal is not a negative finding. Rows may overlap across lanes and versions.",
+  "records": [
+    {
+      "lane": "A",
+      "url": "https://cepr.org/voxeu/columns/task-based-returns-generative-ai-evidence-central-bank",
+      "title": "Task-based returns to generative AI: Evidence from a central bank | CEPR",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH01"
+      ],
+      "next_verification": "Author summary of central-bank study; resolve to primary report and inspect methods.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://ideas.repec.org/p/iza/izadps/dp18999.html",
+      "title": "Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH01"
+      ],
+      "next_verification": "Early-career task-expansion experiment: inspect IZA primary paper, versions, sample and task/learning outcomes.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.microsoft.com/en-us/research/publication/dear-diary-a-randomized-controlled-trial-of-generative-ai-coding-tools-in-the-workplace/",
+      "title": "Dear Diary: A Randomized Controlled Trial of Generative AI Coding Tools in the Workplace",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Workplace coding-tools RCT: inspect allocation, diary self-report versus observed outcomes and follow-up. Deferred pending C appraisal.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004279",
+      "title": "Generative AI adoption in software engineering practice: An international survey",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Software-engineering survey: inspect recruitment, response bias, measures and observational limits.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/13504851.2025.2586160",
+      "title": "Human–AI collaboration in high-stakes decisions: a meta-analysis of healthcare and public sectors",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "High-stakes meta-analysis: inspect primary corpus, dependency model and overlap with Vaccaro.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://mstrep.s3.amazonaws.com/publications/AffonsoSteyvers2026.pdf#page=1",
+      "title": "Interdependent conditions for successful human-AI delegation",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Delegation synthesis: coordinate with oversight lane; inspect primary analysis and constituent-study overlap.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.nature.com/articles/s44387-026-00130-1",
+      "title": "Covert perception of AI adversely impacts team performance and changes physiological dynamics despite human-level AI competence",
+      "status": "unresolved",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Qin et al. team-perception study: publisher full-text open failed; inspect final methods/sample and human-as-AI manipulation before any causal claim.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.sciencedirect.com/science/article/pii/S245195882500243X",
+      "title": "AI teammates and human performance: Evidence for commitment deficits - ScienceDirect",
+      "status": "unresolved",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Winter commitment study: primary abstract/body opening available, later methods retrieval failed; inspect experimental task and actual/simulated AI before use.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1637339/full?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "When misunderstanding meets artificial intelligence: the critical role of trust in human–AI and human–human team communication and performance",
+      "status": "deferred",
+      "discovered_via": [
+        "A-BATCH02"
+      ],
+      "next_verification": "Human-AI trust experiment: inspect task, design, manipulation and performance measure.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.rmc.link/Slides/SARAC_2025_Discussion/Rudolf_Paper.pdf#page=1",
+      "title": "# The Role of Performance Feedback in Enhancing Human-AI Collaboration: Evidence from A Randomized Classroom Experiment*",
+      "status": "deferred",
+      "discovered_via": [
+        "A01"
+      ],
+      "next_verification": "Classroom feedback experiment: learning-lane relevance; inspect primary methods and transfer limits.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7830400&mirid=1",
+      "title": "Performance Contribution of Human Augmentation with Better AI: Evidence from a Randomized Field Experiment with Early-Career Knowledge Workers",
+      "status": "deferred",
+      "discovered_via": [
+        "A01"
+      ],
+      "next_verification": "Early-career AI field experiment: resolve exact report and inspect primary methods, subgroup estimates and overlap with task-expansion reports.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/Delivery.cfm?abstractid=5187466&mirid=1&type=2",
+      "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
+      "status": "deferred",
+      "discovered_via": [
+        "A01"
+      ],
+      "next_verification": "AI-agent collaboration field experiments: inspect task boundaries, human work, organisational units and comparative outcomes.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5228176&mirid=1&type=2",
+      "title": "A Task-Based Approach to Generative AI: Evidence from a Field Experiment in Central Banking",
+      "status": "deferred",
+      "discovered_via": [
+        "A02"
+      ],
+      "next_verification": "Central-bank field experiment: inspect final primary methods, allocation, task measures and 2026 version.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4745624",
+      "title": "The Heterogeneous Productivity Effects of Generative AI *",
+      "status": "deferred",
+      "discovered_via": [
+        "A02"
+      ],
+      "next_verification": "Heterogeneous productivity paper: inspect methods and identify overlap with other workplace experiments.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.hbs.edu/ris/download.aspx?name=w33795.pdf#page=3",
+      "title": "NBER WORKING PAPER SERIES",
+      "status": "deferred",
+      "discovered_via": [
+        "A02"
+      ],
+      "next_verification": "Workplace AI experiment: identify report/version and inspect work-allocation outcomes; possible cross-lane overlap.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.library.hbs.edu/working-knowledge/when-ai-joins-the-team-better-ideas-surface",
+      "title": "When AI Joins the Team, Better Ideas Surface | Working Knowledge",
+      "status": "deferred",
+      "discovered_via": [
+        "A03"
+      ],
+      "next_verification": "Potentially relevant exposed report; identity, primary methods and eligibility not sufficiently inspected; not used as evidence.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://michiganross.umich.edu/news/tool-teammate-how-human-ai-collaboration-drives-peak-performance-and-innovation",
+      "title": "From Tool to Teammate: How Human-AI Collaboration Drives Peak Performance and Innovation | Michigan Ross",
+      "status": "deferred",
+      "discovered_via": [
+        "A03"
+      ],
+      "next_verification": "Potentially relevant exposed report; identity, primary methods and eligibility not sufficiently inspected; not used as evidence.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://ideas.repec.org/a/inm/ororsc/v37y2026i4p1217-1242.html",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "status": "deferred",
+      "discovered_via": [
+        "A03"
+      ],
+      "next_verification": "Potentially relevant exposed report; identity, primary methods and eligibility not sufficiently inspected; not used as evidence.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://adevinta.com/techblog/a-pragmatic-evaluation-of-software-engineering-ai-tooling/",
+      "title": "A pragmatic evaluation of software engineering AI tooling - Adevinta",
+      "status": "deferred",
+      "discovered_via": [
+        "A04"
+      ],
+      "next_verification": "Company technical evaluation: inspect protocol, allocation, denominators and vendor interests before empirical use.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://link.springer.com/article/10.1007/s10664-026-10889-1?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability",
+      "status": "deferred",
+      "discovered_via": [
+        "A04"
+      ],
+      "next_verification": "Maintainability experiment: inspect primary downstream maintenance outcomes and sample.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=27",
+      "title": "The State of AI Governance in Australia 2026",
+      "status": "deferred",
+      "discovered_via": [
+        "A05"
+      ],
+      "next_verification": "Governance report: inspect methods and role of normative versus empirical material, coordinate with oversight lane.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://web.acaglobal.com/hubfs/ACA%20Enterprise/ACA%20Group_Report_2026_AI_Benchmarking.pdf?hsLang=en#page=13",
+      "title": "Key Findings from the 2026 AI Benchmarking Survey",
+      "status": "deferred",
+      "discovered_via": [
+        "A05"
+      ],
+      "next_verification": "Industry benchmarking report: inspect sampling, measures and sponsorship before empirical use.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1874603/full",
+      "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
+      "status": "deferred",
+      "discovered_via": [
+        "A05"
+      ],
+      "next_verification": "Secondary systematic review: assess eligibility, methods and overlap before inclusion.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://sms.onlinelibrary.wiley.com/doi/10.1002/sej.70069",
+      "title": "Generative AI and the architecture of knowledge work: Expertise bypass, exchange governability, and shifting bottlenecks",
+      "status": "deferred",
+      "discovered_via": [
+        "A05"
+      ],
+      "next_verification": "Knowledge-architecture paper: inspect empirical/conceptual design and relation to organisational performance.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1098301526026422",
+      "title": "Generative Artificial Intelligence for Systematic Literature Reviews: A Good Practices Report of an ISPOR Special Task Force",
+      "status": "deferred",
+      "discovered_via": [
+        "A05"
+      ],
+      "next_verification": "Narrow health-economics method report: establish eligibility and inspect methods before drawing workflow inference.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/07421222.2026.2736939",
+      "title": "Too Much of a Good Thing? The Negative Impact of High-Performing Artificial Intelligence Teammates on Human Performance",
+      "status": "deferred",
+      "discovered_via": [
+        "A06"
+      ],
+      "next_verification": "High-performing AI teammate adverse study: inspect design, actual/simulated teammate, task and sample.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://link.springer.com/article/10.1007/s44163-026-02901-w",
+      "title": "A structured review of traditional team effectiveness frameworks in human-AI design collaboration",
+      "status": "deferred",
+      "discovered_via": [
+        "A06"
+      ],
+      "next_verification": "Human-AI framework review: inspect methods and empirical/theoretical boundary; avoid counting constituent studies twice.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/artificial-intelligence-and-work-organisation_9c5e298d/5a208f6b-en.pdf#page=32",
+      "title": "Artificial intelligence and work organisation (EN)",
+      "status": "deferred",
+      "discovered_via": [
+        "A06"
+      ],
+      "next_verification": "OECD work-organisation report: inspect original data and distinguish review synthesis from primary estimates.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://metr.org/notes/2026-02-17-exploratory-transcript-analysis-for-estimating-time-savings-from-coding-agents/",
+      "title": "Analyzing coding agent transcripts to upper bound productivity gains from AI agents",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K01"
+      ],
+      "next_verification": "METR transcript analysis: task-time counterfactual uses model judgement, not randomised observed comparison; inspect calibration before use.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://metr.org/risk-report-feb-mar-2026.pdf#page=16",
+      "title": "[ext] Frontier Risk Report (February to March 2026)",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K01"
+      ],
+      "next_verification": "METR risk-report synthesis: primary productivity studies preferred; no new independent performance sample assumed.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K01"
+      ],
+      "next_verification": "Potentially relevant exposed report; identity, primary methods and eligibility not sufficiently inspected; not used as evidence.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6958519",
+      "title": "AI Teammates and Human Performance: Evidence for Commitment Deficits",
+      "status": "unresolved",
+      "discovered_via": [
+        "A-K02"
+      ],
+      "next_verification": "Winter author preprint lead: resolve final-version relationship and inspect consequential methods/results.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0747563222003569",
+      "title": "Trust in an AI versus a Human teammate: The effects of teammate identity and performance on Human-AI cooperation - ScienceDirect",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K02"
+      ],
+      "next_verification": "Teammate identity experiment: inspect design, simulator/actual AI and outcome comparability.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1071581923000708",
+      "title": "Examining the impact of varying levels of AI teammate influence on human-AI teams",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K02"
+      ],
+      "next_verification": "AI teammate influence experiment: inspect manipulation, sample and objective team outcomes.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.nature.com/articles/s44387-026-00130-1_reference.pdf#page=1",
+      "title": "# npj Artificial Intelligence",
+      "status": "unresolved",
+      "discovered_via": [
+        "A-K03"
+      ],
+      "next_verification": "Qin et al. team-perception study: publisher full-text open failed; inspect final methods/sample and human-as-AI manipulation before any causal claim.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/5188231.pdf?abstractid=5188231&mirid=1",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+      "status": "deferred",
+      "discovered_via": [
+        "A-K04"
+      ],
+      "next_verification": "Potentially relevant exposed report; identity, primary methods and eligibility not sufficiently inspected; not used as evidence.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://www.science.org/doi/10.1126/science.adh2586",
+      "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "status": "unresolved",
+      "discovered_via": [
+        "A-CIT03"
+      ],
+      "next_verification": "Publisher returned cookieAbsent. Relevant prior source, but no new methods reappraisal completed.",
+      "claim_use": "None in lane A synthesis."
+    },
+    {
+      "lane": "A",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+      "title": "Cui final versus June 2025 author manuscript",
+      "status": "unresolved_version_equivalence",
+      "discovered_via": [
+        "A-R06"
+      ],
+      "next_verification": "Inspect final full methods to confirm unchanged IV estimand, cleaning and outcomes. Only abstract/headline matched; detailed claims explicitly tied to author manuscript.",
+      "claim_use": "Source RI05-A06 permitted only at declared mixed access depth."
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U01",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590291125010186",
+      "status": "unresolved",
+      "reason": "Potential retention trial; primary ScienceDirect open failed; secondary summary insufficient.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U02",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "Brief instruction durably improves students’ generative AI prompting skills but not academic performance",
+      "url": "https://www.nature.com/articles/s41598-026-81859-2?error=cookies_not_supported",
+      "status": "unresolved",
+      "reason": "Eligible-looking prompting trial; primary text unavailable through attempted opens.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U03",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "From generative-AI feedback to sport skill learning: the roles of perceived competence and autonomous motivation in university physical education",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1965551/full",
+      "status": "deferred",
+      "reason": "Sport-feedback learning candidate; peripheral setting, not appraised within bounded pass.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U04",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "Transforming Learning: Assessing the Efficacy of a Retrieval-Augmented Generation System as a Tutor for Introductory Psychology",
+      "url": "https://www.researchgate.net/publication/387179442_Transforming_Learning_Assessing_the_Efficacy_of_a_Retrieval-Augmented_Generation_System_as_a_Tutor_for_Introductory_Psychology",
+      "status": "unresolved",
+      "reason": "Psychology RAG tutoring candidate; primary report/version and methods not resolved.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U05",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "Permanent Assistance, Eroding Competence: A Case for Programmed De-Scaffolding of LLM Tutors in Higher Education",
+      "url": "https://www.tu-eisenfeld.de/en/library/publications/llm-tutor-de-scaffolding",
+      "status": "unresolved",
+      "reason": "Institution/report provenance not verified; do not treat title as evidence.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U06",
+      "query_ids": [
+        "B01"
+      ],
+      "title": "Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI? — AI in Education Knowledge Base",
+      "url": "https://edtechdev.github.io/aied/articles/connell-pensky-genai-learning-modules-experiment-2026/",
+      "status": "deferred",
+      "reason": "Secondary modules report; primary methods not followed in this pass.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U07",
+      "query_ids": [
+        "B03"
+      ],
+      "title": "Task Expansion with Generative AI: The Case of Apprenticeships - Stanford Digital Economy Lab",
+      "url": "https://digitaleconomy.stanford.edu/project/task-expansion-with-generative-ai-the-case-of-apprenticeships/",
+      "status": "deferred",
+      "reason": "Apprenticeship/task expansion report; not appraised in B, eligible for cross-lane reconciliation.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U08",
+      "query_ids": [
+        "B03"
+      ],
+      "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+      "url": "https://arxiv.org/abs/2608.23543",
+      "status": "deferred",
+      "reason": "Logic-puzzle learning candidate; primary methods not inspected.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U09",
+      "query_ids": [
+        "B03"
+      ],
+      "title": "Effects of artificial intelligence-assisted training on knowledge and clinical skills in medical education: a systematic review and meta-analysis of randomised and quasi-randomised controlled trials",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1999606/full",
+      "status": "deferred",
+      "reason": "Medical synthesis; constituent reports and overlap not checked.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U10",
+      "query_ids": [
+        "B03"
+      ],
+      "title": "Under review as a conference paper at ICLR 2026",
+      "url": "https://openreview.net/pdf?id=WpL9rAd0K7#page=2",
+      "status": "unresolved",
+      "reason": "OpenReview report/version and eligibility not sufficiently resolved.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U11",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "AI Dependence as a Longitudinal Governance Problem",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/aiv2.70018?AllField=integrated+marketing+communication&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default",
+      "status": "deferred",
+      "reason": "Longitudinal-governance candidate; design and primary methods not inspected.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U12",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "Deskilling, reskilling, or upskilling? Unpacking the pathways of student adaptation to generative artificial intelligence",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0268401225001343",
+      "status": "deferred",
+      "reason": "Deskilling/reskilling synthesis; constituent dependence not checked.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U13",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "Critical Thinking Development in GenAI-Supported EFL Argumentative Writing: A Longitudinal Study",
+      "url": "https://bryanhousepub.com/index.php/jerp/article/view/3113",
+      "status": "unresolved",
+      "reason": "EFL longitudinal candidate; source provenance and methods need checking.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U14",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "What students ask matters: Static and longitudinal questioning patterns in student–LLM dialogue and self-reported cognitive engagement",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0356183",
+      "status": "deferred",
+      "reason": "Self-reported cognition candidate; methods not inspected; no causal inference admitted.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U15",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants",
+      "url": "https://arxiv.org/abs/2609.20143",
+      "status": "deferred",
+      "reason": "Metacognitive-feedback candidate; methods/results not inspected.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U16",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "Survey of the impacts of generative artificial intelligence on critical thinking development in education",
+      "url": "https://link.springer.com/article/10.1007/s44202-026-00993-0",
+      "status": "deferred",
+      "reason": "Survey/review candidate; primary methods not inspected.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U17",
+      "query_ids": [
+        "B04"
+      ],
+      "title": "Competing cognitive pathways associated with generative AI tool use and self-reported critical thinking in higher education",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853359/",
+      "status": "deferred",
+      "reason": "Self-report pathways candidate; no observed learning inference admitted.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U18",
+      "query_ids": [
+        "B05"
+      ],
+      "title": "Generative AI adoption in human creative tasks: Experimental evidence",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167268126000028",
+      "status": "deferred",
+      "reason": "Creative adoption experiment; not appraised within bounded pass.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U19",
+      "query_ids": [
+        "B05"
+      ],
+      "title": "Does generative AI make us think alike? A systematic review and meta-analysis of homogenisation effects in human–AI co-creation",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0144929X.2026.2726451",
+      "status": "deferred",
+      "reason": "Homogenisation review; dependencies/primary studies not audited.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U20",
+      "query_ids": [
+        "B05"
+      ],
+      "title": "Diverse AI personas can mitigate the homogenization effect in human-AI collaborative ideation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S294988212600040X",
+      "status": "deferred",
+      "reason": "Diverse-persona experiment; not appraised within bounded pass.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U21",
+      "query_ids": [
+        "B05"
+      ],
+      "title": "Artificial intelligence and its impact on creativity and diversity: An empirical study of large language model-generated product ideas",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/10591478261474243",
+      "status": "deferred",
+      "reason": "Product-idea candidate; human involvement and design not resolved.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U22",
+      "query_ids": [
+        "B06"
+      ],
+      "title": "Guardrails or Roadblocks? Effects of Pedagogical Style and Context Awareness in AI Teaching Assistants for Programming",
+      "url": "https://arxiv.org/abs/2609.29995",
+      "status": "deferred",
+      "reason": "Programming pedagogical-style candidate; primary methods not followed.",
+      "next_verification": "Inspect a verifiable primary report, publication/version and relevant methods/results; check samples/overlap before any effect claim.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U-Kestin",
+      "query_ids": [
+        "CIT-B03-01"
+      ],
+      "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+      "url": "https://www.nature.com/articles/s41598-025-97652-6",
+      "status": "primary-access-unresolved",
+      "reason": "Nature open/direct access failed; PMC returned CAPTCHA. Search/secondary metadata is not a methods appraisal.",
+      "next_verification": "Inspect publisher or authorised author copy methods, comparator, timing and outcome support; do not infer delayed retention from an immediate tutoring comparison.",
+      "eligible_not_included": true
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U-Wiles",
+      "query_ids": [
+        "CIT-B02-01",
+        "V03"
+      ],
+      "title": "Generative AI and the temporary upskilling of knowledge workers",
+      "url": "https://www.nature.com/articles/s41562-026-02566-6",
+      "status": "current-version-lineage-unresolved",
+      "reason": "Author PDF (49 pages) relevant text inspected and reports N=573. Publisher discovery metadata reports final article 26 October 2026, DOI 10.1038/s41562-026-02566-6, N=487; publisher full text could not open. Earlier SSRN title is GenAI as an Exoskeleton (DOI 10.2139/ssrn.4944588). Do not silently merge denominators or transfer author-manuscript methods to the final version.",
+      "next_verification": "Obtain final primary methods/results; reconcile exclusions, analytic denominator and amendments with the author manuscript and 2024 SSRN report.",
+      "eligible_not_included": true,
+      "supporting_urls": [
+        "https://www.emmawiles.com/storage/reskill.pdf",
+        "https://www.emmawiles.com/publication/temporary-upskilling",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4944588"
+      ]
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U-patent-version",
+      "query_ids": [
+        "B02",
+        "V01"
+      ],
+      "source_id": "RI05-B01",
+      "title": "NBER/MIT patent manuscript equivalence",
+      "url": "https://www.nber.org/system/files/working_papers/w35720/revisions/w35720.rev0.pdf",
+      "status": "version-equivalence-unresolved",
+      "reason": "MIT 7 October manuscript inspected; NBER rev0 access failed. One report family, not proven identical versions.",
+      "next_verification": "Compare title page, date, sample flow and tables in accessible NBER revision; retain dated MIT attribution until resolved.",
+      "eligible_not_included": false
+    },
+    {
+      "lane": "B",
+      "candidate_id": "RI05-B-U-Lee-count",
+      "source_id": "RI05-B04",
+      "title": "Lee survey example-cleaning arithmetic",
+      "url": "https://seanrintel.com/publications/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers.pdf",
+      "status": "minor-count-discrepancy",
+      "reason": "Author manuscript reports 957 examples, two removals of 11, and retained 936; arithmetic not reconciled. Use reported retained sample without asserting a specific removal total.",
+      "next_verification": "Check final publisher text or data flow; no causal or longitudinal claim depends on this discrepancy.",
+      "eligible_not_included": false
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U001",
+      "query_id": "C01",
+      "title": "Measuring the effect of mental workload and explanations on appropriate AI reliance using EEG",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/0144929X.2024.2431055",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U002",
+      "query_id": "C01",
+      "title": "Cognitive Forcing for Better Decision-Making: Reducing Overreliance on AI Systems Through Partial Explanations",
+      "url": "https://hcirxiv.org/2025.pacm-cscw1.45/",
+      "status": "unresolved",
+      "reason": "Relevant contrary/intervention lead; abstract inspected but publisher and institutional full-text routes failed.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U003",
+      "query_id": "C01",
+      "title": "The effects of explanations on automation bias - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S000437022300098X",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U004",
+      "query_id": "C01",
+      "title": "Engaging with AI: How Interface Design Shapes Human-AI Collaboration in High-Stakes Decision-Making",
+      "url": "https://arxiv.org/abs/2501.16627",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U005",
+      "query_id": "C01",
+      "title": "Impacts of cognitive forcing and need for cognition on biased AI-assisted decision making about mental health emergencies",
+      "url": "https://www.nature.com/articles/s41598-025-30506-3",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U006",
+      "query_id": "C01",
+      "title": "Calibrating Trust in Generative AI: How Explanation Transparency and Anthropomorphic Framing Shape Reliance in LLM-Assisted Decision-Making",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/435e0ce4-eb3f-4a61-b5a6-26a5d3e1139b-MECA.pdf?abstractid=7629369&mirid=1",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U007",
+      "query_id": "C02",
+      "title": "Human-AI Collaboration: The Effect of AI Delegation on Human Task Performance and Task Satisfaction",
+      "url": "https://arxiv.org/abs/2303.09224",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U008",
+      "query_id": "C02",
+      "title": "Trust, Delegation, and Alignment in Human-AI Decision Making",
+      "url": "https://digitalcommons.chapman.edu/esi_working_papers/442/",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U009",
+      "query_id": "C02",
+      "title": "Interdependent conditions for successful human–AI delegation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1364661326002408",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U010",
+      "query_id": "C02",
+      "title": "Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI",
+      "url": "https://ceur-ws.org/Vol-4308/paper6.pdf#page=1",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U011",
+      "query_id": "C02",
+      "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+      "url": "https://www.nature.com/articles/s41586-025-09505-x?trk=public_post_comment-text",
+      "status": "unresolved",
+      "reason": "Relevant delegation experiment; Nature and PMC full-text opens blocked despite indexed text.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U012",
+      "query_id": "C03",
+      "title": "- **People**",
+      "url": "https://www.ai.gov.au/sites/default/files/2026-12/Understanding%20and%20using%20agentic%20AI_November%202026.pdf#page=16",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U013",
+      "query_id": "C03",
+      "title": "Guidance for AI adoption: implementation guidance | National AI Centre",
+      "url": "https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U014",
+      "query_id": "C03",
+      "title": "Careful adoption of agentic AI services",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf#page=16",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U015",
+      "query_id": "C03",
+      "title": "READY or Not: Reliable Enterprise Agent Deployment",
+      "url": "https://arxiv.org/abs/2609.02095",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U016",
+      "query_id": "C03",
+      "title": "Reliability of AI Agents: Rater Effects, Drift, and the Return to an Evaluation Program",
+      "url": "https://arxiv.org/abs/2610.07003",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U017",
+      "query_id": "C03",
+      "title": "Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0001691826019487?dgcid=rss_sd_all",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U018",
+      "query_id": "C03",
+      "title": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
+      "url": "https://aisafetypriorities.org/?trk=organization_guest_main-feed-card-text",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U019",
+      "query_id": "C03",
+      "title": "Epistemic safety in scalable oversight | Department of Industry Science and Resources",
+      "url": "https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U020",
+      "query_id": "C03",
+      "title": "The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop - Data & Society",
+      "url": "https://datasociety.net/research-library/the-oversight-fallacy-why-ai-agents-require-more-than-humans-in-the-loop/?trk=article-ssr-frontend-pulse_little-text-block",
+      "status": "unresolved",
+      "reason": "Relevant fieldwork report; official page/PDF failed; no methods appraisal.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U021",
+      "query_id": "C03",
+      "title": "AI Reference Architecture: Human agency, oversight and control | digital.gov.au",
+      "url": "https://www.digital.gov.au/ai-reference-architecture/human-agency-oversight-and-control",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U022",
+      "query_id": "C04",
+      "title": "Language Model Teams as Distributed Systems",
+      "url": "https://www.researchgate.net/publication/401911304_Language_Model_Teams_as_Distributed_Systems",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U023",
+      "query_id": "C04",
+      "title": "The Organizational Physics of Multi-Agent AI:",
+      "url": "https://cageandmirror.com/assets/org-physics-multi-agent.pdf#page=1",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U024",
+      "query_id": "C04",
+      "title": "Principled Monitoring of Distributed Agents for",
+      "url": "https://www.cs.cmu.edu/~coral/old/publinks/mmv/02dars-monitoring.pdf#page=1",
+      "status": "deferred",
+      "reason": "Older mechanism/context lead; not prioritised for full appraisal in this pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U025",
+      "query_id": "C04",
+      "title": "Maintaining Coordination in Multi-Agent Reinforcement Learning Under Pairwise Asynchronous Link Failures Through Cached-Message Reuse",
+      "url": "https://www.mdpi.com/2076-3417/16/21/11031",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U026",
+      "query_id": "C04",
+      "title": "Coordination with erroneous communication: results of an agent-based simulation",
+      "url": "https://link.springer.com/article/10.1007/s10115-018-1292-9",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U027",
+      "query_id": "C05",
+      "title": "TechDispatch - Human oversight of automated decision-making",
+      "url": "https://www.edps.europa.eu/system/files/2025-09/25-09-15_techdispatch-human-oversight_en.pdf#page=23",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U028",
+      "query_id": "C05",
+      "title": "When Human Oversight Works: Catching AI Errors in Organizational Decisions",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/08874417.2026.2768447",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U029",
+      "query_id": "C05",
+      "title": "Who Answers When the Model Is Wrong? Accountability in Cancer-Centre Staff Accounts of Clinical Artificial Intelligence: A Secondary Qualitative Analysis",
+      "url": "https://www.mdpi.com/2227-9032/14/24/4460",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U030",
+      "query_id": "C05",
+      "title": "",
+      "url": "https://aisel.aisnet.org/amcis2026/sig_osra/sig_osra/13/",
+      "status": "unresolved",
+      "reason": "Search did not expose a title; full metadata and eligibility unresolved.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U031",
+      "query_id": "C05",
+      "title": "Guidance for AI adoption: Implementation practices",
+      "url": "https://www.ai.gov.au/sites/default/files/2026-10/Guidance-for-AI-adoption-implementation-guidance.pdf#page=19",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U032",
+      "query_id": "C05",
+      "title": "Understanding responsibilities in AI practices | NSW Government",
+      "url": "https://www.nsw.gov.au/nsw-government/digital-nsw/strategy-policy-assurance/artificial-intelligence/responsible-ai-guidance",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U033",
+      "query_id": "C05",
+      "title": "Report REP 798 Beware the gap: Governance arrangements in the face of AI innovation",
+      "url": "https://download.asic.gov.au/media/mtllqjo0/rep-798-published-29-october-2024.pdf#page=23",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U034",
+      "query_id": "C05",
+      "title": "How to Demonstrate Trustworthy Use of AI in Public Services: A Case Study",
+      "url": "https://doi.org/10.1111/isj.70025?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U035",
+      "query_id": "C06",
+      "title": "The TEVV-Athlon Framework for Evaluating AI Systems | NIST",
+      "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U036",
+      "query_id": "C06",
+      "title": "Building Evaluation Probes into Agentic AI | NIST",
+      "url": "https://www.nist.gov/programs-projects/building-evaluation-probes-agentic-ai?trk=article-ssr-frontend-pulse_little-text-block",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U037",
+      "query_id": "C06",
+      "title": "Practices for Automated Benchmark Evaluations of Language Models",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf#page=6",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U038",
+      "query_id": "C06",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence?trk=article-ssr-frontend-pulse_little-text-block",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U039",
+      "query_id": "C06",
+      "title": "AI Risk Management Framework | NIST",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework?hl=en-US",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U040",
+      "query_id": "C06",
+      "title": "Agentic AI Addendum statements: Evaluate | digital.gov.au",
+      "url": "https://www.digital.gov.au/policy/ai/agentic-ai-addendum-statements-evaluate",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-U041",
+      "query_id": "C06",
+      "title": "SI Risk Management Framework | NIST",
+      "url": "https://www.nist.gov/itl/si-risk-management-framework",
+      "status": "unresolved",
+      "reason": "Title-level eligible-looking candidate; primary methods, status and inference not sufficiently inspected in this bounded pass.",
+      "next_verification": "Obtain primary text and verify eligibility, version, methods, comparator, sample lineage and results before synthesis.",
+      "permitted_current_use": "Discovery only; no substantive finding admitted."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-META01",
+      "source_id": "RI05-C03",
+      "title": "Putting AI on the Org Chart: Evidence on Delegation and Accountability",
+      "url": "https://www.emmawiles.com/storage/ai_employee.pdf",
+      "status": "metadata_conflict",
+      "reason": "Landing publication date/title differ from dated PDF; preregistration link not independently inspected.",
+      "next_verification": "Resolve author/version history and inspect registry before stronger moderator claims.",
+      "permitted_current_use": "Dated PDF only; measured moderator and full-sample null must remain explicit."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-META02",
+      "source_id": "RI05-C06",
+      "title": "Position: Multi-Agent Systems Should Prioritize Concurrency Control",
+      "url": "https://arxiv.org/abs/2608.18092",
+      "status": "metadata_conflict",
+      "reason": "Identifier2608 vs displayed June2026 submission; publisher PDF unavailable.",
+      "next_verification": "Reconcile repository history and verify publisher/authors-copy identity.",
+      "permitted_current_use": "Position argument only, with inspected-copy qualification."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-META03",
+      "source_id": "RI05-C07",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "url": "https://arxiv.org/abs/2610.00583",
+      "status": "reproducibility_limits",
+      "reason": "DOI registration pending; no peer-reviewed venue verified; code promised after review and behaviour judges lack human validation.",
+      "next_verification": "Check release/version and any independent replication before stronger claims.",
+      "permitted_current_use": "Bounded preprint benchmark findings, never workplace validation."
+    },
+    {
+      "lane": "C",
+      "unresolved_id": "C-META04",
+      "source_id": "RI05-C09",
+      "title": "Subsequent deliverables of NIST agent standards initiative",
+      "url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "status": "coverage_incomplete",
+      "reason": "Announcement inspected; all later deliverables not traced.",
+      "next_verification": "Inspect dated final/draft deliverables individually rather than infer standards maturity.",
+      "permitted_current_use": "Announcement status only."
+    }
+  ]
+}

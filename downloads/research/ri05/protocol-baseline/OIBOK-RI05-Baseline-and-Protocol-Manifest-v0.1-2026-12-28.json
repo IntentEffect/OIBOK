@@ -1,0 +1,161 @@
+{
+  "baseline_commit": "4c678cc3bc11da0bf32d07b6fd503b3129698abb",
+  "freeze_time_utc": "2026-12-28T11:20:46Z",
+  "substantive_cutoff": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "status": "internally frozen before RI-05 core searches; not preregistered",
+  "baseline_documents": [
+    {
+      "path": "content/guide/guide-draft-0.7.9.md",
+      "bytes": 221811,
+      "sha256": "1061d8322dfa23b4b4695d59268aefbdeb50fb5a12ee7ef14cb3c3e54dcd1e87"
+    },
+    {
+      "path": "content/guide/silvergum-case-pack-draft-0.7.9.md",
+      "bytes": 43740,
+      "sha256": "c15a812c046d76f9c7c0ee9d5b6032bda9419cbea9211ac8c810eed4fffe6034"
+    },
+    {
+      "path": "content/guide/working-companion-draft-0.7.9.md",
+      "bytes": 54028,
+      "sha256": "8c6f106d09be5b9202354a651fe9513ee3199542704576f29d00bbfc9b8a8e8d"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.4.md",
+      "bytes": 62766,
+      "sha256": "1275d639c383646352a08da05e926275d14a0672713d5a46e6cd64aa6cdbad5a"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.5.md",
+      "bytes": 81037,
+      "sha256": "3609b27c9106476da6badeb7c8a3314e5f91b44bf6868d462a9915b08ac87e25"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+      "bytes": 90671,
+      "sha256": "75bcc5576217b01f13b20c1a6359783625c1a5cb151f879cb337da65cb9e517c"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.5.md",
+      "bytes": 95144,
+      "sha256": "3f57c918418b4aeec95f6f29b95797de11fe954868e608d41adbd0138610a0b2"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+      "bytes": 101052,
+      "sha256": "2041b22ecc050e776d38791bdd349439f1277162db20f79156ab2fe3434e0d6d"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+      "bytes": 107419,
+      "sha256": "3cd7b22ce1c0b2fdeb0e531cdf6315066cfe33ffb44f10995c17aca10fbad3bd"
+    },
+    {
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.7.md",
+      "bytes": 130961,
+      "sha256": "db545756ddfc1a751164799886e4f7fa635d652c2be5e1b4aa130c9cdd38f36f"
+    },
+    {
+      "path": "content/model/reference.md",
+      "bytes": 24475,
+      "sha256": "b40c46f9b6b4cb7cd8e0b57a9ed621142ab9e1a315032f7127f4fc371cb9a426"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.4.md",
+      "bytes": 118334,
+      "sha256": "03b2c21e1b7f77c80d154ec187ffc5d18ac744b52ddd6fe0ecbc52245657d809"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.6.md",
+      "bytes": 82746,
+      "sha256": "891e7a6265780c590cad2b5df915b73bb4e15ba3109609f612774af2c2811678"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.5.md",
+      "bytes": 142603,
+      "sha256": "5c6f521a9a0e04068598b8f643f933aef5a1e755ee6c2b7f4dbfbae0844d4143"
+    },
+    {
+      "path": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.5.md",
+      "bytes": 43629,
+      "sha256": "fac0cd88b397240435d8ca11f51cf8f65c9a16ffef452bab1da0016ee3ed8a09"
+    },
+    {
+      "path": "content/research/workforce-development-pilot.md",
+      "bytes": 15596,
+      "sha256": "d2ac3d35398b584a16674e616b91de14f705abe390338eb3aa2a43123e90eda6"
+    },
+    {
+      "path": "content/research/working-with-ai-evidence-update.md",
+      "bytes": 13240,
+      "sha256": "3245e4afe7227d134fda991be9ce4dd259ca39407f12c18f90c2d21731590652"
+    },
+    {
+      "path": "content/tools/03-OIBOK-Outcome-and-Learning-Record-v0.3.md",
+      "bytes": 18144,
+      "sha256": "5146a8e79c4615407e1ddfeb0fd71f3867f4a69bb6dfe3ae4cfd44912ac6d156"
+    },
+    {
+      "path": "content/tools/workforce-development-review.md",
+      "bytes": 11089,
+      "sha256": "39af7e47d17028d3444e8e3add493b274f0454d5a0b54ee0e883e1625c62724b"
+    },
+    {
+      "path": "downloads/research/Project-OI-BOK-CORR-002-AI-Evidence-Lifecycle-Register-v0.1.csv",
+      "bytes": 11326,
+      "sha256": "ef0e6a638cd06d8cdbf466b2741524f5569bcd6be7218ced02b29c4152d4ff17"
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Hypotheses-and-Study-Design-2026-12-28.md",
+      "bytes": 18528,
+      "sha256": "3d1cd171f50c10b5ec9e4ae555cbafd5ee747065acb6f4842da250905c58f620"
+    },
+    {
+      "path": "downloads/research/ri01/OIBOK-RI01-Manuscript-2026-12-28.md",
+      "bytes": 86996,
+      "sha256": "fdc3f88158aaf4999b1142443897990b42b066ba9e44536b2f5d2ccad877dd1e"
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+      "bytes": 35786,
+      "sha256": "0695c5cba5d0e044b62c7efbdb3cd664e9a579367520afd7ec0961ff0a978342"
+    },
+    {
+      "path": "downloads/research/ri02/OIBOK-RI02-Research-Protocol-v0.1-2026-12-28.md",
+      "bytes": 21278,
+      "sha256": "c158bcf805a5cb8913f763adb196df56f1a9591bc07dcb696a329964745e316a"
+    },
+    {
+      "path": "downloads/research/ri03/OIBOK-RI03-Decision-Effectiveness-Specification-v0.2-2026-12-28.md",
+      "bytes": 20555,
+      "sha256": "b52429f7a5ab5588c1a8a229af1c18ff3c01a03a0f1c605b657d19c97542ea59"
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Critical-Review-v0.2-2026-12-28.md",
+      "bytes": 31348,
+      "sha256": "ed7b9607f340dca115dff6755bbd885a23807442a9abc162ed901401356bf6a3"
+    },
+    {
+      "path": "downloads/research/ri04/OIBOK-RI04-Performance-Specification-v0.2-2026-12-28.md",
+      "bytes": 18299,
+      "sha256": "213b52bb76458cb46c81ebad6f383ec0220d5d38269a838c260c25057a9b7b0b"
+    }
+  ],
+  "protocol_files": [
+    {
+      "path": "OIBOK-RI05-Research-Protocol-v0.1-2026-12-28.md",
+      "bytes": 15690,
+      "sha256": "e6a816a26c93cc719845553062fa683d885df929a97a41cb4d0d0ab092e6247e"
+    },
+    {
+      "path": "OIBOK-RI05-Search-Matrix-v0.1-2026-12-28.csv",
+      "bytes": 1702,
+      "sha256": "40c38aac46cfa9b6e5504386f40903827cd566c1ee19f7187b3ca9370f2f526e"
+    },
+    {
+      "path": "OIBOK-RI05-Search-Matrix-v0.1-2026-12-28.json",
+      "bytes": 3661,
+      "sha256": "1ce2a507975ba772fd423019c9a279c3ab74cea74020ec8d63b422ca12692942"
+    }
+  ]
+}

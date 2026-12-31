@@ -1,0 +1,6 @@
+{
+  "protocol_freeze_started_at_utc": "2026-12-28T11:20:46Z",
+  "baseline_manifest_materialised_at_utc": "2026-12-28T11:21:28.390375Z",
+  "clarification": "The frozen baseline manifest's freeze_time_utc identifies the start of freezing. Its completed local write occurred at the separately recorded materialisation time. The protocol and query matrix were prepared before research lanes were assigned their core searches. Frozen content has not been amended by this timestamp clarification.",
+  "baseline_commit": "4c678cc3bc11da0bf32d07b6fd503b3129698abb"
+}

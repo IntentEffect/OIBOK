@@ -1,5 +1,17 @@
 # Versions and corrections
 
+## 28 December 2026 · Organisational intelligence in human-AI systems
+
+Publish [RI-05 working publication edition 0.1](/research/ri-05/): a bounded critical review, candidate comparison specification, proposed empirical pathway, 28 source appraisals, 12 qualified claims, the frozen protocol and actual search audit. The review executed 18 fixed queries and discloses the provenance replay and citation-following deviations. Report counts are not independent-study counts.
+
+Apply accepted qualifications in Chapter 3 **0.5**, Chapters 6, 8 and 9 **0.4**, Chapter 10 **0.8**, PROP/TRACE **0.6**, OPEN **0.7** and DIAG **0.5**. Publish Guide, Working Companion and Silvergum draft **0.7.10**, with matching Markdown, Word and PDF, and Outcome and Learning Record **0.4**. Optional prompts examine feasible alternatives, access/use, whole-work effort, actual oversight and later required capability.
+
+Preserve all 182 original proposition rows and historical classifications, existing register fields and inventory IDs, earlier editions, fictional results and pending checks. Source versions and unresolved access remain explicit. Independent human review, intended-user pretesting and field validation remain future work. [Publication decisions and verification](/research/ri-05/publication-record/).
+
+## 28 December 2026 · Organisational intelligence and organisational performance
+
+The completed [RI-04 publication](/research/ri-04/) issued review 0.2, candidate performance criteria, the executed audit and proposed study, with Chapters 4/7 **0.5**, Chapter 10 **0.7**, PROP/TRACE **0.5**, OPEN **0.6**, DIAG **0.4**, Guide/Companion/Silvergum **0.7.9** and Outcome Record **0.3**. [PR #33](https://github.com/IntentEffect/OIBOK/pull/33) merged and [deployment](https://github.com/IntentEffect/OIBOK/actions/runs/52282041212) completed from [4c678cc3](https://github.com/IntentEffect/OIBOK/commit/4c678cc3bc11da0bf32d07b6fd503b3129698abb). Its [publication record](/research/ri-04/publication-record/) preserves the findings and empirical limits. This entry completes the release-index record; no RI-04 findings are changed.
+
 ## 28 December 2026 · Organisational intelligence and decision effectiveness
 
 Publish [RI-03 working publication edition 0.2](/research/organisational-intelligence-decision-effectiveness/): a bounded evidence review, five candidate decision-effectiveness criteria, a staged comparative study design, integration decisions and a complete audit package. The review executed 20 exact core queries with 206 exposed URL occurrences and records 52 claim-specific appraisals. These are report and retrieval counts, not independent empirical sample counts.

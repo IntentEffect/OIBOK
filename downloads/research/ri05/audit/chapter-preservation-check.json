@@ -1,0 +1,47 @@
+[
+  {
+    "old_path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.4.md",
+    "new_path": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.5.md",
+    "old_sha256": "1275d639c383646352a08da05e926275d14a0672713d5a46e6cd64aa6cdbad5a",
+    "new_sha256": "918fec6a34fcb4cb2dd01bea48a0c69fe6dca2e1a63491c03f651f82f3051eef",
+    "proposition_block_equal": true,
+    "added_lines": 14,
+    "removed_lines": 4
+  },
+  {
+    "old_path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.3.md",
+    "new_path": "content/knowledge/Project-OI-BOK-006-Execution-and-Operational-Reliability-v0.4.md",
+    "old_sha256": "75bcc5576217b01f13b20c1a6359783625c1a5cb151f879cb337da65cb9e517c",
+    "new_sha256": "c9f76880e160eb42cb3d8f2f618a927be32dc0230bcdfe0fac7040347c381172",
+    "proposition_block_equal": true,
+    "added_lines": 41,
+    "removed_lines": 5
+  },
+  {
+    "old_path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.3.md",
+    "new_path": "content/knowledge/Project-OI-BOK-008-Organisational-Memory-Reflection-and-Learning-v0.4.md",
+    "old_sha256": "2041b22ecc050e776d38791bdd349439f1277162db20f79156ab2fe3434e0d6d",
+    "new_sha256": "635500396fea4146442a48d4dcd7535aed1b5da14e3a060ad96439e542bcab34",
+    "proposition_block_equal": true,
+    "added_lines": 40,
+    "removed_lines": 5
+  },
+  {
+    "old_path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.3.md",
+    "new_path": "content/knowledge/Project-OI-BOK-009-Capability-Development-and-Adaptation-v0.4.md",
+    "old_sha256": "3cd7b22ce1c0b2fdeb0e531cdf6315066cfe33ffb44f10995c17aca10fbad3bd",
+    "new_sha256": "c8e7d70b4fb063f4928efd1984a2f068bd7e65532669a2baa0726e8e09db82af",
+    "proposition_block_equal": true,
+    "added_lines": 38,
+    "removed_lines": 10
+  },
+  {
+    "old_path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.7.md",
+    "new_path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.8.md",
+    "old_sha256": "db545756ddfc1a751164799886e4f7fa635d652c2be5e1b4aa130c9cdd38f36f",
+    "new_sha256": "9db95cbd2dd06647700b2ab9e7f81bafd6ecba8f23329e0ab2c4b537cfff9b85",
+    "proposition_block_equal": true,
+    "added_lines": 29,
+    "removed_lines": 3
+  }
+]

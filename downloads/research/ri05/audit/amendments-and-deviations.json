@@ -1,0 +1,35 @@
+[
+  {
+    "amendment_id": "RI05-A01",
+    "recorded_at_utc": "2026-12-28T11:22:55Z",
+    "type": "technical search-provenance clarification",
+    "applies_to": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06"
+    ],
+    "original_procedure": "Six exact performance-lane queries executed in two independent batches of three queries.",
+    "observed_issue": "The service returned each batch as a merged exposure set without reliable query-to-result URL attribution.",
+    "change": "Replay each of the same six queries once in a singleton call. Keep both original batch receipts and query-specific replay receipts. Screen additional original batch exposures with their query attribution explicitly unknown, and deduplicate reports across routes.",
+    "unchanged": "Research questions, eligibility, exact query strings, cutoff and ten-URL core screening bound are unchanged. Replay attempts are not additional unique core queries or independent evidence.",
+    "prior_exposure": "All A-lane initial batch result titles/snippets had been exposed. A possible final versus working-paper participant-count difference in Cybernetic Teammate had been noticed. No source-specific eligibility rule is introduced by this amendment.",
+    "other_lanes": "B and C used one query per web call and retained query attribution; no replay was needed.",
+    "reporting_rule": "Report 18 unique fixed queries separately from original batch calls, singleton calls and any technical replay attempts. Do not reconstruct query attribution for original batches."
+  },
+  {
+    "amendment_id": "RI05-A02",
+    "type": "Post-execution citation-following deviation",
+    "recorded_date": "2026-12-28",
+    "recognition_timing": "Recognised during final provenance reconciliation after citation-anchor-confirmation; parent notified immediately on2026-12-28. Exact recognition clock not captured.",
+    "original_rule": "At most three central included-report anchors per lane, with at most three selected backward/forward leads from each.",
+    "actual_procedure": "Conservative classification counts four citation anchors, exceeding the frozen limit of three by one. Two anchors only confirmed already selected reports; one added Dhanorkar and one left de Jong unresolved.",
+    "additional_qualification": "One anchor was a secondary Data & Society event bibliography, not an included report. It located the primary Dhanorkar report; no secondary empirical finding was admitted.",
+    "reason": "Reference/version confirmations were initially handled separately from expansion; final audit counted them conservatively as citation following.",
+    "effect_on_counts": "No added independent evidence from the two confirmations; core six searches and first-ten bounds unaffected.",
+    "remedy": "All four anchors disclosed; no further expansion. Parent requested RI05-A02 label.",
+    "prior_exposure": "The selected leads and confirmation sources had already been inspected when the final audit recognised the deviation. This is disclosure, not prospective preregistration."
+  }
+]

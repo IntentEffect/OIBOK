@@ -31,7 +31,7 @@ Costs, harms and distribution apply across all four domains. These are candidate
 
 Working Chapters [4](/knowledge/decision-and-authority/working/), [7](/knowledge/outcomes-feedback-and-evaluation/working/) and [10](/knowledge/integrated-and-responsible-organisational-intelligence/working/) now make the decision-to-performance pathway, independent criteria and organisation-level inference requirements more explicit. The [research registers](/research/) add dated qualifications and optional annotations while retaining the original proposition wording and evidence classes.
 
-[Guide and Companion 0.7.9](/guide/) and [Outcome and Learning Record 0.3](/tools/outcome-and-learning/) add optional population, period, comparator, denominator, cost and persistence fields to the existing case flow. Silvergum's fictional observations and pending checks are preserved. Research release 1.0 and the earlier editions remain available.
+[Guide 0.7.9 PDF (archived)](/downloads/guide/OIBOK-Guide-Draft-0.7.9.pdf) and [Outcome and Learning Record 0.3](/tools/outcome-and-learning/archive/0-3/) add optional population, period, comparator, denominator, cost and persistence fields to the existing case flow. Silvergum's fictional observations and pending checks are preserved. Research release 1.0 and the earlier editions remain available.
 
 ## Evidence coverage
 
