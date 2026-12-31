@@ -1,0 +1,173 @@
+{
+  "initiative": "RI-09",
+  "date": "2026-12-31",
+  "baseline_commit": "2dbaa61c74ba673922e2b6168e4b9812f5ab66c1",
+  "baseline_tree": "6ae74367806bd18b8df1251799ddeffab6022499",
+  "baseline_files": 1095,
+  "baseline_files_unchanged": 1075,
+  "permitted_current_updates": [
+    "CHANGELOG.md",
+    "README.md",
+    "content/diagrams/accepted-handoff.md",
+    "content/diagrams/applying-oibok.md",
+    "content/diagrams/connected-records.md",
+    "content/diagrams/evaluating-change.md",
+    "content/diagrams/index.md",
+    "content/diagrams/lasting-capability.md",
+    "content/diagrams/overview.md",
+    "content/diagrams/people-and-ai.md",
+    "content/diagrams/resource-comparison.md",
+    "content/diagrams/shared-vocabulary.md",
+    "content/guide/index.md",
+    "content/knowledge/index.md",
+    "content/model/index.md",
+    "content/research/index.md",
+    "content/tools/index.md",
+    "website/agents.mjs",
+    "website/blog-posts.json",
+    "website/extra-pages.json"
+  ],
+  "navigation_outputs_match_generator": true,
+  "earlier_study_versions_and_archived_sources_unchanged": true,
+  "site_builder_unchanged": true,
+  "navigation": {
+    "baseline": "2dbaa61c74ba673922e2b6168e4b9812f5ab66c1",
+    "new_research_routes": [
+      "/research/ri-09/",
+      "/research/ri-09/review/",
+      "/research/ri-09/specification/",
+      "/research/ri-09/study-design/",
+      "/research/ri-09/protocol/",
+      "/research/ri-09/sources/",
+      "/research/ri-09/claims/",
+      "/research/ri-09/audit/",
+      "/research/ri-09/publication-record/"
+    ],
+    "working_routes_updated": [
+      "/knowledge/integrated-and-responsible-organisational-intelligence/working/",
+      "/research/propositions/working/",
+      "/research/open-questions/working/",
+      "/research/diagnostic-index/working/",
+      "/research/traceability/working/",
+      "/knowledge/decision-and-authority/working/",
+      "/knowledge/coordination-and-collective-action/working/"
+    ],
+    "archive_routes_added": [
+      "/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-11/",
+      "/research/propositions/archive/0-9/",
+      "/research/open-questions/archive/0-10/",
+      "/research/diagnostic-index/archive/0-8/",
+      "/research/traceability/archive/0-9/",
+      "/knowledge/decision-and-authority/archive/0-5/",
+      "/knowledge/coordination-and-collective-action/archive/0-4/"
+    ],
+    "blog_posts": 12,
+    "blog_published_at": "2026-12-31T00:04:19Z",
+    "guide_version": "0.7.14",
+    "agent_guide_version": "0.4"
+  },
+  "evidence": {
+    "source_records": 22,
+    "body_sections": 18,
+    "limited_access": 4,
+    "qualified_claims": 12,
+    "all_retained_sources_used": true,
+    "exact_queries": 54,
+    "csv_json_agree": true
+  },
+  "register_preservation": {
+    "original_json_rows": 1559,
+    "csv_exports": 12,
+    "prior_values_unchanged": true,
+    "ri09_csv_json_agree": true,
+    "dated_proposition_qualifications": 8,
+    "open_question_dispositions": 8,
+    "selected_indicator_guidance": 8,
+    "unselected_ri09_fields_blank": true,
+    "claim_and_source_references_agree": true,
+    "selected_ids": {
+      "TRACE": [
+        "OI-PROP-COO-005",
+        "OI-PROP-COO-008",
+        "OI-PROP-COO-009",
+        "OI-PROP-COO-015",
+        "OI-PROP-DEC-001",
+        "OI-PROP-DEC-002",
+        "OI-PROP-DEC-005",
+        "OI-PROP-DEC-019"
+      ],
+      "OPEN": [
+        "OI-OPEN-IQ-004",
+        "OI-OPEN-IQ-007",
+        "OI-OPEN-IQ-011",
+        "OI-OPEN-IQ-013",
+        "OI-OPEN-IQ-017",
+        "OI-OPEN-IQ-020",
+        "OI-OPEN-IQ-021",
+        "OI-OPEN-IQ-028"
+      ],
+      "DIAG": [
+        "OI-IND-COO-007",
+        "OI-IND-COO-011",
+        "OI-IND-COO-013",
+        "OI-IND-COO-015",
+        "OI-IND-DEC-009",
+        "OI-IND-EXE-015",
+        "OI-IND-LRN-018",
+        "OI-IND-LRN-020"
+      ]
+    }
+  },
+  "edition_preservation": {
+    "chapters": [
+      "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.6.md",
+      "content/knowledge/Project-OI-BOK-005-Coordination-and-Collective-Action-v0.5.md",
+      "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.12.md"
+    ],
+    "exact_amendments": 7,
+    "all_other_body_text_and_permanent_propositions_preserved": true,
+    "register_markdown": [
+      "Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.10.md",
+      "Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.10.md",
+      "Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.11.md",
+      "Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.9.md"
+    ],
+    "historical_study_references_preserved": true,
+    "integration_build_agrees": true
+  },
+  "blank_templates": [
+    {
+      "filename": "OIBOK-RI09-Artefact-Decision-Relation-Template-v0.1-2026-12-31.csv",
+      "fields": 16,
+      "observation_rows": 0
+    },
+    {
+      "filename": "OIBOK-RI09-Change-Follow-Up-Template-v0.1-2026-12-31.csv",
+      "fields": 19,
+      "observation_rows": 0
+    },
+    {
+      "filename": "OIBOK-RI09-Criterion-Disposition-Template-v0.1-2026-12-31.csv",
+      "fields": 23,
+      "observation_rows": 0
+    }
+  ],
+  "matched_research_documents": 4,
+  "research_pdfs": 5,
+  "routing": {
+    "new_research_routes": 9,
+    "registered_sources_exist": true,
+    "unique_routes": true,
+    "current_editions_match_generator": true,
+    "guide_edition": "0.7.14",
+    "agent_guide": "0.4"
+  },
+  "public_material_checks": {
+    "new_public_text_and_pdf_files_checked": 72,
+    "qualified_claim_and_source_identifiers_resolve": true,
+    "known_private_input_and_scratch_path_markers_absent": true,
+    "package_directory_contains_only_named_OIBOK_artefacts": true,
+    "scope": "Identifier, filename and known-marker checks; not a substitute for editorial source-content review."
+  },
+  "status": "pass"
+}
