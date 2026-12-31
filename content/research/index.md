@@ -1,5 +1,7 @@
 # Research and evidence
 
+**28 December 2026: organisational intelligence and AI transformation.** Read the [RI-01 review](/research/organisational-intelligence-ai-transformation/) and [publication record](/research/ri01-publication-record/) for the new working chapter and register editions, source evidence and open tests. The historical OIBOK 1.0 sources remain available below.
+
 OIBOK began by asking **how organisations can improve their ability to use AI effectively**. The inquiry broadened to examine how organisations use knowledge, exercise judgement, coordinate work and learn, and how strengthening these capabilities could help them gain lasting value from AI.
 
 The resulting body of knowledge also applies to work that does not involve AI. [Read about the project's origins and purpose](/about/#why-this-work-exists).

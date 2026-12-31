@@ -279,6 +279,25 @@ for (const [route, book] of currentGuideRoutes) {
 }
 const documentIds=new Set();
 const documentSources=new Set();
+// Working editions must remain distinct from the preserved release and toolkit.
+const workingResearchPages = expectedPages.filter(page => ['working-research-chapter', 'working-research-register'].includes(page.kind));
+for (const page of workingResearchPages) {
+ const doc = catalogue.documents.find(item => item.repository_path === page.source);
+ if (!doc || doc.kind !== page.kind || doc.status !== 'working-research-edition' || doc.publication_edition !== null || doc.toolkit_version !== null || doc.based_on_research_edition !== '1.0' || doc.component_version !== page.component_version || !doc.id.endsWith(`-working-${page.component_version}`))
+  errors.push(`Working research: incorrect edition boundary at ${page.path}`);
+ const html = fs.readFileSync(path.join(dist, page.path, 'index.html'), 'utf8');
+ if (!html.includes('aria-label="Working research edition"') || html.includes('<strong>OIBOK 1.0 · Released working synthesis'))
+  errors.push(`Working research: incorrect visible release label at ${page.path}`);
+}
+const outcomeUpdate = catalogue.documents.find(doc => doc.html_url === info.siteUrl + '/tools/outcome-and-learning/');
+if (!outcomeUpdate || outcomeUpdate.kind !== 'practice-tool-update' || outcomeUpdate.component_version !== '0.2' || outcomeUpdate.toolkit_version !== null || outcomeUpdate.based_on_toolkit_edition !== '0.1')
+ errors.push('Outcome record: update must not masquerade as a complete toolkit edition');
+const workingRegisterPage = expectedPages.find(page => page.path === '/research/propositions/working/');
+const workingRegisterText = fs.readFileSync(path.join(root, workingRegisterPage.source), 'utf8');
+const workingSourceRows = [...workingRegisterText.matchAll(/^\| OI-PROP-[A-Z]+-\d+ \|[^\n]+/gm)].map(match => match[0]);
+const releaseSourceRows = [...registerSource.matchAll(/^\| OI-PROP-[A-Z]+-\d+ \|[^\n]+/gm)].map(match => match[0]);
+if (workingSourceRows.length !== 182 || workingSourceRows.join('\n') !== releaseSourceRows.join('\n'))
+ errors.push('Working proposition register: original 182 source rows changed');
 function localSource(url){
  let parsed;
  try{parsed=new URL(url);}catch{errors.push(`Agent catalogue: invalid absolute URL ${url}`);return null;}

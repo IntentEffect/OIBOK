@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.5)",
-    "description": "Draft 0.7.5 for practitioner review. Compare changes to working arrangements and what vocabulary, definitions and structured relationships add to a decision.",
+    "title": "OIBOK Guide (draft 0.7.6)",
+    "description": "Draft 0.7.6 for practitioner review. Compare changes to working arrangements and what vocabulary, definitions and structured relationships add to a decision.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
-    "component_version": "0.7.5",
+    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
+    "component_version": "0.7.6",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.5.md",
+    "source": "content/guide/guide-draft-0.7.6.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.5)",
+    "title": "Read the OIBOK Guide (draft 0.7.6)",
     "description": "The complete draft Guide, with bounded comparisons of working arrangements, knowledge representations, recipient outcomes and later reuse.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
-    "component_version": "0.7.5",
+    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
+    "component_version": "0.7.6",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.5.md",
+    "source": "content/guide/working-companion-draft-0.7.6.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.5)",
-    "description": "Draft preparation, handoff, comparison and feedback records for working arrangements and knowledge representations, alongside the OIBOK Guide (draft 0.7.5).",
+    "title": "OIBOK Working Companion (draft 0.7.6)",
+    "description": "Draft preparation, handoff, comparison and feedback records for working arrangements and knowledge representations, alongside the OIBOK Guide (draft 0.7.6).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
-    "component_version": "0.7.5",
+    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
+    "component_version": "0.7.6",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.5.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.6.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.5)",
+    "title": "Silvergum worked case pack (draft 0.7.6)",
     "description": "Completed fictional inquiry records, with separately labelled proposed rehearsals for changing arrangements and comparing knowledge representations.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.5 · Adaptive arrangements and knowledge representations · For practitioner review · 26 December 2026",
-    "component_version": "0.7.5",
+    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
+    "component_version": "0.7.6",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -269,8 +269,8 @@
     "title": "Evidence behind OIBOK’s eleven propositions",
     "description": "Targeted source appraisals for all eleven propositions, with empirical, conceptual and normative claims distinguished and access limits stated.",
     "section": "Research",
-    "version": "Editorial source check 0.10 · 26 December 2026",
-    "component_version": "0.10",
+    "version": "Editorial source check 0.11 · 28 December 2026",
+    "component_version": "0.11",
     "kind": "editorial-source-check"
   },
   {
@@ -376,5 +376,120 @@
     "kind": "editorial-evidence-update",
     "version": "Editorial evidence supplement 0.1 · Assessed and published 26 December 2026",
     "component_version": "0.1"
+  },
+  {
+    "source": "content/research/organisational-intelligence-ai-transformation.md",
+    "path": "/research/organisational-intelligence-ai-transformation/",
+    "title": "Organisational intelligence and AI transformation",
+    "description": "The RI-01 academic review, evidence register, working amendments and questions still to test.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-01 review 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Manuscript-2026-12-28.md",
+    "path": "/research/ri01-manuscript/",
+    "title": "RI-01: full academic review",
+    "description": "The complete critical integrative review of organisational intelligence and AI transformation, with methods, limitations and references.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-01 review 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Claim-Evidence-Matrix-2026-12-28.md",
+    "path": "/research/ri01-claims/",
+    "title": "RI-01: claims and evidence",
+    "description": "Twelve claim-level dispositions with sources, limits and owning passages.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-01 review 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Hypotheses-and-Study-Design-2026-12-28.md",
+    "path": "/research/ri01-hypotheses/",
+    "title": "RI-01: hypotheses and study design",
+    "description": "Six candidate hypotheses, feasible designs and competing explanations.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-01 review 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri01-review-2026-12-28/OIBOK-RI01-Corrections-and-Version-Audit-2026-12-28.md",
+    "path": "/research/ri01-corrections/",
+    "title": "RI-01: source versions and corrections",
+    "description": "Publication versions, quantitative qualifications and evidence-role corrections.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-01 review 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/research/ri01-publication-record.md",
+    "path": "/research/ri01-publication-record/",
+    "title": "RI-01: publication and editorial decisions",
+    "description": "Accepted amendments, source history, working editions and publication checks.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "Editorial publication record 0.1 · 28 December 2026",
+    "component_version": "0.1"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-003-Knowledge-and-Expertise-v0.4.md",
+    "path": "/knowledge/knowledge-and-expertise/working/",
+    "title": "3. Knowledge and Expertise: working edition",
+    "description": "RI-01 working research edition 0.4. Its focused amendments do not replace the historical research release.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.4.md",
+    "path": "/knowledge/outcomes-feedback-and-evaluation/working/",
+    "title": "7. Outcomes, Feedback and Evaluation: working edition",
+    "description": "RI-01 working research edition 0.4. Its focused amendments do not replace the historical research release.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+    "path": "/knowledge/integrated-and-responsible-organisational-intelligence/working/",
+    "title": "10. Integrated and Responsible Organisational Intelligence: working edition",
+    "description": "RI-01 working research edition 0.4. Its focused amendments do not replace the historical research release.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.3.md",
+    "path": "/research/propositions/working/",
+    "title": "Propositions and evidence: working register",
+    "description": "RI-01 reconciliation with stable identifiers and existing open questions retained.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research register 0.3 · RI-01 · 28 December 2026",
+    "component_version": "0.3",
+    "status": "working-research-edition"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.3.md",
+    "path": "/research/open-questions/working/",
+    "title": "Open questions and limitations: working register",
+    "description": "RI-01 reconciliation with stable identifiers and existing open questions retained.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research register 0.3 · RI-01 · 28 December 2026",
+    "component_version": "0.3",
+    "status": "working-research-edition"
   }
 ]
