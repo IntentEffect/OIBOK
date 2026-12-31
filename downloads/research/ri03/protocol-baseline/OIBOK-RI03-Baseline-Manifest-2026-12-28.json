@@ -1,0 +1,57 @@
+{
+  "repository": "IntentEffect/OIBOK",
+  "commit": "89ecb73be8f1dfd651ea32756aa76609da2b88d9",
+  "checked_date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "sources": [
+    {
+      "source_id": "B1",
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+      "git_blob_sha": "86a986ccc58842b57a556dbcf18d78b453dec947",
+      "sha256": "0695c5cba5d0e044b62c7efbdb3cd664e9a579367520afd7ec0961ff0a978342",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/content/research/ri02-review-2026-12-28/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md"
+    },
+    {
+      "source_id": "B2",
+      "path": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md",
+      "git_blob_sha": "79f3d58f63f2f2aea5e7acc1de90494dbe365119",
+      "sha256": "833c94923db4921b3adb4080c3e9620aaa418a231f41f4c45f7d6a854234db29",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/content/research/ri02-review-2026-12-28/OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md"
+    },
+    {
+      "source_id": "B3",
+      "path": "content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md",
+      "git_blob_sha": "dac02bc9de7737950aad335735e9ab33a73191c5",
+      "sha256": "1453dc423f2b5a45b0101ac8dc53b47d72505957242002185576ad213ae53238",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/content/knowledge/Project-OI-BOK-004-Decision-and-Authority-v0.3.md"
+    },
+    {
+      "source_id": "B4",
+      "path": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.5.md",
+      "git_blob_sha": "3c3140c77342b53f4a96f389f152d4ad9dad3160",
+      "sha256": "190b4a447ce5aa7317ea7245bf9bce45f03e35774bd2cc19963768fd5990a2d9",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.5.md"
+    },
+    {
+      "source_id": "B5",
+      "path": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.4.md",
+      "git_blob_sha": "ea8043af09eecbc2c065e0f609a1127f9a0e9809",
+      "sha256": "4435c508751bd9b7e4db63e7e6c55cca26a5d0fd88461875dba1238cc83712ed",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.4.md"
+    },
+    {
+      "source_id": "B6",
+      "path": "downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.3.csv",
+      "git_blob_sha": "db72c3d0568255d7d7ce494b35dc558ccb11ce8d",
+      "sha256": "653f72426520203ce8526999b93f07f620a67339e6d30657d72556113c4d2207",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/downloads/research/Project-OI-BOK-TRACE-001-Proposition-Trace-Matrix-v0.3.csv"
+    },
+    {
+      "source_id": "B7",
+      "path": "downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.3.csv",
+      "git_blob_sha": "1e51bfd0fb84f2cca53262a081883f819f385f37",
+      "sha256": "5fe31b57b66f1fdcbcecebaf28176cf71181fd088ff727dfdb29ce4a4f2a97f6",
+      "url": "https://github.com/IntentEffect/OIBOK/blob/89ecb73be8f1dfd651ea32756aa76609da2b88d9/downloads/research/Project-OI-BOK-DIAG-001-Quality-Dimension-Register-v0.3.csv"
+    }
+  ]
+}

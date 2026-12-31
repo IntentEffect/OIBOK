@@ -1,0 +1,754 @@
+{
+  "phase": "preprotocol_reconnaissance",
+  "date": "2026-12-28",
+  "timezone": "Australia/Sydney",
+  "main_review_searches_executed": 0,
+  "query_events": [
+    {
+      "event_id": "PRE-P1-1",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P1",
+      "query": "\"organizational intelligence\" \"decision effectiveness\"",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P1-2",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P1",
+      "query": "\"organisational intelligence\" \"decision making\" empirical",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P1-3",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P1",
+      "query": "\"organizational intelligence\" \"decision quality\"",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P2-1",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P2",
+      "query": "\"Donelan\" \"2016\" \"Quality of Decision-Making Orientation Scheme\"",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P2-2",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P2",
+      "query": "\"Matheson\" \"2011\" \"Organizational IQ\"",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P2-3",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P2",
+      "query": "\"Huber\" \"1990\" \"A theory of the effects\" \"organizational design\"",
+      "domains": [],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P3-1",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P3",
+      "query": "\"Does Decision Process Matter\" \"Dean\" \"Sharfman\" 1996",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P3-2",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P3",
+      "query": "\"Strategic Decision Processes\" \"Fredrickson\" \"Mitchell\" 1984",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P3-3",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P3",
+      "query": "\"Surprising but true\" \"Nutt\" 1999",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-P3-4",
+      "actor": "parent",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "batch_id": "P3",
+      "query": "\"Making Fast Strategic Decisions\" \"Eisenhardt\" 1989",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "counts": "not allocated per query where batch provenance is unavailable"
+    },
+    {
+      "event_id": "PRE-M-1",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Rethlefsen 2021 PRISMA-S literature searches systematic reviews 01542",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "event_id": "PRE-M-2",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Moher 2015 PRISMA-P protocol 2046-4053-4-1",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "event_id": "PRE-M-3",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Flake Fried 2020 measurement schmeasurement questionable measurement practices original",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "event_id": "PRE-M-4",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Shmueli 2010 To Explain or to Predict Statistical Science",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "event_id": "PRE-M-5",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "site.bmj.com Campbell 2020 Synthesis without meta-analysis SWiM l6890",
+      "batch_id": null,
+      "note": "Exact exploratory string retained; site.bmj.com is not a valid site: operator."
+    },
+    {
+      "event_id": "PRE-M-6",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Flake Fried 2020 Measurement Schmeasurement pdf site:osf.io",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "event_id": "PRE-M-7",
+      "actor": "methods_subtask",
+      "phase": "preprotocol_reconnaissance",
+      "date": "2026-12-28",
+      "timezone": "Australia/Sydney",
+      "engine": "system2_search_query",
+      "query": "Flake Fried Measurement Schmeasurement pdf site:eiko-fried.com",
+      "batch_id": null,
+      "note": "Exact exploratory string retained."
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 1,
+      "engine": "system2_search_query",
+      "query": "Dean Sharfman 1996 Does Decision Process Matter strategic decision making effectiveness DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q01",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 1,
+      "engine": "system2_search_query",
+      "query": "Fredrickson Mitchell 1984 Strategic decision processes comprehensiveness performance unstable environment DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q02",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 1,
+      "engine": "system2_search_query",
+      "query": "Baron Hershey 1988 outcome bias decision evaluation doi",
+      "domains": [],
+      "event_id": "PRE-D-Q03",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 1,
+      "engine": "system2_search_query",
+      "query": "Nutt 1999 Surprising but true half decisions organizations fail doi",
+      "domains": [],
+      "event_id": "PRE-D-Q04",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "engine": "system2_search_query",
+      "query": "Stasser Titus 1985 pooling unshared information group decision making 1467 DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q05",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "engine": "system2_search_query",
+      "query": "Bansal Wu Zhou 2021 Does Whole Exceed Parts effect AI explanations complementary team performance DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q06",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "engine": "system2_search_query",
+      "query": "Bruin Parker Fischhoff 2007 individual differences adult decision making competence DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q07",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "engine": "system2_search_query",
+      "query": "Eisenhardt 1989 Making fast strategic decisions in high velocity environments DOI",
+      "domains": [],
+      "event_id": "PRE-D-Q08",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "engine": "system1_search_query",
+      "query": "site.journals.aom.org \"Does Decision Process Matter\" \"Dean\" \"Sharfman\" \"1996\"",
+      "domains": [],
+      "caveat": "Malformed site token was executed as written; no proper domains filter was set.",
+      "event_id": "PRE-D-Q09",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "engine": "system1_search_query",
+      "query": "site.journals.aom.org \"Strategic Decision Processes\" \"Fredrickson\" \"Mitchell\" \"1984\"",
+      "domains": [],
+      "caveat": "Malformed site token was executed as written; no proper domains filter was set.",
+      "event_id": "PRE-D-Q10",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "engine": "system1_search_query",
+      "query": "site.journals.aom.org \"Surprising but true\" \"Paul C. Nutt\" \"1999\"",
+      "domains": [],
+      "caveat": "Malformed site token was executed as written; no proper domains filter was set.",
+      "event_id": "PRE-D-Q11",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "engine": "system1_search_query",
+      "query": "site.journals.aom.org \"Making Fast Strategic Decisions\" \"Kathleen\" \"1989\"",
+      "domains": [],
+      "caveat": "Malformed site token was executed as written; no proper domains filter was set.",
+      "event_id": "PRE-D-Q12",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "engine": "system2_search_query",
+      "query": "\"Strategic Decision Processes\" \"James W.\" \"Terence R.\" \"1984\"",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "event_id": "PRE-D-Q13",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "engine": "system2_search_query",
+      "query": "\"Surprising but true\" \"Paul C. Nutt\"",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "event_id": "PRE-D-Q14",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "engine": "system2_search_query",
+      "query": "\"Pooling of unshared information\" \"10.1037\"",
+      "domains": [
+        "psycnet.apa.org",
+        "content.apa.org"
+      ],
+      "caveat": "Tool reported both APA domains blocked by robots.txt; no direct APA article retrieval achieved.",
+      "event_id": "PRE-D-Q15",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "engine": "system2_search_query",
+      "query": "\"Individual differences in adult decision-making competence\" filetype:pdf",
+      "domains": [
+        "cmu.edu",
+        "rand.org"
+      ],
+      "event_id": "PRE-D-Q16",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 5,
+      "engine": "system1_search_query",
+      "query": "\"Surprising but true: Half the decisions in organizations fail\" \"Nutt\"",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "event_id": "PRE-D-Q17",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 5,
+      "engine": "system1_search_query",
+      "query": "\"Making Fast Strategic Decisions In High-Velocity Environments\" \"Kathleen M. Eisenhardt\"",
+      "domains": [
+        "journals.aom.org"
+      ],
+      "event_id": "PRE-D-Q18",
+      "actor": "decision_sources_subtask"
+    },
+    {
+      "phase": "preprotocol_reconnaissance",
+      "batch": 5,
+      "engine": "system1_search_query",
+      "query": "\"Pooling of unshared information\" \"10.1037/0022-3514.48.6.1467\"",
+      "domains": [],
+      "event_id": "PRE-D-Q19",
+      "actor": "decision_sources_subtask"
+    }
+  ],
+  "parent_open_events": [
+    {
+      "event_id": "PRE-P-OPEN-1",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://jmla.pitt.edu/ojs/jmla/article/download/962/1281",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-2",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/102179589/Moher_2015_SystRev_PRISMA_P.pdf",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-3",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://arxiv.org/pdf/1101.0891",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-4",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://media.eiko-fried.com/publications/2020-flake-advances-in-methods-and-practices-in-psychological-scie-measurement-schmeasurement-questionable-measurement-practices-and-how-to-av.pdf",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-5",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://journals.aom.org/doi/10.5465/AMR.1990.4308227",
+      "outcome": "tool could not retrieve page; publisher-indexed material available from searches"
+    },
+    {
+      "event_id": "PRE-P-OPEN-6",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00180/full",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-7",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://journals.aom.org/doi/10.5465/256784",
+      "outcome": "tool could not retrieve page; publisher-indexed material available from searches"
+    },
+    {
+      "event_id": "PRE-P-OPEN-8",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://journals.aom.org/doi/10.5465/255932",
+      "outcome": "tool could not retrieve page; publisher-indexed material available from searches"
+    },
+    {
+      "event_id": "PRE-P-OPEN-9",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://journals.aom.org/doi/full/10.5465/ame.1999.2570556",
+      "outcome": "tool could not retrieve page; publisher-indexed material available from searches"
+    },
+    {
+      "event_id": "PRE-P-OPEN-10",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://journals.aom.org/doi/10.5465/256434",
+      "outcome": "tool could not retrieve page; publisher-indexed material available from searches"
+    },
+    {
+      "event_id": "PRE-P-OPEN-11",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-12",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-13",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17484614/",
+      "outcome": "source returned; inspection scope bounded by source register"
+    },
+    {
+      "event_id": "PRE-P-OPEN-14",
+      "actor": "parent",
+      "operation": "open",
+      "url": "https://idl.uw.edu/papers/ai-explanations-team-performance",
+      "outcome": "source returned; inspection scope bounded by source register"
+    }
+  ],
+  "methods_retrieval_outcomes": [
+    {
+      "actor": "methods_subtask",
+      "url": "https://jmla.pitt.edu/ojs/jmla/article/download/962/1281",
+      "outcome": "relevant search-reporting sections inspected",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/102179589/Moher_2015_SystRev_PRISMA_P.pdf",
+      "outcome": "scope and checklist/amendment sections inspected",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://arxiv.org/pdf/1101.0891",
+      "outcome": "definitions, predictor availability and evaluation sections inspected",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://media.eiko-fried.com/publications/2020-flake-advances-in-methods-and-practices-in-psychological-scie-measurement-schmeasurement-questionable-measurement-practices-and-how-to-av.pdf",
+      "outcome": "Table 1 and transparency sections inspected",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://www.prisma-statement.org/protocols",
+      "outcome": "metadata/reporting overview returned",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://www.psychologicalscience.org/journals/ampps/2515245920952393/",
+      "outcome": "metadata/abstract returned",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://arxiv.org/abs/1101.0891",
+      "outcome": "metadata/abstract returned",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://link.springer.com/article/10.1186/s13643-020-01542-z",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://link.springer.com/article/10.1186/2046-4053-4-1",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://journals.sagepub.com/doi/10.1177/2515245920952393",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://projecteuclid.org/journals/statistical-science/volume-25/issue-3/To-Explain-or-to-Predict/10.1214/10-STS330.full",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/25554246/",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://arxiv.org/html/1101.0891",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://www.bmj.com/content/368/bmj.l6890.full",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    },
+    {
+      "actor": "methods_subtask",
+      "url": "https://www.bmj.com/content/bmj/368/bmj.l6890.full.pdf",
+      "outcome": "open failed or exposed no article text in this access path",
+      "note": "Retained distinct retrieval outcome; not a claim about complete call order or repeat count."
+    }
+  ],
+  "parent_find_patterns": [
+    "limits",
+    "Amendments",
+    "Introduction:",
+    "Table 1",
+    "availability"
+  ],
+  "notes": [
+    "Publisher/author source scouting and OIBOK baseline inspection only. No main review screening or full empirical appraisal is claimed.",
+    "A 2017 secondary review surfaced in preliminary discovery and led to the original QoDoS instrument report; its study findings were not treated as primary RI-03 evidence.",
+    "Some searches returned later issue-year or unverified publication dates; eligibility must be assessed against the stated availability cutoff.",
+    "AI-assisted internal methodological and baseline reviews found no material drafting corrections; these were not independent human peer review."
+  ],
+  "decision_source_open_events": [
+    {
+      "id": "O01",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "url": "https://journals.aom.org/doi/10.5465/256784",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn910439715view0"
+    },
+    {
+      "id": "O02",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "url": "https://journals.aom.org/doi/10.5465/255932",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn910439715view1"
+    },
+    {
+      "id": "O03",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "url": "https://journals.aom.org/doi/10.5465/ame.1999.2570556",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn910439715view2"
+    },
+    {
+      "id": "O04",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 2,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3367280/",
+      "outcome": "metadata_and_abstract_retrieved",
+      "article_full_text_retrieved": false,
+      "web_reference": "turn910439715view3"
+    },
+    {
+      "id": "O05",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "url": "https://idl.uw.edu/papers/ai-explanations-team-performance",
+      "outcome": "author_lab_abstract_and_bibliography_retrieved",
+      "article_full_text_retrieved": false,
+      "web_reference": "turn372150319view0"
+    },
+    {
+      "id": "O06",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17484614/",
+      "outcome": "metadata_record_retrieved_with_abstract_available_in_search_output",
+      "article_full_text_retrieved": false,
+      "web_reference": "turn372150319view1"
+    },
+    {
+      "id": "O07",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf",
+      "outcome": "original_pdf_opened",
+      "pages_in_accessible_pdf": 11,
+      "inspected_scope": "First-page abstract and introduction only; not full appraisal.",
+      "web_reference": "turn372150319view2"
+    },
+    {
+      "id": "O08",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 3,
+      "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf",
+      "outcome": "original_pdf_opened",
+      "pages_in_accessible_pdf": 12,
+      "inspected_scope": "First-page abstract and introduction only; not full appraisal.",
+      "web_reference": "turn372150319view3"
+    },
+    {
+      "id": "O09",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "url": "https://journals.aom.org/doi/full/10.5465/256434",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn805369322view0"
+    },
+    {
+      "id": "O10",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "url": "https://journals.aom.org/doi/full/10.5465/255932",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn805369322view1"
+    },
+    {
+      "id": "O11",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "url": "https://journals.aom.org/doi/full/10.5465/ame.1999.2570556",
+      "outcome": "tool_internal_error_not_accessible",
+      "article_retrieved": false,
+      "web_reference": "turn805369322view2"
+    },
+    {
+      "id": "O12",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 4,
+      "url": "https://aiweb.cs.washington.edu/ai/pubs/bansal-chi21.pdf",
+      "outcome": "original_author_hosted_pdf_opened",
+      "pages_in_accessible_pdf": 16,
+      "inspected_scope": "Abstract and introduction through opening pages; not full methods or results appraisal.",
+      "web_reference": "turn805369322view3"
+    },
+    {
+      "id": "O13",
+      "phase": "preprotocol_reconnaissance",
+      "batch": 5,
+      "url": "https://www.cmu.edu/epp/people/faculty/research/Fischhoff-Individual-Differences-Adult-Decision-Making-Competence-ADMC.pdf",
+      "outcome": "redirect_to_unrelated_staff_directory",
+      "article_retrieved": false,
+      "observed_redirect_target": "https://epp.engineering.cmu.edu/directory/index.html",
+      "web_reference": "turn553341614view0"
+    }
+  ],
+  "decision_source_access_caveats": [
+    "Batch 3 queries used malformed literal site.journals.aom.org text. Preserve the executed strings rather than silently rewriting them as proper domain-restricted searches.",
+    "Search-indexed publisher abstracts and metadata were usable for four Academy of Management seeds even though direct article opens failed. This is not full-text access.",
+    "APA publisher domains were reported blocked by robots.txt. No bypass was attempted.",
+    "The CMU PDF result was indexed as the original A-DMC article but its live URL redirected to a staff directory; no successful article full-text retrieval is claimed.",
+    "Open results expose only the inspected text ranges described in the seed metadata. Accessible PDF page counts do not mean all pages were read or appraised.",
+    "No systematic screening denominator, database coverage, main-review search completion, independent sample count or OIBOK efficacy claim is supported by this reconnaissance log."
+  ],
+  "decision_source_exact_counts": {
+    "search_bearing_web_calls": 5,
+    "query_strings": 19,
+    "explicit_open_operations": 13,
+    "main_review_searches": 0,
+    "completed_critical_appraisals": 0
+  },
+  "query_string_count": 36,
+  "query_count_note": "Counts executed preparatory query strings, including repeated verification queries. It is not a count of publications, studies or independent samples."
+}

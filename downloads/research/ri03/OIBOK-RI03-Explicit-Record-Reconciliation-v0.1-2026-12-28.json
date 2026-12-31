@@ -1,0 +1,23 @@
+[
+  {
+    "records": [
+      "BA024",
+      "BA023"
+    ],
+    "basis": "Explicit source-reviewed duplicate pointer in screening record."
+  },
+  {
+    "records": [
+      "BA047",
+      "DIRECT-R003"
+    ],
+    "basis": "Explicit source-reviewed duplicate pointer in screening record."
+  },
+  {
+    "records": [
+      "DIRECT-R014",
+      "M110"
+    ],
+    "basis": "Exact short title, Paul C. Nutt authorship, and publisher identity for DOI10.1016/j.omega.2005.12.001; transferred appraisal resolved to the mechanisms source record."
+  }
+]

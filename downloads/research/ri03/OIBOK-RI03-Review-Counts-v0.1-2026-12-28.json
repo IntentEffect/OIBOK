@@ -1,0 +1,31 @@
+{
+  "core_queries_executed": 20,
+  "planned_second_engine_queries_not_executed": 20,
+  "core_url_events": 206,
+  "core_unique_canonical_records": 185,
+  "all_original_screening_records": 420,
+  "all_canonical_report_records": 393,
+  "canonical_status_counts": {
+    "context only": 129,
+    "deferred supplementary lead": 44,
+    "excluded": 98,
+    "awaiting access/version/translation": 82,
+    "included": 38,
+    "RI-04 background lead": 1,
+    "companion/version record": 1
+  },
+  "core_canonical_status_counts": {
+    "awaiting access/version/translation": 54,
+    "context only": 76,
+    "excluded": 23,
+    "included": 31,
+    "RI-04 background lead": 1
+  },
+  "extraction_records": 52,
+  "canonical_reports_with_extraction": 52,
+  "source_access_events": 208,
+  "citation_seed_records": 6,
+  "formal_meta_analysis_performed": false,
+  "independent_human_review_performed": false,
+  "field_data_collected": false
+}
