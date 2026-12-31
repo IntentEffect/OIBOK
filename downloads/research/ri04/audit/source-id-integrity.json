@@ -1,0 +1,389 @@
+{
+  "primary_source_record_id_count": 54,
+  "unique_unqualified_source_ids_including_study_aliases": 68,
+  "ambiguous_source_ids": {},
+  "claim_source_checks": [
+    {
+      "claim_id": "RI04-CL01",
+      "source_record_ids": [
+        "RI04-M02",
+        "RI04-M03",
+        "RI04-M06",
+        "RI04-M07"
+      ],
+      "audit_appraisal_ids": [
+        "methods::RI04-M02",
+        "methods::RI04-M03",
+        "methods::RI04-M06",
+        "methods::RI04-M07"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL02",
+      "source_record_ids": [
+        "RI04-D-S01",
+        "RI04-D-S02",
+        "RI04-D-S03",
+        "RI04-D-S04",
+        "RI04-D-S09",
+        "RI04-D-S10",
+        "RI04-D-S11"
+      ],
+      "audit_appraisal_ids": [
+        "direct::RI04-D-S01",
+        "direct::RI04-D-S02",
+        "direct::RI04-D-S03",
+        "direct::RI04-D-S04",
+        "direct::RI04-D-S09",
+        "direct::RI04-D-S10",
+        "direct::RI04-D-S11"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL03",
+      "source_record_ids": [
+        "MECH-P01",
+        "MECH-P02",
+        "MECH-WIL",
+        "MECH-SCHILKE",
+        "MECH-GIROD",
+        "MECH-PU",
+        "RI04-M19"
+      ],
+      "audit_appraisal_ids": [
+        "mechanisms::MECH-P01",
+        "mechanisms::MECH-P02",
+        "mechanisms::MECH-WIL",
+        "mechanisms::MECH-SCHILKE",
+        "mechanisms::MECH-GIROD",
+        "mechanisms::MECH-PU",
+        "methods::RI04-M19"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL04",
+      "source_record_ids": [
+        "I01",
+        "I11"
+      ],
+      "audit_appraisal_ids": [
+        "interventions::I01",
+        "interventions::I11"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL05",
+      "source_record_ids": [
+        "I09",
+        "I06",
+        "RI04-M04"
+      ],
+      "audit_appraisal_ids": [
+        "interventions::I09",
+        "interventions::I06",
+        "methods::RI04-M04"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL06",
+      "source_record_ids": [
+        "RI04-M12",
+        "RI04-D-S06"
+      ],
+      "audit_appraisal_ids": [
+        "methods::RI04-M12",
+        "direct::RI04-D-S06"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL07",
+      "source_record_ids": [
+        "RI04-D-S04",
+        "I10",
+        "RI04-M08",
+        "RI04-M09",
+        "RI04-M10",
+        "RI04-M18"
+      ],
+      "audit_appraisal_ids": [
+        "direct::RI04-D-S04",
+        "interventions::I10",
+        "methods::RI04-M08",
+        "methods::RI04-M09",
+        "methods::RI04-M10",
+        "methods::RI04-M18"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL08",
+      "source_record_ids": [
+        "RI04-M01",
+        "RI04-M05",
+        "RI04-M16",
+        "MECH-P05"
+      ],
+      "audit_appraisal_ids": [
+        "methods::RI04-M01",
+        "methods::RI04-M05",
+        "methods::RI04-M16",
+        "mechanisms::MECH-P05"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL09",
+      "source_record_ids": [
+        "MECH-ARG",
+        "MECH-DIMILIA",
+        "I11"
+      ],
+      "audit_appraisal_ids": [
+        "mechanisms::MECH-ARG",
+        "mechanisms::MECH-DIMILIA",
+        "interventions::I11"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL10",
+      "source_record_ids": [
+        "RI04-M14",
+        "RI04-M18"
+      ],
+      "audit_appraisal_ids": [
+        "methods::RI04-M14",
+        "methods::RI04-M18"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL11",
+      "source_record_ids": [
+        "RI04-M02",
+        "RI04-M03",
+        "RI04-M04",
+        "RI04-M08",
+        "RI04-M09",
+        "RI04-M10"
+      ],
+      "audit_appraisal_ids": [
+        "methods::RI04-M02",
+        "methods::RI04-M03",
+        "methods::RI04-M04",
+        "methods::RI04-M08",
+        "methods::RI04-M09",
+        "methods::RI04-M10"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "claim_id": "RI04-CL12",
+      "source_record_ids": [
+        "I01",
+        "RI04-M05",
+        "RI04-M12",
+        "RI04-M16"
+      ],
+      "audit_appraisal_ids": [
+        "interventions::I01",
+        "methods::RI04-M05",
+        "methods::RI04-M12",
+        "methods::RI04-M16"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    }
+  ],
+  "document_source_checks": [
+    {
+      "document": "OIBOK-RI04-Critical-Review-v0.1-2026-12-28.md",
+      "source_ids": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10",
+        "I11",
+        "I12",
+        "MECH-ARG",
+        "MECH-DIMILIA",
+        "MECH-GIROD",
+        "MECH-P01",
+        "MECH-P02",
+        "MECH-P03",
+        "MECH-P05",
+        "MECH-PU",
+        "MECH-SCHILKE",
+        "MECH-WIL",
+        "RI04-D-S01",
+        "RI04-D-S02",
+        "RI04-D-S03",
+        "RI04-D-S04",
+        "RI04-D-S05",
+        "RI04-D-S06",
+        "RI04-D-S09",
+        "RI04-D-S10",
+        "RI04-D-S11",
+        "RI04-M01",
+        "RI04-M02",
+        "RI04-M03",
+        "RI04-M04",
+        "RI04-M05",
+        "RI04-M06",
+        "RI04-M07",
+        "RI04-M08",
+        "RI04-M09",
+        "RI04-M10",
+        "RI04-M12",
+        "RI04-M16",
+        "RI04-M18",
+        "RI04-M19"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "document": "OIBOK-RI04-Performance-Specification-v0.1-2026-12-28.md",
+      "source_ids": [
+        "MECH-ARG",
+        "MECH-GIROD",
+        "MECH-P05",
+        "MECH-WIL"
+      ],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    },
+    {
+      "document": "OIBOK-RI04-Study-and-Integration-Plan-v0.1-2026-12-28.md",
+      "source_ids": [],
+      "all_source_ids_resolve": true,
+      "missing_source_ids": []
+    }
+  ],
+  "appraisal_reference_count": 164,
+  "unindexed_tool_references": [
+    {
+      "audit_appraisal_id": "mechanisms::MECH-ARG",
+      "reference_id": "turn307480115view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I01",
+      "reference_id": "turn831997214view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I02",
+      "reference_id": "turn241760397view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I02",
+      "reference_id": "turn220955180view2"
+    },
+    {
+      "audit_appraisal_id": "interventions::I03",
+      "reference_id": "turn198455793view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I04",
+      "reference_id": "turn198455793view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I05",
+      "reference_id": "turn819936292view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I06",
+      "reference_id": "turn936020072view2"
+    },
+    {
+      "audit_appraisal_id": "interventions::I06",
+      "reference_id": "turn676171119view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I07",
+      "reference_id": "turn936020072view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I07",
+      "reference_id": "turn676171119view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I08",
+      "reference_id": "turn831997214view3"
+    },
+    {
+      "audit_appraisal_id": "interventions::I08",
+      "reference_id": "turn756403289view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I09",
+      "reference_id": "turn833250463view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I09",
+      "reference_id": "turn711222459view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I09",
+      "reference_id": "turn198455793view2"
+    },
+    {
+      "audit_appraisal_id": "interventions::I10",
+      "reference_id": "turn833250463view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I10",
+      "reference_id": "turn676171119view4"
+    },
+    {
+      "audit_appraisal_id": "interventions::I10",
+      "reference_id": "turn711222459view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I11",
+      "reference_id": "turn483049136view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I11",
+      "reference_id": "turn596721333view0"
+    },
+    {
+      "audit_appraisal_id": "interventions::I11",
+      "reference_id": "turn715187060view3"
+    },
+    {
+      "audit_appraisal_id": "interventions::I12",
+      "reference_id": "turn253059610view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I12",
+      "reference_id": "turn596721333view1"
+    },
+    {
+      "audit_appraisal_id": "interventions::I12",
+      "reference_id": "turn175469664view2"
+    }
+  ],
+  "validation_basis": "Source IDs checked against the current appraisal records; tool refs checked against exported event/occurrence metadata only."
+}

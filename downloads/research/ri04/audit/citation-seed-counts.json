@@ -1,0 +1,86 @@
+[
+  {
+    "seed_id": "M01",
+    "backward_occurrences": 39,
+    "backward_complete_bibliographic_occurrences": 39,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 39,
+    "forward_exposed_occurrences": 100,
+    "forward_title_screened_occurrences": 20,
+    "forward_screened_distinct_identifier_groups": 20,
+    "forward_deferred_occurrences": 80,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "M02",
+    "backward_occurrences": 141,
+    "backward_complete_bibliographic_occurrences": 141,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 141,
+    "forward_exposed_occurrences": 0,
+    "forward_title_screened_occurrences": 0,
+    "forward_screened_distinct_identifier_groups": 0,
+    "forward_deferred_occurrences": 0,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "P01",
+    "backward_occurrences": 308,
+    "backward_complete_bibliographic_occurrences": 308,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 308,
+    "forward_exposed_occurrences": 0,
+    "forward_title_screened_occurrences": 0,
+    "forward_screened_distinct_identifier_groups": 0,
+    "forward_deferred_occurrences": 0,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "P02",
+    "backward_occurrences": 45,
+    "backward_complete_bibliographic_occurrences": 45,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 45,
+    "forward_exposed_occurrences": 6,
+    "forward_title_screened_occurrences": 6,
+    "forward_screened_distinct_identifier_groups": 6,
+    "forward_deferred_occurrences": 0,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "P03",
+    "backward_occurrences": 20,
+    "backward_complete_bibliographic_occurrences": 20,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 20,
+    "forward_exposed_occurrences": 0,
+    "forward_title_screened_occurrences": 0,
+    "forward_screened_distinct_identifier_groups": 0,
+    "forward_deferred_occurrences": 0,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "P04",
+    "backward_occurrences": 55,
+    "backward_complete_bibliographic_occurrences": 55,
+    "backward_incomplete_intext_mentions": 0,
+    "backward_title_screened_occurrences": 55,
+    "forward_exposed_occurrences": 100,
+    "forward_title_screened_occurrences": 20,
+    "forward_screened_distinct_identifier_groups": 20,
+    "forward_deferred_occurrences": 80,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  },
+  {
+    "seed_id": "L02",
+    "backward_occurrences": 45,
+    "backward_complete_bibliographic_occurrences": 0,
+    "backward_incomplete_intext_mentions": 45,
+    "backward_title_screened_occurrences": 0,
+    "forward_exposed_occurrences": 4,
+    "forward_title_screened_occurrences": 4,
+    "forward_screened_distinct_identifier_groups": 2,
+    "forward_deferred_occurrences": 0,
+    "coverage_note": "Counts include overlapping provider records/versions. Unexposed global citations are not fabricated records."
+  }
+]

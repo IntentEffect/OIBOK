@@ -1,0 +1,150 @@
+{
+  "schema_note": "Candidate blank record, not a validated scale or JSON Schema; null means not yet specified, not an observed zero.",
+  "version": "0.1",
+  "date": "2026-12-28",
+  "status": "blank proposed record; no field results",
+  "baseline_commit": "2642622747ec5834ccf19371d1524fbf15b5f2ba",
+  "card_id": null,
+  "card_version": null,
+  "linked_case_or_workflow_id": null,
+  "domain": null,
+  "allowed_domains": [
+    "operational performance",
+    "recipient and stakeholder results",
+    "adaptation and resilience",
+    "economic or mission value"
+  ],
+  "intended_question": null,
+  "intended_decision": null,
+  "claim_type": null,
+  "allowed_claim_types": [
+    "descriptive",
+    "associational",
+    "predictive",
+    "causal",
+    "normative"
+  ],
+  "purpose": null,
+  "stakeholders": [],
+  "direction_of_preference": null,
+  "obligations_and_disagreements": [],
+  "units": {
+    "organisation_boundary": null,
+    "receiving_change": null,
+    "respondent": null,
+    "observation": null,
+    "analysis": null,
+    "inference": null,
+    "aggregation_argument": null
+  },
+  "eligibility": {
+    "entry_rule": null,
+    "exclusions": [],
+    "linked_or_repeated_cases": null,
+    "exit_and_cancellation_rules": null,
+    "opportunity_definition": null
+  },
+  "criterion": {
+    "construct": null,
+    "metric": null,
+    "measurement_unit": null,
+    "reference": null,
+    "acceptance_procedure": null,
+    "practical_importance_reference": null
+  },
+  "denominators": {
+    "numerator_definition": null,
+    "denominator_definition": null,
+    "eligible_count": null,
+    "matured_count": null,
+    "observed_count": null,
+    "adjudicated_count": null,
+    "unresolved_count": null
+  },
+  "timing": {
+    "capability_cutoff": null,
+    "decision_or_commitment_time": null,
+    "event_time": null,
+    "document_created_time": null,
+    "collection_time": null,
+    "prediction_cutoff": null,
+    "followup_horizon": null,
+    "outcome_mature": null
+  },
+  "comparison": {
+    "baseline": null,
+    "comparison_units_or_periods": null,
+    "counterfactual": null,
+    "assumptions": [],
+    "rival_explanations": [],
+    "concurrent_changes": []
+  },
+  "source": {
+    "operational_source": null,
+    "provenance": null,
+    "data_owner": null,
+    "extraction_role": null,
+    "assessor": null,
+    "decision_owner": null,
+    "access_and_correction_arrangements": null
+  },
+  "independence": {
+    "capability_definition": null,
+    "shared_content_state": null,
+    "allowed_states": [
+      "absent on inspected evidence",
+      "present",
+      "unresolved"
+    ],
+    "shared_sources": null,
+    "assessor_knowledge": null,
+    "permitted_interpretation": null
+  },
+  "missingness": {
+    "states": [
+      "not applicable",
+      "no opportunity",
+      "horizon not matured",
+      "not recorded",
+      "unavailable",
+      "unable to adjudicate",
+      "withdrawn"
+    ],
+    "counts_by_state": null,
+    "ascertainment_changes": null,
+    "sensitivity_plan": null
+  },
+  "costs_harms_distribution": {
+    "collection_effort": null,
+    "implementation_effort": null,
+    "maintenance_effort": null,
+    "staff_burden": null,
+    "recipient_burden": null,
+    "other_work_displaced": null,
+    "subgroups": [],
+    "harms": [],
+    "resource_redeployment_evidence": null,
+    "realised_financial_benefit_evidence": null
+  },
+  "persistence": {
+    "later_opportunities": null,
+    "ordinary_support": null,
+    "changed_conditions": null,
+    "followup_observations": null
+  },
+  "readiness": {
+    "disposition": null,
+    "allowed_dispositions": [
+      "accept for feasibility testing",
+      "revise",
+      "reject or pause proposed use"
+    ],
+    "reason": null,
+    "review_date": null,
+    "revision_history": [],
+    "outcomes_seen_before_revision": null
+  },
+  "observations": [],
+  "results": null,
+  "conclusion": null
+}

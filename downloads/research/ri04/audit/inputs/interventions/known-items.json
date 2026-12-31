@@ -1,0 +1,33 @@
+[
+  {
+    "seed": "P04",
+    "title": "Does Management Matter? Evidence from India",
+    "authors": [
+      "Nicholas Bloom",
+      "Benn Eifert",
+      "Aprajit Mahajan",
+      "David McKenzie",
+      "John Roberts"
+    ],
+    "year": 2013,
+    "doi": "10.1093/qje/qjs044",
+    "core_retrieved": true,
+    "core_events": [
+      "I-Q11"
+    ],
+    "retrieval_records": [
+      "I-Q11-01",
+      "I-Q11-06",
+      "I-Q11-08"
+    ],
+    "final_version_verified": true,
+    "publisher_url": "https://academic.oup.com/qje/article/128/1/1/1838606",
+    "fulltext_url": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf",
+    "version_note": "2010/2011 working-paper estimates differ from final 2013 estimate; same experiment, not independent replications",
+    "doi_title_check_event": "I-S01",
+    "correction_replication_query_event": "I-V01",
+    "status": "retrieved final primary report",
+    "study_id": "I01",
+    "timestamp_utc": "2026-12-28T09:17:01.893396+00:00"
+  }
+]

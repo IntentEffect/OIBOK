@@ -1,0 +1,48 @@
+[
+  {
+    "seed_id": "M01",
+    "study_id": "RI04-M01",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K01",
+    "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+  },
+  {
+    "seed_id": "M02",
+    "study_id": "RI04-M02",
+    "core_retrieved": true,
+    "core_occurrence_ids": [
+      "Q13-S01",
+      "Q13-S07",
+      "Q13-S09",
+      "Q15-S05",
+      "Q15-S10"
+    ],
+    "known_item_fallback_event": null,
+    "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+  },
+  {
+    "seed_id": "M03",
+    "study_id": "RI04-M03",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K03",
+    "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+  },
+  {
+    "seed_id": "M04",
+    "study_id": "RI04-M04",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K04",
+    "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+  },
+  {
+    "seed_id": "M05",
+    "study_id": "RI04-M05",
+    "core_retrieved": false,
+    "core_occurrence_ids": [],
+    "known_item_fallback_event": "METHODS-K05",
+    "disposition": "Retrieved at the claim-limited depth specified in studies.json"
+  }
+]

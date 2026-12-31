@@ -1,0 +1,899 @@
+[
+  {
+    "record_id": "MECH-P01",
+    "bibliographic_record_id": "MECH-P01-B",
+    "report_version_id": "MECH-P01-VOR",
+    "study_id": "MECH-P01-STUDY",
+    "sample_id": "MECH-P01-SAMPLE",
+    "analysis_id": "MECH-P01-ANALYSIS",
+    "title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+    "authors": [
+      "Stav Fainshmidt",
+      "Amir Pezeshkan",
+      "M. Lance Frazier",
+      "Anil Nair",
+      "Edward Markowski"
+    ],
+    "year": 2016,
+    "doi": "10.1111/joms.12213",
+    "primary_url": "https://doi.org/10.1111/joms.12213",
+    "stream": "B",
+    "retrieval_route": [
+      "Q06",
+      "P01"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Declared preparation seed and broad synthesis with a failed moderator prediction.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn861619065view0",
+      "turn773953576view0"
+    ],
+    "extraction": {
+      "design": "Meta-analysis of dynamic-capability/performance studies.",
+      "context_and_level": "Organisation/firm referents in heterogeneous underlying studies. Exact primary-study and independent-sample totals not verified from full methods.",
+      "exposure": "Higher/lower-order dynamic capabilities.",
+      "outcomes": "Performance definitions, data sources and periods not inspectable in accessible abstract.",
+      "author_reported_pattern": "Positive overall association; hypothesised stronger association under higher technological dynamism not supported. Capability order and economic context reported as moderators.",
+      "effect_estimate_policy": "Abstract pooled coefficient not adopted as a fully appraised estimate.",
+      "inspected_scope": "Publisher abstract and entire visible reference list; full methodological report unavailable through attempted routes.",
+      "costs_distribution": "Not extractable from inspected material."
+    },
+    "claim_appraisal": {
+      "association": "Qualified evidence-map statement about what the review reports.",
+      "causality": "Underlying identification and chronology cannot be assessed from the abstract; pooled association does not establish an intervention effect.",
+      "meta_analysis": "Study dependence, extraction, publication bias, construct heterogeneity and outcome overlap remain unappraised.",
+      "precision": "No numerical synthesis contribution assigned."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Underlying capability and criterion items not inspected."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Preparation seed P01.",
+      "dependencies": "Underlying studies may overlap other dynamic-capability records here; no independent vote or sample sum added. Exact overlap unresolved."
+    },
+    "permitted_claim": "The accessible abstract reports a positive aggregate association alongside an unsupported technological-dynamism moderation hypothesis.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Supports testing context and specified capability mechanisms, while withholding a general OI effect size, universal dynamism rule or claim of added OIBOK information."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-P01",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-P02",
+    "bibliographic_record_id": "MECH-P02-B",
+    "report_version_id": "MECH-P02-VOR",
+    "study_id": "MECH-P02-STUDY",
+    "sample_id": "MECH-P02-SAMPLE",
+    "analysis_id": "MECH-P02-ANALYSIS",
+    "title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+    "authors": [
+      "William J. Wales",
+      "Vinit Parida",
+      "Pankaj C. Patel"
+    ],
+    "year": 2013,
+    "doi": "10.1002/smj.2026",
+    "primary_url": "https://doi.org/10.1002/smj.2026",
+    "stream": "B",
+    "retrieval_route": [
+      "P02",
+      "K-P02"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Declared seed and directly disconfirming nonlinearity.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn346778895view0",
+      "turn558444258view0"
+    ],
+    "extraction": {
+      "design": "Observational SME study with three prospective secondary growth measures.",
+      "sample": "285 technology-oriented SMEs. Country, recruitment denominator and exact windows not verified.",
+      "exposure": "Absorptive capacity, with entrepreneurial orientation as moderator.",
+      "outcomes": "Firm growth measures; not interchangeable with all organisational performance.",
+      "author_reported_pattern": "Inverted-U capacity/growth association and moderation by entrepreneurial orientation.",
+      "inspected_scope": "Publisher and institutional abstracts/metadata; publisher references. Detailed models and uncertainty unavailable.",
+      "costs_distribution": "Not separately verified."
+    },
+    "claim_appraisal": {
+      "association": "Retain the reported nonlinear pattern as a boundary lead.",
+      "timing": "Prospective secondary outcomes are useful, but baseline adjustment, attrition, turning-point support and functional-form checks cannot be appraised.",
+      "causality": "No causal optimum or prescription to reduce capability follows from this abstract.",
+      "precision": "No turning point, coefficient or marginal benefit inferred."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Exact capacity items and growth operationalisation not inspected."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "P02 seed; earlier OIBOK reading does not constitute replication.",
+      "dependencies": "Potential overlap with other Wales/Parida/Patel SME reports needs sample-level checking."
+    },
+    "permitted_claim": "This study reports a non-monotonic capacity/growth relationship in a bounded SME setting.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Include diminishing returns and contextual fit as candidate alternatives to a more-capability-is-always-better assumption."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-P02",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-P03",
+    "bibliographic_record_id": "MECH-P03-B",
+    "report_version_id": "MECH-P03-VOR",
+    "study_id": "MECH-P03-STUDY",
+    "sample_id": "MECH-P03-SAMPLE",
+    "analysis_id": "MECH-P03-ANALYSIS",
+    "title": "A Relational Model of How High-Performance Work Systems Work",
+    "authors": [
+      "Jody Hoffer Gittell",
+      "Rob Seidner",
+      "Julian Wimbush"
+    ],
+    "year": 2010,
+    "doi": "10.1287/orsc.1090.0446",
+    "primary_url": "https://doi.org/10.1287/orsc.1090.0446",
+    "stream": "B",
+    "retrieval_route": [
+      "P03",
+      "K-P03"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Declared coordination seed and multi-level inference boundary.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn346778895view1",
+      "turn888691578view0",
+      "turn152764491search0"
+    ],
+    "extraction": {
+      "design": "Observational hospital study of work systems, relational coordination and performance.",
+      "sample": "Nine hospitals; patient/staff denominators and clustering details not verified.",
+      "exposure": "Work practices and relational coordination.",
+      "outcomes": "Quality and efficiency of patient care. Exact metrics, time windows and outcome sources unavailable.",
+      "author_reported_pattern": "Coordination statistically mediates the work-practices/performance association.",
+      "inspected_scope": "Publisher/institutional abstract and bibliographic records; full methods not available.",
+      "costs_distribution": "Not extractable."
+    },
+    "claim_appraisal": {
+      "level": "Nine hospital contexts cannot be replaced by patient counts as independent organisational replications.",
+      "mechanism": "Statistical mediation is compatible with the proposed pathway, but temporal ordering, confounding and item independence remain unresolved.",
+      "causality": "No effect of installing relational coordination established by inspected evidence.",
+      "transfer": "Healthcare interdependence is a specific setting."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Full coordination and performance instruments not inspected."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "P03 seed.",
+      "dependencies": "2008 AOM conference report, DOI 10.5465/ambpp.2008.33622315, appears a companion. Gittell 2002 nine-hospital coordination report is a possible overlapping cohort. Neither counted independently pending verification."
+    },
+    "permitted_claim": "The abstract reports a quality/efficiency association consistent with a coordination pathway in nine hospitals.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Provides a comparator for the Mobilise/coordination pathway and highlights patient-level outcomes, while leaving organisational causal attribution open."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-P03",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-P05",
+    "bibliographic_record_id": "MECH-P05-B",
+    "report_version_id": "MECH-P05-VOR",
+    "study_id": "MECH-P05-STUDY",
+    "sample_id": "MECH-P05-SAMPLE",
+    "analysis_id": "MECH-P05-ANALYSIS",
+    "title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+    "authors": [
+      "Bowen Lou",
+      "Florian Bauer",
+      "Codou Samba",
+      "Neil Shepherd"
+    ],
+    "year": 2025,
+    "doi": "10.1111/joms.13074",
+    "primary_url": "https://doi.org/10.1111/joms.13074",
+    "stream": "B",
+    "retrieval_route": [
+      "Q08",
+      "P05"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Declared seed; prior RI03 reuse, mixed mediation and firm-level archival criterion.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn861619065view1",
+      "turn115189705view0",
+      "turn115189705view1",
+      "turn115189705view2",
+      "turn216303662view3"
+    ],
+    "extraction": {
+      "design": "2020 retrospective key-informant survey with archival performance.",
+      "context_sample": "UK manufacturing/service acquisitions completed 2015–2018; 109 responses from 996 identified acquirers; 24 additional informants.",
+      "units": "TMT capability reported by executive; acquisition is focal episode; financial outcome at acquirer level.",
+      "exposure": "Pre-acquisition transactive memory (specialisation, credibility, coordination).",
+      "outcomes": "Perceived acquisition success and separate mean ROA over three post-acquisition years.",
+      "author_reported_pattern": "Expert-intuition indirect path supported; procedural-rationality and political-behaviour indirect paths not supported in main hypothesis decisions.",
+      "analysis": "PLS-SEM and 5,000 bootstrap resamples.",
+      "inspected_scope": "Methods, measures, results and limitations; supplement not inspected.",
+      "costs_distribution": "No separate stakeholder burden or implementation-cost estimate."
+    },
+    "claim_appraisal": {
+      "association": "Mechanism-compatible retrospective association; the two unsupported indirect paths must remain visible.",
+      "timing": "Outcome knowledge can shape recall of pre-deal capability and processes. Archival ROA does not make the capability observation prospective.",
+      "selection": "Approximately 11% response, deal completion and restricted acquirer size create selection concerns.",
+      "measurement": "Shared informant for perceived constructs; small corroborating subset. Harman/latent-factor checks do not prove absence of method bias.",
+      "causality_prediction": "Mediation and in-sample explained variance do not identify causal effects or held-out predictive improvement."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Published construct descriptions distinguish capability and ROA, but full item bank and all perceived-criterion overlap not inspected. ROA is a separate accounting source."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Reused RI03 M054; the online 2024 and issue 2025 article are one report.",
+      "dependencies": "One acquisition survey sample, multiple mediators and outcomes; no independent replication count."
+    },
+    "permitted_claim": "The observed pathway through expert intuition is compatible with this sample; general rationality/politics mediation is not established.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Use TMS as an established comparator for Know/Choose. Test whether decision-level mechanisms carry through to independently timed acquisition and wider outcomes."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-P05",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-WIL",
+    "bibliographic_record_id": "MECH-WIL-B",
+    "report_version_id": "MECH-WIL-VOR",
+    "study_id": "MECH-WIL-STUDY",
+    "sample_id": "MECH-WIL-SAMPLE",
+    "analysis_id": "MECH-WIL-ANALYSIS",
+    "title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism",
+    "authors": [
+      "Hendrik Wilhelm",
+      "Maren Schlömer",
+      "Indre Maurer"
+    ],
+    "year": 2015,
+    "doi": "10.1111/1467-8551.12085",
+    "primary_url": "https://doi.org/10.1111/1467-8551.12085",
+    "stream": "B",
+    "retrieval_route": [
+      "Q06"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Core study with direct cost criteria and null/weak conditional findings.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn861619065view2",
+      "turn653399851view2",
+      "turn115189705view3",
+      "turn505717792view4",
+      "turn653399851view3",
+      "turn115189705view4"
+    ],
+    "extraction": {
+      "design": "2010 retrospective purchasing-head survey.",
+      "context_sample": "200 German manufacturing SMEs, from 5,152 invited; 120 engineering and 80 rubber/plastics/paper firms.",
+      "timing": "Capability activities recalled for 2005; annual outcome changes recalled across 2005–2009.",
+      "exposure": "Sensing, learning and reconfiguring activity frequency/time.",
+      "outcomes": "Purchasing delivery quality/quantity; efficiency operationalised as percentage-change differences against functional or ad-hoc costs, not a measured output/input ratio.",
+      "author_reported_pattern": "Effectiveness association in both industry groups. Low-dynamism efficiency paths nonsignificant; high-dynamism adaptive-efficiency path significant, functional-efficiency path p=.06.",
+      "inspected_scope": "Methods, measures, results, limitations.",
+      "costs_distribution": "Functional and adaptive cost ratings included; not monetised stakeholder distribution."
+    },
+    "claim_appraisal": {
+      "association": "Retrospective associations support a conditional operational mechanism.",
+      "causality": "Recall, common informant, roughly 4% completion and nonrandom industry classification limit attribution.",
+      "precision": "The p=.06 functional result is weaker than a conventional .05 finding despite the authors describing overall hypotheses as supported.",
+      "measurement": "Derived efficiency endpoints reuse effectiveness content and are not independent corroborating outcomes. Mean substitution and industry dichotomisation add limitations.",
+      "scale": "Do not export the difference score as a general efficiency ratio."
+    },
+    "capability_criterion_overlap": {
+      "status": "absent_on_inspected_construct_descriptions",
+      "basis": "Activity/time predictors differ from delivery/cost outcomes; shared retrospective source remains. Full reproduced instrument is not supplied."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Authors state data also used in Schlömer et al. 2013; one sample and overlapping outcome components."
+    },
+    "permitted_claim": "Capability activity is associated with operational effectiveness; evidence for efficiency depends on context and criterion.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Separate useful output, costs and context. More activity cannot be equated with an independently observed improvement or a universal efficiency gain."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-WIL",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-ARG",
+    "bibliographic_record_id": "MECH-ARG-B",
+    "report_version_id": "MECH-ARG-VOR",
+    "study_id": "MECH-ARG-STUDY",
+    "sample_id": "MECH-ARG-SAMPLE",
+    "analysis_id": "MECH-ARG-ANALYSIS",
+    "title": "The Persistence and Transfer of Learning in Industrial Settings",
+    "authors": [
+      "Linda Argote",
+      "Sara L. Beckman",
+      "Dennis Epple"
+    ],
+    "year": 1990,
+    "doi": "10.1287/mnsc.36.2.140",
+    "primary_url": "https://doi.org/10.1287/mnsc.36.2.140",
+    "stream": "B",
+    "retrieval_route": [
+      "Q07"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Longitudinal archival counterexample to automatic persistence and transfer.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn307480115view0",
+      "turn505717792view0"
+    ],
+    "extraction": {
+      "design": "Archival production-function learning models.",
+      "context_sample": "World War II Liberty-ship production; 13 of 16 yards with complete variables.",
+      "units": "Monthly yard production, labour, capital and workforce movement; organisations are shipyards.",
+      "exposure": "Knowledge stock inferred from depreciating prior production.",
+      "outcomes": "Productivity relationships using output and labour hours.",
+      "author_reported_pattern": "Experience depreciates; some transfer to new yards, limited continuing cross-yard transfer.",
+      "analysis": "Controls include yard/calendar effects, capital and turnover; serial-correlation and temporal-aggregation checks inspected.",
+      "inspected_scope": "Original-paper institutional reprint, methods and results in first approximately nine pages; publisher metadata.",
+      "costs_distribution": "Labour/capital inputs, not broader wartime social costs."
+    },
+    "claim_appraisal": {
+      "persistence": "Evidence challenges automatic retention and transfer of production learning.",
+      "measurement": "Knowledge is model-inferred from production history; it is not an independently observed OI capability.",
+      "causality": "Historical production models rely on specification and archival controls; no experimental learning intervention.",
+      "transfer": "Wartime standardised manufacturing cannot supply a universal decay rate for modern organisations.",
+      "precision": "No decay parameter or uncertain OCR interval exported."
+    },
+    "capability_criterion_overlap": {
+      "status": "present_for_independent_capability_validation",
+      "basis": "The learning exposure is inferred from the same production history family used to model performance, rather than directly observed capability. This does not invalidate its narrower learning-curve use."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Reanalyses historical shipyard data used by Rapping (1965); multiple models are not independent studies."
+    },
+    "permitted_claim": "Persistence and transfer require observation; accumulated experience need not remain fully productive.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Evaluate Learn with repeated later results and transfer to specified units, rather than assuming recorded experience remains usable."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-ARG",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-PU",
+    "bibliographic_record_id": "MECH-PU-B",
+    "report_version_id": "MECH-PU-VOR",
+    "study_id": "MECH-PU-STUDY",
+    "sample_id": "MECH-PU-SAMPLE",
+    "analysis_id": "MECH-PU-ANALYSIS",
+    "title": "Is absorptive capacity the panacea for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism",
+    "authors": [
+      "Kun Pu",
+      "Wei Liu"
+    ],
+    "year": 2023,
+    "doi": "10.1371/journal.pone.0282321",
+    "primary_url": "https://doi.org/10.1371/journal.pone.0282321",
+    "stream": "B",
+    "retrieval_route": [
+      "Q05"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Core accessible synthesis with important design-dependent and null moderator findings.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn861619065view3",
+      "turn216303662view2",
+      "turn568314817view0"
+    ],
+    "extraction": {
+      "design": "Meta-analysis, searches 1990–2021.",
+      "sample": "58 studies/effect sizes, reported 13,783 observations. Independence of underlying samples not separately verified.",
+      "exposure": "R&D-based versus process-scale absorptive capacity.",
+      "outcomes": "Financial/operational outcomes grouped by subjective/objective source.",
+      "author_reported_pattern": "Positive associations; weaker estimates for objective than subjective criteria and panel than cross-sectional data; no significant high-tech/non-high-tech difference.",
+      "analysis": "Reliability correction, random-effects heterogeneity, subgroup/meta-regression and funnel/Egger/fail-safe checks.",
+      "inspected_scope": "Search, coding, analysis procedures and main results. Included-study/data supplements not audited.",
+      "costs_distribution": "No independently pooled net cost or distribution estimate."
+    },
+    "claim_appraisal": {
+      "association": "Useful warning that source and design alter apparent relationship strength.",
+      "meta_analysis": "Regression/path coefficients are eligible, but conversions, dependence handling and the full study ledger require audit before adopting pooled magnitudes. Heterogeneity is substantial.",
+      "causality": "Between-study moderator differences do not prove the mechanisms offered to explain them.",
+      "publication_bias": "A nonsignificant Egger test and fail-safe count do not demonstrate that publication bias is absent.",
+      "precision": "No pooled or subgroup coefficient adopted as an OIBOK estimate."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Primary-study items and heterogeneous performance criteria not inspected."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Potential overlap with other ACAP reviews and primary studies unresolved; do not sum study or organisation counts across reviews."
+    },
+    "permitted_claim": "This review reports associations that vary by measurement and design, with an unsupported industry contrast.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Treat measurement independence, chronology and context as evidence requirements, not merely labels applied to the same survey."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-PU",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-BAUM",
+    "bibliographic_record_id": "MECH-BAUM-B",
+    "report_version_id": "MECH-BAUM-VOR",
+    "study_id": "MECH-BAUM-STUDY",
+    "sample_id": "MECH-BAUM-SAMPLE",
+    "analysis_id": "MECH-BAUM-ANALYSIS",
+    "title": "Strategic decision speed and firm performance",
+    "authors": [
+      "J. Robert Baum",
+      "Stefan Wally"
+    ],
+    "year": 2003,
+    "doi": "10.1002/smj.343",
+    "primary_url": "https://doi.org/10.1002/smj.343",
+    "stream": "B",
+    "retrieval_route": [
+      "Q10"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Core prospective decision-to-firm outcome lead.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn971555610search3",
+      "turn594656432search1"
+    ],
+    "extraction": {
+      "design": "Four-year prospective firm study, 1996–2000.",
+      "sample": "318 CEOs/firms reported in indexed publisher abstract.",
+      "exposure": "Strategic decision speed.",
+      "outcomes": "Growth and profitability.",
+      "author_reported_pattern": "Positive prospective associations.",
+      "inspected_scope": "Indexed publisher abstract; two primary open attempts failed. Detailed measurement, attrition and models unavailable.",
+      "costs_distribution": "Not extractable."
+    },
+    "claim_appraisal": {
+      "timing": "Prospective ordering is relevant, but held-out prediction and baseline-performance handling not verified.",
+      "causality": "Faster decisions may accompany resources, expertise or easier choices; abstract cannot establish a speed intervention effect.",
+      "measurement": "Speed is not decision effectiveness or accuracy.",
+      "precision": "No effect estimate inferred."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Items and outcome sources not inspected."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Unknown overlap with other Baum studies; no assumed independence."
+    },
+    "permitted_claim": "The report describes positive prospective speed/performance associations; detailed validity remains unresolved.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Keep decision speed as a distinct process measure and assess quality, execution and later performance separately."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-BAUM",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-FRED",
+    "bibliographic_record_id": "MECH-FRED-B",
+    "report_version_id": "MECH-FRED-VOR",
+    "study_id": "MECH-FRED-STUDY",
+    "sample_id": "MECH-FRED-SAMPLE",
+    "analysis_id": "MECH-FRED-ANALYSIS",
+    "title": "Strategic Decision Processes: Comprehensiveness and Performance in an Industry with an Unstable Environment",
+    "authors": [
+      "James W. Fredrickson",
+      "Terence R. Mitchell"
+    ],
+    "year": 1984,
+    "doi": "10.5465/255932",
+    "primary_url": "https://doi.org/10.5465/255932",
+    "stream": "B",
+    "retrieval_route": [
+      "Q10"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Directly disconfirming core result, retained despite failed full-text access.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn971555610search5"
+    ],
+    "extraction": {
+      "design": "Observational study in an unstable industry. Exact sample and timing not verified.",
+      "exposure": "Comprehensiveness of strategic decision processes.",
+      "outcomes": "Organisational performance; precise criterion unavailable.",
+      "author_reported_pattern": "Negative comprehensiveness/performance association.",
+      "inspected_scope": "Indexed primary abstract; canonical and abstract opens failed.",
+      "costs_distribution": "Not verified."
+    },
+    "claim_appraisal": {
+      "association": "Retained as a reported contrary finding, with access limits visible.",
+      "causality": "Cannot infer that deliberately reducing analysis improves results. Reverse causality, difficult decisions and environment could affect both.",
+      "precision": "No coefficient, sample denominator or general effect size reconstructed."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Full measures unavailable."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "DOI 10.2307/255932 appears as JSTOR alias; one article. Other Fredrickson settings may be distinct but not appraised here."
+    },
+    "permitted_claim": "A primary abstract reports a negative relationship in an unstable context.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Reject an unqualified more-analysis-improves-performance premise; investigate fit, costs and decision context."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-FRED",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-SCHILKE",
+    "bibliographic_record_id": "MECH-SCHILKE-B",
+    "report_version_id": "MECH-SCHILKE-VOR",
+    "study_id": "MECH-SCHILKE-STUDY",
+    "sample_id": "MECH-SCHILKE-SAMPLE",
+    "analysis_id": "MECH-SCHILKE-ANALYSIS",
+    "title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+    "authors": [
+      "Oliver Schilke"
+    ],
+    "year": 2014,
+    "doi": "10.1002/smj.2099",
+    "primary_url": "https://doi.org/10.1002/smj.2099",
+    "stream": "B",
+    "retrieval_route": [
+      "Q06",
+      "S-SCHILKE"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Material core longitudinal and nonlinear boundary study.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn281411339view1",
+      "turn191700688view0",
+      "turn518185239view0",
+      "turn267789021view0",
+      "turn267789021view1",
+      "turn880277792view1"
+    ],
+    "extraction": {
+      "design": "2006 capability survey, performance survey three years later.",
+      "sample": "1,386 eligible German R&D-alliance firms; 302 initial, 279 matched responses. Nine acquired/dissolved firms unavailable at follow-up.",
+      "units": "Firms plus business units of diversified firms; managerial informants.",
+      "exposure": "Alliance management routines; new-product-development measure operationalised through importance of innovation objectives.",
+      "outcomes": "Perceived strategic and financial advantage versus competitors; archival triangulation for 48 firms, second informants for 36.",
+      "author_reported_pattern": "Positive associations strongest at intermediate perceived dynamism.",
+      "analysis": "Nonlinear moderated regressions and supplementary specifications.",
+      "inspected_scope": "Sampling, item definitions, results, post-hoc tests and discussion.",
+      "costs_distribution": "No separately observed investment costs or stakeholder distribution."
+    },
+    "claim_appraisal": {
+      "timing": "Genuinely separated observations improve chronology but do not establish a within-unit causal change.",
+      "measurement": "Objective importance is not direct demonstrated capability; competitor-relative outcome ratings remain perceptual. Criterion triangulation correlations do not convert the main model into an objective-outcome test.",
+      "selection": "R&D-alliance participation, three sectors, initial nonresponse and loss of acquired/dissolved firms constrain transfer.",
+      "causality": "Instruments based on slack and cannibalisation willingness require exclusion assumptions not established by a nonsignificant Hausman test.",
+      "prediction": "In-sample regression fit is not held-out predictive validity."
+    },
+    "capability_criterion_overlap": {
+      "status": "absent_on_inspected_items_with_construct_caveat",
+      "basis": "Routine/objective items differ from financial/strategic outcome items; common evaluative source and ambiguous capability operationalisation remain."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval then author-hosted paper.",
+      "dependencies": "2012 AOM abstract DOI 10.5465/AMBPP.2012.14737abstract shares 279-firm design, probable companion; one sample. Possible overlap with capability-scale studies unresolved."
+    },
+    "permitted_claim": "The temporally separated survey supports a bounded nonlinear association, not a universal high-dynamism premium.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Specify behaviours directly and test context without presuming the relationship is monotonic. Keep survey chronology distinct from causal identification."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-SCHILKE",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-GIROD",
+    "bibliographic_record_id": "MECH-GIROD-B",
+    "report_version_id": "MECH-GIROD-VOR",
+    "study_id": "MECH-GIROD-STUDY",
+    "sample_id": "MECH-GIROD-SAMPLE",
+    "analysis_id": "MECH-GIROD-ANALYSIS",
+    "title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism",
+    "authors": [
+      "Stéphane J. G. Girod",
+      "Richard Whittington"
+    ],
+    "year": 2017,
+    "doi": "10.1002/smj.2543",
+    "primary_url": "https://doi.org/10.1002/smj.2543",
+    "stream": "B",
+    "retrieval_route": [
+      "Q06",
+      "S-RECONFIG"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Material longitudinal evidence of negative outcomes, reversals and endpoint disagreement.",
+    "access_class": "specified sections inspected",
+    "inspected_source_refs": [
+      "turn518185239view2",
+      "turn272621432view1",
+      "turn272621432view2",
+      "turn267789021view2",
+      "turn267789021view3",
+      "turn114537055view0"
+    ],
+    "extraction": {
+      "design": "Archival dynamic panel, 1985–2004.",
+      "sample": "Top 50 publicly listed industrial firms in 1985 US Fortune500; 13 exit following takeover.",
+      "exposure": "136 pervasive restructurings, defined by title-based structural-change threshold; 3,770 unit reconfigurations.",
+      "outcomes": "Compustat Tobin’s Q and ROA; distinct concurrent and lagged models.",
+      "author_reported_pattern": "Restructuring generally positive and reconfiguration negative, with timing/significance differences. Under dynamism, restructuring becomes negative. Reconfiguration moderation supported for ROA, not Q.",
+      "analysis": "System GMM, lagged performance, controls, year effects, collapsed instruments, threshold/portfolio sensitivity.",
+      "inspected_scope": "Methods, model description, main findings, robustness and limitations.",
+      "costs_distribution": "Costs and benefits not separately observed."
+    },
+    "claim_appraisal": {
+      "association": "Stronger temporal/control design than one-wave perceptions, yet model-dependent observational associations.",
+      "causality": "GMM is conditional on instruments and moment restrictions; it is not itself an exogenous intervention. Exit and concurrent strategy changes need consideration.",
+      "multiplicity": "Long lag selection, marginal Q effects and threshold sensitivity weaken universal sign-reversal claims.",
+      "measurement": "Observed events are distinct from accounting outcomes; event frequency still does not directly measure an enduring capacity.",
+      "mechanism": "Disruption/cost explanations remain plausible interpretations without separately measured cost and benefit paths."
+    },
+    "capability_criterion_overlap": {
+      "status": "absent_on_inspected_definitions",
+      "basis": "Reorganisation events and separate financial endpoints differ; industry and strategy may affect both."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core ORA lead; publisher full report subsequently inspected.",
+      "dependencies": "2012 conference abstract and related Girod/Whittington organisational-change work may share events. Multiple outcomes/lags are one panel, not replications."
+    },
+    "permitted_claim": "Reorganisation form, environment, timing and criterion alter the observed relationship; ROA and market-value findings do not fully agree.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Adaptation can disrupt valuable routines. Specify the change, delayed consequences and outcome domain before claiming organisational improvement."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-GIROD",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-RINGOV",
+    "bibliographic_record_id": "MECH-RINGOV-B",
+    "report_version_id": "MECH-RINGOV-VOR",
+    "study_id": "MECH-RINGOV-STUDY",
+    "sample_id": "MECH-RINGOV-SAMPLE",
+    "analysis_id": "MECH-RINGOV-ANALYSIS",
+    "title": "Dynamic capabilities and firm performance",
+    "authors": [
+      "Dimo Ringov"
+    ],
+    "year": 2017,
+    "doi": "10.1016/j.lrp.2017.02.005",
+    "primary_url": "https://doi.org/10.1016/j.lrp.2017.02.005",
+    "stream": "B",
+    "retrieval_route": [
+      "Q06",
+      "S-DCMF"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Core archival-panel result with potentially negative contribution.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn310395930search0",
+      "turn191700688view4"
+    ],
+    "extraction": {
+      "design": "Fixed-effects mutual-fund panel reported in indexed publisher sections.",
+      "context": "US equity mutual funds, 1999–2009. Exact fund count not verified.",
+      "exposure": "Codified dynamic capabilities, dynamism exposure and asset-base complexity.",
+      "outcomes": "Fund performance, exact return definition not inspected.",
+      "author_reported_pattern": "Contribution declines with environmental dynamism; sign and magnitude depend on exposure and complexity.",
+      "inspected_scope": "Publisher indexed abstract/section excerpts and institutional record; publisher open failed; no full methods.",
+      "costs_distribution": "Not extractable."
+    },
+    "claim_appraisal": {
+      "association": "Retain contingent negative possibilities without estimating their magnitude.",
+      "level": "A fund is a bounded entity; extrapolation to an entire financial firm or another sector requires justification.",
+      "causality": "Fixed effects can address stable heterogeneity, but time-varying confounding and measurement validity cannot be assessed here."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Operational definitions unavailable."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Earlier mutual-fund work by Ringov (2003–2007 window) may overlap; no independent corroboration claimed."
+    },
+    "permitted_claim": "Institutional/publisher abstracts report context-dependent direction, not universally positive capability value.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Treat codification as a specific arrangement with context-dependent usefulness, rather than a general OI maturity indicator."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-RINGOV",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-DIMILIA",
+    "bibliographic_record_id": "MECH-DIMILIA-B",
+    "report_version_id": "MECH-DIMILIA-VOR",
+    "study_id": "MECH-DIMILIA-STUDY",
+    "sample_id": "MECH-DIMILIA-SAMPLE",
+    "analysis_id": "MECH-DIMILIA-ANALYSIS",
+    "title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+    "authors": [
+      "Lee Di Milia",
+      "Kamal Birdi"
+    ],
+    "year": 2010,
+    "doi": "10.1002/job.623",
+    "primary_url": "https://doi.org/10.1002/job.623",
+    "stream": "B",
+    "retrieval_route": [
+      "Q07",
+      "S-LEARNING"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Material core longitudinal/level evidence with null main effects.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn750920988search0",
+      "turn750920988search1"
+    ],
+    "extraction": {
+      "design": "Australian observational study with retrospective survey and three yearly financial observations.",
+      "sample": "Sample denominator not verified.",
+      "exposure": "Individual, team and organisational learning practices.",
+      "outcomes": "Subjective change against three years earlier; averaged sales/employee index from three yearly observations.",
+      "author_reported_pattern": "Organisational-level practices positive; individual/team main effects and three-way interaction not found. Team/individual interaction reported.",
+      "inspected_scope": "Indexed publisher abstract; two open attempts failed.",
+      "costs_distribution": "Not extractable."
+    },
+    "claim_appraisal": {
+      "timing": "Repeated outcomes alone do not establish that practices were observed before all outcome periods. Exact calendar order remains unresolved.",
+      "level": "Labels referring to three levels do not themselves prove cross-level causal composition.",
+      "measurement": "Sales per employee is a productivity proxy and can move with prices, product mix or employment.",
+      "precision": "No coefficients or general absence of effects inferred from reported nonsignificance."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Detailed learning items unavailable; archival outcome distinct by description."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Other Di Milia/Birdi organisational datasets may overlap; unknown."
+    },
+    "permitted_claim": "The abstract reports selective level-specific associations, rather than benefit from every learning level.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Observe how individual and team changes reach organisational routines and results; aggregation must be demonstrated."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-DIMILIA",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  },
+  {
+    "record_id": "MECH-OH",
+    "bibliographic_record_id": "MECH-OH-B",
+    "report_version_id": "MECH-OH-VOR",
+    "study_id": "MECH-OH-STUDY",
+    "sample_id": "MECH-OH-SAMPLE",
+    "analysis_id": "MECH-OH-ANALYSIS",
+    "title": "Longitudinal autoregressive cross-lagged model of training investment, organisational learning and performance",
+    "authors": [
+      "Seokyoung Oh",
+      "Sewha Kim"
+    ],
+    "year": 2026,
+    "doi": "10.1108/TLO-06-2025-0145",
+    "primary_url": "https://doi.org/10.1108/TLO-06-2025-0145",
+    "stream": "B",
+    "retrieval_route": [
+      "Q07"
+    ],
+    "disposition": "included_claim_bounded",
+    "priority_reason": "Recent core longitudinal study with mixed investment pathway.",
+    "access_class": "abstract only",
+    "inspected_source_refs": [
+      "turn281411339view4"
+    ],
+    "extraction": {
+      "design": "Multilevel autoregressive cross-lagged analysis of cohort data.",
+      "sample": "368 Korean firms, 2020–2023.",
+      "exposure": "Training/development investment and learning activities.",
+      "outcomes": "ROA and innovation performance.",
+      "author_reported_pattern": "Positive learning/performance paths; training-investment links with learning and performance inconsistent.",
+      "inspected_scope": "Publisher-hosted structured abstract via ScienceDirect; DOI publisher route failed. Full model not inspected.",
+      "costs_distribution": "Investment is included; net benefit/distribution not verified."
+    },
+    "claim_appraisal": {
+      "timing": "Longitudinal design matters, but the abstract does not establish separation of within-firm change from stable between-firm differences.",
+      "causality": "Cross-lagged paths need confounding, measurement and model assessment before causal interpretation.",
+      "context": "COVID-period Korean firms may differ from other settings.",
+      "precision": "No path coefficient or mediation effect reconstructed."
+    },
+    "capability_criterion_overlap": {
+      "status": "unresolved",
+      "basis": "Observed-variable operationalisations not available; authors themselves flag measurement limitations."
+    },
+    "study_sample_lineage": {
+      "prior_exposure": "Core retrieval.",
+      "dependencies": "Cohort overlap with other Korean firm studies unresolved."
+    },
+    "permitted_claim": "The structured abstract reports positive learning paths alongside inconsistent investment paths.",
+    "oibok_transfer": {
+      "status": "review interpretation, not a source finding or OIBOK validation",
+      "interpretation": "Investment does not guarantee effective learning; record enactment and later results separately."
+    },
+    "correction_replication_validation_check": {
+      "event_id": "MECH-N-OH",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "independent_human_review": false
+  }
+]

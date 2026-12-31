@@ -1,0 +1,26 @@
+[
+  {
+    "amendment_id": "RI04-A01",
+    "date": "2026-12-28",
+    "timestamp_utc": "2026-12-28 09:00:38 UTC",
+    "actor": "AI-assisted reviewer",
+    "stage": "After the 24 fixed core searches; during citation-list access, before completing the first citation generation",
+    "original_rule": "One backward and forward citation generation from M01, M02, P01, P02, P03, P04 and L02; at 200 new linked candidates preserve the unprocessed queue and complete the generation or adopt a dated coverage amendment.",
+    "new_rule": "Complete title-level screening of all bibliographic references actually exposed in the accessible backward list of each of the seven seeds. For forward citation discovery, retain up to 20 distinct citing records actually exposed by the first usable named citation-list provider for each seed, in that provider's returned order. Preserve exposed out-of-cap records in a deferred queue and record advertised but unenumerated totals separately. If no citing-record list is actually accessible, use the protocol's one exact-title fallback and label it as search discovery, not a citation census. No second generation is added.",
+    "rationale": "A P04 provider advertises 698 citing records and other seeds expose long lists or unavailable citing lists. This fixes an executable initial forward-coverage boundary without selecting by favourable results or full-text convenience. It is a partial citation generation and restricts coverage; it does not establish saturation or exhaustiveness.",
+    "evidence_already_seen": "All 24 fixed queries; preparation seeds; early primary inspections, including individual versus organisation-level differences, null/conditional findings, and P04/P01 citation-list access and sizes. No statistical effect synthesis has been performed.",
+    "affected_seeds": [
+      "M01",
+      "M02",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "L02"
+    ],
+    "inference_limits": "A complete bounded core search and amended citation pass can support a critical review of retrieved evidence. Unexposed or deferred citations remain unresolved coverage; no absence-of-evidence claim extends beyond these routes.",
+    "user_approval_required": false,
+    "approval_basis": "Routine protocol amendment within the already authorised RI-04 review; no external publication, contact or data collection.",
+    "independent_human_review": false
+  }
+]

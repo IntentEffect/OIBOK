@@ -1,0 +1,1316 @@
+[
+  {
+    "event_id": "I-Q11",
+    "query_id": "Q11",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:11 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"management practices\" (\"firm performance\" OR productivity) (experiment OR randomized OR randomised)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 10,
+    "exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "distinct_exposed_urls": 10,
+    "retained_distinct_urls": 10,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q11.json"
+  },
+  {
+    "event_id": "I-Q12",
+    "query_id": "Q12",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:16 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational resilience\" OR \"organisational resilience\" OR \"adaptive capacity\") (performance OR recovery) (longitudinal OR \"panel data\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 10,
+    "exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "distinct_exposed_urls": 10,
+    "retained_distinct_urls": 10,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q12.json"
+  },
+  {
+    "event_id": "I-Q18",
+    "query_id": "Q18",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:20 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "(\"organizational capability\" OR \"management practices\" OR \"organizational learning\") performance (costs OR workload OR harms OR \"unintended consequences\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 12,
+    "exposed_url_occurrences": 12,
+    "distinct_search_exposed_urls": 12,
+    "distinct_exposed_urls": 12,
+    "retained_distinct_urls": 12,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q18.json"
+  },
+  {
+    "event_id": "I-Q22",
+    "query_id": "Q22",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:24 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "(\"dynamic capabilities\" OR \"organizational learning\" OR \"knowledge management\") performance (\"negative effect\" OR \"null findings\" OR \"inverted U\" OR \"mixed results\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 12,
+    "exposed_url_occurrences": 12,
+    "distinct_search_exposed_urls": 12,
+    "distinct_exposed_urls": 12,
+    "retained_distinct_urls": 12,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q22.json"
+  },
+  {
+    "event_id": "I-Q23",
+    "query_id": "Q23",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:28 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "(\"artificial intelligence\" OR \"AI adoption\") (\"firm performance\" OR \"organizational performance\") (longitudinal OR experiment OR costs)"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 13,
+    "exposed_url_occurrences": 13,
+    "distinct_search_exposed_urls": 13,
+    "distinct_exposed_urls": 13,
+    "retained_distinct_urls": 13,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q23.json"
+  },
+  {
+    "event_id": "I-Q24",
+    "query_id": "Q24",
+    "phase": "core",
+    "timestamp_utc": "2026-12-28 08:58:34 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "(\"AI adoption\" OR \"AI assistance\" OR automation) (organization OR organisation OR firm) (deskilling OR dependence OR \"distributional effects\" OR \"long term\")"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 10,
+    "exposed_url_occurrences": 10,
+    "distinct_search_exposed_urls": 10,
+    "distinct_exposed_urls": 10,
+    "retained_distinct_urls": 10,
+    "deferred_outside_core_cap": 0,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-Q24.json"
+  },
+  {
+    "event_id": "I-O01",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "timestamp_utc": "2026-12-28 08:59:03 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://academic.oup.com/qje/article/128/1/1/1838606"
+        },
+        {
+          "ref_id": "https://www.nber.org/papers/w16658"
+        },
+        {
+          "ref_id": "https://cepr.org/voxeu/columns/detecting-potentially-harmful-workplace-practice"
+        },
+        {
+          "ref_id": "https://dais.ca/reports/waiting-for-takeoff/"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn831997214view1",
+        "failed_operation": "open({\"ref_id\":\"https://www.nber.org/papers/w16658\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O01.json"
+  },
+  {
+    "event_id": "I-O02",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "timestamp_utc": "2026-12-28 08:59:07 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8631567/"
+        },
+        {
+          "ref_id": "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-27.pdf"
+        },
+        {
+          "ref_id": "https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343"
+        },
+        {
+          "ref_id": "https://onlinelibrary.wiley.com/doi/full/10.1002/smj.429"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn936020072view3",
+        "failed_operation": "open({\"ref_id\":\"https://onlinelibrary.wiley.com/doi/full/10.1002/smj.429\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O02.json"
+  },
+  {
+    "event_id": "I-C01",
+    "query_id": null,
+    "phase": "citation_following_P04",
+    "timestamp_utc": "2026-12-28 08:59:27 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"Does Management Matter? Evidence from India\""
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Does+Management+Matter%22"
+        },
+        {
+          "ref_id": "https://ideas.repec.org/a/oup/qjecon/v128y2013i1p1-51.html"
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn831997214view2",
+          "id": 46
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn220955180view0",
+        "failed_operation": "open({\"ref_id\":\"https://pubmed.ncbi.nlm.nih.gov/?term=%22Does+Management+Matter%22\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 1,
+    "search_exposed_url_occurrences": 7,
+    "exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "distinct_exposed_urls": 7,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "single query",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-C01.json"
+  },
+  {
+    "event_id": "I-S01",
+    "query_id": null,
+    "phase": "fulltext_retrieval",
+    "timestamp_utc": "2026-12-28 08:59:38 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1093/qje/qjs044\" pdf"
+        },
+        {
+          "q": "\"Is This Really Kneaded\" pdf"
+        },
+        {
+          "q": "\"Measuring organizational resilience as a performance outcome\""
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 3,
+    "search_exposed_url_occurrences": 8,
+    "exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "distinct_exposed_urls": 8,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-S01.json"
+  },
+  {
+    "event_id": "I-O03",
+    "query_id": null,
+    "phase": "fulltext_and_citation_retrieval",
+    "timestamp_utc": "2026-12-28 08:59:50 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf"
+        },
+        {
+          "ref_id": "https://www.rfberlin.com/wp-content/uploads/2026/03/26065.pdf"
+        },
+        {
+          "ref_id": "https://link.springer.com/article/10.1007/s41469-021-00107-1"
+        },
+        {
+          "ref_id": "https://econpapers.repec.org/article/oupqjecon/v_3a128_3ay_3a2013_3ai_3a1_3ap_3a1-51.htm"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn241760397view2",
+        "failed_operation": "open({\"ref_id\":\"https://link.springer.com/article/10.1007/s41469-021-00107-1\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O03.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-1",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:00:08.200341+00:00",
+    "args": {
+      "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/541%20Management%20in%20India%20QJE.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "retrieved",
+    "result_metadata": {
+      "event_id": "I-LOCAL-bloom2013",
+      "phase": "fulltext_local_retrieval",
+      "status": "retrieved",
+      "bytes": 1067635,
+      "pages": 51
+    },
+    "raw_log_internal_only": "raw/local-retrievals.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-2",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:00:08.201873+00:00",
+    "args": {
+      "url": "https://www.rfberlin.com/wp-content/uploads/2026/03/26065.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "retrieved",
+    "result_metadata": {
+      "event_id": "I-LOCAL-friebel2026",
+      "phase": "fulltext_local_retrieval",
+      "status": "retrieved",
+      "bytes": 2864848,
+      "pages": 99
+    },
+    "raw_log_internal_only": "raw/local-retrievals.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-3",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:00:08.202783+00:00",
+    "args": {
+      "url": "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-27.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "retrieved",
+    "result_metadata": {
+      "event_id": "I-LOCAL-census2025",
+      "phase": "fulltext_local_retrieval",
+      "status": "retrieved",
+      "bytes": 542834,
+      "pages": 56
+    },
+    "raw_log_internal_only": "raw/local-retrievals.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-4",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:00:08.203596+00:00",
+    "args": {
+      "url": "https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "retrieved",
+    "result_metadata": {
+      "event_id": "I-LOCAL-kim2026",
+      "phase": "fulltext_local_retrieval",
+      "status": "retrieved",
+      "bytes": 3097456,
+      "pages": 67
+    },
+    "raw_log_internal_only": "raw/local-retrievals.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-C02",
+    "query_id": null,
+    "phase": "citation_and_methods_inspection",
+    "timestamp_utc": "2026-12-28 09:00:20 UTC",
+    "args": {
+      "click": [
+        {
+          "ref_id": "turn241760397view3",
+          "id": 22
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn831997214view3",
+          "lineno": 215
+        },
+        {
+          "ref_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8631567/pdf/"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-C02.json"
+  },
+  {
+    "event_id": "I-C03",
+    "query_id": null,
+    "phase": "P04_forward_list",
+    "timestamp_utc": "2026-12-28 09:00:25 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "turn756403289view2",
+          "lineno": 0
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-C03.json"
+  },
+  {
+    "event_id": "I-S02",
+    "query_id": null,
+    "phase": "targeted_primary_and_workflow_retrieval",
+    "timestamp_utc": "2026-12-28 09:01:26 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"When using knowledge can hurt performance\" Haas Hansen"
+        },
+        {
+          "q": "\"Capability erosion dynamics\" Rahmandad Repenning"
+        },
+        {
+          "q": "\"Generative AI at Work\" 2025 Quarterly Journal Economics"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 3,
+    "search_exposed_url_occurrences": 7,
+    "exposed_url_occurrences": 7,
+    "distinct_search_exposed_urls": 7,
+    "distinct_exposed_urls": 7,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-S02.json"
+  },
+  {
+    "event_id": "I-O04",
+    "query_id": null,
+    "phase": "report_retrieval",
+    "timestamp_utc": "2026-12-28 09:01:51 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://ecommons.cornell.edu/entities/publication/1e665fe8-ff36-433e-ad02-4500a4aa3958"
+        },
+        {
+          "ref_id": "https://mitsloan.mit.edu/shared/ods/documents?PublicationDocumentID=4096"
+        },
+        {
+          "ref_id": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"
+        },
+        {
+          "ref_id": "https://www.mdpi.com/2071-1050/18/4/1731"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O04.json"
+  },
+  {
+    "event_id": "I-O05",
+    "query_id": null,
+    "phase": "primary_fulltext_access",
+    "timestamp_utc": "2026-12-28 09:04:45 UTC",
+    "args": {
+      "click": [
+        {
+          "ref_id": "turn198455793view0",
+          "id": 1
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://academic.oup.com/qje/article/140/2/889/7990658"
+        },
+        {
+          "ref_id": "https://www.mdpi.com/2071-1050/18/4/1731",
+          "lineno": 340
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn833250463view2",
+        "failed_operation": "click({\"ref_id\":\"turn198455793view0\",\"id\":1}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O05.json"
+  },
+  {
+    "event_id": "I-V01",
+    "query_id": null,
+    "phase": "targeted_correction_replication_checks",
+    "timestamp_utc": "2026-12-28 09:04:49 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"Does Management Matter? Evidence from India\" correction retraction replication validation"
+        },
+        {
+          "q": "\"Is This Really Kneaded\" correction retraction replication validation"
+        },
+        {
+          "q": "\"When Using Knowledge Can Hurt Performance\" correction retraction replication validation"
+        },
+        {
+          "q": "\"Capability Erosion Dynamics\" correction retraction replication validation"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 4,
+    "search_exposed_url_occurrences": 8,
+    "exposed_url_occurrences": 8,
+    "distinct_search_exposed_urls": 8,
+    "distinct_exposed_urls": 8,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-V01.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-02-1",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:04:57.348229+00:00",
+    "args": {
+      "url": "https://ecommons.cornell.edu/bitstreams/d8769843-f755-424c-a859-f90979591244/download",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "failed",
+    "result_metadata": {
+      "name": "haas2005",
+      "status": "failed",
+      "error": "HTTP Error 405: Method Not Allowed"
+    },
+    "raw_log_internal_only": "raw/local-retrievals-02.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-V02",
+    "query_id": null,
+    "phase": "targeted_correction_replication_checks",
+    "timestamp_utc": "2026-12-28 09:05:02 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"Mapping AI into Production\" correction retraction replication validation"
+        },
+        {
+          "q": "\"Rise of Industrial AI in America\" correction retraction replication validation"
+        },
+        {
+          "q": "\"Waiting for Takeoff\" \"AI\" correction replication"
+        },
+        {
+          "q": "\"10.1093/qje/qjae044\" correction retraction replication validation"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 4,
+    "search_exposed_url_occurrences": 11,
+    "exposed_url_occurrences": 11,
+    "distinct_search_exposed_urls": 11,
+    "distinct_exposed_urls": 11,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-V02.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-02-2",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:05:03.034304+00:00",
+    "args": {
+      "url": "https://mitsloan.mit.edu/shared/ods/documents?PublicationDocumentID=4096",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "success",
+    "result_metadata": {
+      "name": "rahmandad2016",
+      "bytes": 747891,
+      "status": "success",
+      "pages": 40
+    },
+    "raw_log_internal_only": "raw/local-retrievals-02.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-V03",
+    "query_id": null,
+    "phase": "targeted_correction_replication_checks_and_resilience_appendix",
+    "timestamp_utc": "2026-12-28 09:05:06 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1007/s41469-021-00107-1\" correction retraction replication validation"
+        },
+        {
+          "q": "\"10.3390/su18041731\" correction retraction replication validation"
+        }
+      ],
+      "click": [
+        {
+          "ref_id": "turn833250463view1",
+          "id": 98
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 2,
+    "search_exposed_url_occurrences": 9,
+    "exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "distinct_exposed_urls": 9,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-V03.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-02-3",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:05:08.329225+00:00",
+    "args": {
+      "url": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "success",
+    "result_metadata": {
+      "name": "brynjolfsson2025",
+      "bytes": 2056161,
+      "status": "success",
+      "pages": 54
+    },
+    "raw_log_internal_only": "raw/local-retrievals-02.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-02-4",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:05:12.769292+00:00",
+    "args": {
+      "url": "https://econpapers.repec.org/scripts/showcites.pf?h=repec:oup:qjecon:v:128:y:2013:i:1:p:1-51",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "success",
+    "result_metadata": {
+      "name": "P04-forward",
+      "bytes": 54734,
+      "status": "success"
+    },
+    "raw_log_internal_only": "raw/local-retrievals-02.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-O06",
+    "query_id": null,
+    "phase": "primary_publisher_metadata_and_methods_find",
+    "timestamp_utc": "2026-12-28 09:05:25 UTC",
+    "args": {
+      "find": [
+        {
+          "ref_id": "turn969558152view0",
+          "pattern": "Profit"
+        },
+        {
+          "ref_id": "turn969558152view0",
+          "pattern": "Table A1"
+        },
+        {
+          "ref_id": "turn833250463view0",
+          "pattern": "rollout"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://www.census.gov/library/working-papers/2025/adrm/CES-WP-25-27.html"
+        },
+        {
+          "ref_id": "https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm"
+        },
+        {
+          "ref_id": "https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2354"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn676171119view2",
+        "failed_operation": "open({\"ref_id\":\"https://sms.onlinelibrary.wiley.com/doi/10.1002/smj.2354\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O06.json"
+  },
+  {
+    "event_id": "I-O07",
+    "query_id": null,
+    "phase": "claim_specific_methods_and_fulltext_retrieval",
+    "timestamp_utc": "2026-12-28 09:05:37 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"When using knowledge can hurt performance\" filetype:pdf"
+        },
+        {
+          "q": "\"Capability erosion dynamics\" \"interviews\""
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "turn833250463view0",
+          "lineno": 176
+        },
+        {
+          "ref_id": "turn969558152view0",
+          "lineno": 418
+        },
+        {
+          "ref_id": "https://link.springer.com/content/pdf/10.1007/s41469-021-00107-1.pdf"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn711222459view2",
+        "failed_operation": "open({\"ref_id\":\"https://link.springer.com/content/pdf/10.1007/s41469-021-00107-1.pdf\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 2,
+    "search_exposed_url_occurrences": 4,
+    "exposed_url_occurrences": 4,
+    "distinct_search_exposed_urls": 4,
+    "distinct_exposed_urls": 4,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O07.json"
+  },
+  {
+    "event_id": "I-O08",
+    "query_id": null,
+    "phase": "fulltext_and_version_metadata_access",
+    "timestamp_utc": "2026-12-28 09:05:47 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://ecommons.cornell.edu/server/api/core/bitstreams/d8769843-f755-424c-a859-f90979591244/content"
+        },
+        {
+          "ref_id": "https://crossmark.crossref.org/dialog/?doi=10.1007%2Fs41469-021-00107-1"
+        },
+        {
+          "ref_id": "https://www.mdpi.com/2071-1050/18/4/1731/notes"
+        },
+        {
+          "ref_id": "https://www.nber.org/papers/w34122"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn819936292view0",
+        "failed_operation": "open({\"ref_id\":\"https://ecommons.cornell.edu/server/api/core/bitstreams/d8769843-f755-424c-a859-f90979591244/content\",\"lineno\":null}); "
+      },
+      {
+        "tool_ref": "turn819936292view2",
+        "failed_operation": "open({\"ref_id\":\"https://www.mdpi.com/2071-1050/18/4/1731/notes\",\"lineno\":null}); "
+      },
+      {
+        "tool_ref": "turn819936292view3",
+        "failed_operation": "open({\"ref_id\":\"https://www.nber.org/papers/w34122\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O08.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-03-1",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:06:23.584789+00:00",
+    "args": {
+      "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/d8769843-f755-424c-a859-f90979591244/content",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "success",
+    "result_metadata": {
+      "name": "haas2005",
+      "status": "success",
+      "bytes": 248636,
+      "pages": 56
+    },
+    "raw_log_internal_only": "raw/local-retrievals-03.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-03-2",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:06:23.585679+00:00",
+    "args": {
+      "url": "https://www.mdpi.com/2071-1050/18/4/1731/pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "success",
+    "result_metadata": {
+      "name": "li2026",
+      "status": "success",
+      "bytes": 633209,
+      "pages": 26
+    },
+    "raw_log_internal_only": "raw/local-retrievals-03.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-03-3",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:06:23.586230+00:00",
+    "args": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s41469-021-00107-1.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "failed",
+    "result_metadata": {
+      "name": "ilseven2021",
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "raw_log_internal_only": "raw/local-retrievals-03.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-S03",
+    "query_id": null,
+    "phase": "core_experimental_followup_and_version_check",
+    "timestamp_utc": "2026-12-28 09:06:56 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"Do Management Interventions Last? Evidence from India\" pdf correction replication"
+        },
+        {
+          "q": "\"The Impact of Management Practices on Employee Productivity\" \"Airline Captains\" pdf correction"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 2,
+    "search_exposed_url_occurrences": 9,
+    "exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "distinct_exposed_urls": 9,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-S03.json"
+  },
+  {
+    "event_id": "I-O09",
+    "query_id": null,
+    "phase": "longitudinal_and_experiment_primary_retrieval",
+    "timestamp_utc": "2026-12-28 09:07:03 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://www.aeaweb.org/articles?id=10.1257%2Fapp.20180369"
+        },
+        {
+          "ref_id": "https://www.lse.ac.uk/granthaminstitute/publication/impact-management-practices-employee-productivity-field-experiment-airline-captains/"
+        },
+        {
+          "ref_id": "https://www.journals.uchicago.edu/doi/full/10.1086/705375"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [
+      {
+        "tool_ref": "turn483049136view2",
+        "failed_operation": "open({\"ref_id\":\"https://www.journals.uchicago.edu/doi/full/10.1086/705375\",\"lineno\":null}); "
+      }
+    ],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O09.json"
+  },
+  {
+    "event_id": "I-O10",
+    "query_id": null,
+    "phase": "longitudinal_and_experiment_fulltext",
+    "timestamp_utc": "2026-12-28 09:07:06 UTC",
+    "args": {
+      "click": [
+        {
+          "ref_id": "turn483049136view0",
+          "id": 12
+        },
+        {
+          "ref_id": "turn483049136view1",
+          "id": 57
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O10.json"
+  },
+  {
+    "event_id": "I-DL-local-retrievals-04-1",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:07:25.318546+00:00",
+    "args": {
+      "url": "https://documents1.worldbank.org/curated/en/346001518549616744/pdf/WPS8339.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "failed",
+    "result_metadata": {
+      "name": "bloom2020wp",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "raw_log_internal_only": "raw/local-retrievals-04.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-DL-local-retrievals-04-2",
+    "phase": "primary_download",
+    "timestamp_utc": "2026-12-28T09:07:25.319315+00:00",
+    "args": {
+      "url": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2017/01/working-paper-262-Gosnell-et-al-March-2019.pdf",
+      "method": "GET"
+    },
+    "engine": "Python urllib",
+    "status": "failed",
+    "result_metadata": {
+      "name": "gosnell2019wp",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "raw_log_internal_only": "raw/local-retrievals-04.json",
+    "search_query_count": 0
+  },
+  {
+    "event_id": "I-O11",
+    "query_id": null,
+    "phase": "followup_and_airline_methods_inspection",
+    "timestamp_utc": "2026-12-28 09:09:01 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "https://documents1.worldbank.org/curated/en/346001518549616744/pdf/WPS8339.pdf"
+        },
+        {
+          "ref_id": "https://kingcenter.stanford.edu/publications/working-paper/do-management-interventions-last-evidence-india"
+        }
+      ],
+      "find": [
+        {
+          "ref_id": "turn253059610view1",
+          "pattern": "randomization"
+        },
+        {
+          "ref_id": "turn253059610view1",
+          "pattern": "February"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O11.json"
+  },
+  {
+    "event_id": "I-O12",
+    "query_id": null,
+    "phase": "longitudinal_primary_methods_find",
+    "timestamp_utc": "2026-12-28 09:09:07 UTC",
+    "args": {
+      "find": [
+        {
+          "ref_id": "turn175469664view0",
+          "pattern": "2017 data"
+        },
+        {
+          "ref_id": "turn175469664view0",
+          "pattern": "15 firms"
+        },
+        {
+          "ref_id": "turn175469664view0",
+          "pattern": "closed"
+        },
+        {
+          "ref_id": "turn175469664view0",
+          "pattern": "productivity"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O12.json"
+  },
+  {
+    "event_id": "I-O13",
+    "query_id": null,
+    "phase": "followup_and_airline_methods_read",
+    "timestamp_utc": "2026-12-28 09:09:15 UTC",
+    "args": {
+      "open": [
+        {
+          "ref_id": "turn175469664view0",
+          "lineno": 220
+        },
+        {
+          "ref_id": "turn253059610view1",
+          "lineno": 525
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "web_open_click_find",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 0,
+    "search_exposed_url_occurrences": 0,
+    "exposed_url_occurrences": 0,
+    "distinct_search_exposed_urls": 0,
+    "distinct_exposed_urls": 0,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "not applicable",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-O13.json"
+  },
+  {
+    "event_id": "I-V04",
+    "query_id": null,
+    "phase": "targeted_correction_replication_checks",
+    "timestamp_utc": "2026-12-28 09:09:49 UTC",
+    "args": {
+      "system1_search_query": [
+        {
+          "q": "\"10.1257/app.20180369\" correction retraction replication validation"
+        },
+        {
+          "q": "\"10.1086/705375\" correction retraction replication validation"
+        }
+      ],
+      "response_length": "long"
+    },
+    "engine": "System1",
+    "status": "executed",
+    "access_errors": [],
+    "search_query_count": 2,
+    "search_exposed_url_occurrences": 9,
+    "exposed_url_occurrences": 9,
+    "distinct_search_exposed_urls": 9,
+    "distinct_exposed_urls": 9,
+    "retained_distinct_urls": null,
+    "deferred_outside_core_cap": null,
+    "search_result_order": "actual exposed order, not inferred engine rank",
+    "per_query_attribution": "batch attribution not returned; preserve event and match subject only",
+    "rank_available": false,
+    "raw_log_internal_only": "raw/I-V04.json"
+  }
+]

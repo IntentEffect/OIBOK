@@ -1,0 +1,16 @@
+{
+  "audit_occurrence_id": "Qualified lane identifier; one exposure, not one study.",
+  "occurrence_kind": [
+    "search_result_url_occurrence",
+    "opened_document_exposure",
+    "bibliographic_citation_occurrence",
+    "incomplete_intext_citation"
+  ],
+  "original_disposition": "Unchanged lane decision. Derived links do not overwrite it.",
+  "source_components": "All metadata components in which the same occurrence was recorded; duplicated representation is not counted twice.",
+  "audit_report_group_id": "Conservative bibliographic grouping among appraisal records; never an independent-sample assertion.",
+  "original_url_sha256": "Digest of URL string before export redaction when available in lane metadata; redacted source metadata may already have lost signed query details.",
+  "null": "Unknown/not applicable, never silently treated as zero.",
+  "csv_nested_values": "Arrays and objects are JSON-encoded cells; formula-leading scalar cells are prefixed with an apostrophe for spreadsheet safety.",
+  "citation_advertised_totals": "Provider metadata only; conflicts and unenumerated totals are retained without inventing records."
+}

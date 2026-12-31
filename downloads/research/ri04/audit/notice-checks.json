@@ -1,0 +1,785 @@
+[
+  {
+    "audit_appraisal_id": "direct::RI04-D-S01",
+    "source_record_id": "RI04-D-S01",
+    "event_ids": [
+      "RI04-D-K01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K01",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Original nine-page article via PDF mirror; abstract, methods, Tables1–5 and limitations inspected. Publisher DOI attempt failed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S02",
+    "source_record_id": "RI04-D-S02",
+    "event_ids": [
+      "RI04-D-K02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K02",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary abstract and opening four PDF pages inspected; indexed Table3 exposed but text encoding uncertain. Methods, items and formal reference list unavailable. Institutional record says closedAccess."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S03",
+    "source_record_id": "RI04-D-S03",
+    "event_ids": [
+      "RI04-D-K03"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K03",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary indexed HTML methods, sampling and Tables5–9; PDF opening. Full item appendix not inspected."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S04",
+    "source_record_id": "RI04-D-S04",
+    "event_ids": [
+      "RI04-D-K04"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K04",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary HTML definitions, methods, Tables4–6 and discussion inspected. Local EconStor download was only a two-page wrapper, not full report."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S05",
+    "source_record_id": "RI04-D-S05",
+    "event_ids": [
+      "RI04-D-K05"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K05",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary full HTML methods, measures, Tables8–13 and conclusions inspected."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S06",
+    "source_record_id": "RI04-D-S06",
+    "event_ids": [
+      "RI04-D-K06"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K06",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary PDF opening and indexed publisher methods/model/results/limitations inspected. Full item appendix and complete sampling detail unavailable."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S07",
+    "source_record_id": "RI04-D-S07",
+    "event_ids": [
+      "RI04-D-K07"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K07",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Publisher abstract and bibliographic record inspected; full-text click yielded a three-line page without report."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S08",
+    "source_record_id": "RI04-D-S08",
+    "event_ids": [
+      "RI04-D-K08"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K08",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Indexed publisher abstract and metadata; direct page returned verification barrier, full methods unavailable."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S09",
+    "source_record_id": "RI04-D-S09",
+    "event_ids": [
+      "RI04-D-K09",
+      "RI04-D-K12"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K09",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "2021 indexed primary abstract; direct PDF verification barrier and Zenodo inaccessible. Related2024 primary PDF English abstract and Arabic methods inspected.",
+      "related_report_event_id": "RI04-D-K12"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S10",
+    "source_record_id": "RI04-D-S10",
+    "event_ids": [
+      "RI04-D-K10"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K10",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary publisher abstract, bibliographic record and exposed references; full HTML/PDF inaccessible. Secondary preview used only as a retrieval lead."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "direct::RI04-D-S11",
+    "source_record_id": "RI04-D-S11",
+    "event_ids": [
+      "RI04-D-K11"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "RI04-D-K11",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary full HTML methods, model/result narrative and limitations inspected; image tables/supplement and raw data not inspected. Version-notes link failed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-P01",
+    "source_record_id": "MECH-P01",
+    "event_ids": [
+      "MECH-N-P01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-P01",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-P02",
+    "source_record_id": "MECH-P02",
+    "event_ids": [
+      "MECH-N-P02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-P02",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-P03",
+    "source_record_id": "MECH-P03",
+    "event_ids": [
+      "MECH-N-P03"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-P03",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-P05",
+    "source_record_id": "MECH-P05",
+    "event_ids": [
+      "MECH-N-P05"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-P05",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-WIL",
+    "source_record_id": "MECH-WIL",
+    "event_ids": [
+      "MECH-N-WIL"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-WIL",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-ARG",
+    "source_record_id": "MECH-ARG",
+    "event_ids": [
+      "MECH-N-ARG"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-ARG",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-PU",
+    "source_record_id": "MECH-PU",
+    "event_ids": [
+      "MECH-N-PU"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-PU",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-BAUM",
+    "source_record_id": "MECH-BAUM",
+    "event_ids": [
+      "MECH-N-BAUM"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-BAUM",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-FRED",
+    "source_record_id": "MECH-FRED",
+    "event_ids": [
+      "MECH-N-FRED"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-FRED",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-SCHILKE",
+    "source_record_id": "MECH-SCHILKE",
+    "event_ids": [
+      "MECH-N-SCHILKE"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-SCHILKE",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-GIROD",
+    "source_record_id": "MECH-GIROD",
+    "event_ids": [
+      "MECH-N-GIROD"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-GIROD",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-RINGOV",
+    "source_record_id": "MECH-RINGOV",
+    "event_ids": [
+      "MECH-N-RINGOV"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-RINGOV",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-DIMILIA",
+    "source_record_id": "MECH-DIMILIA",
+    "event_ids": [
+      "MECH-N-DIMILIA"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-DIMILIA",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "mechanisms::MECH-OH",
+    "source_record_id": "MECH-OH",
+    "event_ids": [
+      "MECH-N-OH"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "MECH-N-OH",
+      "outcome": "No matching correction, retraction, replication or validation was verified in the exposed query results and inspected primary record. This bounded check is not proof of absence.",
+      "notices_inferred_from_aggregator_flags": false
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I01",
+    "source_record_id": "I01",
+    "event_ids": [
+      "I-V01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V01",
+      "publisher_record_inspected": true,
+      "result": "No linked correction or retraction exposed; no independent replication established by this search."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I02",
+    "source_record_id": "I02",
+    "event_ids": [
+      "I-V01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V01",
+      "publisher_record_inspected": "RF/CEPR full manuscript and indexed NBER; direct NBER open failed",
+      "result": "No correction/retraction or independent replication exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I03",
+    "source_record_id": "I03",
+    "event_ids": [
+      "I-V01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V01",
+      "publisher_record_inspected": "Indexed Wiley record; direct open unavailable",
+      "result": "No authoritative correction/retraction or independent replication exposed; automated third-party integrity page rejected as authority."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I04",
+    "source_record_id": "I04",
+    "event_ids": [
+      "I-V01"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V01",
+      "publisher_record_inspected": "Indexed Wiley and MIT repository, direct Wiley unavailable",
+      "result": "No correction/retraction or external validation study exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I05",
+    "source_record_id": "I05",
+    "event_ids": [
+      "I-V03"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V03",
+      "publisher_record_inspected": "Publisher-linked Crossmark",
+      "result": "Crossmark displayed document current on 28 Dec 2026. This is status metadata, not validation of claims."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I06",
+    "source_record_id": "I06",
+    "event_ids": [
+      "I-V02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I07",
+    "source_record_id": "I07",
+    "event_ids": [
+      "I-V02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I08",
+    "source_record_id": "I08",
+    "event_ids": [
+      "I-V02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I09",
+    "source_record_id": "I09",
+    "event_ids": [
+      "I-V02"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V02",
+      "publisher_record_inspected": true,
+      "result": "No correction/retraction or independent replication exposed; publisher corrected-and-typeset date is normal production metadata."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I10",
+    "source_record_id": "I10",
+    "event_ids": [
+      "I-V03"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V03",
+      "publisher_record_inspected": true,
+      "result": "Version notes show HTML updates 8 Feb and 2 Sep 2026; no substantive correction/retraction identified. Direct notes open failed, indexed publisher version history inspected."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I11",
+    "source_record_id": "I11",
+    "event_ids": [
+      "I-V04"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V04",
+      "publisher_record_inspected": true,
+      "result": "Replication package linked by AEA/World Bank; materials not independently rerun. No correction/retraction exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "interventions::I12",
+    "source_record_id": "I12",
+    "event_ids": [
+      "I-V04"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event": "I-V04",
+      "publisher_record_inspected": "Indexed finalpublisherrecord;directopenfailed",
+      "result": "Data archive linked; no independently rerun replication or correction/retraction exposed."
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M01",
+    "source_record_id": "RI04-M01",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M02",
+    "source_record_id": "RI04-M02",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M03",
+    "source_record_id": "RI04-M03",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M04",
+    "source_record_id": "RI04-M04",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M05",
+    "source_record_id": "RI04-M05",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M06",
+    "source_record_id": "RI04-M06",
+    "event_ids": [
+      "METHODS-N-M06"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M06",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M07",
+    "source_record_id": "RI04-M07",
+    "event_ids": [
+      "METHODS-N-M07"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M07",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M08",
+    "source_record_id": "RI04-M08",
+    "event_ids": [
+      "METHODS-N-M08"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M08",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M09",
+    "source_record_id": "RI04-M09",
+    "event_ids": [
+      "METHODS-N-M09"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M09",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M10",
+    "source_record_id": "RI04-M10",
+    "event_ids": [
+      "METHODS-N-RESOLVE"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-RESOLVE",
+      "status": "Exact-title check supersedes incorrect initial DOI; no linked notice identified in inspected results"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M12",
+    "source_record_id": "RI04-M12",
+    "event_ids": [
+      "METHODS-N-M12"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M12",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M13",
+    "source_record_id": "RI04-M13",
+    "event_ids": [
+      "METHODS-N-M13"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M13",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M14",
+    "source_record_id": "RI04-M14",
+    "event_ids": [
+      "METHODS-N-M14"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M14",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M16",
+    "source_record_id": "RI04-M16",
+    "event_ids": [
+      "METHODS-N-M16"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-M16",
+      "status": "No linked correction/retraction identified in exposed results; not a guarantee"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M17",
+    "source_record_id": "RI04-M17",
+    "event_ids": [
+      "METHODS-N-RESOLVE"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-N-RESOLVE",
+      "status": "False-positive correction resolved as a different original DOI; no linked notice identified"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M18",
+    "source_record_id": "RI04-M18",
+    "event_ids": [],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": null,
+      "status": "Methodological context; source/version inspection recorded, no substantive-effect notice claim"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  },
+  {
+    "audit_appraisal_id": "methods::RI04-M19",
+    "source_record_id": "RI04-M19",
+    "event_ids": [
+      "METHODS-M19"
+    ],
+    "all_events_resolve": true,
+    "missing_event_ids": [],
+    "check_as_recorded": {
+      "event_id": "METHODS-M19",
+      "status": "No linked correction/retraction identified in the targeted DOI query; indexed primary excerpts inspected, no guarantee of clean status"
+    },
+    "interpretation": "A bounded notice search does not certify absence of corrections, retractions or dependent analyses."
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-04a87a68f4ec",
+    "lanes": [
+      "mechanisms",
+      "interventions"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "interventions::I-Q18-06",
+      "mechanisms::MECH-Q07-05"
+    ],
+    "titles": [
+      "Organizational Learning Capability, Firm Innovativeness, andFirm Performance: A Meta-Analysis"
+    ],
+    "dois": [
+      "10.5465/ambpp.2017.16227abstract"
+    ],
+    "canonical_locations": [
+      "https://journals.aom.org/doi/10.5465/AMBPP.2017.16227abstract"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-11ac64805e94",
+    "lanes": [
+      "mechanisms",
+      "interventions"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "interventions::P04-B014",
+      "mechanisms::MECH-CIT-0365"
+    ],
+    "titles": [
+      "Do “High-Performance” Work Practices Improve Establishment-Level Outcomes?",
+      "Do High Performance Work Practices Improve Establishment-Level Outcomes?"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://ideas.repec.org/a/sae/ilrrev/v54y2001i4p737-775.html"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-19f5ac6892c1",
+    "lanes": [
+      "mechanisms",
+      "methods"
+    ],
+    "occurrence_count": 3,
+    "audit_occurrence_ids": [
+      "mechanisms::MECH-CIT-0010",
+      "mechanisms::MECH-CIT-0221",
+      "methods::M01-B004"
+    ],
+    "titles": [
+      "Firm resources and sustained competitive advantage",
+      "Firm Resources and Sustained Competitive Advantage"
+    ],
+    "dois": [],
+    "canonical_locations": [],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-1f900c0d18c8",
+    "lanes": [
+      "direct",
+      "mechanisms"
+    ],
+    "occurrence_count": 3,
+    "audit_occurrence_ids": [
+      "direct::D-K03-07",
+      "mechanisms::MECH-N-GIROD-08",
+      "mechanisms::MECH-N-P02-05"
+    ],
+    "titles": [
+      "Check If a Paper Is Retracted: Free Methods | JETIR"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://jetir.org/blog_research/how-to-check-if-a-paper-is-retracted.html"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-28e0196c8bd1",
+    "lanes": [
+      "mechanisms",
+      "interventions"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "interventions::I-V04-09",
+      "mechanisms::MECH-N-PU-06"
+    ],
+    "titles": [
+      "Version control, corrections, and retractions - Crossref"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://www.production.crossref.org/documentation/principles-practices/best-practices/versioning",
+      "https://www.crossref.org/documentation/principles-practices/best-practices/versioning"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-78da5b0be3c5",
+    "lanes": [
+      "direct",
+      "methods"
+    ],
+    "occurrence_count": 15,
+    "audit_occurrence_ids": [
+      "direct::D-K06-01",
+      "direct::D-K06-02",
+      "direct::D-K06-04",
+      "direct::D-K06-05",
+      "direct::D-Q16-02",
+      "direct::D-S03-01",
+      "direct::D-S03-02",
+      "direct::D-S06-02",
+      "direct::D-S06-03",
+      "direct::D-S06-04",
+      "direct::D-S06-05",
+      "direct::D-S10-01",
+      "direct::D-S10-02",
+      "direct::D-S10-03",
+      "methods::Q19-S10"
+    ],
+    "titles": [
+      "The Perils of Partial Reform: Capability Systems and Public Organization Performance",
+      "The Perils of Partial Reform: Capability Systems and Public Organization Performance | Public Organization Review | Springer Nature Link"
+    ],
+    "dois": [
+      "10.1007/s11115-025-00977-z"
+    ],
+    "canonical_locations": [
+      "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+      "https://researchportal.bath.ac.uk/en/publications/the-perils-of-partial-reform-capability-systems-and-public-organi",
+      "https://www.researchgate.net/publication/399723280_The_Perils_of_Partial_Reform_Capability_Systems_and_Public_Organization_Performance",
+      "https://ethnos.app/works/22426524",
+      "https://www.mendeley.com/catalogue/63b850f4-dc5d-37bf-a709-c5e735e41354"
+    ],
+    "linked_appraisal_report_groups": [
+      "REPORT-2e310a752f18"
+    ],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-8f3fbefdeb91",
+    "lanes": [
+      "direct",
+      "methods"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "direct::D-K03-08",
+      "methods::METHODS-N-M17-S07"
+    ],
+    "titles": [
+      "How to Check if a Study Has Been Replicated: 5 Steps"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://blog.researchpal.co/academic-research/how-to-check-if-a-study-has-been-replicated"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-9664914ff959",
+    "lanes": [
+      "mechanisms",
+      "interventions"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "interventions::I-Q22-03",
+      "mechanisms::MECH-CIT-0193"
+    ],
+    "titles": [
+      "Success traps, dynamic capabilities and firm performance",
+      "Success Traps, Dynamic Capabilities and Firm Performance"
+    ],
+    "dois": [
+      "10.1111/1467-8551.12066"
+    ],
+    "canonical_locations": [
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1467-8551.12066"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-99729f9fd286",
+    "lanes": [
+      "interventions",
+      "methods"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "interventions::I-V04-07",
+      "methods::METHODS-N-M08-S08"
+    ],
+    "titles": [
+      "Retraction Watch Database User Guide – Retraction Watch"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://retractionwatch.com/retraction-watch-database-user-guide"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-a3bd5a3d62d6",
+    "lanes": [
+      "direct",
+      "mechanisms",
+      "interventions",
+      "methods"
+    ],
+    "occurrence_count": 6,
+    "audit_occurrence_ids": [
+      "direct::D-K03-03",
+      "interventions::I-V04-06",
+      "mechanisms::MECH-N-GIROD-03",
+      "mechanisms::MECH-N-P02-02",
+      "mechanisms::MECH-N-PU-05",
+      "methods::METHODS-N-M08-S04"
+    ],
+    "titles": [
+      "Retraction Watch - Crossref"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-ac89bbdd15e1",
+    "lanes": [
+      "mechanisms",
+      "methods"
+    ],
+    "occurrence_count": 6,
+    "audit_occurrence_ids": [
+      "mechanisms::MECH-Q07-06",
+      "mechanisms::MECH-S-LEARNING-01",
+      "mechanisms::MECH-S-LEARNING-02",
+      "mechanisms::MECH-S-LEARNING-04",
+      "mechanisms::MECH-S-LEARNING-06",
+      "methods::Q15-S13"
+    ],
+    "titles": [
+      "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance"
+    ],
+    "dois": [
+      "10.1002/job.623"
+    ],
+    "canonical_locations": [
+      "https://onlinelibrary.wiley.com/doi/10.1002/job.623",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1002/job.623",
+      "https://ethnos.app/works/12166899",
+      "https://v2.eurekamag.com/research/064/002/064002204.php"
+    ],
+    "linked_appraisal_report_groups": [
+      "REPORT-aa8faf460b24"
+    ],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-d116cb813848",
+    "lanes": [
+      "direct",
+      "methods"
+    ],
+    "occurrence_count": 2,
+    "audit_occurrence_ids": [
+      "direct::D-Q02-09",
+      "methods::Q15-S06"
+    ],
+    "titles": [
+      "Antecedents and measures of organizational effectiveness: A systematic review of literature"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S1053482222000286",
+      "https://www.sciencedirect.com/science/article/pii/S1053482222000286"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-dd757eda2cd4",
+    "lanes": [
+      "direct",
+      "mechanisms",
+      "methods"
+    ],
+    "occurrence_count": 20,
+    "audit_occurrence_ids": [
+      "direct::D-K10-04",
+      "direct::D-K11-03",
+      "direct::D-S12-05",
+      "mechanisms::MECH-N-DIMILIA-01",
+      "mechanisms::MECH-N-DIMILIA-03",
+      "mechanisms::MECH-N-DIMILIA-04",
+      "mechanisms::MECH-N-P03-05",
+      "mechanisms::MECH-N-WIL-03",
+      "mechanisms::MECH-N-WIL-05",
+      "mechanisms::MECH-N-WIL-06",
+      "mechanisms::MECH-S-LEARNING-08",
+      "methods::METHODS-K01-S04",
+      "methods::METHODS-N-M06-S04",
+      "methods::METHODS-N-M08-S07",
+      "methods::METHODS-N-M09-S09",
+      "methods::METHODS-N-M10-S03",
+      "methods::METHODS-N-M10-S04",
+      "methods::METHODS-N-M13-S03",
+      "methods::METHODS-N-M16-S03",
+      "methods::METHODS-N-M16-S06"
+    ],
+    "titles": [
+      "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://openurl.ebsco.com/results?bquery=AU+Castrogiovanni%2C+Gary+J.&link_origin=&searchDescription=Castrogiovanni%2C+Gary+J.&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+2076-328X+AND+VI+15+AND+IP+9+AND+DT+2025&link_origin=&searchDescription=Behavioral+Sciences+%282076-328X%29%2C+2025%2C+Vol+15%2C+Issue+9&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+4+AND+DT+2010&link_origin=&searchDescription=Journal+of+Organizational+Behavior+%28John+Wiley+%26+Sons%2C+Inc.%29%2C+2010%2C+Vol+31%2C+Issue+4&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+4+AND+DT+2010&page=1&sid=ebsco%3Aocu_results%3Acache",
+      "https://openurl.ebsco.com/results?bquery=IS+0894-3796+AND+VI+31+AND+IP+1+AND+DT+2010&link_origin=&searchDescription=Journal+of+Organizational+Behavior+%28John+Wiley+%26+Sons%2C+Inc.%29%2C+2010%2C+Vol+31%2C+Issue+1&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+1047-7039+AND+VI+21+AND+IP+2+AND+DT+2010&link_origin=&searchDescription=Organization+Science+%28INFORMS%29%2C+2010%2C+Vol+21%2C+Issue+2&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+1045-3172+AND+VI+26+AND+DT+2015&link_origin=&searchDescription=British+Journal+of+Management%2C+2015%2C+Vol+26&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+10453172+AND+DT+2015+AND+VI+26&sid=ebsco%3Aocu_results%3Asitemap",
+      "https://openurl.ebsco.com/results?bquery=AU+Wilhelm%2C+Hendrik&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+      "https://openurl.ebsco.com/results?bquery=AU+Birdi%2C+Kamal&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+      "https://openurl.ebsco.com/results?bquery=AU+Sutton%2C+Robert+I.&link_origin=&searchDescription=Sutton%2C+Robert+I.&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+10944281+AND+DT+2013+AND+VI+16+AND+IP+1&sid=ebsco%3Aocu_results%3Asitemap",
+      "https://openurl.ebsco.com/results?bquery=AU+O%27Toole%2C+Laurence+J.&page=1&sid=ebsco%3Aocu_results%3Acache",
+      "https://openurl.ebsco.com/results?bquery=AU+Wall%2C+Toby+D.&page=1&sid=ebsco%3Aocu_results%3Acache",
+      "https://openurl.ebsco.com/results?bquery=IS+0272-6963+AND+VI+22+AND+IP+3+AND+DT+2004&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+      "https://openurl.ebsco.com/c/t4a2lo/results?bquery=IS+0272-6963+AND+VI+22+AND+IP+3+AND+DT+2004&link_origin=&searchDescription=Journal+of+Operations+Management%2C+2004%2C+Vol+22%2C+Issue+3&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=AU+Koufteros%2C+Xenophon+A.&page=1&sid=ebsco%3Aocu.results%3Acrawler",
+      "https://openurl.ebsco.com/results?bquery=DE+%22HIGH+performance+work+systems%22&limiters=RV%3AY&link_origin=&searchDescription=HIGH+performance+work+systems&sid=ebsco%3Aocu%3Arecord",
+      "https://openurl.ebsco.com/results?bquery=IS+0149-2063+AND+VI+43+AND+IP+4+AND+DT+2017&link_origin=&searchDescription=Journal+of+Management%2C+2017%2C+Vol+43%2C+Issue+4&sid=ebsco%3Aocu%3Arecord"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  },
+  {
+    "retrieval_duplicate_group_id": "DISCOVERY-f3c229296864",
+    "lanes": [
+      "mechanisms",
+      "interventions"
+    ],
+    "occurrence_count": 3,
+    "audit_occurrence_ids": [
+      "interventions::I-Q22-01",
+      "mechanisms::MECH-C-P01-F-06",
+      "mechanisms::MECH-S-DCMF-06"
+    ],
+    "titles": [
+      "Dynamic capabilities and performance: How has the relationship been assessed? | Journal of Management & Organization | Cambridge Core",
+      "Dynamic capabilities and performance: How has the relationship been assessed?"
+    ],
+    "dois": [],
+    "canonical_locations": [
+      "https://www.cambridge.org/core/journals/journal-of-management-and-organization/article/abs/dynamic-capabilities-and-performance-how-has-the-relationship-been-assessed/0358B6321818FA9A6B5EE160F94BC55E",
+      "https://www.researchgate.net/publication/338081790_Dynamic_capabilities_and_performance_How_has_the_relationship_been_assessed"
+    ],
+    "linked_appraisal_report_groups": [],
+    "interpretation": "Same DOI/location or a sufficiently specific exact title. This maps duplicate discovery; generic pages and versions do not establish independent studies or exact sample identity."
+  }
+]

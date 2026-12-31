@@ -1,0 +1,188 @@
+{
+  "version": "0.1",
+  "date": "2026-12-28",
+  "claims": [
+    {
+      "claim_id": "RI04-CL01",
+      "claim_type": "Methodological synthesis and editorial proposal",
+      "claim": "Performance criteria need an explicit purpose, stakeholder, unit and period. The four RI04 domains are proposed organising categories, not validated subscales.",
+      "source_record_ids": [
+        "RI04-M02",
+        "RI04-M03",
+        "RI04-M06",
+        "RI04-M07"
+      ],
+      "qualification": "Methodological support for explicit criteria; the particular RI04 domain arrangement remains proposed.",
+      "interpretation_limit": "Do not describe the four proposed domains as empirically validated or sum them into an overall OI/performance score.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL02",
+      "claim_type": "Bounded evidence-map finding",
+      "claim": "No inspected direct report establishes independent organisation-level causal performance improvement from an OIBOK-defined capability intervention.",
+      "source_record_ids": [
+        "RI04-D-S01",
+        "RI04-D-S02",
+        "RI04-D-S03",
+        "RI04-D-S04",
+        "RI04-D-S09",
+        "RI04-D-S10",
+        "RI04-D-S11"
+      ],
+      "qualification": "Finding about inspected reports only; direct training/intervention research exists on proximal capacity or individual endpoints.",
+      "interpretation_limit": "Do not turn bounded non-establishment into proof of no relationship or no relevant research anywhere.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL03",
+      "claim_type": "Conditional associational synthesis",
+      "claim": "Adjacent capability and mechanism relationships can differ by context, intensity, outcome and horizon.",
+      "source_record_ids": [
+        "MECH-P01",
+        "MECH-P02",
+        "MECH-WIL",
+        "MECH-SCHILKE",
+        "MECH-GIROD",
+        "MECH-PU",
+        "RI04-M19"
+      ],
+      "qualification": "Includes abstract-limited maps and more closely inspected studies; no pooled OIBOK magnitude estimated.",
+      "interpretation_limit": "Do not prescribe a universal optimum, linear improvement target or causal effect from these associations.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL04",
+      "claim_type": "Causal evidence within a specified intervention setting",
+      "claim": "A firm-randomised management-practice bundle changed performance in the studied Indian textile setting, with material small-cluster uncertainty.",
+      "source_record_ids": [
+        "I01",
+        "I11"
+      ],
+      "qualification": "Original trial: 17 firms; ITT log TFP .154, SE .084, permutation p .061. The follow-up final 2020 abstract supports practice persistence; inspected 2018 working-paper methods use proxy/imputation without comparable directly remeasured TFP/output. Final follow-up full text unappraised.",
+      "interpretation_limit": "Do not attribute the bundle effect to each component, treat imputed profit as observed, or treat follow-up as an independent replication.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL05",
+      "claim_type": "Claim about inference level",
+      "claim": "Workflow productivity results require further evidence before inferring firm-level financial or mission value.",
+      "source_record_ids": [
+        "I09",
+        "I06",
+        "RI04-M04"
+      ],
+      "qualification": "AI reports study distinct exposures, units and populations. Costs, quality, redeployment and longer horizons remain material.",
+      "interpretation_limit": "Do not equate saved time, released capacity, actual redeployment and realised cash benefit.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL06",
+      "claim_type": "Contrary longitudinal evidence",
+      "claim": "Positive staff outcomes did not entail detected direct lagged patient-satisfaction relationships in the inspected NHS study.",
+      "source_record_ids": [
+        "RI04-M12",
+        "RI04-D-S06"
+      ],
+      "qualification": "Four-wave observational 160-trust study; practice, criterion, lag and confounding limits. Possible overlap with the 127-trust 2008 direct-lane study.",
+      "interpretation_limit": "Do not infer equivalence, universal causal null or independent corroboration from potentially overlapping NHS samples.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL07",
+      "claim_type": "Methodological synthesis",
+      "claim": "Capability/criterion independence requires inspection of substantive content as well as source and timing.",
+      "source_record_ids": [
+        "RI04-D-S04",
+        "I10",
+        "RI04-M08",
+        "RI04-M09",
+        "RI04-M10",
+        "RI04-M18"
+      ],
+      "qualification": "Subjective measures can be useful with purpose-specific validity; administrative data also need audit.",
+      "interpretation_limit": "Masking, separate documents or different assessors do not repair shared outcome content.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL08",
+      "claim_type": "Timing and rival-explanation requirement",
+      "claim": "Prior performance can enable investment in practices; temporal separation and cross-lagged estimation alone do not identify a causal effect.",
+      "source_record_ids": [
+        "RI04-M01",
+        "RI04-M05",
+        "RI04-M16",
+        "MECH-P05"
+      ],
+      "qualification": "Reused acquisition report is RI03 M054; retrospective capability and later archival criteria remain distinct.",
+      "interpretation_limit": "Do not call a causal model identified solely because it has multiple waves, mediation paths or a causality title.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL09",
+      "claim_type": "Persistence requirement",
+      "claim": "Learning, retained practices, transfer and later performance need their own observations.",
+      "source_record_ids": [
+        "MECH-ARG",
+        "MECH-DIMILIA",
+        "I11"
+      ],
+      "qualification": "Production-learning decay and later practice loss are context-specific; no universal decay rate used.",
+      "interpretation_limit": "Do not infer organisational persistence from one success, a stored lesson or practice retention alone.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL10",
+      "claim_type": "Open empirical question",
+      "claim": "Incremental predictive value of proposed OIBOK observations over suitable simple and established comparators remains unestablished.",
+      "source_record_ids": [
+        "RI04-M14",
+        "RI04-M18"
+      ],
+      "qualification": "No external prospective OIBOK prediction evaluation established; not proof that added value is absent.",
+      "interpretation_limit": "Internal fit, a significant path or model comparison in an adjacent construct does not validate OIBOK.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL11",
+      "claim_type": "Proposed practical specification",
+      "claim": "Use versioned, independently specified criteria with eligibility, denominator, timing, source, missingness, comparison, cost, distribution and persistence fields.",
+      "source_record_ids": [
+        "RI04-M02",
+        "RI04-M03",
+        "RI04-M04",
+        "RI04-M08",
+        "RI04-M09",
+        "RI04-M10"
+      ],
+      "qualification": "Design proposal informed by review and pinned RI02/RI03 architecture; intended-user and feasibility testing remain outstanding.",
+      "interpretation_limit": "Do not label the candidate card a validated instrument, benchmark or certification.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    },
+    {
+      "claim_id": "RI04-CL12",
+      "claim_type": "Proposed staged research and integration",
+      "claim": "Methodological review, user testing, feasibility and comparative observation precede a separately justified intervention study.",
+      "source_record_ids": [
+        "I01",
+        "RI04-M05",
+        "RI04-M12",
+        "RI04-M16"
+      ],
+      "qualification": "Consistent with the frozen RI04 protocol and pinned Chapter 10; no field study, recruitment or publication performed by this package.",
+      "interpretation_limit": "Do not invent sample size, power, human approvals or completed outcome data.",
+      "status": "review finding or proposal as labelled; no field validation",
+      "identifiers_scope": "Local RI04review ledger, not a change to permanent OIBOK proposition IDs"
+    }
+  ]
+}

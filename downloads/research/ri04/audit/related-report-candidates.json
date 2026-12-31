@@ -1,0 +1,28 @@
+[
+  {
+    "parent_appraisal_id": "direct::RI04-D-S09",
+    "parent_report_group_id": "REPORT-d1e6036f21c0",
+    "relationship": "possible_related_report_or_shared_sample",
+    "metadata": {
+      "title": "Developing the personal and functional skills and strategic thinking of university sports managers",
+      "authors": [
+        "Hasan Ali Mohaisen",
+        "Hamidreza Mirsafian"
+      ],
+      "year": 2024,
+      "doi": "10.62540/mjss.2024.1.6.21",
+      "journal": "Mustansiriyah Journal of Sports Science6(1):247–258",
+      "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559"
+    }
+  },
+  {
+    "parent_appraisal_id": "direct::RI04-D-S09",
+    "parent_report_group_id": "REPORT-d1e6036f21c0",
+    "relationship": "possible_related_report_or_shared_sample",
+    "metadata": {
+      "title": "JPPW sports-manager OI intervention report; title metadata unresolved",
+      "url": "https://journalppw.com/index.php/jppw/article/download/9971/6485/11624",
+      "year": null
+    }
+  }
+]

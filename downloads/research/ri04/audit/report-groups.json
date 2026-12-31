@@ -1,0 +1,1188 @@
+[
+  {
+    "audit_report_group_id": "REPORT-274346ab8ab7",
+    "canonical_title": "Investigating the Relationship between Work-Family Conflict (WFC) and Organizational Intelligence with the Mediating Role of Perceived Organizational Support and Job Performance of Nurses in Golestan Hospital of Ahvaz City, Khuzestan, Iran",
+    "dois": [],
+    "appraisal_ids": [
+      "direct::RI04-D-S01"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 10,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-8d236ee073c5",
+    "canonical_title": "Unveiling the nexus of organizational intelligence, resilience capacity and financial performance",
+    "dois": [
+      "10.1108/md-12-2023-2284"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S02"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 28,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-abc72bce15a7",
+    "canonical_title": "Information Management, Organizational Intelligence, and Innovation Performance Triangle: Empirical Research on Turkish IT Firms",
+    "dois": [
+      "10.1177/21582440211052550"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S03"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 14,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-75eb13d7769f",
+    "canonical_title": "Organizational Intelligence and Market Expansion in Jordanian Pharmaceutical Companies",
+    "dois": [
+      "10.15388/omee.2021.12.55"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S04"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 10,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-461b91b70af7",
+    "canonical_title": "The impact of organizational learning on Polish SME market performance",
+    "dois": [
+      "10.2478/ijme-2023-0003"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S05"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 14,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-2e310a752f18",
+    "canonical_title": "The Perils of Partial Reform: Capability Systems and Public Organization Performance",
+    "dois": [
+      "10.1007/s11115-025-00977-z"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S06"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 16,
+    "discovery_lanes": [
+      "direct",
+      "methods"
+    ],
+    "cross_lane_retrieval": true
+  },
+  {
+    "audit_report_group_id": "REPORT-c6a0b785a81a",
+    "canonical_title": "Investigating the relationship between organizational intelligence and the performance of Melli Bank of Iran's South Branch Affairs Department",
+    "dois": [
+      "10.61838/kman.ijimob.1.2.4"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S07"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 3,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-4f1a5a6af933",
+    "canonical_title": "Organizational Intelligence and Performance of State Corporation in Kenya",
+    "dois": [
+      "10.69897/jobemrs.v2i2.179"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S08"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-d1e6036f21c0",
+    "canonical_title": "Effect of Organizational Intelligence Educational Intervention on the Job and Organizational Variables in Sports Managers",
+    "dois": [
+      "10.5281/zenodo.5177196"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S09"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 11,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-1bc32cf61257",
+    "canonical_title": "Organizational Information-Processing Capabilities and Degree of Employee Participation: A Longitudinal Field Experiment",
+    "dois": [
+      "10.1177/105960119001500306"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S10"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-2076e3ab3109",
+    "canonical_title": "Working Differently, Performing Similarly: Systems Intelligence and Job Crafting as Predictors of Job Performance in a Three-Wave Longitudinal Study",
+    "dois": [
+      "10.3390/bs15091255"
+    ],
+    "appraisal_ids": [
+      "direct::RI04-D-S11"
+    ],
+    "lanes": [
+      "direct"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 15,
+    "discovery_lanes": [
+      "direct"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-8faf8cebbbb9",
+    "canonical_title": "Does Management Matter? Evidence from India",
+    "dois": [
+      "10.1093/qje/qjs044"
+    ],
+    "appraisal_ids": [
+      "interventions::I01"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 17,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-50649c52b17d",
+    "canonical_title": "Is This Really Kneaded? Identifying and Eliminating Potentially Harmful Forms of Workplace Control",
+    "dois": [
+      "10.3386/w34122"
+    ],
+    "appraisal_ids": [
+      "interventions::I02"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 6,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-c40180b44136",
+    "canonical_title": "When Using Knowledge Can Hurt Performance: The Value of Organizational Capabilities in a Management Consulting Company",
+    "dois": [
+      "10.1002/smj.429"
+    ],
+    "appraisal_ids": [
+      "interventions::I03"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 9,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-e4a74b6ec1a4",
+    "canonical_title": "Capability Erosion Dynamics",
+    "dois": [
+      "10.1002/smj.2354"
+    ],
+    "appraisal_ids": [
+      "interventions::I04"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 5,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a526bc9d5f3b",
+    "canonical_title": "Measuring Organizational Resilience as a Performance Outcome",
+    "dois": [
+      "10.1007/s41469-021-00107-1"
+    ],
+    "appraisal_ids": [
+      "interventions::I05"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a0198beabf34",
+    "canonical_title": "Mapping AI into Production: A Field Experiment on Firm Performance",
+    "dois": [
+      "10.2139/ssrn.6513481"
+    ],
+    "appraisal_ids": [
+      "interventions::I06"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-5bca78e24cb5",
+    "canonical_title": "The Rise of Industrial AI in America: Microfoundations of the Productivity J-curve(s)",
+    "dois": [],
+    "appraisal_ids": [
+      "interventions::I07"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 3,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a1c1cf83a19b",
+    "canonical_title": "Waiting for Takeoff: The Short-Term Impact of AI Adoption on Firm Productivity",
+    "dois": [],
+    "appraisal_ids": [
+      "interventions::I08"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 2,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-3b7efa68a133",
+    "canonical_title": "Generative AI at Work",
+    "dois": [
+      "10.1093/qje/qjae044"
+    ],
+    "appraisal_ids": [
+      "interventions::I09"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 3,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-f7a98ed58d25",
+    "canonical_title": "Organizational Resilience and Firm Performance: Short- and Long-Term Effects",
+    "dois": [
+      "10.3390/su18041731"
+    ],
+    "appraisal_ids": [
+      "interventions::I10"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 6,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-18a142dcdace",
+    "canonical_title": "Do Management Interventions Last? Evidence from India",
+    "dois": [
+      "10.1257/app.20180369"
+    ],
+    "appraisal_ids": [
+      "interventions::I11"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 9,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-6a10de5f9851",
+    "canonical_title": "The Impact of Management Practices on Employee Productivity: A Field Experiment with Airline Captains",
+    "dois": [
+      "10.1086/705375"
+    ],
+    "appraisal_ids": [
+      "interventions::I12"
+    ],
+    "lanes": [
+      "interventions"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 6,
+    "discovery_lanes": [
+      "interventions"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-265228205285",
+    "canonical_title": "The Persistence and Transfer of Learning in Industrial Settings",
+    "dois": [
+      "10.1287/mnsc.36.2.140"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-ARG"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-d0c42d15ad30",
+    "canonical_title": "Strategic decision speed and firm performance",
+    "dois": [
+      "10.1002/smj.343"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-BAUM"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 8,
+    "discovery_lanes": [
+      "mechanisms",
+      "methods"
+    ],
+    "cross_lane_retrieval": true
+  },
+  {
+    "audit_report_group_id": "REPORT-aa8faf460b24",
+    "canonical_title": "The relationship between multiple levels of learning practices and objective and subjective organizational financial performance",
+    "dois": [
+      "10.1002/job.623"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-DIMILIA"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "mechanisms",
+      "methods"
+    ],
+    "cross_lane_retrieval": true
+  },
+  {
+    "audit_report_group_id": "REPORT-0b2e813aa16b",
+    "canonical_title": "Strategic Decision Processes: Comprehensiveness and Performance in an Industry with an Unstable Environment",
+    "dois": [
+      "10.5465/255932"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-FRED"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 1,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-44de1d7271d5",
+    "canonical_title": "Reconfiguration, restructuring and firm performance: Dynamic capabilities and environmental dynamism",
+    "dois": [
+      "10.1002/smj.2543"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-GIROD"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-ec29cdf8bd50",
+    "canonical_title": "Longitudinal autoregressive cross-lagged model of training investment, organisational learning and performance",
+    "dois": [
+      "10.1108/tlo-06-2025-0145"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-OH"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 2,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-77f0c8a3cfbc",
+    "canonical_title": "Dynamic Capabilities and Organizational Performance: A Meta-Analytic Evaluation and Extension",
+    "dois": [
+      "10.1111/joms.12213"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-P01"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-57bfe3b970ae",
+    "canonical_title": "Too much of a good thing? Absorptive capacity, firm performance, and the moderating role of entrepreneurial orientation",
+    "dois": [
+      "10.1002/smj.2026"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-P02"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 9,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-40fb71b2aa55",
+    "canonical_title": "A Relational Model of How High-Performance Work Systems Work",
+    "dois": [
+      "10.1287/orsc.1090.0446"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-P03"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 9,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-dfca9b809c19",
+    "canonical_title": "Transactive Memory Systems and Acquisition Performance: A Strategic Decision Making Process Perspective",
+    "dois": [
+      "10.1111/joms.13074"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-P05"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-6f600638bbb0",
+    "canonical_title": "Is absorptive capacity the panacea for organizational development? A META analysis of absorptive capacity and firm performance from the perspective of constructivism",
+    "dois": [
+      "10.1371/journal.pone.0282321"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-PU"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 3,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-482e74c8b970",
+    "canonical_title": "Dynamic capabilities and firm performance",
+    "dois": [
+      "10.1016/j.lrp.2017.02.005"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-RINGOV"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a82e0339416c",
+    "canonical_title": "On the contingent value of dynamic capabilities for competitive advantage: The nonlinear moderating effect of environmental dynamism",
+    "dois": [
+      "10.1002/smj.2099"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-SCHILKE"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 14,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a1880eeb8e3c",
+    "canonical_title": "How Dynamic Capabilities Affect the Effectiveness and Efficiency of Operating Routines under High and Low Levels of Environmental Dynamism",
+    "dois": [
+      "10.1111/1467-8551.12085"
+    ],
+    "appraisal_ids": [
+      "mechanisms::MECH-WIL"
+    ],
+    "lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "mechanisms"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-3c9aa18937c8",
+    "canonical_title": "Organizational Performance as a Dependent Variable",
+    "dois": [
+      "10.1287/orsc.8.6.698"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M01"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 5,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-fc5022452b20",
+    "canonical_title": "Measuring Organizational Performance: Towards Methodological Best Practice",
+    "dois": [
+      "10.1177/0149206308330560"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M02"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 14,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-b4ed784b3faa",
+    "canonical_title": "Measurement of Business Performance in Strategy Research: A Comparison of Approaches",
+    "dois": [
+      "10.5465/amr.1986.4283976"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M03"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 8,
+    "discovery_lanes": [
+      "mechanisms",
+      "methods"
+    ],
+    "cross_lane_retrieval": true
+  },
+  {
+    "audit_report_group_id": "REPORT-e5bc808d4e90",
+    "canonical_title": "Functional Relations Among Constructs in the Same Content Domain at Different Levels of Analysis: A Typology of Composition Models",
+    "dois": [
+      "10.1037/0021-9010.83.2.234"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M04"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 4,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-020e53eb73fc",
+    "canonical_title": "A Critique of the Cross-Lagged Panel Model",
+    "dois": [
+      "10.1037/a0038889"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M05"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 5,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-23e147b7554c",
+    "canonical_title": "Exploring the Dimensions of Organizational Performance: A Construct Validity Study",
+    "dois": [
+      "10.1177/1094428112470007"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M06"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-b6ff6c997b8a",
+    "canonical_title": "Organizational performance as a set of four dimensions: An empirical analysis",
+    "dois": [
+      "10.1016/j.jbusres.2021.01.012"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M07"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 5,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-29bccabb20cf",
+    "canonical_title": "Subjective Organizational Performance and Measurement Error: Common Source Bias and Spurious Relationships",
+    "dois": [
+      "10.1093/jopart/mus057"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M08"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 5,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-a6cfb93afd75",
+    "canonical_title": "On the validity of subjective measures of company performance",
+    "dois": [
+      "10.1111/j.1744-6570.2004.tb02485.x"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M09"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 18,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-9f4994375d41",
+    "canonical_title": "Perceptual measures of performance: fact or fiction?",
+    "dois": [
+      "10.1016/j.jom.2002.07.001"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M10"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 8,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-002e0114b79d",
+    "canonical_title": "A Theory-Based Analysis of Null Causality between HRM Practices and Outcomes: Evidence from Four-Wave Longitudinal Data",
+    "dois": [
+      "10.1111/joms.12881"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M12"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 17,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-e84c2d5b03da",
+    "canonical_title": "The effect of performance measurement systems on firm performance: A cross-sectional and a longitudinal study",
+    "dois": [
+      "10.1016/j.jom.2014.06.003"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M13"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 11,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-1ead347a87a1",
+    "canonical_title": "From knowledge sharing to firm performance: A predictive model comparison",
+    "dois": [
+      "10.1016/j.jbusres.2016.03.055"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M14"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 2,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-6ec02d1b9342",
+    "canonical_title": "Causality Between High-Performance Work Systems and Organizational Performance",
+    "dois": [
+      "10.1177/0149206314544746"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M16"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 10,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-c8ee6fbb547e",
+    "canonical_title": "Exploration and Long-Run Organizational Performance: The Moderating Role of Technological Interdependence",
+    "dois": [
+      "10.1177/0149206312466146"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M17"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 3,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-fb76da9d8c16",
+    "canonical_title": "What’s holding back empirical research into organizational capabilities? Remedies for common problems",
+    "dois": [
+      "10.1177/1476127014565988"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M18"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 1,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  },
+  {
+    "audit_report_group_id": "REPORT-e7edce2f0aa9",
+    "canonical_title": "Meta-analysis of the corporate planning–organizational performance relationship: A research note",
+    "dois": [
+      "10.1002/smj.3476"
+    ],
+    "appraisal_ids": [
+      "methods::RI04-M19"
+    ],
+    "lanes": [
+      "methods"
+    ],
+    "cross_lane_duplicate_appraisal": false,
+    "merge_rule": "Exact DOI, exact normalised title without conflicting DOI, or shared canonical source URL.",
+    "independent_study_count": null,
+    "sample_independence": "Not implied by this bibliographic report group.",
+    "linked_occurrence_count": 7,
+    "discovery_lanes": [
+      "methods"
+    ],
+    "cross_lane_retrieval": false
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "lane": "direct",
+    "seed_id": "L02",
+    "direction": "backward",
+    "formal_reference_list_status": "unavailable",
+    "access_attempt_events": [
+      "RI04-D-O03",
+      "RI04-D-O04",
+      "RI04-D-O05",
+      "RI04-D-O06",
+      "RI04-D-O08",
+      "RI04-D-S09"
+    ],
+    "fallback_exact_title_event": "RI04-D-S01",
+    "fallback_is_citation_census": false,
+    "exposed_intext_occurrences": 45,
+    "unique_author_year_mentions": 41,
+    "reason": "Formal bibliography not successfully exposed; initial pages allow only incomplete author-year records. Entire raw exposures preserved internally."
+  },
+  {
+    "lane": "direct",
+    "seed_id": "L02",
+    "direction": "forward",
+    "provider_url": "https://akaturk.com/akademisyenler/makaleler/1829311?lang=en",
+    "provider_reference_id": "turn532082542search3",
+    "advertised_global_citing_count": 14,
+    "actually_exposed_local_occurrences": 4,
+    "actually_exposed_unique_resolved_dois": 2,
+    "global_census": false,
+    "all_exposed_records_screened": true,
+    "first_distinct_cap": 20,
+    "unexposed_global_queue_count": null,
+    "unexposed_note": "Provider says local list is not full global list;14 is an advertised cached count, not14 screened papers. Duplicates prevent deriving a reliable missing-unique count."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P01",
+    "direction": "backward",
+    "provider": "Wiley",
+    "advertised_total": null,
+    "exposed_occurrences": 217,
+    "coverage": "Complete visible publisher reference list, lines 140–904; four overlapping opens reconciled by line. Year-letter suffixes retained."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P01",
+    "direction": "backward",
+    "provider": "IDEAS/RePEc CitEc",
+    "advertised_total": 87,
+    "exposed_occurrences": 91,
+    "coverage": "All visible list entries, including alternate versions; advertised 87 differs from 91 linked occurrences."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P01",
+    "direction": "forward",
+    "provider": "Wiley and IDEAS/RePEc",
+    "advertised_total": 412,
+    "exposed_occurrences": 0,
+    "coverage": "Wiley Crossref counter only, no list. RePEc had no exposed citing list. Exact-title fallback MECH-C-P01-F; not a citation census."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P02",
+    "direction": "backward",
+    "provider": "Wiley",
+    "advertised_total": null,
+    "exposed_occurrences": 45,
+    "coverage": "Complete visible publisher references, ending at line269."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P02",
+    "direction": "forward",
+    "provider": "IDEAS/RePEc CitEc",
+    "advertised_total": null,
+    "exposed_occurrences": 6,
+    "coverage": "Six linked citing records in live HTTP HTML. Cached web view exposed four. All six retained, below A01 cap. Coverage is provider-specific and not exhaustive."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P03",
+    "direction": "backward",
+    "provider": "IDEAS/RePEc CitEc",
+    "advertised_total": null,
+    "exposed_occurrences": 20,
+    "coverage": "All visible reference entries including versions; publisher list unavailable. Provider subset, not whole-paper census."
+  },
+  {
+    "lane": "mechanisms",
+    "seed_id": "P03",
+    "direction": "forward",
+    "provider": "INFORMS and IDEAS/RePEc",
+    "advertised_total": null,
+    "exposed_occurrences": 0,
+    "coverage": "No citing records exposed. Exact-title MECH-K-P03 reused as fallback; not a citation census."
+  },
+  {
+    "lane": "interventions",
+    "seed_id": "P04",
+    "direction": "backward",
+    "provider_attempts": [
+      "IDEAS final article: bibliography unavailable",
+      "Final QJE PDF: reference list accessible"
+    ],
+    "exposed_references": 55,
+    "title_screened": 55
+  },
+  {
+    "lane": "interventions",
+    "seed_id": "P04",
+    "direction": "forward",
+    "provider": "EconPapers/CitEc",
+    "landing_advertised_total": 698,
+    "listing_advertised_total": 686,
+    "advertised_total_discrepancy": "Totals conflict; neither treated as a screened denominator or unique-study count",
+    "exposed_citing_records": 100,
+    "first_distinct_records_retained_under_A01": 20,
+    "deferred_exposed_records": 80,
+    "advertised_but_unenumerated_based_on_listing": 586,
+    "unprocessed_queue_preserved": true,
+    "single_list_not_requested": true
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M01",
+    "direction": "backward",
+    "exposed_count": 39,
+    "screened_count": 39,
+    "coverage": "Complete printed reference list inspected on original pp705–706"
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M01",
+    "direction": "forward",
+    "advertised_landing_total": 99,
+    "advertised_citing_page_total": 102,
+    "exposed_count": 100,
+    "screened_count": 20,
+    "deferred_exposed_count": 80,
+    "advertised_unenumerated_count": 2,
+    "counts_note": "Provider totals inconsistent;2 is102 minus100, not independently verified unseen identities.",
+    "coverage": "Partial;first20 actual exposed records underA01"
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M02",
+    "direction": "backward",
+    "exposed_count": 141,
+    "screened_count": 141,
+    "coverage": "All entries in exposed complete reference window4850–5133, after removing page footers and repairing two continuation-line false splits"
+  },
+  {
+    "lane": "methods",
+    "seed_id": "M02",
+    "direction": "forward",
+    "advertised_total": null,
+    "exposed_count": 0,
+    "screened_count": 0,
+    "coverage": "Citing-record list unavailable from accessible publisher page"
+  }
+]

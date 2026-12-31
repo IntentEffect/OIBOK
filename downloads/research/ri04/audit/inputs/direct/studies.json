@@ -1,0 +1,801 @@
+[
+  {
+    "study_id": "RI04-D-S01",
+    "title": "Investigating the Relationship between Work-Family Conflict (WFC) and Organizational Intelligence with the Mediating Role of Perceived Organizational Support and Job Performance of Nurses in Golestan Hospital of Ahvaz City, Khuzestan, Iran",
+    "authors": [
+      "N. Rasouli",
+      "A. Heidari",
+      "F. Naderi",
+      "F. S. Marashian"
+    ],
+    "year": 2019,
+    "journal": "Preventive Care in Nursing and Midwifery Journal 9(3):1–9",
+    "doi": null,
+    "canonical_url": "https://pdfs.semanticscholar.org/4080/7469b1940b4f041d47f50d8de0aa5276f374.pdf",
+    "source_stream": "A",
+    "review_status": "bounded_appraisal",
+    "metadata_note": "Header says2019; received14Apr2020 and accepted5Jul2020. Candidate DOI10.52547/pcnm.9.3.1 unverified and not assigned as canonical. Author initials preserved.",
+    "access_depth": "Original nine-page article via PDF mirror; abstract, methods, Tables1–5 and limitations inspected. Publisher DOI attempt failed.",
+    "design": "Cross-sectional questionnaire/path analysis; no intervention.",
+    "sampling_and_levels": {
+      "respondents": 252,
+      "organisation_count": 1,
+      "unit": "Individual nurse",
+      "setting": "Golestan Hospital, Ahvaz, Iran",
+      "sampling": "Convenience sample;290 questionnaires distributed."
+    },
+    "capability_measure": "49-item Albrecht organisational intelligence questionnaire.",
+    "outcome_measure": "15-item Paterson job-performance questionnaire; self-report, not hospital service outcomes.",
+    "chronology": "One 2019 survey; capability, mediator and criterion have no established temporal separation.",
+    "effects_inspected": [
+      {
+        "measure": "Bivariate OI/job-performance correlation",
+        "estimate": 0.371,
+        "p": "<.01",
+        "locator": "Table2"
+      },
+      {
+        "measure": "Adjusted initial direct path OI→job performance",
+        "estimate": 0.092,
+        "p": ".120",
+        "locator": "Table4",
+        "note": "Removed from final model; nonsignificance is not equivalence or proof of no relationship."
+      }
+    ],
+    "capability_outcome_overlap": "Unresolved: complete item-level criterion independence not established; same respondent/source.",
+    "claim_specific_appraisal": {
+      "association": "Mixed: positive bivariate association but nonsignificant adjusted direct path.",
+      "mediation": "Cross-sectional mediation does not establish temporal mechanism.",
+      "reporting": "SPOS stated range8–40 versus Table1 mean48.85; model-fit reporting and publication-date inconsistencies require caution."
+    },
+    "permitted_claims": [
+      "A person-level example of differing bivariate and adjusted associations; not evidence about organisational performance."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Preparation lead L01; reuse does not create new corroboration.",
+    "reference_ids": [
+      "turn990601398view2",
+      "turn752744605view5",
+      "turn740455862search5"
+    ],
+    "source_events": [
+      "RI04-D-Q04",
+      "RI04-D-O01",
+      "RI04-D-O04",
+      "RI04-D-K01"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K01",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Original nine-page article via PDF mirror; abstract, methods, Tables1–5 and limitations inspected. Publisher DOI attempt failed."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S02",
+    "title": "Unveiling the nexus of organizational intelligence, resilience capacity and financial performance",
+    "authors": [
+      "Halit Keskin",
+      "Ekrem Tatoglu",
+      "Ali E. Akgün",
+      "Dilek Balak"
+    ],
+    "year": 2026,
+    "journal": "Management Decision64(5):1908–1939",
+    "doi": "10.1108/MD-12-2023-2284",
+    "canonical_url": "https://www.sciencedirect.com/org/science/article/pii/S002517472600039X",
+    "source_stream": "A",
+    "review_status": "mapping_partial_appraisal",
+    "metadata_note": "Accepted8Mar2025;2025 institutional issue field differs from26May2026 volume64 issue5. DOI and authors match.",
+    "access_depth": "Primary abstract and opening four PDF pages inspected; indexed Table3 exposed but text encoding uncertain. Methods, items and formal reference list unavailable. Institutional record says closedAccess.",
+    "design": "Cross-sectional SEM/AMOS per authors.",
+    "sampling_and_levels": {
+      "organisations_as_reported": 318,
+      "unit": "Manufacturing company per abstract; respondent structure unverified",
+      "setting": "Türkiye",
+      "sampling": "Sampling frame, recruitment and response details unavailable."
+    },
+    "capability_measure": "OI model and complete item operationalisation not inspected.",
+    "outcome_measure": "Financial performance; source, window and item independence not inspected.",
+    "chronology": "Cross-sectional; no verified capability-before-outcome ordering. Issue26May2026; institutional2025 record is an earlier version.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Unresolved: items, criterion source and collection chronology unavailable.",
+    "claim_specific_appraisal": {
+      "association": "Author-reported positive OI–resilience relationship and statistical mediation to financial performance.",
+      "boundary": "Authors report turbulence weakens the OI–resilience link, contrary to expectation.",
+      "causal": "Neither mediation nor dynamic-capability terminology identifies a causal effect.",
+      "access": "No numerical effects imported from the partially encoded table."
+    },
+    "permitted_claims": [
+      "Map a directly relevant cross-sectional study with author-reported contingency; a full independent appraisal remains unavailable."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Preparation lead L02.2025 repository/accepted proof and2026 issue are one report, not independent studies.",
+    "reference_ids": [
+      "turn532082542search0",
+      "turn532082542search1",
+      "turn635944950view0",
+      "turn667111583search0"
+    ],
+    "source_events": [
+      "RI04-D-Q03",
+      "RI04-D-S01",
+      "RI04-D-O03",
+      "RI04-D-S08",
+      "RI04-D-S09",
+      "RI04-D-K02"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K02",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary abstract and opening four PDF pages inspected; indexed Table3 exposed but text encoding uncertain. Methods, items and formal reference list unavailable. Institutional record says closedAccess."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S03",
+    "title": "Information Management, Organizational Intelligence, and Innovation Performance Triangle: Empirical Research on Turkish IT Firms",
+    "authors": [
+      "Özden Altındağ",
+      "Volkan Öngel"
+    ],
+    "year": 2021,
+    "journal": "SAGE Open11(4):1–18",
+    "doi": "10.1177/21582440211052550",
+    "canonical_url": "https://journals.sagepub.com/doi/10.1177/21582440211052550",
+    "source_stream": "A",
+    "review_status": "bounded_appraisal",
+    "metadata_note": null,
+    "access_depth": "Primary indexed HTML methods, sampling and Tables5–9; PDF opening. Full item appendix not inspected.",
+    "design": "Cross-sectional manager survey and PLS-SEM.",
+    "sampling_and_levels": {
+      "respondents": 495,
+      "organisation_count": null,
+      "unit": "Manager respondent; firm-level independence not established",
+      "setting": "Marmara-region IT firms, Türkiye",
+      "sampling": "Manager questionnaire; count of distinct firms not established in inspected material."
+    },
+    "capability_measure": "OI reduced to perceived information availability(PIA) and mental-model development(MMD).",
+    "outcome_measure": "Questionnaire innovation and financial/growth performance; accounts not independently verified.",
+    "chronology": "Survey late2018–early2019; no prospective outcome separation demonstrated.",
+    "effects_inspected": [
+      {
+        "measure": "PIA→financial/growth performance",
+        "beta": 0.034,
+        "p": ".467",
+        "locator": "Table7"
+      },
+      {
+        "measure": "PIA→innovation performance",
+        "beta": 0.029,
+        "p": ".467",
+        "locator": "Table7"
+      },
+      {
+        "measure": "MMD→financial/growth performance",
+        "beta": 0.188,
+        "p": ".006",
+        "locator": "Table7"
+      },
+      {
+        "measure": "MMD→innovation performance",
+        "beta": 0.239,
+        "p": "<.001",
+        "locator": "Table7"
+      }
+    ],
+    "capability_outcome_overlap": "Unresolved: full item-level capability/criterion separation not audited; shared-source survey.",
+    "claim_specific_appraisal": {
+      "association": "Component results differ; do not collapse them into a universal positive OI effect.",
+      "reporting": "Prose says no hypothesis rejected although Table9 labels H2A/H4 unsupported; mediation narrative also requires caution.",
+      "causal": "Cross-sectional paths do not establish cause; no held-out predictive test."
+    },
+    "permitted_claims": [
+      "A bounded example of positive and nonsignificant component associations within one manager survey."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "2019 Altındağ thesis exposed in Q01 also describes495 managers; plausible shared survey, exact linkage not verified. Count conservatively as one family.",
+    "reference_ids": [
+      "turn702003044search0",
+      "turn760543458search0",
+      "turn354037216view3"
+    ],
+    "source_events": [
+      "RI04-D-Q01",
+      "RI04-D-S02",
+      "RI04-D-S07",
+      "RI04-D-K03"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K03",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary indexed HTML methods, sampling and Tables5–9; PDF opening. Full item appendix not inspected."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S04",
+    "title": "Organizational Intelligence and Market Expansion in Jordanian Pharmaceutical Companies",
+    "authors": [
+      "Najm A. Najm",
+      "Amany A. H. Alfaqih"
+    ],
+    "year": 2021,
+    "journal": "Organizations and Markets in Emerging Economies12(1/23):222–251",
+    "doi": "10.15388/omee.2021.12.55",
+    "canonical_url": "https://journals.vu.lt/omee/article/download/19272/23404",
+    "source_stream": "A",
+    "review_status": "bounded_appraisal",
+    "metadata_note": "Primary title metadata use Najm A Najm; copyright text includes a Najim Abood variant. Publication20May2021.",
+    "access_depth": "Primary HTML definitions, methods, Tables4–6 and discussion inspected. Local EconStor download was only a two-page wrapper, not full report.",
+    "design": "Cross-sectional questionnaire with structural paths.",
+    "sampling_and_levels": {
+      "respondents": 231,
+      "distributed": 285,
+      "organisations": 6,
+      "firm_frame": 13,
+      "unit": "Mixed employees/managers/technical respondents nested within six firms",
+      "setting": "Jordan pharmaceutical industry",
+      "sampling": "Two small, two medium and two large firms; aggregation/nesting rationale not established."
+    },
+    "capability_measure": "Yolles self-reference, self-regulation and self-organisation; definitions include performance improvement and operational performance.",
+    "outcome_measure": "Self-rated new-market and new-product activity, including relationships/policies; not independently verified realised market expansion.",
+    "chronology": "No capability-before-outcome ordering established.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Present at construct-definition level; performance content appears within capability, and outcome includes capability-like practices.",
+    "claim_specific_appraisal": {
+      "measurement": "Cannot establish independent criterion validity.",
+      "reporting": "Results state no leadership mediation, discussion states mediation; prose/table significance statements also conflict.",
+      "inference": "No precise effect estimates imported; no organisational causal inference from231 respondents."
+    },
+    "permitted_claims": [
+      "A direct OI study illustrating criterion contamination, nested levels and reporting limits."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": null,
+    "reference_ids": [
+      "turn932586108view1",
+      "turn354037216view2",
+      "turn781385489view4",
+      "turn592055040search0"
+    ],
+    "source_events": [
+      "RI04-D-Q04",
+      "RI04-D-O02",
+      "RI04-D-O05",
+      "RI04-D-O06",
+      "RI04-D-K04"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K04",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary HTML definitions, methods, Tables4–6 and discussion inspected. Local EconStor download was only a two-page wrapper, not full report."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S05",
+    "title": "The impact of organizational learning on Polish SME market performance",
+    "authors": [
+      "Ewa Baranowska-Prokop",
+      "Tomasz Sikora"
+    ],
+    "year": 2023,
+    "journal": "International Journal of Management and Economics59(2):137–149",
+    "doi": "10.2478/ijme-2023-0003",
+    "canonical_url": "https://reference-global.com/article/10.2478/ijme-2023-0003?tab=article",
+    "source_stream": "B",
+    "review_status": "bounded_appraisal",
+    "metadata_note": "Published30Jun2023.",
+    "access_depth": "Primary full HTML methods, measures, Tables8–13 and conclusions inspected.",
+    "design": "Two separate cross-sectional firm surveys; not a same-firm panel or COVID causal experiment.",
+    "sampling_and_levels": {
+      "samples": [
+        {
+          "firms": 240,
+          "period": "May–July2019"
+        },
+        {
+          "firms": 219,
+          "period": "Dec2020–Jan2021"
+        }
+      ],
+      "unit": "SME, reported by owner/manager",
+      "setting": "Poland",
+      "sampling": "Different stratified frames and eligibility thresholds; sample overlap unknown."
+    },
+    "capability_measure": "Learning commitment, training finance and information-source diversity in2019; commitment only in second sample.",
+    "outcome_measure": "Self-reported profit/loss categories, sales changes and competitor-relative success; no independently obtained accounts.",
+    "chronology": "Retrospective performance; different samples and measures prevent attributing differences to COVID.",
+    "effects_inspected": [
+      {
+        "measure": "Commitment association with2020 financial results after controls",
+        "p": ".179",
+        "locator": "Table13",
+        "note": "Bivariate positive association did not persist in adjusted analysis."
+      }
+    ],
+    "capability_outcome_overlap": "No obvious shared item content in inspected definitions; shared-respondent and retrospective measurement remain concerns.",
+    "claim_specific_appraisal": {
+      "association": "2019 support is partial and weak; no learning measure correlates with financial results. Pandemic bivariate relationships are not retained with controls.",
+      "bias": "Varying outlier deletions, sample composition and retrospective reports constrain inference.",
+      "causal": "Null adjusted relationships are not equivalence proof; differences between samples are not treatment effects."
+    },
+    "permitted_claims": [
+      "Adjacent SME evidence shows outcome, model and context sensitivity rather than a universal positive performance relationship."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Two survey samples within one report. Independence/overlap between participating firms unknown. Do not describe as a longitudinal panel.",
+    "reference_ids": [
+      "turn781385489view3",
+      "turn781613053view0",
+      "turn279708448view0"
+    ],
+    "source_events": [
+      "RI04-D-Q17",
+      "RI04-D-O01",
+      "RI04-D-O05",
+      "RI04-D-O06",
+      "RI04-D-O07",
+      "RI04-D-O10",
+      "RI04-D-K05"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K05",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary full HTML methods, measures, Tables8–13 and conclusions inspected."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S06",
+    "title": "The Perils of Partial Reform: Capability Systems and Public Organization Performance",
+    "authors": [
+      "Sérgio N. Seabra",
+      "Andrew M. Pettigrew"
+    ],
+    "year": 2026,
+    "journal": "Public Organization Review:1–26",
+    "doi": "10.1007/s11115-025-00977-z",
+    "canonical_url": "https://link.springer.com/article/10.1007/s11115-025-00977-z",
+    "source_stream": "B/D",
+    "review_status": "bounded_appraisal",
+    "metadata_note": "Published13Jan2026; source uses DOI with2025 suffix, which is not the publication year.",
+    "access_depth": "Primary PDF opening and indexed publisher methods/model/results/limitations inspected. Full item appendix and complete sampling detail unavailable.",
+    "design": "Cross-sectional ordered-probit capability-bundle analysis, with trust-level survey design adjustment.",
+    "sampling_and_levels": {
+      "organisations": 127,
+      "unit": "English hospital trust",
+      "setting": "England, NHS",
+      "respondents": null,
+      "sampling": "2008 survey; weights/trust primary sampling unit address unequal respondent numbers. Full selection details not inspected."
+    },
+    "capability_measure": "Functional, adaptive and positional capability bundles; dichotomised at scale midpoint with bundle thresholds.",
+    "outcome_measure": "Official four-level quality-of-service rating; separate source reported. Exact criterion construction not fully inspected.",
+    "chronology": "2008 cross-section, published2026; no assigned reform or demonstrated capability-before-outcome sequence.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Unresolved: outcome source appears distinct, but complete capability item content and rating construction not audited.",
+    "claim_specific_appraisal": {
+      "association": "Full bundles associated with better rating; functional-plus-adaptive without positional capability has adverse association.",
+      "model": "Dichotomisation and bundle thresholds constrain interpretation; comprehensive robustness not established.",
+      "causal": "Does not show partial reform caused harm or all capabilities are universally necessary."
+    },
+    "permitted_claims": [
+      "Adjacent public-service evidence makes complementarity and adverse associations relevant to evaluation design."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Root flags possible shared2008 NHS trusts/population with Ogbonnaya etal2023 DOI10.1111/joms.12881. Exact overlap unverified. Do not count these as certainly independent corroboration.",
+    "reference_ids": [
+      "turn635944950view1",
+      "turn875510125search0",
+      "turn312740066search0",
+      "turn748642077search0"
+    ],
+    "source_events": [
+      "RI04-D-Q16",
+      "RI04-D-S03",
+      "RI04-D-S06",
+      "RI04-D-S10",
+      "RI04-D-O03",
+      "RI04-D-K06"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K06",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary PDF opening and indexed publisher methods/model/results/limitations inspected. Full item appendix and complete sampling detail unavailable."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S07",
+    "title": "Investigating the relationship between organizational intelligence and the performance of Melli Bank of Iran's South Branch Affairs Department",
+    "authors": [
+      "Mehdi Rostami",
+      "Naser Sanaei Dashti"
+    ],
+    "year": 2021,
+    "journal": "International Journal of Innovation Management and Organizational Behavior1(2):36–50",
+    "doi": "10.61838/kman.ijimob.1.2.4",
+    "canonical_url": "https://journals.kmanpub.com/index.php/ijimob/article/view/305",
+    "source_stream": "A",
+    "review_status": "mapping_partial_appraisal",
+    "metadata_note": "Published1Jun2021.",
+    "access_depth": "Publisher abstract and bibliographic record inspected; full-text click yielded a three-line page without report.",
+    "design": "Questionnaire correlation; no experiment established.",
+    "sampling_and_levels": {
+      "respondents_as_reported": 286,
+      "frame_employees": 1128,
+      "frame_branches": "about110",
+      "analysis_organisation_count": null,
+      "unit": "Employee respondent",
+      "setting": "Melli Bank south branches, Iran"
+    },
+    "capability_measure": "Albrecht OI questionnaire.",
+    "outcome_measure": "Robbins performance questionnaire; independence and item content unavailable.",
+    "chronology": "No prospective ordering established.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Unresolved: items and sources unavailable.",
+    "claim_specific_appraisal": {
+      "association": "Abstract reports positive Spearman relationship; unverified exact effect.",
+      "causal": "Author language of direct effects does not establish causation.",
+      "level": "Employees and branches are not equivalent analysis units."
+    },
+    "permitted_claims": [
+      "Map a direct OI/person-level performance candidate; no numerical or causal synthesis."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": null,
+    "reference_ids": [
+      "turn730278382search0",
+      "turn280984459view1",
+      "turn279708448view1"
+    ],
+    "source_events": [
+      "RI04-D-Q01",
+      "RI04-D-O09",
+      "RI04-D-O10",
+      "RI04-D-K07"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K07",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Publisher abstract and bibliographic record inspected; full-text click yielded a three-line page without report."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S08",
+    "title": "Organizational Intelligence and Performance of State Corporation in Kenya",
+    "authors": [
+      "Joseph Ndungu",
+      "Daniel Tarus",
+      "Rose Boit"
+    ],
+    "year": 2024,
+    "journal": "Journal of Business, Economics and Management Research Studies2(2):130–142",
+    "doi": "10.69897/jobemrs.v2i2.179",
+    "canonical_url": "https://bluprintpub.com/index.php/JOBEMRS/article/view/179",
+    "source_stream": "A",
+    "review_status": "mapping_partial_appraisal",
+    "metadata_note": "Article date20Aug2024; issue metadataMay2024. Preserve article date and issue discrepancy.",
+    "access_depth": "Indexed publisher abstract and metadata; direct page returned verification barrier, full methods unavailable.",
+    "design": "Five-point survey per abstract; nonexperimental.",
+    "sampling_and_levels": {
+      "manager_frame": 2506,
+      "sample_as_reported": 317,
+      "actual_organisation_count": null,
+      "unit": "Top-manager respondent; corporation aggregation unverified",
+      "setting": "Kenyan state corporations",
+      "sampling": "Abstract describes stratified/simple random selection; realised corporation and respondent counts not established."
+    },
+    "capability_measure": "OI survey; item operationalisation unavailable.",
+    "outcome_measure": "Performance survey; criterion source, independence and window unverified.",
+    "chronology": "No prospective ordering established.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Unresolved: full measures and design unavailable.",
+    "claim_specific_appraisal": {
+      "association": "Abstract reports positive relationship; no numerical estimate imported.",
+      "level": "317 managers must not be reported as317 independent state corporations.",
+      "access": "Full report appraisal remains unresolved."
+    },
+    "permitted_claims": [
+      "Map public-sector direct OI evidence with explicit access and level limits."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": null,
+    "reference_ids": [
+      "turn730278382search4",
+      "turn368164750search0"
+    ],
+    "source_events": [
+      "RI04-D-Q01",
+      "RI04-D-O02",
+      "RI04-D-K08"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K08",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Indexed publisher abstract and metadata; direct page returned verification barrier, full methods unavailable."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S09",
+    "title": "Effect of Organizational Intelligence Educational Intervention on the Job and Organizational Variables in Sports Managers",
+    "authors": [
+      "Hasan Ali Mohaisen",
+      "Hamidreza Mirsafian",
+      "Masoud Naderian Jahromi"
+    ],
+    "year": 2021,
+    "journal": "Multicultural Education7(8)",
+    "doi": "10.5281/zenodo.5177196",
+    "canonical_url": "https://ijdri.com/me/wp-content/uploads/2021/08/22.pdf",
+    "source_stream": "A/D",
+    "review_status": "context_intervention",
+    "metadata_note": "2021 accepted10Aug2021. Related2024 PDF says published1Jan2024, publisher landing page says3Feb2024. K12 also found no target-specific notice for the2024 report; this is not proof none exists.",
+    "access_depth": "2021 indexed primary abstract; direct PDF verification barrier and Zenodo inaccessible. Related2024 primary PDF English abstract and Arabic methods inspected.",
+    "design": "Reported quasi-experiment: convenience selection followed by random assignment,10 training/10 control; allocation procedure/blinding not established.",
+    "sampling_and_levels": {
+      "people": 20,
+      "organisations": 1,
+      "unit": "Individual sports manager/deputy",
+      "setting": "Al-Mustansiriya University, Iraq",
+      "sampling": "Convenience recruitment reported in2021; random assignment claimed, mechanism unverified."
+    },
+    "capability_measure": "OI training based on Albrecht skills; abstract8 sessions, related2024 methods7 sessions.",
+    "outcome_measure": "Self-efficacy, engagement/attachment, strategic thinking and related self-report job variables. No realised organisational performance endpoint established.",
+    "chronology": "Pretest, post-test and three-month follow-up; related methods describe2020 participants.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Performance independence not applicable to a realised performance effect: exposed outcomes are attitudes/capabilities; full item independence unresolved.",
+    "claim_specific_appraisal": {
+      "intervention": "Useful direct OI training lead, but small single-site study and incomplete randomisation details.",
+      "outcome": "Does not test whether organisation-level performance improved.",
+      "lineage": "Multiple reports plausibly share participants and intervention; no independent replication counted."
+    },
+    "permitted_claims": [
+      "Direct training research exists on individual proximal outcomes; this is not a causal test of organisational performance."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Seven/eight training sessions represent burden; monetary/resource cost and net benefit not reported.",
+    "lineage": {
+      "related_reports": [
+        {
+          "title": "Developing the personal and functional skills and strategic thinking of university sports managers",
+          "authors": [
+            "Hasan Ali Mohaisen",
+            "Hamidreza Mirsafian"
+          ],
+          "year": 2024,
+          "doi": "10.62540/mjss.2024.1.6.21",
+          "journal": "Mustansiriyah Journal of Sports Science6(1):247–258",
+          "url": "https://mjss.uomustansiriyah.edu.iq/index.php/mjss/article/download/1051/559"
+        },
+        {
+          "title": "JPPW sports-manager OI intervention report; title metadata unresolved",
+          "url": "https://journalppw.com/index.php/jppw/article/download/9971/6485/11624",
+          "year": null
+        }
+      ],
+      "assessment": "Same university,20 participants,10/10 groups,authors and follow-up;2024 and JPPW methods cite2020 and ethicsIR.UI.REC.1399.065. Plausible common study; exact lineage not conclusively established."
+    },
+    "reference_ids": [
+      "turn979500409search1",
+      "turn599583485view2",
+      "turn979500409search2",
+      "turn301650961search0"
+    ],
+    "source_events": [
+      "RI04-D-Q03",
+      "RI04-D-O11",
+      "RI04-D-S11",
+      "RI04-D-S14",
+      "RI04-D-O12",
+      "RI04-D-O13",
+      "RI04-D-K09",
+      "RI04-D-K12"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K09",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "2021 indexed primary abstract; direct PDF verification barrier and Zenodo inaccessible. Related2024 primary PDF English abstract and Arabic methods inspected.",
+      "related_report_event_id": "RI04-D-K12"
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S10",
+    "title": "Organizational Information-Processing Capabilities and Degree of Employee Participation: A Longitudinal Field Experiment",
+    "authors": [
+      "Gary J. Castrogiovanni",
+      "Barry A. Macy"
+    ],
+    "year": 1990,
+    "journal": "Group & Organization Studies15(3):313–336",
+    "doi": "10.1177/105960119001500306",
+    "canonical_url": "https://journals.sagepub.com/doi/10.1177/105960119001500306",
+    "source_stream": "B/D",
+    "review_status": "context_intervention",
+    "metadata_note": "PublishedSeptember1990.",
+    "access_depth": "Primary publisher abstract, bibliographic record and exposed references; full HTML/PDF inaccessible. Secondary preview used only as a retrieval lead.",
+    "design": "Longitudinal field experiment with nonequivalent control/comparison groups; no random assignment established.",
+    "sampling_and_levels": {
+      "respondents": null,
+      "organisations": 1,
+      "unit": "Employees within an engineering division",
+      "setting": "Major southeastern power-generating organisation",
+      "sampling": "Full sampling and attrition uninspected."
+    },
+    "capability_measure": "Different degrees of direct, indirect or no participation in organisational-change decisions.",
+    "outcome_measure": "Information-processing capacity. No independent organisational performance endpoint established in inspected primary material.",
+    "chronology": "40-month observation period; intervention chronology described, detailed wave schedule unavailable.",
+    "effects_inspected": [],
+    "capability_outcome_overlap": "Not applicable to an inferred organisational performance benefit; capacity is the dependent variable.",
+    "claim_specific_appraisal": {
+      "intervention": "Temporal comparison can inform participation/capacity mechanisms; nonequivalent groups still require confounding appraisal.",
+      "outcome": "Not eligible as an observed OI-to-organisational-performance effect.",
+      "access": "No effect magnitude or full identification judgment imported from abstract."
+    },
+    "permitted_claims": [
+      "A historical longitudinal intervention lead for building information-processing capacity, with outcome and access limits."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Publisher cites Castrogiovanni/Macy1985 conference paper as a possible precursor; sample linkage unresolved, not independent corroboration.",
+    "reference_ids": [
+      "turn590738934search2",
+      "turn672089055search0"
+    ],
+    "source_events": [
+      "RI04-D-Q03",
+      "RI04-D-O11",
+      "RI04-D-S12",
+      "RI04-D-O12",
+      "RI04-D-K10"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K10",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary publisher abstract, bibliographic record and exposed references; full HTML/PDF inaccessible. Secondary preview used only as a retrieval lead."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  },
+  {
+    "study_id": "RI04-D-S11",
+    "title": "Working Differently, Performing Similarly: Systems Intelligence and Job Crafting as Predictors of Job Performance in a Three-Wave Longitudinal Study",
+    "authors": [
+      "Sidra Liaquat",
+      "Jordi Escartín",
+      "Jacqueline Coyle-Shapiro"
+    ],
+    "year": 2025,
+    "journal": "Behavioral Sciences15(9):1255",
+    "doi": "10.3390/bs15091255",
+    "canonical_url": "https://www.mdpi.com/2076-328X/15/9/1255",
+    "source_stream": "B",
+    "review_status": "bounded_appraisal",
+    "metadata_note": "Published14Sep2025.",
+    "access_depth": "Primary full HTML methods, model/result narrative and limitations inspected; image tables/supplement and raw data not inspected. Version-notes link failed.",
+    "design": "Observational three-wave autoregressive cross-lagged model; no intervention/randomisation.",
+    "sampling_and_levels": {
+      "wave_counts": [
+        303,
+        212,
+        99
+      ],
+      "complete_three_wave": 99,
+      "unit": "Individual university-educated employee",
+      "setting": "Pakistani multinational banks,telecom,IT,engineering",
+      "organisation_count": null,
+      "sampling": "Voluntary HR-mediated online recruitment; FIML described for missingness, exact model analytic N not separately verified."
+    },
+    "capability_measure": "32-item self-rated Systems Intelligence Inventory; adjacent individual construct.",
+    "outcome_measure": "18-item self-rated Individual Work Performance Questionnaire, not organisational outcomes.",
+    "chronology": "Apr–May,Jun–Jul,Aug–Sep2021; two-month intervals.",
+    "effects_inspected": [
+      {
+        "measure": "SI T1→job performance T3",
+        "beta": 0.17,
+        "significance": "one star as reported; threshold not rechecked",
+        "locator": "Results narrative"
+      },
+      {
+        "measure": "SI T2→job performance T3",
+        "beta": 0.24,
+        "significance": "two stars as reported; threshold not rechecked",
+        "locator": "Results narrative"
+      },
+      {
+        "measure": "SI T1→performance T2 and SI→job crafting mediation",
+        "finding": "Not statistically supported",
+        "locator": "Results narrative"
+      }
+    ],
+    "capability_outcome_overlap": "Unresolved at complete-item level; self-report common source and overlapping adaptive behaviour content require caution.",
+    "claim_specific_appraisal": {
+      "temporal": "Positive paths differ by lag; no job-crafting mediation detected. No held-out predictive validation.",
+      "causal": "Time ordering and CLPM do not remove stable-person differences or time-varying confounding.",
+      "bias": "Substantial attrition; inconsistent dropout-test narrative. Harman test does not establish absence of method bias.",
+      "level": "Individual systems intelligence must not be relabelled organisational OI."
+    },
+    "permitted_claims": [
+      "Adjacent temporal evidence for some self-rated individual-performance paths, alongside null paths; no causal organisational-performance claim."
+    ],
+    "not_permitted": [
+      "Causal organisational performance improvement unless explicitly qualified in permitted_claims.",
+      "Validation of the OIBOK construct, score or specification.",
+      "Treating respondents as independent organisations or multiple versions as independent replications."
+    ],
+    "costs": "Not reported in inspected material; no cost-effectiveness conclusion is available.",
+    "lineage": "Related earlier Liaquat/Escartín two-wave study is cited; sample independence not checked. Do not assume separate samples.",
+    "reference_ids": [
+      "turn416322058view0",
+      "turn599583485view0",
+      "turn218525453view0",
+      "turn819722587search0"
+    ],
+    "source_events": [
+      "RI04-D-Q03",
+      "RI04-D-O11",
+      "RI04-D-S13",
+      "RI04-D-O12",
+      "RI04-D-O13",
+      "RI04-D-O14",
+      "RI04-D-K11"
+    ],
+    "notice_check": {
+      "event_id": "RI04-D-K11",
+      "result": "No candidate-specific correction, retraction, replication or validation notice identified in exposed results and inspected publisher material. This limited check is not proof that none exists.",
+      "publisher_access_limit": "Primary full HTML methods, model/result narrative and limitations inspected; image tables/supplement and raw data not inspected. Version-notes link failed."
+    },
+    "extraction_recorded_at_utc": "2026-12-28T09:11:43.372750+00:00"
+  }
+]
