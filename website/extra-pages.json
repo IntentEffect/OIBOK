@@ -2,45 +2,45 @@
   {
     "source": "content/guide/index.md",
     "path": "/guide/",
-    "title": "OIBOK Guide (draft 0.7.6)",
-    "description": "Draft 0.7.6 for practitioner review. Compare changes to working arrangements and what vocabulary, definitions and structured relationships add to a decision.",
+    "title": "OIBOK Guide (draft 0.7.7)",
+    "description": "Draft 0.7.7 for practitioner review. Investigate a named workflow, preserve evidence limits and use the RI-02 candidate assessment without an overall organisational score.",
     "section": "Guide",
     "kind": "guide-index",
-    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.6",
+    "version": "Draft 0.7.7 · Measurement and bounded assessment · For practitioner review · 28 December 2026",
+    "component_version": "0.7.7",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/guide-draft-0.7.6.md",
+    "source": "content/guide/guide-draft-0.7.7.md",
     "path": "/guide/read/",
-    "title": "Read the OIBOK Guide (draft 0.7.6)",
-    "description": "The complete draft Guide, with bounded comparisons of working arrangements, knowledge representations, recipient outcomes and later reuse.",
+    "title": "Read the OIBOK Guide (draft 0.7.7)",
+    "description": "The complete draft Guide, including bounded assessment, workflow comparisons, recipient outcomes and later reuse.",
     "section": "Guide",
     "kind": "practitioner-guide",
-    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.6",
+    "version": "Draft 0.7.7 · Measurement and bounded assessment · For practitioner review · 28 December 2026",
+    "component_version": "0.7.7",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/working-companion-draft-0.7.6.md",
+    "source": "content/guide/working-companion-draft-0.7.7.md",
     "path": "/guide/companion/",
-    "title": "OIBOK Working Companion (draft 0.7.6)",
-    "description": "Draft preparation, handoff, comparison and feedback records for working arrangements and knowledge representations, alongside the OIBOK Guide (draft 0.7.6).",
+    "title": "OIBOK Working Companion (draft 0.7.7)",
+    "description": "Draft preparation, handoff, comparison and feedback records for working arrangements and knowledge representations, alongside the OIBOK Guide (draft 0.7.7).",
     "section": "Guide",
     "kind": "working-companion",
-    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.6",
+    "version": "Draft 0.7.7 · Measurement and bounded assessment · For practitioner review · 28 December 2026",
+    "component_version": "0.7.7",
     "status": "draft-for-practitioner-review"
   },
   {
-    "source": "content/guide/silvergum-case-pack-draft-0.7.6.md",
+    "source": "content/guide/silvergum-case-pack-draft-0.7.7.md",
     "path": "/guide/silvergum/",
-    "title": "Silvergum worked case pack (draft 0.7.6)",
+    "title": "Silvergum worked case pack (draft 0.7.7)",
     "description": "Completed fictional inquiry records, with separately labelled proposed rehearsals for changing arrangements and comparing knowledge representations.",
     "section": "Guide",
     "kind": "worked-case-pack",
-    "version": "Draft 0.7.6 · AI transformation evidence and evaluation · For practitioner review · 28 December 2026",
-    "component_version": "0.7.6",
+    "version": "Draft 0.7.7 · Measurement and bounded assessment · For practitioner review · 28 December 2026",
+    "component_version": "0.7.7",
     "status": "draft-for-practitioner-review"
   },
   {
@@ -446,7 +446,9 @@
     "kind": "working-research-chapter",
     "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
     "component_version": "0.4",
-    "status": "working-research-edition"
+    "status": "working-research-edition",
+    "research_initiative": "RI-01",
+    "publication_record": "/research/ri01-publication-record/"
   },
   {
     "source": "content/knowledge/Project-OI-BOK-007-Outcomes-Feedback-and-Evaluation-v0.4.md",
@@ -457,18 +459,22 @@
     "kind": "working-research-chapter",
     "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
     "component_version": "0.4",
-    "status": "working-research-edition"
+    "status": "working-research-edition",
+    "research_initiative": "RI-01",
+    "publication_record": "/research/ri01-publication-record/"
   },
   {
-    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.5.md",
     "path": "/knowledge/integrated-and-responsible-organisational-intelligence/working/",
     "title": "10. Integrated and Responsible Organisational Intelligence: working edition",
-    "description": "RI-01 working research edition 0.4. Its focused amendments do not replace the historical research release.",
+    "description": "RI-02 working edition with reconciled inventory records and bounded measurement proposals. Field validation remains open.",
     "section": "Knowledge",
     "kind": "working-research-chapter",
-    "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
-    "component_version": "0.4",
-    "status": "working-research-edition"
+    "version": "Working research edition 0.5 · RI-02 · 28 December 2026",
+    "component_version": "0.5",
+    "status": "working-research-edition",
+    "research_initiative": "RI-02",
+    "publication_record": "/research/ri02-publication-record/"
   },
   {
     "source": "content/research/Project-OI-BOK-PROP-001-Consolidated-Proposition-and-Evidence-Register-v0.3.md",
@@ -479,17 +485,133 @@
     "kind": "working-research-register",
     "version": "Working research register 0.3 · RI-01 · 28 December 2026",
     "component_version": "0.3",
-    "status": "working-research-edition"
+    "status": "working-research-edition",
+    "research_initiative": "RI-01",
+    "publication_record": "/research/ri01-publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.4.md",
+    "path": "/research/open-questions/working/",
+    "title": "Open questions and limitations: working register",
+    "description": "RI-02 working edition with reconciled inventory records and bounded measurement proposals. Field validation remains open.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research edition 0.4 · RI-02 · 28 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition",
+    "research_initiative": "RI-02",
+    "publication_record": "/research/ri02-publication-record/"
+  },
+  {
+    "source": "content/knowledge/Project-OI-BOK-010-Integrated-and-Responsible-Organisational-Intelligence-v0.4.md",
+    "path": "/knowledge/integrated-and-responsible-organisational-intelligence/archive/0-4/",
+    "title": "10. Integrated and Responsible Organisational Intelligence: working edition (archived 0.4)",
+    "description": "Archived RI-01 working edition 0.4. Its original text is retained after the RI-02 update.",
+    "section": "Knowledge",
+    "kind": "working-research-chapter",
+    "version": "Working research edition 0.4 · RI-01 · 28 December 2026",
+    "component_version": "0.4",
+    "status": "working-research-edition",
+    "research_initiative": "RI-01",
+    "publication_record": "/research/ri01-publication-record/"
   },
   {
     "source": "content/research/Project-OI-BOK-OPEN-001-Consolidated-Research-Limitations-and-Open-Questions-Register-v0.3.md",
-    "path": "/research/open-questions/working/",
-    "title": "Open questions and limitations: working register",
-    "description": "RI-01 reconciliation with stable identifiers and existing open questions retained.",
+    "path": "/research/open-questions/archive/0-3/",
+    "title": "Open questions and limitations: working register (archived 0.3)",
+    "description": "Archived RI-01 working edition 0.3. Its original text is retained after the RI-02 update.",
     "section": "Research",
     "kind": "working-research-register",
     "version": "Working research register 0.3 · RI-01 · 28 December 2026",
     "component_version": "0.3",
-    "status": "working-research-edition"
+    "status": "working-research-edition",
+    "research_initiative": "RI-01",
+    "publication_record": "/research/ri01-publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-DIAG-001-Consolidated-Failure-Mode-Quality-and-Indicator-Index-v0.3.md",
+    "path": "/research/diagnostic-index/working/",
+    "title": "Diagnostic and indicator index: working edition",
+    "description": "RI-02 working register with current inventory counts, existing Sense qualities and traceable metadata corrections.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research register 0.3 · RI-02 · 28 December 2026",
+    "component_version": "0.3",
+    "status": "working-research-edition",
+    "research_initiative": "RI-02",
+    "publication_record": "/research/ri02-publication-record/"
+  },
+  {
+    "source": "content/research/Project-OI-BOK-TRACE-001-Cross-Chapter-Traceability-Matrix-v0.3.md",
+    "path": "/research/traceability/working/",
+    "title": "Cross-chapter traceability: working edition",
+    "description": "RI-02 working register with current inventory counts, existing Sense qualities and traceable metadata corrections.",
+    "section": "Research",
+    "kind": "working-research-register",
+    "version": "Working research register 0.3 · RI-02 · 28 December 2026",
+    "component_version": "0.3",
+    "status": "working-research-edition",
+    "research_initiative": "RI-02",
+    "publication_record": "/research/ri02-publication-record/"
+  },
+  {
+    "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Review-v0.2-2026-12-28.md",
+    "path": "/research/ri02-review/",
+    "title": "RI-02: measurement and assessment review",
+    "description": "A bounded critical review of 33 source records, evidence limitations and the proposed assessment approach.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
+  },
+  {
+    "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Assessment-Specification-v0.2-2026-12-28.md",
+    "path": "/research/ri02-assessment/",
+    "title": "RI-02: candidate assessment specification",
+    "description": "Eight candidate observation cards, a boundary contract and a fictional example. Suitability and validation remain open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
+  },
+  {
+    "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Validation-and-Pilot-Plan-v0.2-2026-12-28.md",
+    "path": "/research/ri02-pilot/",
+    "title": "RI-02: validation and pilot plan",
+    "description": "Proposed hypotheses, a small feasibility pilot and the further evidence needed before stronger measurement claims.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
+  },
+  {
+    "source": "content/research/ri02-review-2026-12-28/OIBOK-RI02-Proposed-Amendments-v0.2-2026-12-28.md",
+    "path": "/research/ri02-amendments/",
+    "title": "RI-02: amendments and corrections",
+    "description": "Accepted working-edition corrections and bounded research proposals, with empirical questions kept open.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
+  },
+  {
+    "source": "content/research/organisational-intelligence-measurement-assessment.md",
+    "path": "/research/organisational-intelligence-measurement-assessment/",
+    "title": "Organisational intelligence measurement and assessment",
+    "description": "RI-02 literature review, candidate assessment, pilot plan and corrected working editions.",
+    "section": "Research",
+    "kind": "editorial-evidence-update",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
+  },
+  {
+    "source": "content/research/ri02-publication-record.md",
+    "path": "/research/ri02-publication-record/",
+    "title": "RI-02: publication and editorial decisions",
+    "description": "Publication scope, accepted corrections, preserved history and verification of the RI-02 working research release.",
+    "section": "Research",
+    "kind": "editorial-source-check",
+    "version": "RI-02 working research edition 0.2 · 28 December 2026",
+    "component_version": "0.2"
   }
 ]

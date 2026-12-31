@@ -1,0 +1,13 @@
+claim_id,claim,sources,interpretation_limit,proposed_action
+RI02-C01,Direct OI instruments and measurement studies exist.,DIR01;DIR02;DIR03;DIR04,Context- and version-specific; no OIBOK validation.,Compare coverage and intended use.
+RI02-C02,Performance CI and perceived team processes are different targets.,DIR05;DIR10;DIR13,Small-group and perceptual interpretations cannot be interchanged.,"Define target, unit and task universe."
+RI02-C03,Generality and competing explanations remain contested.,DIR07;DIR08;DIR09;DIR11;DIR12;DIR14,Overlap and limited access constrain claims of independent confirmation.,Retain adverse findings and rival models.
+RI02-C04,Published versions and corrections change interpretation.,DIR03;DIR04;DIR10;ADJ01;ADJ03,"DIR10 correction attached, not an added study.",Track exact versions and sample lineage.
+RI02-C05,Respondents may not know requested organisational outcomes.,ADJ03,Contextual finding in a Brazilian DLOQ adaptation.,Add respondent-cannot-know field.
+RI02-C06,Structural evidence does not settle temporal stability.,ADJ07;ADJ08,Small retest and changing teams require bounded interpretation.,Test repeated use in relevant contexts.
+RI02-C07,"Adjacent instruments provide comparators, not OIBOK validity.",ADJ01;ADJ02;ADJ04;ADJ05;ADJ06;ADJ09;ADJ10;ADJ11,Several detailed appraisals remain access-limited.,Select narrow comparators for field studies.
+RI02-C08,"Interpretation, model and level must be explicit.",MET01;MET02;MET03,"Methodological guidance, not empirical OIBOK findings.",Use bounded profiles; justify any later aggregation.
+RI02-C09,"Transparency, bias and contextual equivalence need evaluation.",MET04;MET05;MET06;MET07;MET08,No universal threshold adopted; profile is not automatically a latent scale.,"Freeze versions, retain independent judgements, separate outcomes."
+RI02-C10,"Existing quality inventory is 205, including eight Sense dimensions.",Baseline audit and manifest,"Documentation reconciliation, not validation of dimensions.",Apply exact corrections in new working editions.
+RI02-C11,Eight observation cards are a candidate operationalisation.,Assessment specification; existing OIBOK stable IDs,"New research design, unvalidated.",Independent content review and feasibility study.
+RI02-C12,Six propositions specify the next empirical questions.,Validation and Pilot Plan,"Proposed tests, no participant data or established effects.","Evaluate usefulness, reliability and alternatives."

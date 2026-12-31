@@ -58,13 +58,9 @@ const search = [];
 const pageRecords = [];
 const chapterPages = pages.filter(page => /^content\/knowledge\/Project-OI-BOK-\d{3}-/.test(page.source) && page.kind !== 'working-research-chapter');
 const readerForChapter = chapter => chapter && pages.find(page => page.kind === 'reader-chapter' && page.path === `${chapter.path}reader/`);
-const ri01WorkingRoutes = new Map([
-  ['/knowledge/knowledge-and-expertise/', '/knowledge/knowledge-and-expertise/working/'],
-  ['/knowledge/outcomes-feedback-and-evaluation/', '/knowledge/outcomes-feedback-and-evaluation/working/'],
-  ['/knowledge/integrated-and-responsible-organisational-intelligence/', '/knowledge/integrated-and-responsible-organisational-intelligence/working/'],
-  ['/research/propositions/', '/research/propositions/working/'],
-  ['/research/open-questions/', '/research/open-questions/working/'],
-]);
+const workingResearchRoutes = new Map(pages
+  .filter(page => ['working-research-chapter', 'working-research-register'].includes(page.kind) && page.path.endsWith('/working/'))
+  .map(page => [page.path.replace(/working\/$/, ''), page]));
 const evidenceWatch = '/research/evidence-watch-2026-11-27/';
 const laterEvidence = {
   '/knowledge/organisational-context/': `Examine the common meaning needed for action while retaining useful specialist differences. [Read the compatible-understanding appraisal](${evidenceWatch}#ew-03-compatible-understanding) and [Guide practice checks](/guide/work-and-knowledge/#check-that-different-views-can-work-together).`,
@@ -207,11 +203,12 @@ for (const page of pages) {
   }
 
   let content = renderMarkdown(readingSource);
-  if (ri01WorkingRoutes.has(page.path)) {
-    content = `<aside class="publication-note" aria-label="Later working edition"><strong>RI-01 update, 28 December 2026.</strong> <a href="${basePath}${ri01WorkingRoutes.get(page.path)}">Read the updated working edition</a> and its <a href="${basePath}/research/ri01-publication-record/">editorial decision record</a>. The historical release 1.0 text remains below.</aside>` + content;
+  if (workingResearchRoutes.has(page.path)) {
+    const working = workingResearchRoutes.get(page.path);
+    content = `<aside class="publication-note" aria-label="Later working edition"><strong>${escape(working.research_initiative)} update, 28 December 2026.</strong> <a href="${basePath}${working.path}">Read the updated working edition</a> and its <a href="${basePath}${working.publication_record}">editorial decision record</a>. The historical release 1.0 text remains below.</aside>` + content;
   }
   if (['working-research-chapter', 'working-research-register'].includes(page.kind)) {
-    content = `<aside class="publication-note" aria-label="Working research edition"><strong>${escape(page.version)}</strong><p>This dated working edition incorporates the accepted RI-01 amendments. The <a href="${basePath}/research/ri01-publication-record/">publication record</a> identifies its scope and preserved history. Independent specialist review and field validation remain pending; this is not a complete OIBOK 1.1 research release.</p></aside>` + content;
+    content = `<aside class="publication-note" aria-label="Working research edition"><strong>${escape(page.version)}</strong><p>This dated working edition incorporates the accepted ${escape(page.research_initiative)} amendments. The <a href="${basePath}${page.publication_record}">publication record</a> identifies its scope and preserved history. Independent specialist review and field validation remain pending; this is not a complete OIBOK 1.1 research release.</p></aside>` + content;
   }
   if (['/research/ri01-manuscript/', '/research/ri01-claims/', '/research/ri01-hypotheses/', '/research/ri01-corrections/'].includes(page.path)) {
     content = `<aside class="publication-note" aria-label="Review publication status"><strong>RI-01 review 0.1, published 28 December 2026.</strong> This page preserves the original review text and its preparation-stage labels. Read the <a href="${basePath}/research/ri01-publication-record/">editorial decisions and applied working updates</a> for subsequent implementation. Independent academic peer review remains pending.</aside>` + content;
